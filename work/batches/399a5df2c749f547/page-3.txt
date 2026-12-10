@@ -1,0 +1,456 @@
+=== MESSAGE id=giron-d/inbox/187
+Date: 2001-08-01T07:22:15-07:00 | From: kim.mayers@mail.sprint.com | To: c..giron@enron.com
+Subject: RE: Sprint
+--- own text ---
+Hi Darron,
+Why don't you call me at 913-762-4101 or give me your number and I can
+call you so we can discuss.
+
+Kim Mayers
+Sprint-Broadband Marketing
+Phone: (913) 762-4101
+PCS: (913) 269-8197
+Fax: (913) 762-0510
+kim.mayers@mail.sprint.com
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Darron.C.Giron [mailto:Darron.C.Giron@enron.com]
+Sent: Tuesday, July 31, 2001 10:43 AM
+To: kim.mayers
+Subject: Sprint
+
+
+How goes it?  I hope good.  I just found out that Enron is making Sprint
+Broadband Direct available to us at a discounted rate.  Isn't this the
+group you are working for now?  They will install the equipment for free
+and charge $24/mo ($14/mo if you sign up for Sprint Long Distance).  Do
+you have this?  If so, how do you like it?  Did you hear about Jessie?
+Anyway, I just wanted to ask you about this.  I have dial-up now and it
+really sucks, but I'm a tight-wad and didn't want to pay what DSL costs.
+Take Care.
+
+DG
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate
+and may contain confidential and privileged material for the sole use of
+the intended recipient (s). Any review, use, distribution or disclosure
+by others is strictly prohibited. If you are not the intended recipient
+(or authorized to receive for the recipient), please contact the sender
+or reply to Enron Corp. at enron.messaging.administration@enron.com and
+delete all copies of the message. This e-mail (and any attachments
+hereto) are not intended to be an offer (or an acceptance) and do not
+create or evidence a binding and enforceable contract between Enron
+Corp. (or any of its affiliates) and the intended recipient or any other
+party, and may not be relied on by anyone 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/339
+Date: 2001-08-01T15:33:14-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: Weather Database - PLEASE READ
+--- own text ---
+Kate,
+I would be glad to look at anything you had...
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, August 01, 2001 11:09 AM
+To:	Williams III, Bill
+Subject:	Weather Database - PLEASE READ
+
+Bill -
+
+Could you take a look at what I've put together? Conceivably, this spreadsheet would link to a web page that we (or I) could maintain, which would include a WSCC map with hot buttons in or near the areas we trade that would give traders the most recent weather information. I talked to Cara about setting up an intranet site, as she had previously mentioned wanting us to do that, and she said she was working on setting something up with Fundamentals and Volume Management. That's a whole different subject - maybe we could chat about that briefly if you get a free moment. At any rate, this is a rough draft, but I thought I'd show it to you to make sure I'm heading in the right direction.
+
+Kate
+=== MESSAGE id=williams-w3/sent_items/338
+Date: 2001-08-01T15:47:00-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: Fastest Way to Handle Colstrip Cuts
+--- own text ---
+When Colstrip goes down we will be short at Montana system and long at PGE System.  We need to buy a transmission wheel from BPA (Account#736780) from PGE System to the Montana System Border.  If need be we can also do a Buy-Resale with WWP to move the energy from PGE Sys/Mid-C/LOLO to the Montana System Border.  The method for documentation and cleaning up enpower are below.
+
+
+1.) In enpower, build an index forward buy from PGE under LTNW book for the total amount of mws cut due to colstrip going down.  Use the DOW JONES MIDC index (remember to specify in the index if it is on or off-peak).  Enter an offset of .10  .  
+
+2.) Enter a transmission deal from BPA.   (MIDC to MPC SYS)  The transmission fee is $2.52
+
+3.) Go into deal scheduling and query  under the counterparty PGE.  Select all
+
+4.) Bring up all deals of the counterparties involved at Colstrip---- specifically, Ashgrove,Conocpil, Energywesr, Louisiana Pacific, and Smurfit Stone, etc.
+	(these enpower deal numbers can be located under the counterparties name in lotus notes.)
+
+5.)Zero out the buy from PGE @MPC SYS
+
+6.) Finally link the deals.
+
+7.) Check real time postion manager, make sure you are flat.
+
+If you have questions regarding this procedure please let me know.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/336
+Date: 2001-08-02T15:33:06-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: FW: Fastest Way to Handle Colstrip Cuts
+--- own text ---
+After yesterdays cuts there have been some changes in the Colstrip Cut Procedures.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Wednesday, August 01, 2001 12:47 PM
+To:	Anderson, John; Bland, Todd; Dean, Craig; Guzman, Mark; Harasin, Leaf; Linder, Eric; Merriss, Steven; Meyers, Bert; Porter, David V.; Slinger, Ryan; Solberg, Geir; Symes, Kate; Williams III, Bill
+Subject:	Fastest Way to Handle Colstrip Cuts
+
+
+
+When Colstrip goes down we will be short at Montana system and long at PGE System.  We need to buy a transmission wheel from BPA (Account#736780) from PGE System to the Montana System Border.  If need be we can also do a Buy-Resale with WWP to move the energy from PGE Sys/Mid-C/LOLO to the Montana System Border.  The method for documentation and cleaning up enpower are below.
+
+
+1.)  Be sure to begin with a physical cut sheet (in drawer above SAR's).
+
+2.) In enpower, build an index forward buy from PGE under STNW book for the total amount of mws cut due to colstrip going down.  Use the DOW JONES MIDC index (remember to specify in the index if it is on or off-peak).  Enter an offset of .10  .  
+
+2.) Enter a transmission deal from BPA.   (MIDC to MPC SYS)  The transmission fee is $2.52.  Build the transmission deal under STNW.
+
+3.) Go into deal scheduling and query  under the counterparty PGE.  Select all
+
+4.) Bring up all deals of the counterparties involved at Colstrip---- specifically, Ashgrove,Conocpil, Energywesr, Louisiana Pacific, and Smurfit Stone, etc.
+	(these enpower deal numbers can be located under the counterparties name in lot
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/337
+Date: 2001-08-01T18:10:25-07:00 | From: bill.williams@enron.com | To: geir.solberg@enron.com
+Subject: Interview tomorrow...
+--- own text ---
+Geir,
+Here is your interview schedule for tomorrow.
+
+
+
+Geir Solberg, Mt. Rainier Conference Room - August 2, 2001
+12:00pm-12:45pm - Tom Alonso
+12:45pm-1:30pm - Greg Wolfe
+	1:30pm-2:15pm - Matt Motley
+=== MESSAGE id=giron-d/inbox/188
+Date: 2001-08-02T11:53:23-07:00 | From: jose.molina@enron.com | To: c..giron@enron.com
+Subject: FW: Personal profiles
+--- own text ---
+Darron,
+
+I am sorry I didn't copy this to you at first,
+
+
+Thanks,
+
+Jose
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Molina, Jose  
+Sent:	Wednesday, August 01, 2001 11:01 AM
+To:	Frihart, Bryant; Luce, Laura; Pollan, Sylvia S.; Roberts, Linda; Culotta, Lindsay; Murrell, Russell E
+Subject:	Personal profiles
+Importance:	High
+
+
+Dear Origination Team,
+
+The time has come to start building the front page of the origination web site. I am meeting next Monday with the web designer and she needs the profiles of the origination team to post them online.  Also I will be taking pictures of you soon to have them online as well.
+
+I'd really appreciate that you take a few minutes of your time and write one or two paragraphs with your professional development (with some personal touch) by Friday this week.
+
+
+Thank you in advance,
+
+Jose  
+
+
+Take a look at some samples from the weather group:
+
+
+
+
+Mike Roberts
+Michael (Mike) Roberts is a research scientist in the Enron Risk Management and Trade (ERMT) unit of Enron Capital & Trade resources. Mike joined Enron (Houston Natural Gas) in 1975 and became a member of Enron Capital & Trade Resources in 1995. Most recently, Mike was a Corporate Planning Consultant with Enron Corp. Prior to that, Mike held various positions with Enron Oil & Gas, its predecessor exploration companies, and Houston Pipeline Company. Before joining Houston Natural Gas, Mike worked for Amoco Corp's exploration and production subsidiary.In his current position, Mike is responsible for the development of analytical tools to support the marketing effort. Speci
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/335
+Date: 2001-08-02T19:00:49-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: FW: Grays Harbor Paper
+--- own text ---
+The new column on the services sheet regards energy that we may need to market but that is not prescheduled, usually in the off peak hours...Call with any questions. Home number is 503-274-0502
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Rawson, Lester  
+Sent:	Thursday, August 02, 2001 3:38 PM
+To:	DL-Portland Real Time Shift
+Subject:	Grays Harbor Paper
+
+According to BPA we are almost their on Grays. The only change is that Enron needs to report the total generator output which as indicated on the prescheduled sheet is 6Mw. One Mw is going to Grays Harbor PUD and we have no responsibility other than to report the total generator output.
+
+I've sent to BPA on a prescheduled basis all the prescheduled so that shouldn't be a issue.
+
+The good news is that on Oct. 1 Grays will no longer be our customer and BPA is saying they'll have a automatic system in place to record these numbers automatically by Mid August so hang in there.
+
+Les
+=== MESSAGE id=farmer-d/logistics/85
+Date: 2001-08-03T06:23:10-07:00 | From: megan.parker@enron.com | To: j..farmer@enron.com
+Subject: Killam Oil Company, Ltd., Meters 098-5427 & 098-6831, Bruni Hughes C/P & Fullbright C/P, N.E. Bruni Field, Webb Co., TX
+--- own text ---
+Can you help me with this?  I sent an email to Bob Cotten because Killam Oil called when they did not receive their payment for May 2001.  Please read the email from George Weissman below and let me know what you think.
+
+Megan
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Megan Parker/Corp/Enron on 08/03/2001 08:21 AM ---------------------------
+
+
+gmweissman@aep.com on 08/02/2001 05:40:45 PM
+To:	megan.parker@enron.com
+cc:	rrcotten@aep.com, mrgraves@aep.com, jabubert@aep.com 
+
+Subject:	Killam Oil Company, Ltd., Meters 098-5427 & 098-6831, Bruni Hughes C/P & Fullbright C/P, N.E. Bruni Field, Webb Co., TX
+
+
+
+Megan, 
+
+The contract covering meters 098-5427 and 098-6831 executed by Hurd Enterprises, Ltd. was terminated effective 2/28/2001.  A replacement contract to cover these points effective 3/1/2001 was subsequently sent to Killam Oil Company, Ltd., but Killam has not yet executed and returned the replacement contract.  I cannot see how we handled Killam in March, but, as indicated below, Enron entered a baseload deal attached to a spot gtc for April - in fact, AEP has entered baseload deals attached to a spot gtc for June, July and August also.  Thus, I would suggest it would be appropriate to enter a baseload deal for Killam at meters 098-5427 and 098-6831 for Killam for May and attach it to a spot gtc. 
+
+The "assignment" from Hurd to Killam is moot.  Since the Hurd contract has been terminated, both Enron and AEP can purchase this gas from Killam, the owner warranting that it has the right to sell this gas, without a contract amendment approving the assignment from Hurd to Killam. 
+
+George 832.668.3173 AEP 12th Floor; 713.990.5064 Pager 
+----- Forwarded by George M Weissman/HO1/AEPIN on 08/02/01 04:44 PM --
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/334
+Date: 2001-08-03T08:43:56-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: Imports and Exports
+--- own text ---
+Group,
+
+When doing imports and exports at tie points for other desks, be sure to put the other desk as the Customer in CAPS.  This prevents inappopriate charges going against the real-time book.  Import and Export fees are typically in the nature of $5 per mm on a wheel.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/189
+Date: 2001-08-03T10:23:29-07:00 | From: greg.couch@enron.com | To: derek.bailey@enron.com, errol.mclaughlin@enron.com, c..giron@enron.com, c..gossett@enron.com
+Subject: Excel class
+--- own text ---
+I know that each of you are interested in an Excel class (along with a lot of the floor).  As you know, I have started a class with a couple of participants as a test.  If the class goes well, I plan to start another class in 2-4 months  (I anticipate each class will last approximately 3 months).  If you are still interested when/if I begin another class, you will have first shot at "enrollment".  Right now I am thinking a class would be 5-7 participants.  All of this, of course, depends on whether my two current students feel the class is worthwhile.  I believe it will be.  
+ 
+I will keep you up to date.  I feel I have some specific knowledge that, if I do a good job of relaying to you, will provide a boost to your effectiveness as you move up and through the organization.  That is certainly my goal for you.
+ 
+Please feel free to ask questions on the status of the class.  I certainly hope this works out because teaching is one of the things I really enjoy.
+ 
+I apologize to you again for not opening up the initial class to more participants the first time around.  Thanks for your interest.
+ 
+Greg
+=== MESSAGE id=williams-w3/sent_items/333
+Date: 2001-08-03T14:13:35-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE-RE (as in the short bus)
+--- own text ---
+Pedantic is...
+
+	         1 : of, relating to, or being a pedant
+                     2 : narrowly, stodgily, and often ostentatiously learned
+                     3 : UNIMAGINATIVE, PEDESTRIAN
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Friday, August 03, 2001 11:03 AM
+To:	Williams III, Bill
+Subject:	
+
+Jargon is....
+
+2 : the technical terminology or characteristic idiom of a special activity or group
+3 : obscure and often pretentious language marked by circumlocutions and long words 
+Bottom of Form 0
+=== MESSAGE id=williams-w3/sent_items/332
+Date: 2001-08-03T14:34:48-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: RE-RE (as in the short bus)
+--- own text ---
+Chuckle, chuckle.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Friday, August 03, 2001 11:24 AM
+To:	Williams III, Bill
+Subject:	RE: RE-RE (as in the short bus)
+
+Nefarious is.....
+
+	1.flagrantly wicked or impious 
+	2.Bill Williams III
+
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Friday, August 03, 2001 11:14 AM
+To:	Symes, Kate
+Subject:	RE-RE (as in the short bus)
+
+Pedantic is...
+
+	         1 : of, relating to, or being a pedant
+                     2 : narrowly, stodgily, and often ostentatiously learned
+                     3 : UNIMAGINATIVE, PEDESTRIAN
+
+ -----Original Message-----
+From: 	Symes, Kate  
+Sent:	Friday, August 03, 2001 11:03 AM
+To:	Williams III, Bill
+Subject:	
+
+Jargon is....
+
+2 : the technical terminology or characteristic idiom of a special activity or group
+3 : obscure and often pretentious language marked by circumlocutions and long words 
+Bottom of Form 0
+=== MESSAGE id=williams-w3/sent_items/331
+Date: 2001-08-03T15:24:42-07:00 | From: bill.williams@enron.com | To: elliot.mainzer@enron.com
+Subject: Jesse Bryson's Review
+--- own text ---
+Elliot,
+I have attached the standard PEP review form. The last three categories regarding goal setting and objectives to be acheived still need to be completed.  Feel free to add in any comments you might have in other sections as well. I will plan on meeting with Jesse and you early next week.  If you have any questions just let me know.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/330
+Date: 2001-08-03T18:03:19-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: Ancillary Services for Monday August
+--- own text ---
+Group,
+We will be performing a new service for EES. On Monday, August 6th the ST-CALI desk will have submitted ancillary service bids to the CAISO for EES load.  LADWP will be providing the capacity (SPIN), we will be dispatched over the ADS system, and then need to call the amount into LADWP.  We need to keep track of the amount exercised.  We should do this in the Service Sheet and then record the amount dispatched on the sheet to EES on Tuesday morning as well.  The tags are in the front of the services book for Monday.  The shape is as follows.
+
+Time			Volume			Tie Point     		Type
+HE 7			6 MW			LA4-VictorvilleLugo	Spin
+HE 8			6 MW			LA4-VictorvilleLugo	Spin
+HE 9			6 MW			LA4-VictorvilleLugo	Spin
+HE 10			6 MW			LA4-VictorvilleLugo	Spin
+HE 11			6 MW			LA4-VictorvilleLugo	Spin
+HE 12			6 MW			LA4-VictorvilleLugo	Spin
+HE 13			6 MW			LA4-VictorvilleLugo	Spin
+HE 14			6 MW			LA4-VictorvilleLugo	Spin
+HE 15			6 MW			LA4-VictorvilleLugo	Spin
+HE 16			6 MW			LA4-VictorvilleLugo	Spin
+HE 17			6 MW			LA4-VictorvilleLugo	Spin
+HE 18			6 MW			LA4-VictorvilleLugo	Spin
+HE 19			6 MW			LA4-VictorvilleLugo	Spin
+HE 20			6 MW			LA4-VictorvilleLugo	Spin
+HE 21			6 MW			LA4-VictorvilleLugo	Spin
+HE 22			6 MW			LA4-VictorvilleLugo	Spin
+
+Please call me with any questions.
+
+503-887-3449-cell
+503-274-0502-home
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/190
+Date: 2001-08-06T08:08:22-07:00 | From: karima.husain@enron.com | To: chris.abel@enron.com, thomas.araujo@enron.com, david.baumbach@enron.com, r..brackett@enron.com, a..brown@enron.com (+44 more)
+Subject: FW: New ERMS Application
+--- own text ---
+Please inform all ERMS RUNM users in your respective groups.
+
+Thanks,
+Karima
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lim, Francis S.  
+Sent:	Friday, August 03, 2001 4:56 PM
+To:	DL-TAGG ERMS User Support
+Cc:	DL-TAGG ERMS
+Subject:	New ERMS Application
+
+
+in preparation for the upcoming Oracle 8i migration a new ERMS application
+has been developed. THE OLD RUNM BLUE MENU WILL NO LONGER WORK
+when the database is upgraded to 8i.
+
+What is different:
+
+	- Most reports can be viewed on the screen using Adobe Acrobat.
+	- Most reports and forms will now run on the PC and not on capers.
+	- We have removed a lot of reports and forms that are no longer being used.
+	- The screens now comes up faster.
+	- A new report called curveviewer has been added to facilitate curve entry checking
+
+What is the same:
+
+	- Your ERMS access
+	- ALL top page reports
+	- The Gas Daily Curve shift
+	- curveview/curveload/batchload program that runs on UNIX.
+	- We will still provide you the old PortCalc and report screen
+	  that runs on the UNIX in case you do not like the PC version.
+
+Attached is the documentation on how to start the new ERMS-PC application.
+You will have to close all of your PC applications and re-boot your PC in order
+for the ERMS-PC application to appear on your start menu.
+
+Please inform all ERMS RUNM users.
+=== MESSAGE id=giron-d/inbox/191
+Date: 2001-08-06T09:17:17-07:00 | From: m..love@enron.com | To: c..giron@enron.com
+Subject: FW: FW: Priceless...
+--- own text ---
+check this out.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Doan, Jad 
+Sent: Monday, August 06, 2001 10:55 AM
+To: Ames, Chuck; Love, Phillip M.; Mills, Bruce; Brady, Edward
+Subject: FW: FW: Priceless...
+
+
+ 
+-----Original Message-----
+From: Wendy Lilley [mailto:wklilley@hotmail.com]
+Sent: Monday, August 06, 2001 10:52 AM
+To: alicia_1313@hotmail.com; votawb@tyler.sprnet.org; wkalinec@hotmail.com; dkooser@yahoo.com; cecpittman@hotmail.com; Doan, Jad; kkdoan96@yahoo.com; Les.Woodard@COMPAQ.com; lcdavis51@hotmail.com; huebel@cvtv.net; toolgool@yahoo.com; traciebelsom@hotmail.com; tsloane@hotmail.com
+Subject: Fwd: FW: Priceless...
+
+
+>Us guys are on to you ladies, 
+> 
+>with your little tricks 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+>This is great! 
+> 
+> 
+> 
+>Read this before you open the picture: 
+> 
+>Formal dress: $120.00 
+> 
+>Dinner and drinks before formal: $80.00 
+> 
+>Having a picture passed around on the internet that shows you duct taped 
+>your boobs together: 
+> 
+> 
+> 
+>PRICELESS!!! 
+> 
+> 
+> 
+
+  _____  
+
+Get your FREE download of MSN Explorer at http://explorer.msn.com <http://go.msn.com/bql/hmtag_itl_EN.asp>
+=== MESSAGE id=williams-w3/sent_items/329
+Date: 2001-08-06T11:30:34-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: New attachments for aggregated RT information
+--- own text ---
+Kate,
+Here is some new info, and some updated info for our packet.
+Let me know if you have questions.
+
+
+
+ , ,

@@ -1,0 +1,12 @@
+{
+  "inventory_sha": "a0c0a68b0232e7c773fa9f3c996bc78820628846540c74666325cbf473ced984",
+  "attempts": 1,
+  "errors": [],
+  "ok": true,
+  "checked_sha": "149ba03c4f7127c6f70e5d10c7cae39d812db548327f7b9f2895d65a1321fc88",
+  "stats": {
+    "coverage": 1.0,
+    "processes": 16,
+    "ignored_labels": 13
+  }
+}

@@ -1,0 +1,1216 @@
+=== MESSAGE id=giron-d/inbox/248
+Date: 2001-10-17T11:49:53-07:00 | From: isc.registrar@enron.com | To: c..giron@enron.com
+Subject: Your enrollment status has been modified.
+--- own text ---
+Dear DARRON,
+
+
+Your enrollment status has been changed from 'Wait Listed' to
+'Enrolled' for the following course:
+
+
+Course Title    : Understanding Options
+Course Code     : UOPTNS-103101
+Course Type     : Instructor Led Course
+
+
+Starting Date   : Oct 31, 2001 8:00 AM
+Ending Date     : Nov 1, 2001 5:00 PM
+
+
+Thank you.
+=== MESSAGE id=williams-w3/sent_items/170
+Date: 2001-10-17T17:48:53-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: David Porter
+--- own text ---
+Group,
+
+David Porter will be moving to the Utility Risk Management group with Enron Energy Services beginning Tuesday October 23. Please join me in thanking David for his effort in the real-time group over the past year (especially the 24-hour long shift), and wishing him good luck in his new position.
+
+Stay tuned for a "going away" party for Dave in the near future.
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/169
+Date: 2001-10-18T12:41:54-07:00 | From: bill.williams@enron.com | To: 'almeida@enron.com, kalmeida@caiso.com
+Subject: RE: Mead Congestion Issue
+--- own text ---
+Keoni,
+I am not concerned with the improperly posted ATC's. I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect. We have had problems in the past with misentry of our congestion management bids. However, in this case, the awarded congestion management bids look correct to me, and it appears that the CAISO published price is not appropriate for the amount of mws flowed. I would like to figure this out as soon as possible so that we can fix any problems that might exist on our end.
+
+Please give me a call when you have a chance.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Almeida, Keoni [mailto:KAlmeida@caiso.com]
+Sent: Thursday, October 18, 2001 9:17 AM
+To: Williams III, Bill
+Subject: FW: Mead Congestion Issue
+
+
+Jim got back to me with regards to your question on congestion.  See note
+below. 
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+
+> -----Original Message-----
+> From:	McClain, Jim 
+> Sent:	Thursday, October 18, 2001 9:11 AM
+> To:	Almeida, Keoni
+> Subject:	FW: Mead Congestion Issue
+> 
+> Hi Keoni,
+> Sorry that I forgot to send this to Bill also.  I did hear a final
+> response back from MO on this.  The ATC did not pick up the Hoover dynamic
+> schedules properly.  These schedules need to be seen through the Mead BG
+> but for some reason the ATC calculator did not record them during this
+> time period.  In summary, the ATC calculation on OASIS was not correct and
+> it should now be taken care of.  The congestion was correct.
+> 
+> Thanks,
+> 
+> Jim McClain	
+> Client Relations
+> 916-608-7072
+> e-mail   jmcclain@caiso.com
+> Pager # 916-814-2408
+> 
+> -----Original Message-----
+> From:	McClain, Jim 
+> Sent:	Wednesday, October 17, 2001 3:16 PM
+> To:	Harrigan, Wes
+> Cc:	Borchardt, Tiffaney; McClain, Jim
+> Subject:	Mead Congestion Issue
+> 
+> Hi Wes,
+> Just to update you with what I have heard so far.  I am being told that
+> the ATC was not calculated correctly and Market Ops is che
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/inbox/16
+Date: 2001-10-18T13:57:33-07:00 | From: glen.hass@enron.com | To: kimberly.watson@enron.com, michelle.lokay@enron.com, lindy.donoho@enron.com, jeff.dasovich@enron.com, tony.pryor@enron.com (+8 more)
+Subject: Comments on SoCal GIR Proposed Decision
+--- own text ---
+Attached for your review are Transwestern's comments to be filed tomorrow on the CPUC's Proposed Decision in the SoCal GIR proceeding.  Please review and comment to either Greg Porter or myself by the end of today.  Thanks gh
+=== MESSAGE id=farmer-d/logistics/41
+Date: 2001-10-18T14:49:47-07:00 | From: antoinette.beale@enron.com | To: j..farmer@enron.com, d..smith@enron.com, ann.chance@enron.com, rita.wynne@enron.com, mark.mcclure@enron.com
+Subject: Blue Dolpin /August and September 2001
+--- own text ---
+Darren,
+
+I received another invoice for September production for Blue Dolphin.  Are we responsible for transportation fees for September and future production months?  Also, do the dehydration fees (MEI) apply to AEP as well? Currently, the August invoices have not been paid. If ENA Upstream is not responsible, let me know who/where I should forward the invoices.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Olsen, Michael  
+Sent:	Friday, October 05, 2001 1:18 PM
+To:	Beale, Antoinette
+Subject:	RE: Blue Dolpin August 2001
+
+We have no activity with Blue Dolphin.  This has got to be AEP, old HPL business.
+
+ -----Original Message-----
+From: 	Beale, Antoinette  
+Sent:	Friday, October 05, 2001 11:39 AM
+To:	Olsen, Michael
+Cc:	Chance, Lee Ann
+Subject:	Blue Dolpin August 2001
+
+Mike,
+
+I have received an invoice from Blue Dolphin for August 2001.  Nothing is scheduled in ENA or Upstream for August production.  Let me know your thoughts on the matter.
+
+Thanks!
+=== MESSAGE id=giron-d/inbox/249
+Date: 2001-10-18T15:10:12-07:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: UPDATE - Supported Internet Email Addresses
+--- own text ---
+Earlier this week, Enron Global Technology announced the plan to decommission the use of all non-standard Internet Email address formats. As mentioned in the previous communication, this was the first of several communications to be sent by the Enron Global Technology group and we will continue to provide more details in the coming weeks regarding this significant but necessary change to our Email environment.
+ 
+We are working toward a cut-off date of January 14, 2002, at which time we will no longer support Email addresses that do not follow the standard format of firstname.lastname@enron.com (or firstname.middleinitial.lastname@enron.com if your name in Lotus Notes or Outlook has a middle initial in it). We understand that it will take time to make the necessary arrangements to begin using the standard Email address format, but it is important to begin making the change now.
+ 
+If you have questions, please send an Email to Enron.Messaging.Administration@enron.com.
+ 
+Thank you for your support.
+ 
+Enron Global Technology
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message----- 
+From: Enron Announcements/Corp/Enron@ENRON on behalf of Enron Messaging Administration 
+Sent: Mon 10/15/2001 9:15 PM 
+To: All Enron Worldwide@ENRON 
+Cc: 
+Subject: Supported Internet Email Addresses
+
+
+
+Enron Global Technology is in the process of decommissioning the support for all non-standard Internet Email address formats. The only Internet Email address format that will be supported, once this effort is completed, is firstname.lastname@enron.com. We will no longer support Internet Email address formats such as name@enron.com, name@ect.enron.com, name@ei.enron.com  (where "name" is an abbreviation, acronym or alternative to an employees firstname and/or lastname). Every Enron employee has an Internet Email address of firstname.lastname@enron.com and must begin making the necessary arrangements to start using this Internet address format if they are not using it already.
+
+Any new/existing application systems or business cards that reference a non-supported Internet Email address will need to be changed to reference the only supported firstname.lastname@enron.com Internet address format. It is important to remember to also notify any external contacts who are currently sending Internet email to any non-supported Internet Email addresses.
+
+To determine what your supported Internet Email address is, take your name as it appears in Outlook or Lotus Notes and replace any "spaces" that appear in your name with periods and append @enron.com. For example 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/168
+Date: 2001-10-18T16:18:46-07:00 | From: bill.williams@enron.com | To: kysa.alport@enron.com
+Subject: ST-WBOM in the SW actually.
+--- own text ---
+Kysers and Mary-
+
+ST-WBOM is long at PV parking with PNM for HE 2 through HE 5, 20 mws each hour--for Friday and Saturday. The price of the power after the parking fee is $15.50. The deal number is 826094. This deal is just hanging out there under W-BOM and should make us 80 mws long at PV on Friday and Saturday. 
+
+Also--we are still short the two BOM pieces in SP-15 for a total of 50 mws each hour on peak-Friday and Saturday- average price of $27.60. You would have the deal numbers on this one.
+
+Sweet.
+=== MESSAGE id=williams-w3/sent_items/167
+Date: 2001-10-18T16:34:30-07:00 | From: bill.williams@enron.com | To: tim.belden@enron.com
+Subject: Consolidated Position Manager
+--- own text ---
+Tim,
+
+Probably 3 to 5 months ago David Poston demonstrated a new position manager to work with both FSP and Enpower. David Poston showed the position manager to me, Cara Semperger, and Phil Platter. Dave suggested that the new position manager would replace the current stand-alone position managers in CAPS and Enpower. When Dave and I ran through the demonstration, I was told that the East desk had driven most of the development work to date. The functionality of the position manager in the stage Dave presented to me seemed useful, with little development needed for us to implement it. The position manager looked like it would offer several improvements over Real-Time's current position and report reconciliation methods. My impression of the application was that it would be a portion of FSP when implemented and was not a stand alone application. Within a week after demostrating the new position manager, Dave relayed to me that production of the position manager would be delayed until after FSP was in production. As a result of the FSP delay, I have heard nothing of the position manager and have had no input on it since that first meeting. I think this application (as I saw it last) has the potential to improve our reports and reduce our time spent running them. This application should be of benefit to preschedulers, risk and deal control. Now that the position manager is back on the table, I would like the real-time group to be involved in the implementation of this portion of FSP and work to improve its ability to act as a report reconciliation tool.
+
+If you have any questions please let me know.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/166
+Date: 2001-10-18T18:43:16-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Changing Deals and Counterparties--
+--- own text ---
+Group,
+
+Our deal with EES has changed. As Ryan indicated in his email we are now charging $3 for EES up to 100 mws, above 100 mws to  200 mws we are charging $4, above 200 mws per hour we are charging $5.  However, when we have transacted with EES for a peaker product or day-ahead schedule we will not integrate our fee into their price for that quanity of mws. I will indicate in an email to you when this occurs. This is a bit complex but if you have questions just let me know.
+
+Also, EnMax has recently been buying energy from us at the BC Border. This turned out to be a "Canadian" firm purchase on the part of Enmax. Please do not fill any sale to EnMax with MPC energy. We need to treat EnMax just like ECC. We should buy an option or a call and then exercise that option. MPC does not have this capability and should not be used in this manner.
+
+Finally, the NW evening peak has arrived. The NW has been extremely tight through morning and evening peaks, often over $30 to pick up...
+
+Any questions, just let me know.
+
+Thanks, 
+Bill
+=== MESSAGE id=giron-d/inbox/250
+Date: 2001-10-19T09:16:33-07:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com
+Subject: Fwd: Ground Zero
+--- own text ---
+Date: Fri, 19 Oct 2001 09:53:45 -0500
+From: "Mike Kotar" <Mike.Kotar@psiusa.com>
+To: Carlos.Giron@psiusa.com,Clint.McDowell@psiusa.com,	Stephanie.McDonald@psiusa.com
+Subject: Fwd: Ground Zero
+Mime-Version: 1.0
+Content-Type: message/rfc822
+
+Received: from femail40.sdc1.sfba.home.com	([24.254.60.34])	by psiusa.com; Fri, 19 Oct 2001 09:48:07 -0500
+Received: from HeatherWasgatt ([65.13.49.215])          by femail40.sdc1.sfba.home.com          (InterMail vM.4.01.03.20 201-229-121-120-20010223) with SMTP          id <20011019144834.HICT25699.femail40.sdc1.sfba.home.com@HeatherWasgatt>;          Fri, 19 Oct 2001 07:48:34 -0700
+Message-ID: <002e01c158ae$ccda58e0$d7310d41@sctdl1.az.home.com>
+From: "Heather Wasgatt" <hwasgatt@home.com>
+To: "Andy Hutson" <andy_hutson@starkey.com>,	"Kathy Rall" <kcrall@earthlink.com>,	"Mike Kotar" <Mike.Kotar@psiusa.com>,	"Matt Vance" <matt_vance@hotmail.com>,	"Kevin Brenda" <kevin@nativeresources.com>,	"Dianne & Tom Wasgatt" <AZtomwas@worldnet.att.net>,	"Elizabeth Wasgatt" <emw3@dana.ucc.nau.edu>,	"Lisa Fraizer" <FIREBIRD2@mindspring.com>,	"Lydia McDonald" <lydia@nativeresources.com>,	"Melanie Travis" <golfgrrrl97@aol.com>,	"Patty Cascio" <patty@nativeresources.com>,	"Walter Barrios" <wbarrios1@msn.com>,	"Marjut Coursaris" <M_Coursaris@beutel-can.com>
+Subject: Ground Zero
+Date: Fri, 19 Oct 2001 08:00:31 -0700
+X-Priority: 3
+X-MSMail-Priority: Normal
+X-Mailer: Microsoft Outlook Express 5.00.2314.1300
+X-MimeOLE: Produced By Microsoft MimeOLE V5.00.2314.1300
+Mime-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_3369D5E1.AFCEAB73"
+
+This is an aerial photo of Ground Zero.  Perhaps this will help us understand the true magnitude of the destruction.  God Bless.
+
+Click here:  http://userwww.service.emory.edu/~rdgarr/WTC.htm
+
+
+ - Part.001
+=== MESSAGE id=williams-w3/sent_items/165
+Date: 2001-10-19T11:54:44-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: DISPLACING GAS-FIRED GENERATION
+--- own text ---
+Group,
+Here is some input from Tony at EPE regarding running their system. I think the EPE system was run very well on October 18th, but aside from that, this email shows how closely they are watching our performance and what they expect. Let's do our best to continue to provide them with good service.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: tsoto/EPEC@epelectric.com [mailto:tsoto/EPEC@epelectric.com]
+Sent: Friday, October 19, 2001 8:43 AM
+To: Williams III, Bill
+Cc: hpuente/EPEC@epelectric.com; PowerMarketingFolks@epelectric.com;
+kpeterso@epelectric.com
+Subject: DISPLACING GAS-FIRED GENERATION
+
+
+ Bill,  thanks for the visit we enjoyed it.  It is always helpful to talk
+face to face and have some frank discussion regarding   our current
+business relationship.  Hopefully, we'll be able to reciprocate with a
+visit in the near future.
+
+On a different matter, I was going over some recent historical data and
+have come across some instances where I believe we have room to displace
+gas-fired generation with inexpensive purchased power.  In order to do
+this, we need to tighten up our real-time operations.  By this, I mean to
+start putting all our gas-fired generation down to their minimums and
+replacing it with purchased power (this would apply to the early morning
+hours only, since we have some take or pay gas we still have to burn some
+base gas but this can be done during the day when prices are higher and our
+loss will be less).
+
+For example,  Thursday October 18, the unit commitment called for purchases
+of around 330 MW during the early hours (see attached unit commitment for
+amounts and times).  We only purchased 130 MW net during this time frame.
+So we ended up generating around 200 mwh at around $44/mwh when purchase
+power  was available for $19/mwh.  Furthermore, there was a sale fo
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/164
+Date: 2001-10-19T12:48:26-07:00 | From: bill.williams@enron.com | To: kysa.alport@enron.com
+Subject: Long for HE 2 through 5 on Saturday at PV
+--- own text ---
+Kysers,
+
+St-WBOM is long again for HE 2 through HE 5 at PV from PNM at a price of $15.50. We will be 20 mws long each hour for a day total of 80. Same deal # as yesterday--#826094. If you could adjust your sheets for tomorrow I would appreciate it.
+
+Remember, we are also short 50 mws for Monday in SP-15 at $27.60
+
+Sweet.
+=== MESSAGE id=williams-w3/sent_items/163
+Date: 2001-10-19T13:19:37-07:00 | From: bill.williams@enron.com | To: kathryn.sheppard@enron.com
+Subject: RE: Meeting with Britt Whitman
+--- own text ---
+Kathy,
+I will be available on Tuesday but it would have to be either earlier or later on in the day.  I could meet with Britt at 3PM or at 9 AM. Any idea what this is regarding?
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Sheppard, Kathryn  
+Sent:	Friday, October 19, 2001 10:02 AM
+To:	Williams III, Bill
+Subject:	Meeting with Britt Whitman
+
+Bill,
+
+Would you be available to meet with Britt Whitman, Houston Competitlve Analysis, at 11:00 a.m. on Tuesday, 10/23?  
+
+Thanks,
+Kathy
+=== MESSAGE id=williams-w3/sent_items/162
+Date: 2001-10-19T14:01:54-07:00 | From: bill.williams@enron.com | To: alan.comnes@enron.com
+Subject: RE: CAISO OOM Procedure
+--- own text ---
+What are Tracy's thoughts on this?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Comnes, Alan  
+Sent:	Friday, October 19, 2001 10:28 AM
+To:	Williams III, Bill; Blair, Kit; Belden, Tim; Hall, Steve C. (Legal); Gilbert, Scotty
+Cc:	Mara, Susan
+Subject:	CAISO OOM  Procedure
+
+This is a procedure that we received from the CAISO via WPTF and Sue Mara.  It is a draft.
+
+It fits with a more formal procedure posted last friday but shows some detail on what parties consuming R/T energy will be charged. Basically they will be charged a combiniation of the MCP and OOM costs.
+
+Note that CERS pays OOM suppliers on a bilateral basis within 20-30 days.  Sounds like a good market to sell to while it lasts.
+
+Alan
+ << File: OOM paper draft incl__.dOC >>
+=== MESSAGE id=farmer-d/logistics/40
+Date: 2001-10-19T14:42:26-07:00 | From: richard.deming@enron.com | To: j..farmer@enron.com
+Subject: FW: TXU Gas Distribution & Enbridge Consumers Gas
+--- own text ---
+Can you make the change?
+
+Thanks 
+Richard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Sonnonstine, Max  
+Sent:	Wednesday, October 17, 2001 2:25 PM
+To:	Deming, Richard; Wallumrod, Ellen
+Subject:	TXU Gas Distribution & Enbridge Consumers Gas
+
+Rich & Ellen:
+
+We have some problems with the following two counterparties: TXU Gas Distribution & Enbridge Consumers Gas.  For TXU Gas Distribution, this is a unconsolidated division of TXU Gas Company and all deals booked under TXU Gas Distribution should be confirmed as TXU Gas Company.  I understand this is not the case.  For Enbridge Consumers Gas, this is not a valid entity.  At some point it will be a correct name, but for now deals should be confirmed and booked under Consumers Gas Co. Ltd.  
+
+Each has a relatively recent deal booked to it that need to be changed as described above: Sitara 1085609 for TXU and 1086002 for Enbridge Consumers Gas.  
+
+Please advise if there is something I need to do from my end to get this issue resolved.  
+
+Thanks,
+Max Sonnonstine
+x58261
+=== MESSAGE id=williams-w3/sent_items/161
+Date: 2001-10-19T16:58:11-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Emergency Power Generator Testing
+--- own text ---
+Group,
+
+For those on night and day shift on Saturday/Sunday the emergency back-up generators will be tested. The testing will occur from 5 AM to 10 AM on Sunday morning. Dave Steiner has assured me that RT will be unaffected and Dave will be on hand to help if anything is needed. I think we should work to have everything submitted early to the CISO, tags made, etc. At least for HE 6, HE 7 and HE 8. This should give us some extra time if something goes wrong when they switch to the back-up power.
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/160
+Date: 2001-10-19T17:39:47-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Enpower down time
+--- own text ---
+Group,
+
+Also on Saturday morning...Enpower will be down from 5 AM to 7 AM.
+
+Thanks,
+Bill
+=== MESSAGE id=lokay-m/inbox/15
+Date: 2001-10-22T09:06:37-07:00 | From: kimberly.watson@enron.com | To: lorraine.lindberg@enron.com, tk.lohman@enron.com, michelle.lokay@enron.com, mark.mcconnell@enron.com, paul.y'barbo@enron.com
+Subject: FW: New Mexico Power Plant Project
+--- own text ---
+Everyone,
+
+Looking for a volunteer to market TW to this new power plant so that they will take the supplies off our pipe.  Any takers?
+
+Kim.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lohman, TK  
+Sent:	Monday, October 22, 2001 9:35 AM
+To:	Watson, Kimberly
+Subject:	RE: New Mexico Power Plant Project
+
+Supplies have not been lined up as of yet.  They are waiting to get farther along on the permits.
+
+TK
+
+ -----Original Message-----
+From: 	Watson, Kimberly  
+Sent:	Sunday, October 21, 2001 3:28 PM
+To:	Lohman, TK
+Subject:	FW: New Mexico Power Plant Project
+
+TK, just checking to see if you have heard who may be supplying the supply for this plant?
+
+Thanks, Kim.
+
+ -----Original Message-----
+From: 	Harris, Steven  
+Sent:	Monday, August 13, 2001 11:01 AM
+To:	Watson, Kimberly
+Subject:	FW: New Mexico Power Plant Project
+
+Can we contact them to find out about how they plan to get their gas supply? I know Stan will ask me about this one.
+
+ -----Original Message-----
+From: 	Brennan, Lorna  
+Sent:	Monday, August 13, 2001 10:58 AM
+To:	Chavez, Gabriel; Dowd, Stephen; Gadd, Eric; Hyatt, Kevin; Millar, John; Ratner, Michael; Taylor, Gina; Hass, Glen; Loeffler, Michael; Stanton, Lon; Wilson, Rob; Harris, Steven; Donoho, Lindy; Goradia, Pallavi; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Moore, Jan; Watson, Kimberly
+Subject:	New Mexico Power Plant Project
+
+Regent Energy in Pact to Develop 500 MW Plant 
+Regent Energy recently executed a contract with Millennium Energy Ventures, a private Houston-based venture capital and project development company, to develop an electric plant with 500 MW generating capacity on Regent's Horseshoe Gallup l
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/159
+Date: 2001-10-22T10:52:45-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com, jim.reyes@enron.com
+Subject: FW: 21st cong
+--- own text ---
+We also received congestion for HE 5--50 mws at $74.83. HE 5 is not in the inc sheet but will be. The CISO is again having difficulties reading our bids. They have been working on this for a week.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Harasin, Leaf  
+Sent:	Monday, October 22, 2001 6:03 AM
+To:	Williams III, Bill
+Subject:	21st cong
+
+We got awarded cong for hours ending 5,6,7,8,and 23 on the 21st the volumes were 50,100,100,75,and 50 respectively. We priced these MW at the market clearing price or our bid price whatever was higher. HE 5 was cut because the finals were not able the be imported in time due to ISO web site problems, all other hours flowed. The price in the inc sheet for HE 6,7,8,and 23 are $189,$189,$144.95,and $89.
+Thanks 
+Leaf
+=== MESSAGE id=williams-w3/sent_items/158
+Date: 2001-10-22T20:30:20-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Derivatives II
+--- own text ---
+Group,
+
+The Enron Derivatives II will be on Wednesday and Thursday, November 14th and 15th. The class is open to those who took Derivatives I earlier this year. Please see me or send me an email if you are interested and we will make scheduling arrangements.
+
+Thanks,
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/157
+Date: 2001-10-22T20:30:34-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: RE: Holsters Small of Back Concealed Carry for Handguns.htm
+--- own text ---
+Cool
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Williams, Bill  
+Sent:	Monday, October 22, 2001 5:27 PM
+To:	Williams III, Bill
+Subject:	Holsters Small of Back Concealed Carry for Handguns.htm
+
+Also thinking small of back type as well.
+
+ << File: Holsters Small of Back Concealed Carry for Handguns.htm >>
+=== MESSAGE id=farmer-d/logistics/39
+Date: 2001-10-23T08:00:20-07:00 | From: rita.wynne@enron.com | To: j..farmer@enron.com
+Subject: FW: Meter 98-7266; May 2001 Texas General Land Fuel Volume
+--- own text ---
+fyi............
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Majorwitz, Buddy  
+Sent:	Tuesday, October 23, 2001 9:55 AM
+To:	Olsen, Michael
+Cc:	Wynne, Rita; Schumack, Sherlyn
+Subject:	Meter 98-7266; May 2001 Texas General Land Fuel Volume
+
+Mike,
+
+As you may recall, this meter needs to be set up for May 2001 just as it was for April 2001.  Below is a screen print of what April 2001 looks like.  When you had previously attempted to set this meter up, I believe it wouldn't let you because of one (or both?) of the contracts being canceled or expired.  I have inquired as to what can be done and have learned that you can contact Global Counterparties and have them temporarily set the contract(s) back up for a short period to give us time run the volumes through the system.  As I am unfamiliar with this process and the Global Counterparty personnel, I do not have a contact for you.  Hopefully this is something you may have had to do in the past.  Since this is a call-out meter, I can enter the actual volumes in once the contracts are set up and appear for May 2001.  In case you need to enter them, the volume should be as follows:
+
+Contract 012-41500-05-002 	HPL 		Injection     16,149
+Contract 012-88494-05-001 	TX Genl Land 	Withdrawal 16,149 
+
+I have been advised that this volume needs to be entered by the end of October if at all possible, therefore, your prompt attention to this matter would be most appreciated.  If you have any questions, please don't hesitate to give me a call.
+
+Buddy
+X-31933
+
+ 
+
+
+
+
+
+
+<Emb
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/252
+Date: 2001-10-23T11:49:39-07:00 | From: lerea.pharr@enron.com | To: thomas.araujo@enron.com, bo.barnwell@enron.com, stephen.borden@enron.com, michael.boutcher@enron.com, jacqueline.burnom@enron.com (+29 more)
+Subject: Please Read this REMINDER - OPTIONS - October 31-November 1
+--- own text ---
+You are scheduled to attend the following:
+
+UNDERSTANDING OPTIONS
+
+	WHERE:  Doubletree Downtown, Granger A/B, Houston, Texas, 713-759-0202
+	WHEN:    October 31-November 1, 2001 - 8:00am-5:00pm
+
+	This is a TWO DAY SESSION.  Dress for the session is business casual.
+
+Continental breakfast is available at 7:30 a.m.  The session begins at 8:00 a.m. SHARP!!  Lunch will be available from Noon until 1:00 pm in the Dover's room.  The session will resume at 1:00 pm in Granger A/B.
+
+Please remember to turn your pagers/cell phones to vibrate/silent mode to avoid disrupting the session and participants.  DO NOT bring your laptop to the session and attempt to work as this is distracting to the instructor and participants.
+
+thanks,
+LeRea
+713-345-8434
+=== MESSAGE id=williams-w3/sent_items/156
+Date: 2001-10-23T12:25:51-07:00 | From: bill.williams@enron.com | To: julie.kearney@enron.com
+Subject: FW: Dow Dawgs Investment Club
+--- own text ---
+Julie,
+I received this message yesterday from a student group at the University of Washington. Do you still want some to go to Seattle and stir up interest?
+ 
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Adam Perino [mailto:dowdawgs@u.washington.edu]
+Sent: Monday, October 22, 2001 9:07 AM
+To: Williams III, Bill
+Subject: Dow Dawgs Investment Club
+
+
+Bill Williams,
+ 
+    As you know, the Dow Dawgs are an Investment Club at the University of Washington.  KC Anderson informed us of your interest in coming to one of our meetings.  My officers and I are happy to hear of your interest and would like to help you get the word out about Enron. 
+    We were hoping you could make it to our next meeting Wednesday (10/24) 5-6pm.  We will, however, work with your schedule and move the meeting to a different day next week.  The sooner we hear back from you the sooner we can schedule a meeting room and advertise to students.  This would also be an excellent opportunity for you to highlight any career or internship opportunities at your company.
+ 
+For more information about the Dow Dawgs:
+<http://students.washington.edu/dowdawgs> 
+ 
+Thanks,
+ 
+Adam Perino
+President 
+Dow Dawgs Investment Club
+=== MESSAGE id=giron-d/inbox/254
+Date: 2001-10-23T13:27:07-07:00 | From: lucy.ortiz@enron.com | To: c..giron@enron.com
+Subject: FW: UtiliCorp Gas Hedge
+--- own text ---
+Darron,
+Will you please give this guy a call today?
+Let me know if you need any help.  
+Regards,
+Lucy
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	"Browning, John" <jbrownin@utilicorp.com>@ENRON  
+Sent:	Tuesday, October 23, 2001 8:43 AM
+To:	Ortiz, Lucy
+Subject:	UtiliCorp Gas Hedge
+
+Here are the volumes to hedge as requested in our phone conversation
+yesterday.  These volumes are for 2002 and are shown as the number of
+contracts to swap.  I assume we will be talking later today.  Thanks.
+
+Feb - 18
+Mar - 29
+Apr - 52
+May - 42
+Jun - 79
+Jul - 94
+Aug - 109
+Sep - 81
+Oct - 36
+Nov - 45
+Dec - 45
+
+John Browning
+Wholesale Operations
+Telephone:    816-737-7831
+FAX:            816-743-3831
+Mobil:          816-898-8480
+Pager:          913-465-7815
+
+Visit our Web site at www.theenergyteam.com
+=== MESSAGE id=giron-d/inbox/257
+Date: 2001-10-23T14:45:41-07:00 | From: jbrownin@utilicorp.com | To: c..giron@enron.com, kopetzky@enron.com, kkopetzk@utilicorp.com
+Subject: RE: UtiliCorp Gas Hedge
+--- own text ---
+Thanks Darron.  When you send the e-mail on Wed., please copy Kent Kopetzy
+(cc: on this e-mail).  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Giron, Darron C. [mailto:Darron.C.Giron@ENRON.com]
+Sent: Tuesday, October 23, 2001 3:52 PM
+To: jbrownin@utilicorp.com
+Subject: UtiliCorp Gas Hedge
+
+
+John,
+Per our phone conversation, here is how to get in touch with me.  I will
+follow up tomorrow with a quote.
+
+Thanks.
+
+Darron Giron
+Manager
+
+Telephone:	713-853-9573
+Cellular:		832-524-6091
+Fax:		713-646-8453
+Email		darron.c.giron@enron.com
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate and
+may contain confidential and privileged material for the sole use of the
+intended recipient (s). Any review, use, distribution or disclosure by
+others is strictly prohibited. If you are not the intended recipient (or
+authorized to receive for the recipient), please contact the sender or reply
+to Enron Corp. at enron.messaging.administration@enron.com and delete all
+copies of the message. This e-mail (and any attachments hereto) are not
+intended to be an offer (or an acceptance) and do not create or evidence a
+binding and enforceable contract between Enron Corp. (or any of its
+affiliates) and the intended recipient or any other party, and may not be
+relied on by anyone as the basis of a contract by estoppel or otherwise.
+Thank you.
+**********************************************************************
+=== MESSAGE id=giron-d/inbox/255
+Date: 2001-10-23T13:50:04-07:00 | From: patrick.tucker@enron.com | To: c..giron@enron.com
+Subject: FW: Chris Merritt
+--- own text ---
+Here's the contact report for the lady at Kansas Muni Gas Authority.  It includes a brief synopsis of the structure we priced out for her at the beginning of the month.  Let me know if you'd like the prepay model as well.
+
+Patrick
+
+
+ 
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=PTUCKER>
+Date: Thursday, October 4, 2001 5:26:59 GMT
+Subject: 
+
+Early 'Oct '01:  Spoke with Chris to price out a ten-year gas prepay for 1.5BCF/yr (flat profile) to be delivered in Williams Field Zone commencing May '02.  Strip quote from Dutch Quigley was $3.56; basis quote from Andy Lewis was $0.06.  Worked w/Kelli Lewis of structuring to price out ten-year prepay.  Delivered pricing equivalent to $2.62/MMBTU at nominal volumes, $3.38/MMBTU at PV volumes (which is how ENA will book it).  Heard back from Chris that KMGA is looking for sub-$2.50 (undiscounted); that's the level that they've gone to their boards and passed ordinances for.  In speaking with her, she seemed to gradually be realizing that this was not reality and that perhaps they may need to revisit the price level with their individual member munis and communities.  Said that she may call me from time to time to revisit pricing.
+=== MESSAGE id=giron-d/inbox/256
+Date: 2001-10-23T13:58:36-07:00 | From: bryant.frihart@enron.com | To: c..giron@enron.com
+Subject: FW: Ethanol plant will need gas...
+--- own text ---
+fyi
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lieskovsky, Jozef  
+Sent:	Monday, October 15, 2001 3:42 PM
+To:	Frihart, Bryant
+Subject:	RE: Ethanol plant will need gas...
+
+Yes, it would be built in Plainview, Nebraska. 
+
+ -----Original Message-----
+From: 	Frihart, Bryant  
+Sent:	Monday, October 15, 2001 1:52 PM
+To:	Lieskovsky, Jozef
+Subject:	RE: Ethanol plant will need gas...
+
+Thank you for forwarding. It appears to me that this facility is going to be built in Nebraska. Is that correct?
+
+ -----Original Message-----
+From: 	Lieskovsky, Jozef  
+Sent:	Monday, October 15, 2001 1:40 PM
+To:	Frihart, Bryant
+Subject:	Ethanol plant will need gas...
+
+Brian,
+This is an excerpt from an article (attached) that I used to estimate the energy requirements for the new ethanol plants.  I thought you might be interested.  If you are interested, I can provide you with a complete list of all the plants under construction and a list of planned constructions as well.
+Jozef
+Natural Gas . We anticipate that our plant will require a natural gas supply of at least 0.75 billion cubic feet per year at a minimum rate of 100 MCF per hour and at a minimum of 200 psig at the plant site. To access sufficient supplies of natural gas to operate the plant, a connection to a distribution pipeline located underground at our site will be required. We have no current agreement with any third party to construct such a connection. 
+ << File: Ethanol EnergyCosts.doc >>
+=== MESSAGE id=farmer-d/logistics/38
+Date: 2001-10-23T14:52:12-07:00 | From: michael.olsen@enron.com | To: j..farmer@enron.com
+Subject: FW: State and County Verification
+--- own text ---
+I cant figure out what to make of this...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Sheeren, Ryan  
+Sent:	Tuesday, October 23, 2001 10:23 AM
+To:	Olsen, Michael; Smith, George F.
+Subject:	State and County Verification
+
+
+
+This is a follow up to the e-mail I sent earlier in th month.
+Please be advised that we have discrepancies with the  State and County information for the meter No. (s) listed on the attached spreadsheet.
+Will you please review this spreadsheet and provide the State and County information that you may have for the listed meters.
+
+If you are not the scheduler for this pipe please forward this to the appropriate scheduler.
+
+
+Please do not hesitate to contact me.
+
+
+
+Thank you,
+Ryan Sheeren
+
+Enron Net Works
+Global Facilities
+ryan.sheeren@enron.com
+(713)853-5817
+=== MESSAGE id=lokay-m/inbox/14
+Date: 2001-10-23T15:27:51-07:00 | From: kimberly.watson@enron.com | To: lorraine.lindberg@enron.com, tk.lohman@enron.com, michelle.lokay@enron.com, mark.mcconnell@enron.com, paul.y'barbo@enron.com
+Subject: FW: New Storage Points
+--- own text ---
+FYI, Kim.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Roobaert, Preston  
+Sent:	Tuesday, October 23, 2001 1:34 PM
+To:	Watson, Kimberly; Mercaldo, Vernon
+Subject:	FW: New Storage Points
+
+
+fyi
+ -----Original Message-----
+From: 	Winckowski, Michele  
+Sent:	Tuesday, October 23, 2001 1:07 PM
+To:	Dornan, Dari; Miller, Kent; Neville, Sue; Roobaert, Preston; Williams, Jo; Trevino, Linda; Brostad, Karen; Bianchi, Rita
+Cc:	Kirk, Steve; Miller, Mary Kay
+Subject:	New Storage Points
+
+	
+	On October 18, 2001, the Commission issued an order approving Northern's tariff filing to add eight (8) additional storage points.  
+
+	Linda/Karen:  Please set up the corresponding deferred delivery points for the following new storage points:
+
+	New Storage Points:
+	Transok Arapaho
+	ANR Greensburg
+	Enogex Custer
+	Westar Seagraves
+	Valero Spraberry
+	El Paso Keystone
+	Pony Express (Tescott)
+
+
+	TW/NNG Gray - POI #78284 was established on October 18th  for this Deferred Delivery Point.
+=== MESSAGE id=williams-w3/sent_items/155
+Date: 2001-10-23T15:31:34-07:00 | From: bill.williams@enron.com | To: chip.cox@enron.com
+Subject: FW: SI Certificate Expiration
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: pankaj.khanna@us.abb.com [mailto:pankaj.khanna@us.abb.com]
+Sent: Tuesday, October 23, 2001 12:01 PM
+To: tswg@caiso.com; gseitles@caiso.com
+Cc: harvey.lindauer@us.abb.com; xiaofeng.zhang@us.abb.com
+Subject: Re: SI Certificate Expiration
+
+
+
+
+In reference to the SI security upgrade can you please provide us a test server
+for testing our product Gatewayplus( before the upgrade of the production
+server).
+This will help us knowing and inplementing changes we need to make in our
+product and release it to our customers in time.
+
+Thanks,
+--Pankaj
+
+
+
+
+|------------->
+|(Embedded    |
+|image moved  |
+|to file:     |
+|pic09372.pcx)|
+|             |
+|------------->
+  >------------------------------------------------------------------------|
+  |XiaoFeng Zhang/USTRA/ABB                                                |
+  |10/08/2001 11:33 AM (Phone: + 408 615 6362, Dept.: Energy Information   |
+  |System)                                                                 |
+  >------------------------------------------------------------------------|
+
+
+
+To:   Pankaj Khanna/USTRA/ABB@ABB_USTRA
+cc:
+Subject:  SI Certificate Expiration
+
+Security Level:?         Internal
+
+FYI.
+---------------------- Forwarded by XiaoFeng Zhang/USTRA/ABB on 10/08/2001 11:23
+AM ---------------------------
+|------------->
+|(Embedded    |
+|image moved  |
+|to file:     |
+|pic19469.pcx)|
+|             |
+|------------->
+  >-----------------------------------------------------------------------
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/inbox/13
+Date: 2001-10-24T09:50:12-07:00 | From: ron.matthews@enron.com | To: lorraine.lindberg@enron.com, michelle.lokay@enron.com, kimberly.watson@enron.com, steven.harris@enron.com, dennis.alters@enron.com (+2 more)
+Subject: Mainline Expansion Scenarios
+--- own text ---
+Attached are 250 and 300 MMcf/d cases to expand TW's mainline, Topock, and San Juan lateral.  These are + 30% costs but still based on the latest E&C estimate for Sun Devil.  If San Juan lateral is not expanded, then facility modifications and costs must be included for supplies to come from the east end which is not included in this study.
+
+Keep in mind the cases including pipe loop used the smallest diameter pipe possible.  Therefore those cases can't be expanded above the 250/300 MMcf/d level easily.
+
+If you have any questions, please call.
+=== MESSAGE id=williams-w3/sent_items/154
+Date: 2001-10-24T11:06:26-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: FW: TheStreet: Trusts Keeping Enron Off Balance
+--- own text ---
+When will you be starting your subscription to "Bear Magazine"?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Meyers, Bert  
+Sent:	Wednesday, October 24, 2001 8:02 AM
+To:	Williams III, Bill
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+
+
+ -----Original Message-----
+From: 	Driscoll, Michael M.  
+Sent:	Wednesday, October 24, 2001 5:42 AM
+To:	Meyers, Bert
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+
+
+ -----Original Message-----
+From: 	Motley, Matt  
+Sent:	Monday, October 22, 2001 9:44 AM
+To:	Driscoll, Michael M.; Swerzbin, Mike; Badeer, Robert
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+
+
+ -----Original Message-----
+From: 	Grigsby, Mike  
+Sent:	Monday, October 22, 2001 8:54 AM
+To:	Motley, Matt; Badeer, Robert
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+
+
+ -----Original Message-----
+From: 	Lenhart, Matthew  
+Sent:	Monday, October 22, 2001 10:48 AM
+To:	Grigsby, Mike
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+
+
+ -----Original Message-----
+From: 	Landry, Chad  
+Sent:	Monday, October 22, 2001 10:27 AM
+To:	Lenhart, Matthew; Bass, Eric; Plauche, Stephen
+Subject:	FW: TheStreet: Trusts Keeping Enron Off Balance
+
+hey plauch, still think it is impossible for this stock to take on a one-handle.  just read below.
+
+ckl
+
+ -----Original Message-----
+From: 	Kiani-Aslani, John  
+Sent:	Monday, October 22, 2001 8:33 AM
+To:	Gonzalez, Andrea
+Subject:	TheStreet: Trusts Keeping Enron Off Balance
+=== MESSAGE id=farmer-d/logistics/37
+Date: 2001-10-24T11:49:30-07:00 | From: robert.superty@enron.com | To: s..olinger@enron.com, suzanne.calcagno@enron.com, tammy.jaquet@enron.com, t..muzzy@enron.com, l..driscoll-ernest@enron.com (+8 more)
+Subject: FW: Filling vacancies and adding head count
+--- own text ---
+This is now the new policy. Please email justification to me when hiring replacements. Consider all alternatives before automatically re-hiring and also carefully consider the level you need to hire.
+
+As you can see any additional hires require multiple sign-offs and will require a face to face meeting with me before proceeding.
+
+Let me know if you have any questions. 
+
+Tks - Bob
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Bob M  
+Sent:	Thursday, October 04, 2001 3:04 PM
+To:	Reeves, Leslie; Superty, Robert; Gossett, Jeffrey C.; White, Stacey W.; Wynne, Rita; Mcclure, Mark
+Subject:	Filling vacancies and adding head count
+
+After my recent budgeting experience, I think we need to tighten up our procedures around filling vacancies and adding head count.
+
+When filling vacancies, I would like to have each of you review the positions.  I think we need to challenge ourselves and the managers
+to be as conservative as possible.  I would like to sign off on all replacements.  I promise not to be difficult.
+
+When adding personnel over your current budgeted number, besides having the commercial team sign-off on the addition, I am think
+that it may have to be approved by the COO of Americas (Louise).  I am planning on meeting with her next week to discuss in detail
+how to keep her in the loop in new hires resulting from business changes (asset management deals or service arrangements)
+
+Let me know what you think.
+
+thanks
+
+bob
+=== MESSAGE id=williams-w3/sent_items/153
+Date: 2001-10-24T11:51:56-07:00 | From: bill.williams@enron.com | To: michael.tully@enron.com
+Subject: RE: Michael Miers
+--- own text ---
+Definitely...to begin with he should be Michael Mier.
+Let me know what you need...
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Tully, Michael  
+Sent:	Wednesday, October 24, 2001 8:51 AM
+To:	DL-Portland IT
+Cc:	Williams III, Bill; Mier, Michael
+Subject:	Michael Miers
+
+Could we please rename Michael Miers Profile. He was having multiple problems with his programs last night and from everything that I have tried, it all points to a messed up profile.
+
+Thanks
+
+Michael S. Tully
+Trade Floor Support, Portland
+(503)464-7790 Desk
+(503)807-7862 Cell
+michael.tully@enron.com
+
+He who runs behind car, often get exhausted.
+=== MESSAGE id=williams-w3/sent_items/152
+Date: 2001-10-24T15:11:12-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: (none)
+--- own text ---
+Kate,
+It is the end of the month and just like everyone else in your group you are needed to be at work at certain times. Granted, renewed motivation can be a great thing to help you attack various job functions with vigor, and I am a big believer in it. We have in the past discussed that I would prefer  that you take personal days/vacation days in the middle of the month and at the end of the week. If you would like to plan a longer vacation in advance, again like everyone else in your group, please just let me know.
+I appreciate your understanding.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, October 24, 2001 12:03 PM
+To:	Williams III, Bill
+Subject:	RE: Vacation
+
+I'm glad to know that I have only one purpose here. If that's the case, then maybe I should just start taking the other three weeks of the month off. And the purpose was NOT not to settle October - which is of course something I await with bated breath. The purpose was to relieve some of the pressure I'm starting to feel and ideally return with renewed motivation to do my job well. While I realize this should be something I do all the time, without occasional days off for incentive, I think you can understand that sometimes it just doesn't work that way. I can hardly believe I'm so indispensible you couldn't survive two days without me with a week's notice. Come on....
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Wednesday, October 24, 2001 11:56 AM
+To:	Symes, Kate
+Subject:	RE: Vacation
+
+How? Unless the purpose was to not settle October...which would defeat A purpose of you working here...
+
+ -----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, October 24, 2001 11:19 AM
+To:	Williams III, Bill
+Subject:	RE: Vacation
+
+Bill -
+
+That completely defeats the purpose of my taking time off. Forget about it.
+
+Kate
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Wednesday, October 24, 2001 11:08 AM
+To:	Symes, Kate
+Subject:	RE: Vacation
+
+Kate,
+If you are flexible, I would prefer if you took the 8th and 9th of N
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/151
+Date: 2001-10-24T15:34:30-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: (none)
+--- own text ---
+kate,
+If you need tomorrow and Friday off, take it.
+=== MESSAGE id=williams-w3/sent_items/150
+Date: 2001-10-24T15:35:01-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE:
+--- own text ---
+Take these days off too.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, October 24, 2001 12:34 PM
+To:	Williams III, Bill
+Subject:	RE: 
+
+Bill -
+
+Good to hear you're a big believer in time off. How about a compromise? I'll wait until the middle of next month, and then I'd like to take off Nov. 12-16. That way, I'll be available to settle October, November, and hopefully many months to come. Sound good? Let me know. And I appreciate your understanding.
+
+Kate
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Wednesday, October 24, 2001 12:11 PM
+To:	Symes, Kate
+Subject:	
+
+Kate,
+It is the end of the month and just like everyone else in your group you are needed to be at work at certain times. Granted, renewed motivation can be a great thing to help you attack various job functions with vigor, and I am a big believer in it. We have in the past discussed that I would prefer  that you take personal days/vacation days in the middle of the month and at the end of the week. If you would like to plan a longer vacation in advance, again like everyone else in your group, please just let me know.
+I appreciate your understanding.
+
+Bill
+ -----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, October 24, 2001 12:03 PM
+To:	Williams III, Bill
+Subject:	RE: Vacation
+
+I'm glad to know that I have only one purpose here. If that's the case, then maybe I should just start taking the other three weeks of the month off. And the purpose was NOT not to settle October - which is of course so
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/258
+Date: 2001-10-24T19:22:28-07:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: Natural Gas Origination
+--- own text ---
+Our natural gas business continues to benefit from effective account management and resource allocation focused on identifying and responding to the needs of our varied customers.  In order to keep our organization optimally structured and to facilitate additional growth, we are making the following changes:
+
+Producer/Wellhead Group 
+The current mid-market, origination and wellhead pricing activity currently within the Central and Eastern Gas Regions will be consolidated with the Derivatives group under Fred Lagrasta.  This will create a single business unit focused upon the needs of the producing industry within the Eastern U.S.  The producer focus in the Western U.S. and Texas will remain unchanged reporting  to Mark Whitt and Brian Redmond respectively.
+
+Strategic Asset  Development
+Laura Luce will move from her role in the Central Region to lead an effort focused strictly on identifying and entering into long-term strategic arrangements within the Central and Eastern Regions.  This initiative will focus on a limited number of selected markets that provide strategic opportunities for partnering in asset development, asset management and optimization.  This effort will continue to work very closely with the regional leads.
+
+Central Origination and Mid-Market
+Frank Vickers will continue his current role in the Eastern Region and will assume the leadership role for Mid-Market and Origination activity in the Central Region. 
+ 
+
+There will be no changes to the West and Texas Origination groups headed respectively by Barry Tycholiz and Brian Redmond. 
+
+Please join us in congratulating Fred, Laura and Frank in their new roles.
+
+Louise & John
+=== MESSAGE id=giron-d/inbox/259
+Date: 2001-10-25T05:09:02-07:00 | From: dmoore21@charter.net | To: mcadoo.gayle@enron.com, newsome.linda@enron.com, c..giron@enron.com, giron.kristi@enron.com, cravey.sally@enron.com (+11 more)
+Subject: RR retirement
+--- own text ---
+Attached are two letters to Hutchison and Gramm dealing with  RR retirement bill   All you have to do is print them out, sign them and  put a stamp and address on an envelope and then mail them.  Please do  this...we are down to the wire on this bill.  Remember  that it in no  way means any money out of your pocket...just would allow railroaders to retire  at age 60 rather than 62 and make more money available to widowers/widows.   Darnell
+ 
+p.s. last time I will ask you for help on this.  
+ - Gramm[1].rtf 
+ - Hutchison.rtf
+=== MESSAGE id=giron-d/inbox/260
+Date: 2001-10-25T08:55:52-07:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com
+Subject: Fwd:
+--- own text ---
+Content-Transfer-Encoding: binary
+Date: Thu, 25 Oct 2001 08:55:26 -0500
+From: "Tim Brown" <Tim.Brown@psiusa.com>
+To: bobby.bouduet@psiusa.com, Carlos.Giron@psiusa.com
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="AFGHANIHUNT.MP3"
+Content-Disposition: attachment; filename="AFGHANIHUNT.MP3"
+
+ - AFGHANIHUNT.MP3
+=== MESSAGE id=lokay-m/inbox/12
+Date: 2001-10-25T11:00:39-07:00 | From: glen.hass@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, lindy.donoho@enron.com, michelle.lokay@enron.com (+9 more)
+Subject: SoCal GIR/Unbundling
+--- own text ---
+In todays meeting the CPUC did NOT act on the Revised Proposed Decision issued last week to unbundle the SoCal system.  Once again the decision has been Held Over to the next meeting.  gh
+=== MESSAGE id=williams-w3/sent_items/149
+Date: 2001-10-25T12:59:06-07:00 | From: bill.williams@enron.com | To: alan.comnes@enron.com
+Subject: RE: CAISO Notice - Implementation of Revised Target Price Methodology
+--- own text ---
+Alan,
+
+I have a few questions regarding the emminent implementation of the new target pricing mechanism.
+1. Does uninstructed energy still get paid (if not, we cannot hedge financials)
+2. The CISO Table 1. lists an unintended consequence as " Target price may be manipulated due to no obligation to deliver"
+	Why is there no obligation to deliver?
+3. Is there still a load deviation penalty? Or would that be considered seperately?
+
+Thanks for the help.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Comnes, Alan 
+Sent: Wednesday, October 24, 2001 5:23 PM
+To: Belden, Tim; Mallory, Chris; Williams III, Bill
+Cc: Mara, Susan
+Subject: FW: CAISO Notice - Implementation of Revised Target Price
+Methodology
+
+
+All:
+
+Note that the plan to clear overlapping incs and decs is NOT the immediate change.  In the short run, CAISO will imput supplemental bids at cost based on heat rates, gas prices, etc. (Read the bottom half of this first).
+
+I am attaching an other CAISO document on this topic.
+
+If you want a briefing on these changes, please let me know.
+
+Other than the imposition of penalties, I think we are generally supportive of the L-T fix, which will be made via a tariff change (i.e., we will have an opportunity to comment).
+
+GAC
+
+-----Original Message-----
+From: CRCommunications [mailto:CRCommunications@caiso.com]
+Sent: Wednesday, October 24, 2001 4:57 PM
+To: ISO Market Participants; SC Settlements Contacts
+Subject: CAISO Notice - Implementation of Revised Target Price
+Methodology
+
+
+MARKET NOTICE
+October 24, 2001
+Implementation of Revised Target Price Methodology
+ISO Market Participants:
+SC Settlements Contacts:
+Effective Monday, October 29, 2001 the California Independent System
+Operator Corporation ("ISO")  will revise its methodology for calculating
+the Target Price ("TP"). Provided below is a background on TP, a brief
+description of the ISO's current thinking about a long-range solution and
+potential implementation schedule, and the ISO's curre
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/148
+Date: 2001-10-25T17:38:04-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+12 more)
+Subject: Long 10 mws flat in SP-15--
+--- own text ---
+Group,
+We are still short 50 mws in ST-WBOM on peak Friday and Saturday at $27.60.
+
+For Friday only (as of right now) I have picked up 10 mws of energy flat (24hr schedule). I bought this energy from the APX-deal #840719 at $25. We will be long 10 mws each hour in position manager in SP-15 as a result. Please sell this energy in the off-peak (on-peak will go to fill our W-BOM short). I have scheduled an HA 24 purchase from the APX 1 and have put the energy into the ST-WBOM load zone. 
+
+Do call with questions.
+Cell: 503-887-3449
+Home: 503-274-0502
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/262
+Date: 2001-10-25T21:54:55-07:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: Important Announcement Regarding Document Preservation
+--- own text ---
+As you know, Enron, its directors, and certain current and former officers are defendants in litigation in Federal and State court involving the LJM partnerships.
+
+Enron has employed counsel and they will represent Enron and its interests in the litigation.
+
+Under the Private Securities Litigation Reform Act, we are required to preserve documents that might be used in the litigation. 
+
+Accordingly, our normal document destruction policies are suspended immediately and shall remain suspended until further notice.
+
+Please retain all documents (which include handwritten notes, recordings, e-mails, and any other method of information recording) that in any way relate to the Company's related party transactions with LJM 1 and LJM 2, including, but not limited to, the formation of these partnerships, any transactions or discussions with the partnerships or its agents, and Enron's accounting for these transactions.
+
+You should know that this document preservation requirement is a requirement of Federal law and you could be individually liable for civil and criminal penalties if you fail to follow these instructions.
+
+You should know that Enron will defend these lawsuits vigorously.  In the meantime, you should not discuss matters related to the lawsuits with anyone other than the appropriate persons at Enron and its counsel.  
+
+If you have any questions, please contact Jim Derrick at 713-853-5550.
+=== MESSAGE id=giron-d/inbox/263
+Date: 2001-10-26T05:57:37-07:00 | From: dmoore21@charter.net | To: newsome.linda@enron.com, c..giron@enron.com, giron.kristi@enron.com, ruppelt.sherry@enron.com, wilcox.roxie@enron.com (+4 more)
+Subject: I lied..
+--- own text ---
+here are the emails:senator@hutchison.senate.gov phil_gramm@gramm.senate.gov
+=== MESSAGE id=lokay-m/inbox/11
+Date: 2001-10-26T07:17:46-07:00 | From: ron.matthews@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, michelle.lokay@enron.com, morgan.gottsponer@enron.com (+6 more)
+Subject: Mainline Expansion 250 & 300 MMcf/d Scenarios - Revised
+--- own text ---
+The attached reflect Marketing's request to have interest, overheads, and AFUDC split out for all line items.  The revision also includes recent additional input by Engineering.  If you have any question, please call.
+
+Ron M.
+=== MESSAGE id=lokay-m/inbox/10
+Date: 2001-10-26T07:22:26-07:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 10/22-10/26
+--- own text ---
+Transwestern's average deliveries to California were 945 MMBtu/d (87%), with San Juan lateral throughput at 865 MMBtu/d.  Total East deliveries averaged 525 MMBtu/d.  
+
+El Paso's average deliveries to California were 1782 MMBtu/d (66%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 667 MMBtu/d (59%)
+- SoCalEhr, capacity 1042 MMBtu/d, deliveries of 707 MMBtu/d (68%)
+- SoCalTop, capacity 512 MMBtu/d, deliveries of 408 MMBtu/d (80%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  3.03 (+.69)
+	PG&E, large pkgs	  3.02 (+.67)
+	TW San Juan		  n/a    
+	TW Permian		  2.86 (+.695)
+
+Enron Online bases:
+		Nov-Mar		Apr-Oct
+Perm-CA	.17 (+.02)	    	.26 (+.03)
+SJ - CA	.27 (+.03)  	       	.44 (+.03)
+SJ-Waha	.14 (+.02)	       	.22 (even)	
+Perm-Waha	.04 (+.01)                 	.04 (even)
+=== MESSAGE id=williams-w3/sent_items/147
+Date: 2001-10-26T08:47:48-07:00 | From: bill.williams@enron.com | To: josie.jarnagin@enron.com
+Subject: RE: Real Time Trading Interview
+--- own text ---
+I still need to interview Stacy but will have feedback when I finish.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Jarnagin, Josie  
+Sent:	Thursday, October 25, 2001 5:31 PM
+To:	Williams III, Bill
+Subject:	Real Time Trading Interview
+
+Bill
+
+I wanted to check in with you in regards to the Real Time Trading Interviews.  Do you have any feedback on the candidates?
+
+Thanks,
+Josie Jarnagin

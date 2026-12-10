@@ -1,0 +1,415 @@
+=== MESSAGE id=giron-d/inbox/25
+Date: 2002-02-04T09:34:12-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, r..kennedy@enron.com, robin.rodrigue@enron.com, mark.mixon@enron.com
+Subject: Jan NSS clean up
+--- own text ---
+Here is what we think the problems related to Jan close are:
+
+Problem #1:  when we killed all forward PGL deals in TAGG for the inventory transfer, we killed Jan activity even though most of this gas flowed.
+
+Solution #1:  We added Jan activity back into the book and removed only the portion of gas that did not flow.  Total Jan activity was $7.2 million for NSS 2  and we added $5 million back into the book for the gas that actually flowed.
+
+
+Problem #2:  We add erroneously added back Nov and Dec liquidations into Jan for NSS1.  These liquidations basically represent the inventory balance for NSS 1.
+
+Solution #2:  We have killed the annuity to add back the liquidations.  This will create a $13 million loss for Jan.  The offsetting value was booked when we booked the inventory sell to PGL on 1/18/02.
+
+We hope the above transactions will correct Jan P&L and the month-to-date P&L will represent a more reasonable amount.  This should close out all of the EMW activity.
+
+Call me if anyone has any questions.
+
+Richard
+
+312.541.1231
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Kennedy, Phyllis R.  
+Sent:	Monday, February 04, 2002 10:51 AM
+To:	Tomaski, Richard
+Subject:	RE: 
+
+Attached is the file.  Let me know if you have any questions.
+
+Thanks!
+
+ 
+
+ -----Original Message-----
+From: 	Tomaski, Richard  
+Sent:	Monday, February 04, 2002 10:28 AM
+To:	Kennedy, Phyllis R.
+Subject:	RE: 
+
+phyllis
+
+I would have expected big negative liquidations for NSS1 for Nov and DEC on your schedule.  These should have been offset with big annuities to net to zero.  Do you have the liquidation schedule for NSS1 for Nov & Dec?
+
+ -----Original Message-----
+From: 	Kennedy, Phyllis R.  
+Sent:	Thursday, January 31, 2002 3:37 PM
+To:	Mixon, Daryl
+Cc:	Tomaski, Richard
+Subject:	
+
+ << File: 200112_annuities_scedule&email.xls >>
+=== MESSAGE id=lokay-m/sent_items/80
+Date: 2002-02-04T11:22:03-08:00 | From: michelle.lokay@enron.com | To: paul.cherry@enron.com
+Subject: Gas Sales Confirmation.xls
+--- own text ---
+Paul,
+I am not sure how this info gets to you; but, attached is the sales confirm I executed this morning.  TW is selling "operational gas" to Western, effective April 1,2002.
+=== MESSAGE id=williams-w3/inbox/50
+Date: 2002-02-04T11:22:38-08:00 | From: theresa.villeggiante@enron.com | To: john.anderson@enron.com, robert.badeer@enron.com, jim.buerkle@enron.com, f..calger@enron.com, ed.clark@enron.com (+27 more)
+Subject: (none)
+--- own text ---
+They do not have Gas daily loaded yet, I will check back periodically, if and when it becomes available I will send it.
+=== MESSAGE id=giron-d/inbox/24
+Date: 2002-02-04T11:47:17-08:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: Re: 2002 College Baseball oops.
+--- own text ---
+Glad you did get a dog; the Houston Girons just didn't seem right without
+one. I warned Kenny that I would be bringing 2 perhaps 4 very vocal Longhorn
+fans.  Looking forward to seeing you.  MOM
+=== MESSAGE id=williams-w3/inbox/49
+Date: 2002-02-04T12:09:17-08:00 | From: jill.chatterton@enron.com | To: tom.alonso@enron.com, robert.badeer@enron.com, tim.belden@enron.com, sean.crandall@enron.com, m..driscoll@enron.com (+7 more)
+Subject: FW: Energy Market Report - 02/01/02
+--- own text ---
+Subject: Energy Market Report - 02/01/02
+
+
+Energy Market Report
+Friday, February 1, 2002
+
+*See attached pdf file.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+February 1, 2002 for February 3, 2002
+
+Peak(Heavy)
+                   Low      Change**     High     Change**
+NW/N. Rockies*    18.75        NA       19.75        NA
+Mid-Columbia*     18.75        NA       19.75        NA
+COB*              20.00        NA       21.25        NA
+N. California*    21.50        NA       23.75        NA
+Midway/Sylmar*      NA         NA         NA         NA
+S. California*    20.25        NA       24.00        NA
+Mead*             21.00        NA       23.00        NA
+Palo Verde*       17.00        NA       20.00        NA
+Inland SW*        17.00        NA       23.00        NA
+4-Corners*        18.00        NA       21.00        NA
+Central Rockies*  15.75        NA       18.25        NA
+_________________________________________________________
+Off-Peak(Light)
+                   Low      Change**     High     Change**
+NW/N. Rockies*    18.75        NA       19.75        NA
+Mid-Columbia*     18.75        NA       19.75        NA
+COB*              20.00        NA       21.25        NA
+N. California*    21.50        NA       23.75        NA
+Midway/Sylmar*      NA         NA         NA         NA
+S. California*    20.25        NA       24.00        NA
+Mead*             21.00        NA       23.00        NA
+Palo Verde*       17.00        NA       20.00        NA
+Inland SW*        17.00        NA       23.00        NA
+4-Corners*        18.00        NA       21.00        NA
+Central Rockies*  15.75        NA       18.25        NA
+
+*Denotes trading of flat, 24-hour products.
+**"NA" changes are not applicable because prices for on and off peak goods
+are not comparable to flat products.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+February 1, 2002 for February 4, 2002
+
+Peak(Heavy)
+                   Low      Change**     High     Change**
+NW/N. Rockies     19.75        NA       20.75        NA
+Mid-Columbia      19.75        NA       20.75        NA
+COB               23.00        NA       23.50        NA
+N. California     24.00        NA       27.00        NA
+Midway/Sylmar       NA         NA        NA          NA
+S. California     24.00        NA       27.25        NA
+Mead              25.00        NA       26.00        NA
+Palo Verde        23.75        NA       25.50        NA
+Inland SW         23.75        NA       27.25        NA
+4-Corners         23.50        NA       26.00        NA
+Central Rockies   21.75        NA       24.25        NA
+__________________________________________________________
+Off-Peak(Light)
+                   Low      Change**     High     Change**
+NW/N. Rockies     18.75        NA       19.75        NA
+Mid-Columbia      18.75        NA       19.75        NA
+COB               20.00        NA       21.25        NA
+N. California     21.50        NA       23.75        NA
+Midway/Sylmar       NA         NA         NA         NA
+S. California     20.25        NA       24.00        NA
+Mead              21.00        NA       23.00        NA
+Palo Verde        17.00        NA       20.00        NA
+Inland SW         17.00        NA       23.00        NA
+4-Corners         18.00        NA       21.00        NA
+Central Rockies   15.75        NA       18.25        NA
+
+**"NA" changes are not applicable because prices for on and off peak goods
+are not comparable to flat products.
+_________________________________________________________
+Task Force Taken to Task
+
+Western heavy load energy costs for Monday delivery were mostly steady from
+levels reported for the Friday/Saturday package as weather forecasts called
+for warmer weather in the new week and spot gas prices remained relatively
+stable.  Meanwhile, off-peak prices were largely stronger due to the
+inclusion of the all-day Sunday piece.  According to Weather Derivatives,
+heating demand in the WSCC was expected drift lower through the new week,
+averaging only 96 percent of normal through February 8.  Additionally, the
+latest six-to-ten from the NWS was predicting mostly normal temperatures
+across the Western U.S. from February 7 through 11.  In other industry news,
+a federal judge has ordered Vice President Dick Cheney's energy task force
+to explain the constitutional arguments behind its refusal to release
+details of its meetings last year, which included executives from Enron
+Corp. and other large energy firms.  The Bush administration has so far
+refused to release details such as the names of people it consulted and the
+subjects discussed in drafting George W's energy policy.
+
+Peak power in the Pacific Northwest was little changed for Monday delivery
+as forecasted normal temperatures continued to whittle away at heating
+demand, though regional demand was expected to remain slightly above normal
+through the new week.  While flow forecasts for the Columbia River were
+downgraded slightly on Friday, they appeared to be more than ample enough to
+satiate regional demand.  Flows at Chief Joseph were forecast to be 75 kcfs
+Saturday, 60 kcfs Sunday, 105 kcfs Monday, and 100 kcfs Tuesday through
+Friday.  In unit news, Bridger #4 (520 MW) returned to the grid following
+repairs to a plugged boiler that began on Wednesday, but Bridger #1 (520 MW)
+slipped into the off-line category for tube leak repairs that were expected
+to end on Sunday.  The return date for Colstrip #3 (700 MW) was reportedly
+pushed back until February 10.  Utah-based Hunter #1 (446 MW) was scheduled
+to come down for 24 hours of repairs beginning around midnight on Friday.
+On a side note, BPA said Friday that it expects electricity customer McCook
+metals to restart partial production at its idled Longview, Washington
+aluminum smelter after a new "take-or-pay" contract kicks in on April 1.
+Several regional smelters agreed to halt all aluminum production back in
+March 2001 due to the electricity supply crunch in the Pacific Northwest.
+Several analysts, however, were skeptical as to whether any smelters in the
+region would be restarted this year.
+
+With little change in the generation landscape, flat spot gas prices at the
+SoCal border, and normal temperature forecasts for the new week, electricity
+prices remained steady in the Golden State on Friday.  Light load prices
+appreciated again on Friday, boosted by the all-day Sunday inclusion and
+recent trends.  Heavy load pieces at NP15 traded between 24 and 27$/MWh, and
+light load deals were done from 21.5 to 23.75$/MWh, picking up by more than
+buck on both ends.  In political news, PG&E released the asset and debt
+breakdown for its proposed spin-off companies.  In their plan, a generating
+company would have $5.3 billion in assets and assume $2.4 billion in debt.
+An electric transmission company would be valued at $1.6 billion and take on
+$1.1 billion in debt.  Lastly, a gas transmission company would have assets
+of $1.4 billion and assume $900 million in debt.  However, U.S. bankruptcy
+judge Montali has not yet ruled on PG&E's reorganization plan, and for
+fracturing of the utility to move forward, the SEC's approval would also be
+required.  In unit news, hydro Big Creek Project PSP (1,020 MW) was only
+down 150 MW, while gas-burner Alamitos #5 (480 MW) came off the grid for
+planned maintenance.  California weather forecasts called for gradual
+warming over the weekend, leading temperatures into just below-normal
+territory for the early part of the new week.  Highs for Monday and Tuesday
+were expected near 70 degrees in Los Angeles, while northern load centers
+anticipated highs near 58 degrees.  The most current six-to-ten called for
+normal temperatures from February 7 to 11.
+
+Peak power prices in the Southwest were largely steady for Monday delivery,
+but some late-day selling caused prices to end near session lows.  Heavy
+load energy costs at Palo Verde ranged from 23.75 to 25.5$/MWh, with
+unconfirmed deals as low as 22$/MWh reported about an hour after the normal
+trading session had ended.  "It's still supposed to be cold to start the new
+week, but the worst of it is certainly over, or so our in-house forecasters
+say," said one Phoenix-based trader.  Some traders believed unit outages
+could keep supplies a bit tight to start the new week, but that forecasted
+warming would keep most strength at bay.  Coronado #1 (395 MW) had its
+return date pushed back once again.  The Arizona-based unit was now sporting
+an ETR of 06:30 MST on Saturday, but parties with a share in the unit said
+they had not scheduled with it in place.  Meanwhile, Navajo #2 (750 MW) was
+set to enter a planned maintenance outage on February 2, with an official
+ETR of February 25.
+
+
+
+Patrick O'Neill and Jessie Norris
+_________________________________________________________
+
+Western Generating Unit Outages
+
+Current                            Begins          Ends          Reason
+CAISO units <250/7048 total          NA             NA
+planned/unplanned*
+Alamitos #3/320/gas               26-Jan-02         ?            planned
+Alamitos #4/320/gas               31-Jan-02         ?            planned
+Alamitos #5/480/gas               01-Feb-02         ?            planned*
+Alamitos #6/480/gas               20-Jan-02         ?            planned
+Bridger #1/520/gas                01-Feb-02     03-Feb-02        tube leak*
+Colstrip #3/700/coal              11-Jan-02     10-Feb-02        repairs*
+Corondado #1/395/coal             25-Jan-02     02-Feb-02        tube leak*
+Encina #4/303/gas                 12-Jan-02         ?            unplanned
+Etiwanda #4/320/gas               21-Jan-02         ?            planned
+Four Corners #5                   09-Jan-02     14-Mar-02        maintenance
+Grand Coulee #19/600/hydro        10-Dec-01       March          repairs
+Haynes #6/341/gas                 07-Jan-02         ?            planned
+Helms PGP #2/407/hydro            01-Oct-01         ?            planned
+Hunter #1/446/coal                02-Feb-02     03-Feb-02        repairs*
+Hyatt/Thermalito/933/hydro        02-Oct-01         ?      @665 MW,
+unplanned
+Moss Landing #7/739/gas           29-Dec-01         ?            planned
+Navajo #2/750/coal                02-Feb-02     25-Feb-02
+maintenance*
+Ormond Beach #1/725/gas           28-Dec-01         ?            planned
+Ormond Beach #2/750/gas           05-Oct-01         ?      @350 MW,
+unplanned
+Pittsburg #6/317/gas              22-Nov-01         ?            planned
+Scattergood #3/445/gas            22-Jan-02         ?            maintenance
+
+Future
+Palo Verde #2/1270/nuclear        16-Mar-02     20-Apr-02        maintenance
+
+For unit owners refer to pdf version.
+*Indicates a change from previous EMR.
+______________________________________________________________________
+
+Eastern Markets Pre-Scheduled Firm Power Prices ($/MWh)
+
+February 1, 2002 for February 4, 2002
+
+Peak (Heavy) in $/MWh
+                 Low     Change   High      Change
+Into Cinergy    18.00     0.50    20.50      0.65
+Western PJM     24.25     2.55    24.90      2.90
+Into Entergy    19.00     1.40    20.50      0.25
+Into TVA        18.50     0.00    20.50      0.50
+ERCOT           19.00     0.50    19.75     -1.25
+___________________________________________________________
+With the return of winter weather and a rash of unit outages, peak power
+prices strengthened across the Eastern Interconnect on Friday.  To the
+relief of sellers, forecasts called for a dip in temperatures by Saturday.
+"Get out and enjoy it, because tomorrow winter is back," recommended one
+Philadelphia-based energy dealer.  NYMEX Henry Hub natural gas futures were
+steady on Friday.  March was unmoved, closing at 2.138$/mmBtu, while April
+rose less than a cent to end at 2.198$/mmBtu.
+
+Heavy load electricity prices climbed back into the mid-20s in the
+Mid-Atlantic on Friday, on expectations of stronger loads in the new week
+and the possibility of a weekend outage.
+[... own text truncated by ingest at 12000 characters ...]
+=== MESSAGE id=giron-d/inbox/23
+Date: 2002-02-04T13:01:03-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: updates
+--- own text ---
+Dawn has given us until noon Wednesday to get them the final list of EOL products and book mappings.  I know with the trader changes last Friday these will change again.  
+The traders had a meeting this morning going over their curves, and it sounds like they are moving some curves between regions and might possibly be losing some locations.  Since we will be testing everything on Thursday, we need to have our curve files ready to load on Wednesday to give a prior day curve for portcalc.  
+The west traders are looking at theirs now, can you guys check with your traders and see if they need any changes made to the files, and let them change any links?
+
+We also need to create a curve file that the traders can get to, but doesn't give them access to any of our other files, so the current location will not be the final.  We can create this tomorrow once we have converted over to UBS.
+
+Thanks
+
+KK
+=== MESSAGE id=giron-d/inbox/22
+Date: 2002-02-04T13:43:21-08:00 | From: infrastructure.ubsw@enron.com | To: energy.dl-ga-all_ubsw@enron.com
+Subject: Information, Please Read: UBSW Energy Migration
+--- own text ---
+Attention UBS Warburg Energy Users:
+
+Please be aware that IT will begin migrations to UBSW Energy this evening.  Please log off of your machines tonight.
+
+When you arrive in the morning, you will login with your Enron ID and password.  You will be required to change your password immediately.
+
+You will also have an email in your Inbox tomorrow morning explaining your "next steps".
+
+If you have any questions, please call 3-1411.
+
+Thanks,
+
+UBSW Energy Global Infrastructure
+=== MESSAGE id=giron-d/inbox/21
+Date: 2002-02-04T13:43:34-08:00 | From: lynn.pikofsky@enron.com | To: r..kennedy@enron.com, chris.abel@enron.com, c..giron@enron.com
+Subject: enovate new p&L
+--- own text ---
+We have restated our p&l for 1/31/02.  The file is called 013102final2.xls.  Please let me know if you have any questions.
+
+Thanks,
+Lynn
+=== MESSAGE id=giron-d/inbox/20
+Date: 2002-02-04T13:47:02-08:00 | From: david.forster@enron.com | To: tom.alonso@enron.com, tim.belden@enron.com, f..calger@enron.com, jill.chatterton@enron.com, sean.crandall@enron.com (+590 more)
+Subject: Online Trading Simulation
+--- own text ---
+We are continuing work to ensure our new online trading system, UBSWenergy, is ready for launch on the week of Feb. 11, which is the week following the anticipated Enron/UBS Closing Date of Friday, Feb. 8.
+
+To assist in this process, we are planning an online trading simulation for Thursday, February 7 from  0900 to 1100 (CST). It is planned to include all  traders, originators, mid/back-office staff and IT teams who would normally be involved with electronic trading.
+
+Purpose of the simulation - The simulation will test our "live" trading environment (restricted to internal access only) and will:
+
+Test the integrity and functionality of the system and related processes (including credit, risk, legal, operations, etc.)
+Provide an opportunity for traders to verify their products and product setup
+Demonstrate how the trading system and processes work to UBS staff visiting next week
+
+Nature of the simulation - The simulation will include testing of all processes related to trading and mid/back-office functions:
+
+Credit, Legal, Risk, Operations, and other groups:
+Profile tests for "external" customers (role-played by Originators)
+Profile tests for internal users (traders, back-office, etc.)
+Data and Process checking as completed transactions flow through Mid/back-Office systems
+
+Traders and Originators:
+Traders will be managing their individual books and associated products. Although we may be restricted to certain financial products on launch day, both physical and financial will be available during the simulation. Each trader will be asked to manage their individual position and profitability goals for the simulation.
+Originators and others will be asked to play the roles of counterparties. Credit limits, etc. will be tested during the simulation.
+
+Information Technology:
+Will assist in preparing data on the system for the simulation.
+After the simulation is over, will work with the relevant groups to test the trade-data in various systems and risk books
+Will ensure all simulation data is removed from the system after the simulation is complete.
+
+
+Next steps 
+
+Traders and Originators will be contacted prior to simulation day to ensure they have appropriate access to the system.
+Originators will be assigned specific roles. You should expect to receive an email and/or handout on or before Wednesday, Feb. 6.
+UBSWenergy personnel will be meeting with back office personnel over the next several days to ensure everything is in place for the simulation.
+
+
+Summary
+
+This simulation is an important step towards re-launching our trading business. We appreciate the participation of everyone involved as we prepare for the public launch of UBS Warburg Energy and the UBSWenergy trading platform.
+
+If you have any questions, comments, suggestions, or ideas regarding this simulation, please feel free to contact Bob Shults (30397) or myself (31861). 
+
+
+Regards,
+Dave Forster
+713.853.1861
+E-Mail:	David.Forster@enron.com
+=== MESSAGE id=williams-w3/inbox/48
+Date: 2002-02-04T14:18:15-08:00 | From: kalmeida@caiso.com | To: h..foster@enron.com, bill.williams@enron.com
+Subject: FW: USF report for 10-28-01
+--- own text ---
+Here is the latest report.
+
+Keoni Almeida 
+Account Manager - Market Services, Client Relations
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352
+--- quoted/forwarded text (earlier messages) ---
+> -----Original Message-----
+> From:	McQuay, Mike 
+> Sent:	Friday, February 01, 2002 10:30 AM
+> To:	ISO Client Relations
+> Cc:	Sullivan_EPager, Bob; Berglund, Greg
+> Subject:	USF report for 10-28-01
+> 
+> Please distribute the attached cover letter along with the appropriate
+> reports to your various clients.
+>  <<Scheduling Coordinator letter 10-28-01 path 30.doc>>  <<USF 01-10-28
+> Path30 EPMI.xls>> 
+> 
+> 
+> 
+> 
+> Mike McQuay
+> Scheduling Support-After-the-fact
+> California ISO
+> (916) 351-2385
+> Fax (916) 351-4486
+>

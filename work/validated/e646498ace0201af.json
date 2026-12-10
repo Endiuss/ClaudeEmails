@@ -1,0 +1,344 @@
+{
+  "batch_id": "e646498ace0201af",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I am trying to request access to this for the traders so they can't see the rest of our files.",
+      "message_id": "giron-d/inbox/12",
+      "seen_in_message_id": "giron-d/inbox/12",
+      "section": "own"
+    },
+    {
+      "label": "curve manager publish issue",
+      "label_key": "curve manager publish issue",
+      "signal": "stall",
+      "note": "",
+      "quote": "This will be fixed after the code freeze that is now in place is released.",
+      "message_id": "giron-d/inbox/11",
+      "seen_in_message_id": "giron-d/inbox/11",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I just checked my Sitara Reports access, and I was able to login and run a report, however there are still only Enron business units there, so nothing came up on the report.",
+      "message_id": "giron-d/inbox/9",
+      "seen_in_message_id": "giron-d/inbox/9",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I am attaching the application that you can use to grant access to the books in your regions.",
+      "message_id": "giron-d/inbox/10",
+      "seen_in_message_id": "giron-d/inbox/10",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Your PRODUCTION User ID and Password has been set up on UBSWenergy.",
+      "message_id": "giron-d/inbox/6",
+      "seen_in_message_id": "giron-d/inbox/6",
+      "section": "own"
+    },
+    {
+      "label": "deal booking review",
+      "label_key": "deal booking review",
+      "signal": "instance",
+      "note": "",
+      "quote": "I pushed a few test deals for Canadian products through and need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.",
+      "message_id": "giron-d/inbox/5",
+      "seen_in_message_id": "giron-d/inbox/5",
+      "section": "own"
+    },
+    {
+      "label": "data migration copy task",
+      "label_key": "data migration copy task",
+      "signal": "instance",
+      "note": "",
+      "quote": "You have to copy all documents yourself.",
+      "message_id": "giron-d/inbox/7",
+      "seen_in_message_id": "giron-d/inbox/7",
+      "section": "own"
+    },
+    {
+      "label": "work handoff to estate team",
+      "label_key": "work handoff to estate team",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Could you please let me know if there are any procedures that any UBS people are still running that should be run by the estate team?",
+      "message_id": "giron-d/inbox/4",
+      "seen_in_message_id": "giron-d/inbox/4",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "In anticipation of the imminent closing of the UBSW Energy transaction, please have all outstanding employee expenses in your possession filed through Enron's XMS system as soon as possible.",
+      "message_id": "giron-d/inbox/15",
+      "seen_in_message_id": "giron-d/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "williams-w3/inbox/28",
+      "seen_in_message_id": "williams-w3/inbox/28",
+      "section": "own"
+    },
+    {
+      "label": "employee records follow-up",
+      "label_key": "employee records follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Our records indicate that you have not taken your pre-employment drug test for UBS.",
+      "message_id": "williams-w3/inbox/30",
+      "seen_in_message_id": "williams-w3/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "account access exception request",
+      "label_key": "account access exception request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Legal has said that all EST accounts will be disabled this Sunday (sometime before Day 1).",
+      "message_id": "williams-w3/inbox/21",
+      "seen_in_message_id": "williams-w3/inbox/21",
+      "section": "quoted"
+    },
+    {
+      "label": "account access exception request",
+      "label_key": "account access exception request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Dan has layed out a process for this to happen that I will follow.",
+      "message_id": "williams-w3/inbox/17",
+      "seen_in_message_id": "williams-w3/inbox/17",
+      "section": "own"
+    },
+    {
+      "label": "work handoff to estate team",
+      "label_key": "work handoff to estate team",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate.",
+      "message_id": "williams-w3/inbox/20",
+      "seen_in_message_id": "williams-w3/inbox/20",
+      "section": "own"
+    },
+    {
+      "label": "system migration blocking task",
+      "label_key": "system migration blocking task",
+      "signal": "stall",
+      "note": "",
+      "quote": "Due to the migration I am unable to send the EPE model to Kathy (file for Feb. did not pull into the M: drive).",
+      "message_id": "williams-w3/inbox/24",
+      "seen_in_message_id": "williams-w3/inbox/24",
+      "section": "own"
+    },
+    {
+      "label": "daily settlement run",
+      "label_key": "daily settlement run",
+      "signal": "instance",
+      "note": "",
+      "quote": "The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday.",
+      "message_id": "williams-w3/inbox/8",
+      "seen_in_message_id": "williams-w3/inbox/8",
+      "section": "own"
+    },
+    {
+      "label": "schedule adjustment notice",
+      "label_key": "schedule adjustment notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "The first applicable hour to submit adjusted schedules in the Hour-Ahead Market is HE4 for operating day 2/7/02.",
+      "message_id": "williams-w3/inbox/1",
+      "seen_in_message_id": "williams-w3/inbox/1",
+      "section": "own"
+    },
+    {
+      "label": "compliance form collection",
+      "label_key": "compliance form collection",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am going to send all of our File Migration compliance forms in one batch, so give them to me when you have signed the Document Migration Certificate.",
+      "message_id": "williams-w3/inbox/15",
+      "seen_in_message_id": "williams-w3/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "market results republication",
+      "label_key": "market results republication",
+      "signal": "rework",
+      "note": "",
+      "quote": "HA market HE's 0700-1100 GMM's and TMM's have been re-published.",
+      "message_id": "williams-w3/inbox/34",
+      "seen_in_message_id": "williams-w3/inbox/34",
+      "section": "own"
+    },
+    {
+      "label": "report format rework",
+      "label_key": "report format rework",
+      "signal": "rework",
+      "note": "",
+      "quote": "When you print it the header nor disclaimer no longer shows up.",
+      "message_id": "lokay-m/sent_items/87",
+      "seen_in_message_id": "lokay-m/sent_items/87",
+      "section": "quoted"
+    },
+    {
+      "label": "scheduled volume reconciliation",
+      "label_key": "scheduled volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.",
+      "message_id": "lokay-m/sent_items/89",
+      "seen_in_message_id": "lokay-m/sent_items/89",
+      "section": "own"
+    },
+    {
+      "label": "scheduled volume reconciliation",
+      "label_key": "scheduled volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can I have one for each of the following months for Mojave #56696 to confirm Scheduled volumes?",
+      "message_id": "lokay-m/sent_items/103",
+      "seen_in_message_id": "lokay-m/sent_items/103",
+      "section": "own"
+    },
+    {
+      "label": "scheduled volume reconciliation",
+      "label_key": "scheduled volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you re-check your scheduled volumes?",
+      "message_id": "lokay-m/sent_items/101",
+      "seen_in_message_id": "lokay-m/sent_items/101",
+      "section": "quoted"
+    },
+    {
+      "label": "scheduled volume reconciliation",
+      "label_key": "scheduled volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:",
+      "message_id": "lokay-m/sent_items/123",
+      "seen_in_message_id": "lokay-m/sent_items/123",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/86",
+      "seen_in_message_id": "lokay-m/sent_items/86",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 815 MMBtu/d (75%), with San Juan lateral throughput at 879 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/117",
+      "seen_in_message_id": "lokay-m/sent_items/117",
+      "section": "own"
+    },
+    {
+      "label": "time report submission",
+      "label_key": "time report submission",
+      "signal": "instance",
+      "note": "",
+      "quote": "Don't forget to submit your time reports by Thursday morning.",
+      "message_id": "lokay-m/sent_items/92",
+      "seen_in_message_id": "lokay-m/sent_items/92",
+      "section": "quoted"
+    },
+    {
+      "label": "application support retirement check",
+      "label_key": "application support retirement check",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are looking to stop the support of the applications if there are no users.",
+      "message_id": "lokay-m/sent_items/95",
+      "seen_in_message_id": "lokay-m/sent_items/95",
+      "section": "quoted"
+    },
+    {
+      "label": "project economics request",
+      "label_key": "project economics request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Are there any summary economics for this yet?",
+      "message_id": "lokay-m/sent_items/93",
+      "seen_in_message_id": "lokay-m/sent_items/93",
+      "section": "quoted"
+    },
+    {
+      "label": "index price data request",
+      "label_key": "index price data request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Would you please e-mail me the Mojave indexes for Nov, Dec, Jan, and Feb",
+      "message_id": "lokay-m/sent_items/125",
+      "seen_in_message_id": "lokay-m/sent_items/125",
+      "section": "quoted"
+    },
+    {
+      "label": "gas sales confirmation",
+      "label_key": "gas sales confirmation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Copy of confirmation of gas sales.",
+      "message_id": "lokay-m/sent_items/84",
+      "seen_in_message_id": "lokay-m/sent_items/84",
+      "section": "own"
+    },
+    {
+      "label": "facility cost estimate",
+      "label_key": "facility cost estimate",
+      "signal": "stall",
+      "note": "",
+      "quote": "Still waiting for Earl Chanley from Roswell to send me some facility information regarding the Pecos interconnect.",
+      "message_id": "lokay-m/inbox/25",
+      "seen_in_message_id": "lokay-m/inbox/25",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 0,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "deal cash flow summary report",
+        "message_id": "giron-d/inbox/16",
+        "quote": "One summarizes the monthly cash flow into two columns (Peoples Deal and PERC Deal).",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 33,
+  "failure_rate": 0.0303,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "878b1186a4e49a1d73aa1e0fdbd6fbbc6d4199b5f01e1d3835af66faf8d1b15b",
+  "attempts": 1
+}

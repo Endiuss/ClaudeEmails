@@ -1,0 +1,1228 @@
+=== MESSAGE id=williams-w3/sent_items/328
+Date: 2001-08-06T18:40:18-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: RT Meeting at 4:30
+--- own text ---
+Group,
+
+Please join me in a meeting Tuesday at 4:30 in Mt. Hood.  We will be discussing strategy and group direction!
+Pizza will also be in attendance.
+
+Thanks,
+B
+=== MESSAGE id=williams-w3/sent_items/327
+Date: 2001-08-06T19:47:39-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: FW: SI Fall-Forward
+--- own text ---
+FYI
+CAISO returns to Primary server.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: CAISO Market Operations - Hour Ahead
+[mailto:IMCEAEX-_O=CAISO_OU=CORPORATE_CN=SYSTEM_CN=MARKETOPSHOURAHEAD@ca
+iso.com]
+Sent: Monday, August 06, 2001 4:27 PM
+To: Market Status: Hour-Ahead/Real-Time
+Subject: SI Fall-Forward
+
+
+		** URGENT NOTIFICATION:  SI Servers  UNAVAILABLE, Tuesday,
+August 7th, 2001 (08:15 to 08:50pst) as we will be Falling-Forward to our
+Primary server in Folsom.
+
+		Please submit all Hour Ahead schedules for August 7th  HE ,
+1200 and 1300 and Supplemental Energy schedules for, 1100  and 1200  prior
+to 0800.
+
+		Once the SI system is available, Please point your
+web-browsers to our Primary server in Folsom by utilizing the following URL:
+https://iso_si/iso .    Also, please be advised that you should clear the
+Netscape cache, close all open Netscape windows, and re-start Netscape,
+before attempting to log onto the primary site.  
+
+
+		Please contact Benik DerGevorgian (916) 351-2277
+bdgevorgian@caiso.com or Michael Glatz (916) 608-5727 mglatz@caiso.com if
+you have any questions or concerns.
+
+		Thank you,
+ISO Market Operations
+=== MESSAGE id=williams-w3/sent_items/326
+Date: 2001-08-07T08:37:34-07:00 | From: bill.williams@enron.com | To: alton.jackson@enron.com
+Subject: RE: DS-3 Dallas to LA
+--- own text ---
+I am not involved with communications...
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Jackson, Alton  
+Sent:	Tuesday, August 07, 2001 5:36 AM
+To:	Williams III, Bill
+Subject:	FW: DS-3 Dallas to LA
+
+
+I recieved during the time I was out of the office. Let him know what you can do.
+ -----Original Message-----
+From: 	mtrares@sprynet.com@ENRON COMMUNICATIONS [mailto:IMCEANOTES-mtrares+40sprynet+2Ecom+40ENRON+20COMMUNICATIONS@ENRON.com] 
+Sent:	Thursday, August 02, 2001 4:31 PM
+To:	Alton Jackson/Enron Communications@ENRON
+Subject:	DS-3 Dallas to LA
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+Alton,
+
+I need a price on a Ds-3 from:
+Customer is Subic Bay Satellite.
+
+1950 Stemmons Frwy
+Suite 100
+Dallas, Tx
+214-331
+
+To:
+
+650 S. Grand Ave.
+Suite 500
+La Calif 90017
+213-996
+
+Thanks,
+Mike Trares
+281-359-1130
+(Fax)281-359-1284
+mtrares@sprynet.com
+ << OLE Object: Picture (Device Independent Bitmap) >>  - att1.htm << File: att1.htm >> 
+ << OLE Object: Picture (Device Independent Bitmap) >>  - att2.eml << File: att2.eml >>
+=== MESSAGE id=williams-w3/sent_items/325
+Date: 2001-08-07T09:30:50-07:00 | From: bill.williams@enron.com | To: settlements.ees@enron.com, kate.symes@enron.com
+Subject: Revised sheet for 08-06
+--- own text ---
+Spin was exercised for HE 9 and HE 10 at 08:35 and 09:35 respectively.
+=== MESSAGE id=williams-w3/sent_items/323
+Date: 2001-08-07T11:12:44-07:00 | From: bill.williams@enron.com | To: david.steiner@enron.com
+Subject: P:\RealTime\
+--- own text ---
+Dave,
+I would like to restrict access to this directory.  It is P:\RealTime\
+I would like only the members of the real-time group to have access.
+
+That is...
+Geir Solberg
+Ryan Slinger
+Leaf Harasin
+Mark Guzman
+David Porter
+Bert Meyers
+Eric Linder
+Steve Merriss
+Craig Dean
+Kate Symes
+Todd Bland
+Casey Anderson
+Darrin Presto
+Mike Meier(sp?)
+
+as well as...
+Greg Wolfe
+Mike Tully
+
+Please see me with questions.
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/84
+Date: 2001-08-07T11:13:38-07:00 | From: roxanne.saldana@enron.com | To: susan.trevino@enron.com, burton.mcintyre@enron.com, j..farmer@enron.com
+Subject: FW: OPM Hours Survey - July 2001
+--- own text ---
+I noticed you both attributed hours to the ES002 Activity in the hours survey.  The system might not have prompted you to split out by percentages the commercial teams you supported perfoming that activity because I don't see it out there.  Will you please let know which commercial team you supported and the percentage - it looks like Tom Martin put 100% to Asset Trading but I'm not sure if it would be the same for the both of you.  
+
+Thanks,
+Roxanne
+=== MESSAGE id=farmer-d/logistics/83
+Date: 2001-08-07T12:18:54-07:00 | From: megan.parker@enron.com | To: j..farmer@enron.com
+Subject: GLO deals 2001
+--- own text ---
+Darren:
+Here is my problem.  As you know, HPLC did a deal with Texas General Land Office where we would exchange gas for crude.  The problem was HPLC was selling the gas and Enron Gas Marketing was receiving the crude.  Bryce Baxter worked out a series of intercompany deals between HPLC, ENA and EGM that would book the deal correctly.  Julie Meyers was told how to create the deals and she completed January and February, except for one small part, but March forward was never completed.  The attached word document explains the procedure.  Basically, we were suppose to book an HPLC sale to the TGLO with volume and zero price.  This would book the volume to the GL and zero out the receivable since we were never going to receive cash from TGLO.  Then, we would book a sale from HPLC-Wellhead to ENA-Wellhead for the value of the gas only (no volume) and a sale from ENA-Wellhead to EGM for the value of the crude (no volume).  For these deals, we would use demand fees. EGM will pay ENA for the crude dollars.
+
+   
+
+I will give you the deals for January so you can see how the dollars move.  You will see that the price is still on the sale from HPLC to TGLO.  Julie zeroed this out, but O'Neal put it back.  I've left him a message to find out why.
+1.  Sale from HPLC-IM Wellhead to TGLO			547201
+2.  Sale from HPLC-IM HPLC to HPLC-IM Wellhead		547205  
+3.  Sale from HPLC-Wellhead to ENA-IM Wellhead Texas	679847
+4.  Sale from ENA-IM Wellhead Texas to EGM			679859 
+
+Here is a preliminary list of what needs to be done to finish out the transactions for March, April and May.  The previous email went to Kam Keiser, John Grass, Linda Roberts and Dayem Khandker.  They may be able to help us work through this.  Let me know if you have any questions.
+
+1.  Zero out the prices on the HPLC sales to Texas General Land Office, leave volume only.
+	Jan 2001	547201	
+	Feb 2001	591307
+	March 2001	640685
+	April 2001	692167
+	May 2001	755787
+2.  Enter a ticket for the HPL-Wellhead sale to ENA-Wellhead for March, April and May 2001 (the Feb deal number is 679848) for the value of the gas below.  This should be entered as a demand fee only, no volume.
+	March 2001	$774,612.50
+	April 2001	$705,870.00
+	May 2001	$664,609.00
+	
+3.  Enter a ticket for the sale from ENA-Wellhead to EGM for the value of the crude below.  There is an existing ticket for Jan and Feb that can be extended, deal 679859.
+	March 2001	$757,603.93
+	April 2001	$820,983.94
+	May 2001	$598,885.13
+
+4.  Update Jan and Feb crude values on deal 679859
+	Jan 2001	change $886,638.63 to $886,015.18
+	Feb 2001	change $839,008.31 to $842,475.06
+
+ Let me know if you want me to come down to discuss.
+
+Megan
+=== MESSAGE id=williams-w3/sent_items/322
+Date: 2001-08-07T13:30:23-07:00 | From: bill.williams@enron.com | To: kit.blair@enron.com, caroline.emmert@enron.com, eugene.lee@enron.com, kourtney.nelson@enron.com, p..o'neil@enron.com (+5 more)
+Subject: Congestion
+--- own text ---
+Jim,
+I just wanted to bring to your attention the volume of congestion that we relieved last night.
+It looks like 28 mws at $198 and 75 mws at $223.00.
+This should be at total revenue of $22,269.00.
+
+Please see me with any questions.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/321
+Date: 2001-08-07T14:11:31-07:00 | From: bill.williams@enron.com | To: jim.reyes@enron.com
+Subject: RE: Congestion
+--- own text ---
+Thanks!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Reyes, Jim  
+Sent:	Tuesday, August 07, 2001 10:35 AM
+To:	Williams III, Bill
+Cc:	Gilbert, Scotty; O'Neil, Murray P.
+Subject:	RE: Congestion
+
+As indicated, we got that exact amount in the flash today.
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Tuesday, August 07, 2001 10:30 AM
+To:	Blair, Kit; Emmert, Caroline; Lee, Eugene; Nelson, Kourtney; O'Neil, Murray P.; Purcell, Mike; Reyes, Jim; Sheidun, Donna; Stokley, Chris; Thompson, Virginia
+Subject:	Congestion
+
+Jim,
+I just wanted to bring to your attention the volume of congestion that we relieved last night.
+It looks like 28 mws at $198 and 75 mws at $223.00.
+This should be at total revenue of $22,269.00.
+
+Please see me with any questions.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/311
+Date: 2001-08-13T09:40:32-07:00 | From: bill.williams@enron.com | To: jim.reyes@enron.com
+Subject: Congestion
+--- own text ---
+Jim,
+We recieved congestion relief revenue from the CAISO for Sunday and Monday, August 12th and 13th.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/320
+Date: 2001-08-07T18:08:13-07:00 | From: bill.williams@enron.com | To: cara.semperger@enron.com
+Subject: RE: Rate for Unauthorized Use of the Transmission System
+--- own text ---
+Accused? Easy there.
+RT is clean.
+Just like you said...all with the tags and the up and up!
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Semperger, Cara 
+Sent: Tuesday, August 07, 2001 1:47 PM
+To: Williams III, Bill
+Subject: FW: Rate for Unauthorized Use of the Transmission System
+
+
+Just wanted to make sure you all aren't getting accused of this.
+
+I mainly think it is a Control Area to Control Area issue, as we are always bound by Tags and Oasis numbers
+
+c
+
+
+-----Original Message-----
+From: Thompson, Virginia 
+Sent: Tuesday, August 07, 2001 11:31 AM
+To: Semperger, Cara
+Subject: RE: Rate for Unauthorized Use of the Transmission System
+
+
+Cara-
+
+  Thanks for the forward!  Did the West Desk (especially Real Time) get this?
+  Thus far, we have not been accused or charged, as far as I know.
+
+  Virginia
+
+
+-----Original Message-----
+From: Semperger, Cara 
+Sent: Monday, August 06, 2001 4:39 PM
+To: Thompson, Virginia; Purcell, Mike
+Subject: FW: Rate for Unauthorized Use of the Transmission System
+
+
+Have we been accused of this from them?
+
+-----Original Message-----
+From: LYNN RICHARDSON [mailto:LERICHRD@wapa.gov]
+Sent: Monday, August 06, 2001 2:18 PM
+To: Clemons, Amy; Semperger, Cara; Robinson, Donald; Runswick, Stacy
+Subject: Rate for Unauthorized Use of the Transmission System
+
+
+Dear Customers-
+
+Effective June 15, 2001, the Rocky Mountain Region (RMR) implemented Rate Schedule L-US1, for Unauthorized Use of the Transmission System and Ancillary Services (copy of rate schedule attached).  This rate schedule was posted to RMR's OASIS website under 'Current Business Practices' on August 4
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/319
+Date: 2001-08-07T18:50:33-07:00 | From: bill.williams@enron.com | To: neil.bresnan@enron.com
+Subject: Ancillary Services
+--- own text ---
+Neil,
+The revenue for the sale that Phil entered to the CAISO will be captured by our volume management group.  RT will have no access to this revenue.  Consequently, we will not buy or sell it on your behalf to capture it.
+Please give me a call tomorrow for a more thorough explanation.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/318
+Date: 2001-08-08T08:43:42-07:00 | From: bill.williams@enron.com | To: kit.blair@enron.com, caroline.emmert@enron.com, eugene.lee@enron.com, kourtney.nelson@enron.com, p..o'neil@enron.com (+5 more)
+Subject: Congestion for 08-07
+--- own text ---
+Jim,
+We have congestion revenue again for 08_07.
+We moved 272 mws at $194.
+Total revenue should be $52768.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/317
+Date: 2001-08-08T09:16:13-07:00 | From: bill.williams@enron.com | To: p..o'neil@enron.com, tim.belden@enron.com, chris.mallory@enron.com, scotty.gilbert@enron.com, jim.reyes@enron.com
+Subject: RE: Congestion for 08-07
+--- own text ---
+Murray,
+We tally up our exposure each day based on the California flash.  Our monthly exposure can be found at P:\RealTime\Exposure\August Exposure.
+We are keeping a very close eye on it.
+
+Thanks,
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	O'Neil, Murray P.  
+Sent:	Wednesday, August 08, 2001 5:55 AM
+To:	Williams III, Bill; Mallory, Chris
+Cc:	Reyes, Jim; Gilbert, Scotty; Belden, Tim
+Subject:	RE: Congestion for 08-07
+
+Bill & Chris,
+
+Guys please make sure to stay in touch with Jim Reyes on a daily basis to ensure that we are keeping a net payable position with the ISO for the month.   Between these congestion relief efforts and EES A/S self procurements efforts We don't want to end up in a net receivable position at the end of the month.  At this point I think that we are underestimating expenses.  I'm not sure how much.  I'm sure based on the amount of load and an average cost per MWH we can determine what our average expense position should be and that should be the room we have to play with each day / month.
+
+I'm not saying stop your efforts, I'm just saying we need to stay on top of the overall Net cumulative position for the month.
+
+If you have any questions please let myself or Scott Gilbert know.
+
+Thanks - MO 
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Wednesday, August 08, 2001 7:44 AM
+To:	Blair, Kit; Emmert, Caroline; Lee, Eugene; Nelson, Kourtney; O'Neil, Murray P.; Purcell, Mike; Reyes, Jim; Sheidun, Donna; Stokley, Chris; Thompson, Virginia
+Subject:	Congestion for 08-07
+
+Jim,
+We have congestion revenue again for 08_07.
+We moved 272 mws at $194.
+Total revenue should be $52768.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/316
+Date: 2001-08-08T10:12:09-07:00 | From: bill.williams@enron.com | To: steven.merriss@enron.com, eric.linder@enron.com
+Subject: Training class
+--- own text ---
+Guys,
+You can find out the information you need on the website.
+The website is www.wscc.com, click on certification and training, scroll down to the Schedulers Course manual.  Print off the schedulers course manual and study it.  You will be tested on the material, a pre-test and a post-test. (note:you will need to access the site in Explorer to get the manuals).  You can call telephone# 801-582-0353 to get information on the scheduler's course (this is the main-line to WSCC so you will have to ask around a bit).
+
+Please arrange for those on night shift to get in about 15-25 minutes early so you can leave at 5:10 on the 13th.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/315
+Date: 2001-08-08T15:41:07-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: High Five for a Smooth El Paso Checkout
+--- own text ---
+WAY TO GO BIG!!!
+Good job...nice accomplishment.
+Much props!
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, August 08, 2001 12:25 PM
+To:	DL-Portland Real Time Shift
+Subject:	High Five for a Smooth El Paso Checkout
+
+FYI -
+
+We had only one discrepancy between the El Paso model and the CARP report for July. Our checkout with Kathy and the Settlements group took approximately five minutes, as opposed to the five days we spent sorting it out last month. Thank you for your diligence and attention to detail in dealing with El Paso - you've made me very proud. Keep up the good work.
+
+Thanks,
+Kate
+=== MESSAGE id=giron-d/inbox/192
+Date: 2001-08-08T18:19:25-07:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: (none)
+--- own text ---
+I notice that there is another message from  you. Just to let you know that I have chosen not to read it. Though you  hopefully did not mean to, my feeling were very hurt by your last one and I just  cannot deal with that again right now.  
+ 
+We had a great time at the museum as usual.  Christopher  knows it by heart and could be a tour guide.  I bought him an arrowhead and  another goede called an ocos??  Carley only wanted a butterfly pin ($ .92),  do you can just imagine the beauty of it, right? As usual, they were as good as  gold.  We stopped by to see Kirk and Sue and I had them give Jerry a call  on the phone.
+=== MESSAGE id=williams-w3/sent_items/314
+Date: 2001-08-08T19:10:12-07:00 | From: bill.williams@enron.com | To: lisa.gang@enron.com
+Subject: $0.25 scheduling fee.
+--- own text ---
+Lisa,
+Please do not charge EPE the $0.25 scheduling fee on EPE lending or parking with us or ST-SW.  
+Questions? Just ask.
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/194
+Date: 2001-08-09T08:24:05-07:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com
+Subject: Fwd: FW: Stretching too far!
+--- own text ---
+Content-Transfer-Encoding: binary
+Return-Path: <jhunter@varco.com>
+Received: from  rly-ye03.mx.aol.com (rly-ye03.mail.aol.com [172.18.151.200]) by air-ye02.mail.aol.com (v79.27) with ESMTP id MAILINYE27-0807142257; Tue, 07 Aug 2001 14:22:57 -0400
+Received: from  exchcp.wins.varco.com (mail2.mdt.com [12.5.151.6]) by rly-ye03.mx.aol.com (v79.20) with ESMTP id MAILRELAYINYE35-0807142127; Tue, 07 Aug 2001 14:21:28 -0400
+Received: by exchcp.cp.varco.com with Internet Mail Service (5.5.2653.19)	id <QNT24VRD>; Tue, 7 Aug 2001 13:19:58 -0500
+Message-ID: <7EA483E36089D51198C300508B8B234C3B19D7@exchcp.cp.varco.com>
+From: "Hunter, Jeff" <jhunter@varco.com>
+To: "Bill Strohe (E-mail)" <bstrohe@durkoppadler.com>,        "Bubba Lagasse (E-mail)" <blagasse@schillingdistributing.com>,        "Damon Stutes (E-mail)" <flutie10@aol.com>,        "Eric Greenwood (E-mail)"	 <ericgree@bellsouth.net>,        "Jeff Brevelle (E-mail)"	 <JeffBrevelle1@cs.com>,        "Mike Hayes (E-mail)"	 <mike.hayes@weatherford.com>,        "Mike Praznik (E-mail)"	 <unkapalite@aol.com>
+Subject: FW: Stretching too far!
+Date: Tue, 7 Aug 2001 13:19:57 -0500
+X-Mailer: Internet Mail Service (5.5.2653.19)
+Mime-Version: 1.0
+Content-Type: image/jpeg
+Content-Disposition: attachment; filename="wedding.jpg"
+
+ - wedding.jpg
+=== MESSAGE id=giron-d/inbox/193
+Date: 2001-08-09T08:35:17-07:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: Geodes (DesertUSA)
+--- own text ---
+Hi Dad,  GG's printer is acting  crazy.  Please print out this page about geodes for me.  Love,  Chris
+ http://www.desertusa.com/magjan98/jan_pap/du_rock_geode.html 
+ - Geodes (DesertUSA).url
+=== MESSAGE id=giron-d/inbox/195
+Date: 2001-08-09T10:17:26-07:00 | From: bryant.frihart@enron.com | To: c..giron@enron.com
+Subject: FW: Arkansas Gas Consumers
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Jerrell Clark [mailto:jlclark@bscn.com]
+Sent: Wednesday, August 08, 2001 5:17 PM
+To: Bryant Frihart
+Subject: Arkansas Gas Consumers
+
+
+Bryant, attached is the AGC load profile data that we visited about on the phone today.  The load data has been "sanitized" so that individual AGC members cannot be identified.  
+ 
+Please call if you have questions or need additional information.  
+ 
+Representatives from AGC who will be attending the meeting on August 20 are as follows:
+Ted Impson, Lion Oil
+John Crnic, Kimberly Clark
+Carl Simpson, Riceland Foods
+Terry Freeman, Bibler Brothers
+Rick Hice, Acme Brick
+Bill Cates, Cross Oil
+Glen Hoggard, AGC Attorney
+Jerrell Clark, AGC Executive Director
+ 
+We are looking forward to visiting with you regarding gas supply opportunities.
+=== MESSAGE id=williams-w3/sent_items/313
+Date: 2001-08-09T12:03:05-07:00 | From: bill.williams@enron.com | To: jessica.ramirez@enron.com
+Subject: RE: Administrative Assitants
+--- own text ---
+Jessica,
+
+Please remove me from this list.
+I am not involved with the management of anyone in this pool.
+
+Thanks,
+Bill Williams III
+503-464-3730
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Ramirez, Jessica  
+Sent:	Thursday, August 09, 2001 8:58 AM
+To:	Williams III, Bill; Villarreal, Alicia; Chappell, Angie; Berlanga, Araceli; Hooks, Barbara; Unruh, Betty; Martinez, Blanca; Vigne, Carolyn; Kent, Cheryl; Williams, Aungela; Akin, Hilda; Furman, Jane; Rogers, Jo; Cook, Kathleen; Dobbs, Kristi; Dudley, Laura; Cabrera, Louise; Brown, Lucinda; Oliver, Marilyn; Anthaume, Mary; Mendez, Mayra; Petry, Norma; Stein, Pam; Martinez, Rocio; Rivera, Rose; Yelverton, Shane; Oliver, Shirley; Giffrow, Tammy; Rivera, Victoria; Rodriguez, Sandra EECC; Garcia, Frances; James, Dianna; Venable, Rachael; Ramirez, Cecilia
+Subject:	Administrative Assitants
+
+On a monthly basis I will be verifying information such as your titles, locations, extension, fax numbers, & supervisors to help Office of the Chairman for Enron Wholesale Services keep track of all the Admin Assitants in the group.  
+
+Please let me know if the information pertaining to you is correct on the list. If it is not, please forward me the correct info.
+
+ << File: EEOC.xls >> 
+Regards,
+Jessica Ramirez
+Enron Wholesale Services
+Office of the Chairman
+Phone:  713/853-9417
+Fax:     713/853-1838
+Jessica.Ramirez@enron.com
+=== MESSAGE id=farmer-d/logistics/82
+Date: 2001-08-10T14:35:04-07:00 | From: marlene.hilliard@enron.com | To: UNKNOWN
+Subject: FW: 8743 Meter Set Up; Fac# 501869
+--- own text ---
+Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT.  The meter no. will remain the same.  The Rate Zone is PGTT and the Trade Zone is TUFCO.
+
+Should you have any further questions, please do not hesitate to contact me.
+
+Marlene D. Hilliard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	kdstewart@aep.com@ENRON [mailto:IMCEANOTES-kdstewart+40aep+2Ecom+40ENRON@ENRON.com] 
+Sent:	Friday, August 10, 2001 1:30 PM
+To:	Hilliard, Marlene
+Subject:	8743 Meter Set Up; Fac# 501869
+
+
+Look thru the sequence history.  The Meter # on the opposite side did not change 
+even though the pipe code did.  That is all I have to suggest. 
+To:        <kdstewart@aep.com>, "Farmer, Daren J." <Daren.J.Farmer@enron.com> 
+cc:         
+Subject:        FW: FW: 8743 Meter Set Up; Fac# 501869 
+I need to get the approval from Daren Farmer ext. 3-6905.  Please feel
+free to contact him to discuss this matter.
+Also, I do not believe the meter no. will be the same.  I searched PI
+Grid and it shows HPL with DRN 92686 interconnect with meter no.
+237-07-1-004, DRN 26879 for Teco Pipeline Co.
+We have discrepencies/isssues.
+What verifying information do you have for this meter?
+Marlene D. Hilliard
+Ext. 3-9167
+>  -----Original Message-----
+> From:                  kdstewart@aep.com@ENRON
+> [mailto:IMCEANOTES-kdstewart+40aep+2Ecom+40ENRON@ENRON.com] 
+> Sent:                 Friday, August 10, 2001 1:16 PM
+> To:                 Hilliard, Marlene
+> Subject:                 Re: FW: 8743 Meter Set Up; Fac# 501869
+> 
+> 
+> I have already created a new sequence starting 7/01/2001, can you
+> change the pipe 
+> code and other relavant info in the new sequence starting 7/01/2001.
+**********************************************************************
+This e-mail is the property of E
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/81
+Date: 2001-08-10T15:05:01-07:00 | From: a..martin@enron.com | To: david.baumbach@enron.com, j..farmer@enron.com
+Subject: FW: Lower Colorado River Authority
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	gmweissman@aep.com@ENRON [mailto:IMCEANOTES-gmweissman+40aep+2Ecom+40ENRON@ENRON.com] 
+Sent:	Friday, August 10, 2001 4:55 PM
+To:	Martin, Thomas A.
+Subject:	Lower Colorado River Authority
+
+
+George 832.668.3173 AEP 12th Floor; 713.990.5064 Pager 
+----- Forwarded by George M Weissman/HO1/AEPIN on 08/10/01 04:54 PM ----- 
+	George M Weissman   08/10/01 04:52 PM  	                 To:        mbell@lcra.org          cc:        Brian M Riley/HO1/AEPIN@AEPIN, tom.martin@enron.com, Melissa R Graves/HO1/AEPIN@AEPIN          bcc:        Donald P Reinhardt/HO1/AEPIN@AEPIN, Gerald W Lofton/HO1/AEPIN@AEPIN, Jerry A Bubert/HO1/AEPIN@AEPIN, Susan C Smith/HO1/AEPIN@AEPIN, Vance L Taylor/HO1/AEPIN@AEPIN, janet m freeman/AEPIN@AEPIN, Michael W Morris/HO1/AEPIN@AEPIN, Brian M Riley/HO1/AEPIN@AEPIN, Sandi M Braband/AEPIN@AEPIN, James I Ducote/HO1/AEPIN@AEPIN          Subject:        Lower Colorado River Authority	
+
+
+To:        Mickey Bell 
+        P. O. Box 220 
+        3701 Lake Austin Blvd. 
+        Austin, TX  78767 
+        512.473.3571 
+        512.473.3533 
+This is to confirm our telephone conversation of earlier today in which we advised that the October 5, 1998 Contract for Sale of Natural Gas between Lower Colorado River Authority, Buyer, and Enron Capital & Trade Resources Corp., Seller, for Natural Gas Supply to T. C. Ferguson Power Plant, Sim Gideon Power Plant and Hilbig Storage has NOT been transferred to Houston Pipe Line Company and/or AEP Energy S
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/197
+Date: 2001-08-13T04:05:04-07:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: Kirk
+--- own text ---
+So sorry that you and Kristi are having to go through all of  this. No more stupid emails from me.  Just know how much I love the four of  youl  MOM
+=== MESSAGE id=williams-w3/sent_items/312
+Date: 2001-08-13T08:41:43-07:00 | From: bill.williams@enron.com | To: bert.meyers@enron.com, john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com (+9 more)
+Subject: Interdesk scheduling
+--- own text ---
+Bert,
+When buying from any desk on the floor, you should have a sale from that desk (say ST-CALI) to either WHourly or WBOM, then do enpower as normal. The interdesk sale will not pull up in scheduling and you will have to route the sale in Enpower to the physical buy by the other desk (another words...ST-CALI buys from imbalance, sells to WHourly/WBOM, then WHourly/WBOM sells to EPMICALPOOL, then WHourly/WBOM sells to EPE.
+Please let me know if you have questions.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Meyers, Bert  
+Sent:	Friday, August 10, 2001 11:28 PM
+To:	Williams III, Bill
+Subject:	
+
+Bill:
+
+We had a variance in the SAR for the West BOM Book on Friday night.  It was due to a 9 mw purchase from short term cali that was used to fill the lending we have with El Paso Electric.  We in a purchase from the imbalance under the WBOM Book (deal #727440), and built an annuity (deal #72741) where short term cali sold us the 9 MW @ $43.00.  If this is not the correct to remedy the variance please advise me of what to do next time.
+
+Regards,
+
+Bert Meyers
+=== MESSAGE id=giron-d/inbox/198
+Date: 2001-08-13T09:29:12-07:00 | From: m..love@enron.com | To: c..giron@enron.com, kevin.bosse@enron.com, jimmy.simien@enron.com, mike@enron.com, e-mail <.rock@enron.com> (+1 more)
+Subject: FW: Radio gag
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Hull, Bryan 
+Sent: Monday, August 13, 2001 10:38 AM
+To: Love, Phillip M.; Winfree, O'Neal D.; Baumbach, David
+Subject: FW: Radio gag
+=== MESSAGE id=williams-w3/sent_items/310
+Date: 2001-08-13T10:07:47-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: Lending at PV and SP
+--- own text ---
+Kate,
+We are short 25 mws in SP15 at $43 for Tuesday.  I am unsure if ST-CALI is doing anything.
+We are short 25 mws at PV at @$50 with ST-SW on EPE lending for Tuesday.
+
+Let me know if you have questions, and you may want to check prices with these desks.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/309
+Date: 2001-08-13T10:22:03-07:00 | From: bill.williams@enron.com | To: geir.solberg@enron.com
+Subject: After the fact scheduling
+--- own text ---
+Geir,
+
+Avista put in the 100 mw sale at $70 for HE 1.  BPA and CAISO accepted the schedule.
+I have changed enpower deal #727620 (SCL) to a zero for HE 1, and enpower deal #727622 (Avista) to 250 mws from 150 mws for HE 1.
+
+Good work on getting this schedule taken care of.
+Bill
+=== MESSAGE id=farmer-d/logistics/80
+Date: 2001-08-13T11:50:52-07:00 | From: heather.choate@enron.com | To: victor.lamadrid@enron.com, patti.sullivan@enron.com, lisa.kinsey@enron.com, f..smith@enron.com, j..farmer@enron.com (+3 more)
+Subject: Final Guest List & Rooming List
+--- own text ---
+Attached for your reference and review is the final guest list with activities, as well as the rooming list.  
+
+  
+
+I will be sending both our customers and employees a confirmation of this weekend's itinerary, today.  
+
+If you have any questions or need me to make any changes, please let me know. 
+
+Thank you, 
+Heather Choate, C.P.S. 
+Asst. to Bob Hall
+Enron Americas
+=== MESSAGE id=williams-w3/sent_items/308
+Date: 2001-08-13T11:59:02-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com, jim.reyes@enron.com, kate.symes@enron.com
+Subject: Congestion/Enpower to CAPS variance
+--- own text ---
+Jim and Darren,
+
+We relieved Path 15 congestion for HE 7 on Saturday morning.  We flowed 10 mws from Malin to FC345. This resulted in the 10 mw "variance" in the report. I have added deals to Enpower to flatten the report, these deals are only necessary for the sake of the report. The identical variance in the north and south indicates a wheel or load shift. I prefer to not enter these extra deals. Please see me with questions if you do not understand why the report variance exists.
+
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/79
+Date: 2001-08-13T13:16:55-07:00 | From: valerie.vela@enron.com | To: j..farmer@enron.com
+Subject: June & July swing volumes for Guadalupe Power Partners
+--- own text ---
+Hi Daren, 
+
+I appreciate your prompt attention to this matter. Here are the swing volumes as you requested. Don't pay attention to anything other than the highlighted columns in July's spreadsheet b/c it's not finished. If you need anything else, please let me know. Thanks!
+
+  	
+
+Valerie Vela
+Enron Net Works, LLC
+Gas Settlements
+t: 713.345.8749
+f: 713.646.8420
+=== MESSAGE id=giron-d/inbox/199
+Date: 2001-08-13T15:16:03-07:00 | From: scott_crowell@hotmail.com | To: c..giron@enron.com
+Subject: RE: Enron postings
+--- own text ---
+Darron,
+
+I have attached a revised resume for you to send to the managers and
+recruiters if you have not already.  Thanks and let me know if you get any
+feedback.
+
+Scott
+--- quoted/forwarded text (earlier messages) ---
+>From: Darron.C.Giron@enron.com
+>To: scott_crowell@hotmail.com
+>Subject: RE: Enron postings
+>Date: Tue, 7 Aug 2001 14:18:13 -0500
+>
+>109423 Recruiter Jennifer Cronin 713-345-8267
+>      Supervisor Rich Hall 713-345-3389
+>
+>109078 Recruiter Donald Iacobell 713-345-3962
+>      Supervisor Zhiyong Wei 713-853-3020
+>
+>DG
+>
+>     -----Original Message-----
+>    From:   "scott crowell" <scott_crowell@hotmail.com>@ENRON
+>
+>[mailto:IMCEANOTES-+22scott+20crowell+22+20+3Cscott+5Fcrowell+40hotmail+2Ecom+3E+40ENRON@ENRON.com]
+>
+>
+>    Sent:   Tuesday, August 07, 2001 1:27 PM
+>    To:     Giron, Darron C.
+>    Subject:  RE: Enron postings
+>
+>    Don't worry about it.  There ended up being mostly people Brook works
+>    with.
+>    Not too many people that I knew.  We left and went out around 10:30 and
+>    were
+>    home by 1 am.  You didin't miss much.  I'll call you about lunch.
+>
+>
+>    >From: Darron.C.Giron@enron.com
+>    >To: scott_crowell@hotmail.com
+>    >Subject: RE: Enron postings
+>    >Date: Tue, 7 Aug 2001 07:44:29 -0500
+>    >
+>    >I'll look at them and get back with you.  We ended up staying at this
+>    party
+>    >until 10:30pm.  Its funny, because with her, we usually are the last
+>    people
+>    >to leave these types of things and that's why when I was talking to
+>you
+>    on
+>    >the phone I said would be there until at least 9pm.  But K immediately
+>    >said, no we won't be that late.  And I was thinking at the time, sure
+>    we
+>    >won't.  Sure enough, we were the
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/307
+Date: 2001-08-13T17:20:06-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: FW: Power Trading 101: Tricks of the trade
+--- own text ---
+Journalism?
+Pretty big Enron influence in this article from what I can tell...
+What are your thoughts?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Steve C.  
+Sent:	Monday, August 13, 2001 1:59 PM
+To:	Williams III, Bill; Boose, Justin; Yoder, Christian; Slinger, Ryan
+Subject:	Power Trading 101:  Tricks of the trade
+
+"To protect taxpayer money from being devoured by these savvy private traders in the early days of California's power-buying binge, state officials turned to a technique called "sleeving." They used Lee's old Long Beach firm, Mieco Inc., and Allegheny Power to camouflage the state's identity as the buyer."
+
+
+Chaos,Inexperience Hobbled Power Buyers
+State electricity purchasers often finished second against veteran industry traders.
+By DARYL KELLEY and JEFFREY L. RABIN
+Times Staff Writers
+
+August 12 2001
+
+It was the night before the darkest day of the winter energy crisis, when California's first wave of rolling blackouts paralyzed cities from Bakersfield to Eureka.
+
+Davis administration strategists were huddled in a Sacramento office that January evening, trying to figure how to keep the lights on, when a speeding tractor-trailer slammed into the Capitol like a runaway train.
+
+"I looked out the window and saw the flames and the smoke rising," said Ray Hart, head of the energy planning team. The symbolism was not lost on him.
+
+The next day, with the state's electricity supply on the line and the governor's political career on the blink, Hart was called on to create an organization that overnight would become the biggest power buyer in the West, purchasing electricity for 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/306
+Date: 2001-08-14T10:07:38-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: Floor Protocol
+--- own text ---
+Group,
+
+Recently there have been complaints regarding chew in the kitchen sink, chew scattered around the edge of garbage cans, and chew spit cups left on desks. Although we are not the only group that uses tobacco products, we are the most visible. The relaxed atmosphere of our group is a priviledge and I expect each person in the group to be responsible for the appearence of our desk and the perception of our desk by others on our floor. Leaving chew spit cups on other desks or throwing chew in the sink is unacceptable. It is a simple thing.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/305
+Date: 2001-08-14T10:17:24-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: Floor Protocol
+--- own text ---
+Group,
+
+Recently there have been complaints regarding chew in the kitchen sink, chew scattered around the edge of garbage cans, and chew spit cups left on desks. Although we are not the only group that uses tobacco products, we are the most visible. The relaxed atmosphere of the group is a priviledge and I expect each person in the group to be responsible for the appearance of our desk and the perception of our desk by others on the floor. Leaving chew spit cups on other desks or throwing chew in the sink is unacceptable. It is a simple thing.
+
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/78
+Date: 2001-08-14T11:18:43-07:00 | From: valerie.vela@enron.com | To: j..farmer@enron.com
+Subject: Guadalupe Power June01
+--- own text ---
+Hi Daren,
+
+I saw the volumes come across for deal 819594. Thanks for taking care of that so promptly. On day 18, did you intentionally enter 50,000 days or was it a slip of the fingers? Did your information conflict with Jill's--she shows 30,000 for that day................... 
+
+Valerie Vela
+Enron Net Works, LLC
+Gas Settlements
+t: 713.345.8749
+f: 713.646.8420
+=== MESSAGE id=giron-d/inbox/200
+Date: 2001-08-14T13:11:55-07:00 | From: kristi.giron@cfisd.net | To: c..giron@enron.com
+Subject: Re: First Day (Kind-Of)
+--- own text ---
+D
+That was probably the sweetest note you have ever given me.  What is wrong with you?  Are you feeling O.K.?
+I am going to go to Karate.  During that time I will try to get the school supplies.  Dinner will be on the stove.  We  (kids and me) will not eat until we get home, but it will be ready when you get home.
+See you then, I love you-
+
+Kristi
+--- quoted/forwarded text (earlier messages) ---
+>>> "Giron, Darron C." <Darron.C.Giron@ENRON.com> 08/14/01 11:34AM >>>
+I hope you are having a great day.  I'm can't tell you how sorry I am
+about your brother.  But during this you have demonstrated just what
+type of individual you are.  You have handled this whole situation like
+a pro.  You're parents and brothers are truly lucky to have you as a
+daughter and sister.  As I am lucky to have you for a wife.  I just
+wanted to let you know how proud I am of you and ask about how long it
+will be before I can quit working?  I am anxiously awaiting.  I love
+you.
+
+D
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate and may contain confidential and privileged material for the sole use of the intended recipient (s). Any review, use, distribution or disclosure by others is strictly prohibited. If you are not the intended recipient (or authorized to receive for the recipient), please contact the sender or reply to Enron Corp. at enron.messaging.administration@enron.com and delete all copies of the message. This e-mail (and any attachments hereto) are not intended to be an offer (or an acceptance) and do not create or evidence a binding and enforceable contract between Enron Corp. (or any of its affiliates) and the intended recipient or any other party, and may not be relied on by anyone as the basis of a contract by estoppel or otherwise. Thank you.
+******************************************
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/77
+Date: 2001-08-14T15:25:03-07:00 | From: bryce.baxter@enron.com | To: buddy.majorwitz@enron.com, j..farmer@enron.com
+Subject: TUFCO Deal 108058
+--- own text ---
+Buddy - Daren Farmer called and said that on 4/30/2001, on HPL deal #108058, that there was around 20,000 MMBTU scheduled, but when it was actualized, it was actualized at 0.  He thinks this is incorrect.  Can you check into this and get back with Daren?  I'll be out of the office tomorrow, so please get back with him directly.  Thanks.
+=== MESSAGE id=farmer-d/logistics/75
+Date: 2001-08-15T11:43:18-07:00 | From: buddy.majorwitz@enron.com | To: j..farmer@enron.com, hakeem.ogunbunmi@enron.com, bryce.baxter@enron.com, sherlyn.schumack@enron.com
+Subject: FW: TUFCO Deal 108058
+--- own text ---
+Darin,
+
+Since the volume on this ENA deal is on PGEV (EPGT Texas) Pipeline, the ENA Volume Management contact is Hakeem Ogunbunmi.  His number is X-31801 and he has been cc'd on this note.  
+
+FYI - ENA Volume Management has assumed all of the volume duties associated with all Texas deals that are not specifically on Houston Pipe Line.  For those on Houston Pipe Line, I will still be the contact.  If you have any questions, please let me know.
+
+Buddy
+X-31933
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Baxter, Bryce  
+Sent:	Tuesday, August 14, 2001 5:25 PM
+To:	Majorwitz, Buddy
+Cc:	Farmer, Daren J.
+Subject:	TUFCO Deal 108058
+
+Buddy - Daren Farmer called and said that on 4/30/2001, on HPL deal #108058, that there was around 20,000 MMBTU scheduled, but when it was actualized, it was actualized at 0.  He thinks this is incorrect.  Can you check into this and get back with Daren?  I'll be out of the office tomorrow, so please get back with him directly.  Thanks.
+=== MESSAGE id=williams-w3/sent_items/304
+Date: 2001-08-14T15:57:09-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: A few reminders....
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Tuesday, August 14, 2001 11:13 AM
+To:	Williams III, Bill
+Subject:	A few reminders....
+
+Bill - does this sound reasonable? Do you have anything to add?
+
+
+Please make a note of the following. I know we have several new traders, and details often get overlooked in the midst of the learning process. But this is not only information for the new guys a reminder for the old that attention to detail is an important part of the job. Thanks.
+
+1. Purchases made under one book must be sold under the same book. Pay attention when extending deals. If you don't purchase the energy in a particular book, you don't have energy to sell from that book.
+
+2. Specify EPEC as the group when entering deals for El Paso. Also, pay attention to detail with EPE spinning reserves (as a violation is extremely expensive for EPE), also curtail units in the right order. Copper then Newman 4 then Four Corners (Be sure to curtail Four Corners before selling under cost!)
+
+3. El Paso model must tie out with CARP when trading day is done. Check spreadsheet formulas. 
+
+4. El Paso totals should be logged in the reconciliation model (m://electric/epe/epe01/aug01/epe reconciliation model) and all variances explained.
+
+5. Bloomberg deals need to be assigned a $15 FLAT broker fee per trade. If you begin a deal with Bloomberg trades, enter a per-megawatt fee, and extend the deal later with bilateral trades, you're effectively charging yourself extra brokerage because 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/303
+Date: 2001-08-14T19:25:39-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: FW: Letter sent to the ISO on creditworthiness
+--- own text ---
+Group,
+Another update on the situation with California.
+Check out the letter.
+Good questions...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Hall, Steve C. 
+Sent: Tuesday, August 14, 2001 3:55 PM
+To: Belden, Tim; Yoder, Christian; O'Neil, Murray P.; Foster, Chris H.;
+Williams III, Bill; Stokley, Chris; Blair, Kit
+Subject: FW: Letter sent to the ISO on creditworthiness
+
+
+IEP decided to send our letter to the ISO inquiring about the creditworthiness of certain SCs, like CDWR.  Let's see what happens.
+
+Steve
+-----Original Message-----
+From: Mara, Susan 
+Sent: Tuesday, August 14, 2001 2:32 PM
+To: Hall, Steve C.
+Subject: FW: Letter sent to the ISO on creditworthiness
+
+
+
+
+-----Original Message-----
+From: Katie Kaplan [mailto:kaplan@iepa.com]
+Sent: Tuesday, August 14, 2001 11:11 AM
+To: Alan Comnes (E-mail); Bill Woods (E-mail); Bob Ellery (E-mail);
+Brian T. Cragg (E-mail); Carolyn A Baker (E-mail); Curtis Hatton
+(E-mail); Curtis Kebler (E-mail); Parquet, David; 'Dean Nistetter';
+Douglas Kerner (E-mail); Duane Nelsen (E-mail); 'Ed Wheless'; Eric
+Eisenman (E-mail); George Vaughn (E-mail); Greg Blue (E-mail); Jack
+Pigott (E-mail); 'JoAnn Van Buren'; Joe Ronan (E-mail); John G. Larrea
+(E-mail); Ken Hoffman (E-mail); Kent Palmerton (E-mail); Fillinger,
+Mark; Mark J. Smith (E-mail); Marty McFadden (E-mail); Nam Nguyen
+(E-mail); 'Rachel King'; Randall J. Hickok (E-mail); Roger Pelote
+(E-mail); Ross Ain (E-mail); Scott Sadler (E-mail); Steve Ponder
+(E-mail); Steve Schleimer (E-mail); Susan J Mara (E-mail); Tom Hartman
+(E-mail); Ward Scobee (E-mail); William Hall (E-mail)
+Cc: Andy Brown (E-mail); 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/302
+Date: 2001-08-15T09:05:51-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com, jim.reyes@enron.com, kate.symes@enron.com
+Subject: Congestion for Saturday
+--- own text ---
+Guys,
+
+We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday.  Remember, the awarded congestion wheel caused the 10 mw variance we discussed on Monday.
+
+Please see me with questions.
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/76
+Date: 2001-08-15T09:29:32-07:00 | From: richard.pinion@enron.com | To: j..farmer@enron.com
+Subject: FW: Unify Gas Production
+--- own text ---
+I did not see you on the initial distribution.
+
+RP
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Cuccia, Michael  
+Sent:	Wednesday, August 15, 2001 10:42 AM
+To:	Lamadrid, Victor; Sullivan, Patti; Baxter, Bryce; Bussell l, Kathryn; Dawes, Cheryl; Greif, Donna; Hall, Bob M; Heal, Kevin; Kinsey, Lisa; Machleit, Shirley; Mcclure, Mark; Olinger, Kimberly S.; Pinion, Richard; Reeves, Leslie; Smith, George F.; Staab, Theresa; Superty, Robert; 'Terry, Edward'; Wynne, Rita
+Cc:	Stokes, Darren; Neal, Steve; McNeill, Michael; Ripley, Brian; Pena, Matt; Newland, William
+Subject:	RE: Unify Gas Production
+
+It looks like we have a consensus on down time for Unify Gas Production on Saturday.  We will be bringing the server down at 6pm.  Please make every effort to have your work done by that time.  The server should be back up by 10pm.
+
+Thank you all for your responses and cooperation,
+
+Michael Cuccia
+Unify Production Support
+EB1864c -- x36629
+Cell 713.870.6463
+
+ -----Original Message-----
+From: 	Lamadrid, Victor  
+Sent:	Wednesday, August 15, 2001 7:52 AM
+To:	Sullivan, Patti; Cuccia, Michael; Baxter, Bryce; Bussell l, Kathryn; Dawes, Cheryl; Greif, Donna; Hall, Bob M; Heal, Kevin; Kinsey, Lisa; Machleit, Shirley; Mcclure, Mark; Olinger, Kimberly S.; Pinion, Richard; Reeves, Leslie; Smith, George F.; Staab, Theresa; Superty, Robert; 'Terry, Edward'; Wynne, Rita
+Cc:	Stokes, Darren; Neal, Steve; McNeill, Michael; Ripley, Brian; Pena, Matt; Newland, William
+Subject:	RE: Unify Gas Production
+
+Michael, Ditto to Patti's statement on the east!  6 PM is evening l
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/301
+Date: 2001-08-15T18:15:46-07:00 | From: bill.williams@enron.com | To: monika.causholli@enron.com
+Subject: Review for 08/16/01
+--- own text ---
+Monika,
+
+I have attached your review, for our conference call tomorrow morning at 10 AM Houston time.
+Talk to you then.
+
+Bill
+=== MESSAGE id=giron-d/inbox/201
+Date: 2001-08-15T23:04:12-07:00 | From: 40enron@enron.com | To: UNKNOWN
+Subject: New Dialing Instructions
+--- own text ---
+To:          All Enron Houston Users
+ 
+Subject:   New Dialing Instructions
+ 
+Ref:   Tie Line Access Code Changes - Enron Building Phone System
+ 
+Effective Saturday, August 18, the access code for remote locations will be modified within the Enron Building phone system to reflect a standard utilized by all Enron phone systems.  The modification will change the first digit dialed when accessing the tie lines by using the Alternative Routing feature from 7 to 8.  As all other Enron phone systems currently access the tie lines with the digit 8, the change from 7 to 8 will only affect users who reside in the Enron Building.  All other Enron phone system users should note that several digits of the tie lines to London, Calgary, and Portland have changed.
+ 
+What This Change Means To You
+ 
+Effective Saturday, August 18, you must replace the first digit 7 with an 8 when accessing the tie lines.  Additionally, several of the digits to the London, Calgary, and Portland tie lines have changed.  All other digits of existing access codes will remain the same.  For your reference, a list of the new dial strings for remote locations is identified at the bottom of this message.  Please Note:  This change also means that any Auto-Dial buttons you use to call associates at remote locations will now have to be re-programmed.  Such buttons may be programmed on conference room phones and FAX machines in your area.
+ 
+To re-program an Auto-Dial button:
+ 
+?         Press the Menu button on your soft keys
+?         Press the Program button on your soft keys
+?         Press the Auto-Dial button you wish to program
+?         Dial the new Dial String (as identified below)
+?         Press the # key
+ 
+REVISED DIAL STRINGS FOR ENRON TIE LINE NETWORK
+Users must dial 8 digits to call via Tie Lines
+ 
+
+
+Enron Location	Old String	New String	
+Beijing	7 810 XXXX	8 810 XXXX	
+Buenos Aires	7 900 XXXX	8 900 XXXX	
+Calgary	7 403 XXXX	8 283 XXXX	
+Caracas	7 58 XXXXX	8 58 XXXXX	
+Chicago	7 220 XXXX	8 220 XXXX	
+Dahbol India	7 812 XXXX	8 812 XXXX	
+Hinsdale	7 235 XXXX	8 235 XXXX	
+London	7 830 XXXXX	8 44 XXXXX	
+Monterey	7 152 2XXX	8 152 XXXX	
+New York	7 212 XXXX	8 212 XXXX	
+New York Metals	7 211 XXXX	8 211 XXXX	
+Omaha	7 287 XXXX	8 287 XXXX	
+Portland	7 834 XXXX	8 234 XXXX	
+Rio De Janiero	7 920 XXXX	8 920 XXXX	
+Sao Paulo	7 910 XXXX	8 910 XXXX	
+Sydney	7 800 XXXX	8 800 XXXX	
+Tokyo	7 860 XXXX	8 860 XXXX	
+Toronto	7 285 XXXX	8 285 XXXX	
+Washington DC (Future)	N/A	8 245 XXXX	
+
+
+ 
+* X represents an extension number
+=== MESSAGE id=giron-d/inbox/202
+Date: 2001-08-16T11:07:23-07:00 | From: scott_crowell@hotmail.com | To: c..giron@enron.com
+Subject: Fwd: FW:
+--- own text ---
+Funny Cajun humor
+--- quoted/forwarded text (earlier messages) ---
+>From: "Jennifer Fowler" <Jennifer.Fowler@kaiseral.com>
+>To: "Boyd; Megan" <mboyd@coair.com>, "RRaiderMom@aol.com"
+><RRaiderMom@aol.com>, "Scott_Crowell@hotmail.com"
+><Scott_Crowell@hotmail.com>, "Joyce Collett" <jcollett@ccisd.net>, "Darren
+>Withers" <darrenwithers@earthlink.net>
+>Subject: FW:
+>Date: Wed, 15 Aug 2001 10:28 -0500
+>
+>The Audubon Zoo in New Orleans had acquired a
+>  very rare species of gorilla named Priscilla.
+>  Within a few weeks, she became very horny,
+>  and difficult to handle. Upon examination,
+>  the park veterinarian determined the problem.
+>  The gorilla was in heat. To make matters worse,
+>  there were no male gorillas of the species available.
+>
+>  While reflecting on their problem, the park
+>  administrators noticed their best employee, Trosclair,
+>  working near her cage.  Trosclair, like most cajuns,
+>  often bragged about how he could satisfy any female
+>  of ANY species. So, the park administrators thought
+>  they might have a solution.
+>
+>  Trosclair was approached with a proposition. Would he be
+>  willing to have sex with the gorilla for $500?  Trosclair
+>  scratched his head, looked at Priscilla and said he would
+>  have to think about it.  The following day, Trosclair
+>  said that he would accept their offer, but only under
+>  three conditions.
+>
+>  "Firse," he said, "I don't not want to haf to kiss er."
+>
+>  "Second...you must not never tol'  no one 'bout dis."
+>
+>  The park administration quickly agreed to these
+>  conditions, so they as
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/300
+Date: 2001-08-16T11:29:34-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com, jim.reyes@enron.com, kate.symes@enron.com
+Subject: Congestion for 08/16/01
+--- own text ---
+A quick heads up.
+We relieved congestion this morning (08/16/01). The hours and volumes are in the inc sheet.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/299
+Date: 2001-08-16T12:02:19-07:00 | From: bill.williams@enron.com | To: heather.dunton@enron.com
+Subject: RE: OREGON BIKE COMMUTE CHALLENGE
+--- own text ---
+Heather,
+Count me in, I'll buy a bike.
+100% here I come.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Dunton, Heather  
+Sent:	Wednesday, August 15, 2001 5:48 PM
+To:	DL-Portland World Trade Center
+Subject:	OREGON BIKE COMMUTE CHALLENGE 
+
+Enron IS TAKING THE 2001 OREGON BIKE COMMUTE CHALLENGE 
+
+Each year the Bicycle Transportation Alliance has a bike commute challenge
+-a program to encourage bicycle commuting during September. 
+We need to:
+o Report your percentage of bike trips and
+the total number of bike trips to Heather.
+
+o Ride at least 7 days (14 trips) and take this tally
+to a participating bike shop for special discounts.
+
+o Come to the Bicycle Hubbub where winners
+will be announced on Oct. 11, 6:00 - 8:00 PM,
+BridgePort Brew Pub, 1313 NW Marshall, Portland.
+
+3 Prizes will be awarded on the floor
+o  Greatest % commuting on your bike
+o  Most mileage ridden
+o  Most trips ridden
+
+Below is the current list of participants 
+Tim Belden, Chris Calger, Heather Dunton, Mike Etringer, Kysa Alport, Jesse Bryson, Paul Choi, Alan Comnes, Sean Crandall, Dave Fuller, Steve Hall, Leif Harasin,
+Eric Linder, Mike Mier, Kourtney Nelson, Dale Rasmussen, Jeff Richter, Stewart Rosman, Holden Salisbury, Serena Bishop
+I will be coming around to get the rest of you involved!!!
+=== MESSAGE id=williams-w3/sent_items/298
+Date: 2001-08-16T13:59:21-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: EL PASO
+--- own text ---
+ONE MORE TIME!
+
+DO NOT SELL BELOW $15 FOR EL PASO WITHOUT RAMPING DOWN FOUR CORNERS!
+
+READ THE INSTRUCTIONS ON THE GENERATION DISPATCH.
+
+Do NOT let this happen again.
+
+
+
+See me or another experienced member of the group with questions or concerns.
+
+
+B
+=== MESSAGE id=williams-w3/sent_items/297
+Date: 2001-08-16T16:38:53-07:00 | From: bill.williams@enron.com | To: jack_todd@pgn.com
+Subject: EPMI ID's
+--- own text ---
+Jack,
+Thank you for the call. Below are the names of the folks in our real-time group, they share the same phone and fax number. You can include me on this list as well.
+I appreciate your help with this.
+
+Thanks,
+Bill
+
+
+
+Name			Email				Phone			Fax
+Bill Williams		bill.williams.iii@enron.com	503-464-3730		503-464-7996	
+
+Ryan Slinger		ryan.slinger@enron.com		1-800-684-1336		503-464-7996
+Geir Solberg		geir.solberg@enron.com
+Mark Guzman		mark.guzman@enron.com
+Bert Meyers		bert.meyers@enron.com
+Leaf Harasin		leaf.harasin@enron.com
+Eric Linder		eric.linder@enron.com
+David Porter		david.v.porter@enron.com
+Steve Merriss		steve.merriss@enron.com
+Craig Dean		craig.dean@enron.com
+John Anderson		john.anderson@enron.com
+Darin Presto		darin.presto@enron.com
+Mike Meier		michael.mier@enron.com
+Kate Symes		kate.symes@enron.com
+=== MESSAGE id=williams-w3/sent_items/296
+Date: 2001-08-16T18:03:35-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: Short in NW/Schedule going RT
+--- own text ---
+There will be a 100 mw schedule delivered at COB to NCPA going on NCPA rights into NP-15. Phil Platter will be scheduling the purchase from NCPA in CAPS and submitting an HA 24 schedule. BE sure to watch what is in your templates in the morning.
+
+The ST-NW desk will also be short day-ahead to PGE for Friday and Saturday. Diana will be sending an email.
+
+Please call me with questions.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/203
+Date: 2001-08-17T12:37:19-07:00 | From: kristi.giron@cfisd.net | To: c..giron@enron.com
+Subject: Hear me out. You can take this as a feel sorry for Kristi speech or whatever you want. I can alrea
+--- own text ---
+Hear me out.  You can take this as a feel sorry for Kristi speech or whatever you want.  I can already picture  your first reaction.
+somehow you can make me feel guilty that i would like for you to come by and see me during the softball game.  Every day i take Christopher to karate which takes up 2-2.5 hours, i cook dinner, buy school supplies, take and pick up cleaning, clean up as much as i have time to do, try to work out, and visit a friend that i haven't seen in a month who really wants me to meet the guy she is in love with.  I would love to come home and watch t.v. like you do.  I know you are doing things around the house and play an important role in getting the kids up in the morning.  I haven't played softball in a long time, and this is a good way for me to get to know the people that i work with.  tonight is the last game, i want you to come by to say hi, maybe have one beer, and you say you don't want to you are going to see a movie.    that crushes me even more.  I am doing one thing for myself and you make me feel guilty.  between all that has gone on these past few weeks, i know that i am a little sensitive.  I think all things considered anf the amount of sleep that i have gotten i've done pretty well.  i gotta go the bell rang
+
+kristi
+=== MESSAGE id=farmer-d/logistics/74
+Date: 2001-08-17T12:54:45-07:00 | From: valerie.vela@enron.com | To: joseph.smith@enron.com, j..farmer@enron.com
+Subject: RE: error repairs
+--- own text ---
+Jay,
+
+For June, I need a couple of things changed in Sitara: 
+Deal 819592 - the commodity price needs to be 3.6318
+Deal 819594 - the commodity price needs to be WAHA.HUB.GDP.D.A+.02
+
+And for July............
+It looks like we're missing some volume............
+Deal 895651 - baseload deal - should have 55,000 per day allocated. AND in Sitara this deal should be priced at $3.0505.
+Deal 895691 - swing deal - currently has 234,000 in the scheduled column and it should be 441,000 based on the spreadsheet I sent. Did you have some conflicting volumes? I'm resending what the volumes should be. AND the pricing for this should be at WAHA.HUB.GDP.D.A+.02.
+
+ 
+
+I think that should do if for now. I'll wait to see how these changes come across. Please notify me when these changes have been made. Thanks!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Vela, Valerie  
+Sent:	Tuesday, August 14, 2001 3:44 PM
+To:	Smith, Joseph
+Subject:	RE: error repairs
+
+Thanks!
+
+ -----Original Message-----
+From: 	Smith, Joseph  
+Sent:	Tuesday, August 14, 2001 3:44 PM
+To:	Vela, Valerie
+Subject:	RE: error repairs
+
+The errors have also been repaired for the month of July. 
+
+ -----Original Message-----
+From: 	Vela, Valerie  
+Sent:	Tuesday, August 14, 2001 12:58 PM
+To:	Smith, Joseph
+Subject:	RE: error repairs
+
+Thank you---I'll look for this change to come across.
+
+
+ -----Original Message-----
+From: 	Smith, Joseph  
+Sent:	Tuesday, August 14, 2001 1:56 PM
+To:	Vela, Valerie
+Subject:	error repairs
+
+Valerie,
+
+In reference to a note sent to Darren Farmer:  Houston Pipleline mistake on June 18th
+
+The volume of 50,000 for deal 819594 was a mistake.  The proper value was 30,000 just as you had mentioned.   Everything should now be fixed.  Please let me know if you need anything else.
+
+Thanks, 
+Jay Smith

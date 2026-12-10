@@ -1,0 +1,988 @@
+=== MESSAGE id=farmer-d/logistics/1215
+Date: 2000-06-19T01:12:00-07:00 | From: david.baumbach@enron.com | To: daren.farmer@enron.com, pat.clynes@enron.com, o'neal.winfree@enron.com
+Subject: Accrued 06/16
+--- own text ---
+Here is a breakdown by day of all of the counterparties.
+=== MESSAGE id=giron-d/sent/764
+Date: 2000-06-19T01:35:00-07:00 | From: darron.giron@enron.com | To: greg.couch@enron.com, jackson.logan@enron.com, cgiron@mindspring.com, mark.ebert@broadwing.com
+Subject: FW:
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/19/2000 
+08:34 AM ---------------------------
+
+
+"Jim Miller" <jraggie1@pdq.net> on 06/16/2000 02:15:28 PM
+To: "Wayne Duncan" <Wayneduncan@hotmail.com>, "Tom Svec" 
+<tsvec@generalwelding.com>, "Steve Schmidt" <sschmidt@urjet.net>, "Reid 
+Harmon" <reidharmon@compuserve.com>, "Pete Miller" <pmiller@fciconnect.com>, 
+"Paul Heidaker" <pheidak@yahoo.com>, "Pat Duncan" <wpduncanjr@aol.com>, 
+"Mike. W. Sowden" <Mike.W.Sowden@supervalu.com>, "Mike Vineyard" 
+<qcgi@qualitec.com>, "Michael Murr" <Michael.Murr@COMPAQ.com>, "Mcintyre" 
+<mcintyre@tca.net>, "Julie Paxton" <JuKaPa129@aol.com>, "John Terry" 
+<Tangler@usa.com>, "Jimmy Martin" <Jimmy.Martin@COMPAQ.com>, "Jim Lawler" 
+<wb365@email.msn.com>, "Janey Sowden" <janebarb@aol.com>, "Gene Stpierre" 
+<Gene.Stpierre@COMPAQ.com>, "Fred Valente" <fvalente@micro.ti.com>, Darron C 
+Giron/HOU/ECT@ECT, "Danny A Dequeant" <Danny.Dequeant@cmcsg.com>, "Carla / 
+Johnny Preston" <JLCPRESTON@aol.com>, "AKoebig" <AKoebig@aol.com>
+cc:  
+Subject: FW: 
+
+
+
+
+-----Original Message-----
+From: Bob Lanham [mailto:blanham@wbctx.com]
+Sent: Friday, June 16, 2000 12:36 PM
+To: Vince Wilson; Roger Welsch; Vickie & Dwayne Valencik; Bob Stalcup; Randy
+T. Rogers; Murray Ricks; Howard Pebley; Charlie Preslar; Harold Mullen;
+James R. Miller; Robert Ligon; Robert C Lanham; Sherie Garrett; Mark Fuller;
+Bruce Anderson
+Subject:
+
+
+What to Expect From Gun Control
+
+ these are the facts right out of the history boo
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/763
+Date: 2000-06-19T01:40:00-07:00 | From: darron.giron@enron.com | To: b.palmer@enron.com
+Subject: Orig.
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/19/2000 
+08:40 AM ---------------------------
+
+
+Gabriel Monroy
+06/16/2000 10:56 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Robin Rodrigue/HOU/ECT@ECT 
+Subject: Orig.
+
+Darron, you recognized 3.975 (thousand) of orig, and I did not see that 
+coming out of any book. Could you let me know who granted that. 
+
+I know  0.5  (thousand) were granted by the NG Price, but I could not fine 
+anything else. Also, if you could please look into the 468 (dollars) that I 
+mentioned on my previous email, I would appreciate it. 
+
+Thanks. 
+
+If you have any questions let me know. 
+
+Gabriel
+=== MESSAGE id=giron-d/sent/762
+Date: 2000-06-19T05:25:00-07:00 | From: darron.giron@enron.com | To: audrey.cook@enron.com
+Subject: Re: Finalized Transport Invoices - May, 2000
+--- own text ---
+Done.
+
+DG
+
+
+
+
+Audrey Cook
+06/15/2000 07:15 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Finalized Transport Invoices - May, 2000
+
+
+
+
+
+Can you update for transport?  Sitara #131389 (North Shore) and #131405 
+(Peoples).  Thanks.
+ajc
+(Please let me know when completed.Tks.)
+
+
+Peoples   North Shore
+$1,321,420   $176,589
+=== MESSAGE id=farmer-d/logistics/1217
+Date: 2000-06-19T07:15:00-07:00 | From: aimee.lannou@enron.com | To: gary.hanks@enron.com, daren.farmer@enron.com
+Subject: HL&P volumes 6/00
+--- own text ---
+Disregard the prior e-mail.  This is the correct spreadsheet for HL&P.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Aimee Lannou/HOU/ECT on 06/19/2000 02:10 
+PM ---------------------------
+   Aimee Lannou                06/19/2000 01:59 PM
+
+To: Pat Clynes/Corp/Enron@ENRON, Daren J Farmer/HOU/ECT@ECT, Gary A 
+Hanks/HOU/ECT@ECT
+cc:  
+Subject: HL&P volumes 6/00
+=== MESSAGE id=farmer-d/logistics/1218
+Date: 2000-06-19T09:50:00-07:00 | From: mark.mccoy@enron.com | To: daren.farmer@enron.com, stacey.neuweiler@enron.com, eddie.janzen@enron.com
+Subject: Cuts
+--- own text ---
+FYI----------Here are the latest cuts:
+
+6/16   Richardson on Oasis at El Paso
+ 97J4    was 6.0 now 5.385  (cut of 615)
+
+ Burlington on Oasis at El Paso
+ 97J4 was 15.0  now13.461  (cut of 1.539)
+
+ Exxon on Oasis at El Paso
+ 9J49 was 3.5   now  3.286  (cut of 214)
+
+6/17 201K cut on Oasis at PG&E Waha
+ WHO34  was 12.110   now 10.831   (cut of 1.279)
+
+6/18 201K cut on Oasis at PG&E W
+ WHO34  was 12.110  now 10.166   (cut of 1.944)
+=== MESSAGE id=williams-w3/sent_items/369
+Date: 2001-07-23T19:10:51-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+8 more)
+Subject: CUTS
+--- own text ---
+Group,
+
+I have attached the following cut procedures that should be of benefit as we move into fire season.  The sheet is very basic but spells out my expectations for handling a cut.  The most important thing to remember is to document everything and call with questions.
+
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/1219
+Date: 2000-06-20T02:09:00-07:00 | From: edward.gottlob@enron.com | To: aimee.lannou@enron.com, elsa.villarreal@enron.com, gary.w.lamphier@enron.com, dfarmer@enron.com, pat.clynes@enron.com
+Subject: Re: HL&P 6/00
+--- own text ---
+Aimee, 
+Are you confirming these volumes with HL&P?  We have been doing some special 
+deals at Green's Bayou and the HL&P dealmaker has been calling to find out 
+what the volumes are.  I do not think he communicates with his scheduler, is 
+that the case?  Anyway, we need to agree with HL&P on what volumes flowed on 
+these special days and get them into the system so they can be billed 
+correctly.
+
+
+
+   Aimee Lannou                06/19/2000 02:18 PM
+
+To: Edward D Gottlob/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON
+cc:  
+Subject: HL&P 6/00
+
+Ed - when you have a chance, I would like to go over this with you.
+
+Aimee
+=== MESSAGE id=farmer-d/logistics/1221
+Date: 2000-06-21T01:26:00-07:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com
+Subject: meter 1429
+--- own text ---
+Daren - meter 1429, IND Sterling Gas Plant has flow beginning 6/12.  It is a 
+very small volume.  Could you please create a deal for this?
+
+Thanks.
+
+Aimee
+=== MESSAGE id=farmer-d/logistics/1222
+Date: 2000-06-21T01:49:00-07:00 | From: stacey.neuweiler@enron.com | To: daren.farmer@enron.com, carlos.rodriguez@enron.com
+Subject: Eastrans Nomination- Gas Day 6/22/2000
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Stacey Neuweiler/HOU/ECT on 06/21/2000 
+08:48 AM ---------------------------
+   
+	Enron Capital & Trade Resources Corp.
+	
+	From:  "William E. Speckels" <WESPECKELS@duke-energy.com>                     
+      06/20/2000 04:33 PM
+	
+
+To: dfarmer@eneron.com, Stacey.neuweiler@enron.com, briley@enron.com
+cc: "Michael R. Cherry" <mrcherry@duke-energy.com>, "Chad W. Cass" 
+<CWCASS@duke-energy.com>, "Julia A. Urbanek" <JAURBANEK@duke-energy.com>, 
+"John A. Bretz" <JABRETZ@duke-energy.com>, "Bruce McMills" 
+<bmcmills@duke-energy.com> 
+Subject: Eastrans Nomination- Gas Day 6/22/2000
+
+
+
+
+This is to nominate 33,450 mmbtu/d into Eastrans for GD 6/22/2000 forward.
+
+  Redeliveries will be made as follows:
+
+ 15,000 into PG&E ( Valero)
+  10,000 to HPL CW 497
+ 8,450 from Fuels Cotton Valley
+
+If you have any questions give me a call at 713-627-6290.
+
+Thanks,
+William
+=== MESSAGE id=farmer-d/logistics/1226
+Date: 2000-06-21T06:43:00-07:00 | From: regina.perkins@enron.com | To: randall.gay@enron.com, victor.lamadrid@enron.com, tricia.bowen@enron.com, edward.terry@enron.com, george.smith@enron.com (+4 more)
+Subject: Desk Summary Report
+--- own text ---
+The CPR Report named Desk Summary is currently being reviewed for an 
+upgrade.  I have been told that this report is used during bidweek to check 
+positions on a particular pipe (for a particular zone).  If you do not need 
+additional data, this report could very easily be added to the report 
+selection in the SITARA Reporting application.  If anyone would like to see 
+more detailed information on the report, please let me know.  There may be a 
+report that is already in Production that they can access.
+
+Please let me know if the format currently in CPR is sufficient as soon as 
+possible.
+
+Chao!
+=== MESSAGE id=giron-d/sent/761
+Date: 2000-06-21T15:27:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fw: Monkey Shines
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/21/2000 
+10:27 PM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 06/21/2000 11:16:17 AM
+To: "Stacy Warren" <swarre02@coair.com>, "Sheri Thomas" 
+<Sheri.Thomas@enron.com>, "Rochelle Smith" <rochelle@waterengineers.com>, 
+"Raymond Paterson" <ray_paterson@hotmail.com>, "Lori Horrocks" 
+<loroks@yahoo.com>, "Jim Miller" <jraggie1@pdq.net>, "Janine Gregor" 
+<janine.gregor@talk21.com>, "Darron Giron" <dgiron@enron.com>, "Dan Kerr" 
+<ditchdog81@hotmail.com>, "Ben Schulein" <bschulein@hotmail.com>
+cc:  
+Subject: Fw: Monkey Shines
+
+
+ummm,  gross.
+
+----- Original Message -----
+From: "Rainer, Terry (TX40)" <Terry.Rainer@iac.honeywell.com>
+To: "'Adele'" <gmind@icsi.net>; "'BOB COOMBS'" <mcse.man@pdq.net>; "'Bruce
+Conrad'" <bconrad@intertex.net>; "Farrell, Steve (TX40)"
+<Steve.Farrell@IAC.Honeywell.com>; "Angelica, Jason (TX40)"
+<Jason.Angelica@iac.honeywell.com>; "Vacek, Joe (TX40)"
+<Joe.Vacek@iac.honeywell.com>; "'Larry Willis'"
+<Larry.Willis@Equistarchem.com>; "Konvicka, Phillip (TX40)"
+<Phillip.Konvicka@iac.honeywell.com>; "Diaz, Richard (TX40)"
+<Richard.Diaz@iac.honeywell.com>; "'Rick Lacy'" <rlacy@flash.net>; "'Robert
+Reiler'" <rreiler@smpsn.com>; "Walker, Terry (GA35)"
+<Terry.Walker@hmx.honeywell.com>; "'Tim'" <cbptxp@arcochem.com>; "'Tim
+Gool'" <btgool@swbell.net>; "'Tom'" <tmf@lconn.com>; "James, Vincent (TX40)"
+<Vincent.James2@iac.honeywell.com>; "Yates, Brendon (TX40)"
+<Brendon.Yates@iac.honeywell
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/760
+Date: 2000-06-22T01:38:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net, kristi.giron@cfisd.net, dawn.kenne@enron.com, victor.guggenheim@enron.com, jackson.logan@enron.com (+6 more)
+Subject: Fw: Can I Finish?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/22/2000 
+08:36 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 06/21/2000 06:20:13 PM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Rochelle Smith" 
+<rochelle@waterengineers.com>, "Raymond Paterson" <ray_paterson@hotmail.com>, 
+"Nicol, Gary" <nicolg@bp.com>, "Lori Horrocks" <loroks@yahoo.com>, "Jim 
+Miller" <jraggie1@pdq.net>, "Jim Henness \(E-mail\)" <jhennes@c2i2.com>, 
+"Janine Gregor" <janine.gregor@talk21.com>, "Debbie Hall" <gmind@icsi.net>, 
+"Darron Giron" <dgiron@enron.com>, "Dan Kerr" <ditchdog81@hotmail.com>, "Ben 
+Schulein" <bschulein@hotmail.com>
+cc:  
+Subject: Fw: Can I Finish?
+
+
+
+----- Original Message -----
+From: "Warren, Stacy" <swarre02@coair.com>
+To: "Jim Henness (E-mail)" <jhennes@c2i2.com>; "Jim Joseph (E-mail)"
+<jcjoseph@wt.net>; "Jim McClatchie (E-mail)" <jimmac@flash.net>; "Jon Warren
+(E-mail)" <jhwarren@ruf.rice.edu>; "Rella Snetsinger (E-mail)"
+<rella13@zebra.net>; "Robert Kile (E-mail)" <rkile@aol.com>; "Rochelle Smith
+(E-mail)" <rochelle@waterengineers.com>; "Roland Schilder (E-mail)"
+<Schilder_r@hotmail.com>; "Todd Kelly (E-mail)" <mtoddkelly@yahoo.com>;
+"Trey Bergman (E-mail)" <treybergman@ghg.net>; "Ugly Boo (E-mail)"
+<hollyw@email.msn.com>; "Greg Holles (E-mail)" <GregHolles@aol.com>
+Sent: Wednesday, June 21, 2000 5:41 PM
+Subject: FW: Can I Finish?
+
+
+>
+> -----Original Message-----
+> From: Wanda Harding [mailto:wharding@redsky.com]
+> Sent: Wednesday, June 21, 2000
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1228
+Date: 2000-06-22T01:53:00-07:00 | From: yvette.connevey@enron.com | To: tom.acton@enron.com, mark.mccoy@enron.com, carlos.rodriguez@enron.com, stella.morris@enron.com, aimee.lannou@enron.com (+12 more)
+Subject: Customer Trip
+--- own text ---
+The July customer trip is right around the corner.  I'm sure you will be 
+hearing more questions from your customers as the day arrives.  Just in case, 
+here are a few helpful hints. 
+
+I am currently (today) in the process of putting together a To Bring list for 
+you customers.  Just a helpful list of clothing items, sun skin care 
+suggestions, etc. list that they may want to pack.  An agenda will be coming 
+shortly after that.  As you all know each of your customers are responsible 
+for getting themselves to Florida.  If for some reason you have a  . . . . . 
+. high maintenance customer who is really pushing the issue of us helping 
+them find a flight we will help target some flights they can take.  They will 
+still be responsible for the  fare.  Please don't freely offer this 
+suggestion only use it as an emergency.
+
+I do have the list of each of your customers who have RSVP'd. if you have any 
+customers who you are afraid may back out please let me know who they are so 
+that I can make a "Glad you're coming do you have any questions?" phone call 
+a few days before departure to ensure they are still coming.
+
+If you have any other questions or concerns, let me know. 
+
+Yvette
+x3.5953
+=== MESSAGE id=farmer-d/logistics/1231
+Date: 2000-06-22T05:35:00-07:00 | From: brenda.herod@enron.com | To: lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com (+3 more)
+Subject: Re: Fuel
+--- own text ---
+What is the answer?  Can the systems and processes handle this?  Please let 
+me know ASAP.  Thanks.
+
+
+
+
+Edward D Gottlob
+06/22/2000 10:57 AM
+To: bherod@enron.com
+cc:  
+Subject: Fuel
+
+Brenda,
+
+As you know fuel is a big risk.  One of the things we are trying to do is get 
+the shipper to pay fuel.  This would mean we would purchase, transport and 
+possibly sell gas with a fuel percentage as part of the price.  Can the 
+downstream systems, scheduling etc handle this?
+=== MESSAGE id=farmer-d/logistics/1232
+Date: 2000-06-22T06:09:00-07:00 | From: michael.eiben@enron.com | To: brenda.herod@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com (+3 more)
+Subject: Re: Fuel
+--- own text ---
+We need to discuss further.  My concern would be that how do we know what % 
+HPL should be retaining at a compressor or zone to make sure we recoup our 
+fuel cost ?  Also, could allocated fuel cause a contract imbalance?  I think 
+that Pipeline Operations can handle the scheduling of third party fuel 
+retainage.  But, if we retain fuel on ENA transports, then we need to come up 
+with a plan to nominate this in Marketing Operations to Houston Pipeline.  
+Currently, this process is not in place.
+
+
+   
+	Enron North America Corp.
+	
+	From:  Brenda F Herod                           06/22/2000 12:35 PM
+	
+
+To: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Michael Eiben/HOU/ECT@ECT
+cc: Edward D Gottlob/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+What is the answer?  Can the systems and processes handle this?  Please let 
+me know ASAP.  Thanks.
+
+
+
+Edward D Gottlob
+06/22/2000 10:57 AM
+To: bherod@enron.com
+cc:  
+Subject: Fuel
+
+Brenda,
+
+As you know fuel is a big risk.  One of the things we are trying to do is get 
+the shipper to pay fuel.  This would mean we would purchase, transport and 
+possibly sell gas with a fuel percentage as part of the price.  Can the 
+downstream systems, scheduling etc handle this?
+=== MESSAGE id=farmer-d/logistics/1233
+Date: 2000-06-22T08:34:00-07:00 | From: edward.gottlob@enron.com | To: michael.eiben@enron.com, brenda.herod@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com (+3 more)
+Subject: Re: Fuel
+--- own text ---
+Application of the fuel retained from transportation and treating contracts 
+doesn't have to be done by zone or compressor, in fact I am sure there will 
+be times when we are either short or long compressor fuel when compared to 
+the pipelines total usage.  Usually, short.  I just do not think the market 
+will let me lay off ALL of this risk.  It would be really nice if we could 
+get the system to track compressor fuel used to service specific contracts 
+but I am afraid it will always be a facility planning issue.  Fuel should not 
+cause imbalances on the transportation contract.  A pipeline could be long 
+fuel due to not running compression and in that case we would have to inject 
+or hold in linepack the excess.  It seems that we would look at fuel on a 
+total basis.
+
+
+
+
+Michael Eiben
+06/22/2000 01:09 PM
+To: Brenda F Herod/HOU/ECT@ECT
+cc: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Edward D Gottlob/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+We need to discuss further.  My concern would be that how do we know what % 
+HPL should be retaining at a compressor or zone to make sure we recoup our 
+fuel cost ?  Also, could allocated fuel cause a contract imbalance?  I think 
+that Pipeline Operations can handle the scheduling of third party fuel 
+retainage.  But, if we retain fuel on ENA transports, then we need to come up 
+with a plan to nominate this in Marketing Operations to Houston Pipeline.  
+Currently, this process is not in place.
+
+
+   
+	Enron North America Corp.
+	
+	From:  Brenda F Herod                           06/22/2000 12:35 PM
+	
+
+To: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Michael Eiben/HOU/ECT@ECT
+cc: Edward D Gottlob/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+What is the answer?  Can the systems and processes handle this?  Please let 
+me know ASAP.  Thanks.
+
+
+
+Edward D Gottlob
+06/22/2000 10:57 AM
+To: bherod@enron.com
+cc:  
+Subject: Fuel
+
+Brenda,
+
+As you know fuel is a big risk.  One of the things we are trying to do is get 
+the shipper to pay fuel.  This would mean we would purchase, transport and 
+possibly sell gas with a fuel percentage as part of the price.  Can the 
+downstream systems, scheduling etc handle this?
+=== MESSAGE id=farmer-d/logistics/1234
+Date: 2000-06-22T11:13:00-07:00 | From: brenda.herod@enron.com | To: michael.eiben@enron.com, edward.gottlob@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com (+4 more)
+Subject: Re: Fuel
+--- own text ---
+Per Mary, Sitara can not handle it either.  It can calculate and withhold 
+volume from the deal as a % for fuel, but not as part of the price.  Steve 
+says this is a nightmare for the Denver office.  Can you take the "To Do" to 
+follow-up on this throughout the systems, and get back with Ed to further 
+discuss?  I'd really appreciate it.
+
+
+
+
+Michael Eiben
+06/22/2000 01:09 PM
+To: Brenda F Herod/HOU/ECT@ECT
+cc: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Edward D Gottlob/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+We need to discuss further.  My concern would be that how do we know what % 
+HPL should be retaining at a compressor or zone to make sure we recoup our 
+fuel cost ?  Also, could allocated fuel cause a contract imbalance?  I think 
+that Pipeline Operations can handle the scheduling of third party fuel 
+retainage.  But, if we retain fuel on ENA transports, then we need to come up 
+with a plan to nominate this in Marketing Operations to Houston Pipeline.  
+Currently, this process is not in place.
+
+
+   
+	Enron North America Corp.
+	
+	From:  Brenda F Herod                           06/22/2000 12:35 PM
+	
+
+To: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Michael Eiben/HOU/ECT@ECT
+cc: Edward D Gottlob/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+What is the answer?  Can the systems and processes handle this?  Please let 
+me know ASAP.  Thanks.
+
+
+
+Edward D Gottlob
+06/22/2000 10:57 AM
+To: bherod@enron.com
+cc:  
+Subject: Fuel
+
+Brenda,
+
+As you know fuel is a big risk.  One of the things we are trying to do is get 
+the shipper to pay fuel.  This would mean we would purchase, transport and 
+possibly sell gas with a fuel percentage as part of the price.  Can the 
+downstream systems, scheduling etc handle this?
+=== MESSAGE id=farmer-d/logistics/1313
+Date: 2000-08-01T02:14:00-07:00 | From: david.baumbach@enron.com | To: pat.clynes@enron.com, daren.farmer@enron.com
+Subject: Re: Fuel
+--- own text ---
+Pat, could you shed a little light on how we get the CPR Fuels number?
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by David Baumbach/HOU/ECT on 08/01/2000 
+09:13 AM ---------------------------
+
+
+Rita Wynne
+08/01/2000 08:42 AM
+To: David Baumbach/HOU/ECT@ECT
+cc: Steve Venturatos/HOU/ECT@ECT, Delma Salazar/NA/Enron@Enron 
+Subject: Re: Fuel  
+
+What is the source of the numbers for the fuel and what pipes are included?
+
+
+   
+	Enron Capital Management
+	
+	From:  David Baumbach                           08/01/2000 08:17 AM
+	
+
+To: Rita Wynne/HOU/ECT@ECT
+cc:  
+Subject: Re: Fuel  
+
+Brenda wants to know why we flashed 24,302 MMbtu's with a value of $83,827 
+and actuals came in at 12,511 MMbtu's with a value of $37,662.  Logistics is 
+booking our fuel on 3rd party pipes.  Is there something Logistics needs to 
+do to better estimate this expense?
+
+Dave
+
+
+
+
+Rita Wynne
+08/01/2000 07:52 AM
+To: Brenda F Herod/HOU/ECT@ECT
+cc: David Baumbach/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Delma 
+Salazar/NA/Enron@Enron, O'Neal D Winfree/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+What is this the issue?
+
+
+   
+	Enron North America Corp.
+	
+	From:  Brenda F Herod                           07/31/2000 06:02 PM
+	
+
+To: David Baumbach/HOU/ECT@ECT
+cc: Steve Venturatos/HOU/ECT@ECT, Delma Salazar/NA/Enron@Enron, O'Neal D 
+Winfree/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT 
+Subject: Re: Fuel  
+
+Then the question would be:  where did we miss our projection?  Once again, I 
+think we should include Rita in the reconciliation effort.
+
+
+   
+	Enron Capital Management
+	
+	From:  David Bau
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1626
+Date: 2000-06-22T06:16:00-07:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com, joanie.ngo@enron.com, cynthia.hakemack@enron.com
+Subject: Re: Teco Gas Processing; Meter No.: 6884
+--- own text ---
+Daren,
+
+  Please see below.  I need to have the purchase from (Teco) and sale to 
+(Teco) deals in order to allocate correctly.  For May 00, we are purchasing 
+from Teco.  I am allocating this to strangers gas at 
+  moment, but it needs to go to the correct deal.  Please let me know what 
+the deal numbers when you have them.  Thanks
+
+Thu
+
+
+   
+	Enron North America Corp.
+	
+	From:  George Weissman                           03/29/2000 08:01 AM
+	
+
+To: Jeffrey A Austin/HOU/ECT@ECT, Michael C Bilberry/HOU/ECT@ECT, Gary 
+Bryan/HOU/ECT@ECT, William C Falbaum/HOU/ECT@ECT, Mary Jo 
+Johnson/HOU/ECT@ECT, Jennifer Martinez/HOU/ECT@ECT, Brian M 
+Riley/HOU/ECT@ECT, Jill T Zivley/HOU/ECT@ECT, Greg Brazaitis/HOU/ECT@ECT
+cc: Jennifer D Pattison/HOU/ECT@ECT, Melissa Graves/HOU/ECT@ECT 
+Subject: Teco Gas Processing; Meter No.: 6884
+
+Each month at Seven Oaks, TECO (PG&E) makes an adjustment to the allocation 
+to either pay HPLC for underages or charge HPLC for overtakes - ie. the 
+difference between what our producers put in the plant and what we take from 
+the plant after shrinkage.  This adjustment arrangement doesn't seem to be 
+papered - it's just occurred each month for the past 5 years on a relatively 
+routine basis.
+
+Since the adjustment arrangement isn't papered, we've been having difficulty 
+properly reflecting the deal in sitara and unify.  It has been suggested that 
+we try to paper the deal for posterity (the lease to TECO has 9 more years to 
+run), but, in view of the forthcoming expiration of the primary term of both 
+the Comstock and Oryx (Sun and/or Kerr-McGee) contracts, I'm reluctant to 
+open this can of worms.  I'd like your thoughts.
+
+George x3-6992
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by George Weissman/HOU/ECT on 03/29/2000 
+07:53 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  George Weissman                           05/26/99 03:07 PM
+	
+
+To: Greg Brazaitis/HOU/ECT@ECT
+cc: Donald P Reinhardt/HOU/ECT@ECT, Jim Coffey/HOU/ECT@ECT, Sabrae 
+Zajac/HOU/ECT@ECT 
+Subject: Teco Gas Processing; Meter No.: 6884
+
+Greg, this relates to the Seven Oaks tailgate accounting issue we have been 
+discussing.   HPLR once had an appropriate agreement in place, but that 
+agreement has been assigned to ECT.  Until the agreement can be re-assigned 
+from ECT to HPLC, we will use spot GTCs to clear the puchase/sale accounts 
+for the period from 10/98 to 6/99 or perhaps 7/99. 
+
+George  
+---------------------- Forwarded by George Weissman/HOU/ECT on 05/26/99 03:03 
+PM ---------------------------
+   
+	Enron Capital & Trade Resources Corp.
+	
+	From:  Sabrae Zajac                           05/26/99 02:58 PM
+	
+
+To: Julie Meyers/HOU/ECT@ECT
+cc: George Weissman/HOU/ECT@ECT, Joanie H Ngo/HOU/ECT@ECT, Gregory Allen 
+Jackson/HOU/ECT@ECT, O'Neal D Winfree/HOU/ECT@ECT, Gary W 
+Lamphier/HOU/ECT@ECT, Theresa R Kotrla/HOU/ECT@ECT, Amelia 
+Alland/HOU/ECT@ECT, Mary M Smith/HOU/ECT@ECT, Cynthia Hakemack/HOU/ECT@ECT 
+Subject: Teco Gas Processing; Meter No.: 6884
+
+Julie,
+
+ In 1996, a contract was drawn up between HPLR and Teco Gas Processing, 
+Contract Numbers 078-86978-101/078-86978-301.  In April '99, these contracts 
+were assigned to ECT.  In O
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/759
+Date: 2000-06-23T02:18:00-07:00 | From: darron.giron@enron.com | To: stephanie.sever@enron.com, kelli.stevens@enron.com, ed.smith@enron.com, hunter.shively@enron.com
+Subject: New Sitara Books for EOL
+--- own text ---
+Stephanie,
+
+We are breaking up our Central Midcon region into two books beginning July 
+1.  To facilitate this, Sitara has set up two new internal books:  ENA-IM Mid 
+Central South & ENA-IM Mid Central North.  It would be helpful if we could 
+have any physical June EOL deals continue to be booked to ENA-IM Central but 
+all physical July-out deals booked to the new books.  The two traders 
+involved are Kelli Stevens and Ed Smith.
+
+ Kelli Stevens ENA-IM Mid Central South
+ Ed Smith ENA-IM Mid Central North
+
+Please let me know if there is anything else I need to do to expedite this 
+request.  Thanks for your help.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1236
+Date: 2000-06-23T04:11:00-07:00 | From: steve.venturatos@enron.com | To: dale.neuner@enron.com, brenda.herod@enron.com, rita.wynne@enron.com, lisa.csikos@enron.com, pat.clynes@enron.com (+7 more)
+Subject: Re: New EOL Product
+--- own text ---
+The Texas Gas Group will definitely be rolling out a "Super Peak" 5x8 product 
+for gas delivery from 1300 to 2100 CDT.  If we decide to roll out another 
+product, probably a "Peak" 5x12 (900 to 2100 CDT) we will let you know 
+sometime today.
+We will relay the prices to you on Monday.
+
+
+Dale Neuner   06/23/2000 09:43 AM
+
+To: Steve Venturatos/HOU/ECT@ECT, Melba Lozano/HOU/ECT@ECT, Sheri 
+Thomas/HOU/ECT@ECT, Robert B Cass/HOU/ECT@ECT
+cc:  
+Subject: Re: New EOL Product  
+
+Steve - 
+
+One issue that immediately comes to mind is the 'General Terms and  
+Conditions' ability to handle intra-day nominations. .This may require a new 
+Product Type and GTC. 
+
+Are we presently trading this product OTC, or is this unprecedented?
+
+Dale
+
+
+
+To: Dale Neuner/HOU/ECT@ECT
+cc:  
+Subject: New EOL Product
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Melba Lozano/HOU/ECT on 06/23/2000 09:30 
+AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Steve Venturatos                           06/23/2000 09:29 AM
+	
+
+To: Sheri Thomas/HOU/ECT@ECT, Melba Lozano/HOU/ECT@ECT
+cc:  
+Subject: New EOL Product
+
+We are finalizing plans to introduce a new gas products(s) for July.  The 
+product(s) would be an hourly product either 5x8 or 5x12 or 5x16.  
+Even though we have not decided which product to introduce, I thought I would 
+give you a heads up to keep you in the loop.
+=== MESSAGE id=farmer-d/logistics/1237
+Date: 2000-06-23T04:23:00-07:00 | From: steve.venturatos@enron.com | To: dale.neuner@enron.com, edward.gottlob@enron.com, brenda.herod@enron.com, daren.farmer@enron.com, pat.clynes@enron.com (+2 more)
+Subject: Re: New EOL Product
+--- own text ---
+How about 1:30 today on 32 in the Texas Gas Trading Area.
+
+
+Dale Neuner   06/23/2000 11:07 AM
+
+To: Steve Venturatos/HOU/ECT@ECT
+cc: Sheri Thomas/HOU/ECT@ECT 
+Subject: Re: New EOL Product  
+
+We should sit and discuss the processes involved in creating new, 
+unprecedented Product Types in EOL, as I think it is important for you to 
+understand the myriad of processes involved. To start with, Legal will 
+absolutely need to be involved, as it sounds like a new GTC  is in order.
+
+Please call either Sheri Thomas or I when you are ready to discuss the new 
+Product.
+
+Dale
+
+
+   
+	Enron Capital & Trade Resources Corp.
+	
+	From:  Steve Venturatos                           06/23/2000 10:35 AM
+	
+
+To: Dale Neuner/HOU/ECT@ECT
+cc:  
+Subject: Re: New EOL Product  
+
+It is a totally new product.
+
+
+Dale Neuner   06/23/2000 09:43 AM
+
+To: Steve Venturatos/HOU/ECT@ECT, Melba Lozano/HOU/ECT@ECT, Sheri 
+Thomas/HOU/ECT@ECT, Robert B Cass/HOU/ECT@ECT
+cc:  
+Subject: Re: New EOL Product  
+
+Steve - 
+
+One issue that immediately comes to mind is the 'General Terms and  
+Conditions' ability to handle intra-day nominations. .This may require a new 
+Product Type and GTC. 
+
+Are we presently trading this product OTC, or is this unprecedented?
+
+Dale
+
+
+
+To: Dale Neuner/HOU/ECT@ECT
+cc:  
+Subject: New EOL Product
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Melba Lozano/HOU/ECT on 06/23/2000 09:30 
+AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Steve Venturatos                           06/23/2000 09:29 AM
+	
+
+To: Sheri Thomas/HOU/ECT@ECT, Melba Lozano/HOU/ECT@ECT
+cc:  
+Subject: New EOL Product
+
+We are finalizing plans to introduce a new gas products(s) for July.  The 
+product(s) would be an hourly product either 5x8 or 5x12 or 5x16.  
+Even though we have not decided which product to introduce, I thought I would 
+give you a heads up to keep you in the loop.
+=== MESSAGE id=farmer-d/logistics/1239
+Date: 2000-06-23T06:30:00-07:00 | From: robert.cotten@enron.com | To: daren.farmer@enron.com
+Subject: Revised Nom
+--- own text ---
+Daren,
+
+Prize Energy revised their nom eff. 6/26 through 6/29 for the following 
+meters:
+
+Meter #  4028 4965 9604
+Old Nom: 659 182 101
+New Nom: 0 0 0
+
+Please advise if you want me to adjust.
+
+Bob
+=== MESSAGE id=farmer-d/logistics/1242
+Date: 2000-06-26T10:28:00-07:00 | From: michael.mitcham@enron.com | To: david.bush@enron.com, mark.diedrich@enron.com, paul.fox@enron.com, david.johnson@enron.com, robert.lee@enron.com (+11 more)
+Subject: NATURAL GAS NOMINATION FOR 07/00
+--- own text ---
+Enron Methanol nominates the following natural gas requirements for the 
+Methanol Plant for July 2000:
+
+36,000 mmbtu per day
+
+EGPFC nominates the following natural gas requirements for the MTBE Plant at 
+Morgan's Point for July 2000:
+
+11,000 mmbtu per day
+=== MESSAGE id=giron-d/sent/758
+Date: 2000-06-26T11:07:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: NSS Narrative
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/26/2000 
+06:07 PM ---------------------------
+   
+	
+	
+	From:  Kevin P Radous @ ENRON                           06/26/2000 11:13 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: NSS Narrative
+
+Darron,
+
+I am forwarding to you some info on the NSS transaction.  I don't know if you 
+are interested or not but here it is.
+
+ 
+---------------------- Forwarded by Kevin P Radous/Corp/Enron on 06/26/2000 
+11:11 AM ---------------------------
+   
+	
+	
+	From:  Kevin P Radous                           06/22/2000 09:49 AM
+	
+
+To: t.allen@pecorp.com
+cc:  
+Subject: NSS Narrative
+
+Tim,
+
+The document attached directly below this verbage is what I included to our 
+risk folks as we discovered
+that the way we were booking NSS was not correct.  Below this attachment is 
+our risk director's independent
+solution to the problem; you will note that it is the same conclusion that we 
+(Richard and myself) came up with
+(see the e-mail I sent at the very bottom of this e-mail).  
+
+Hopefully this will help.
+
+Kevin
+
+
+
+
+---------------------- Forwarded by Kevin P Radous/Corp/Enron on 06/13/2000 
+09:06 AM ---------------------------
+To: Kevin P Radous/Corp/Enron@ENRON
+cc:  
+Subject: Re: Proposed Change to correct the flaws regarding the NSS program  
+
+Kevin, your not going to believe me but as soon as I got your revised E-Mail, 
+I had the answer for you.
+
+
+
+
+
+
+   
+	
+	
+	From:  Kevin P Radous @ ENRON                           06/12/2000 06:35 PM
+	
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1245
+Date: 2000-06-27T00:22:00-07:00 | From: rickya@calpine.com | To: rlloyd@enron.com, dfarmer@enron.com, mmccoy@enron.com
+Subject: Calpine Daily Gas Nomination and Monthly (JULY) Nomination
+--- own text ---
+<<CALPINE DAILY GAS NOMINATION 1.doc>>  <<CALPINE MONTHLY GAS
+NOMINATION___.doc>>
+
+ - CALPINE DAILY GAS NOMINATION 1.doc
+ - CALPINE MONTHLY GAS NOMINATION___.doc
+=== MESSAGE id=farmer-d/logistics/1243
+Date: 2000-06-27T02:05:00-07:00 | From: shari.mao@enron.com | To: brenda.herod@enron.com, diane.cook@enron.com, robert.superty@enron.com, edward.terry@enron.com, katherine.kelly@enron.com (+48 more)
+Subject: June Hourly Survey
+--- own text ---
+Attached please find the Hours Survey and Instructions for the month of June, 
+2000.  
+
+If your hours have not changed from last month, please send us an email to 
+indicate so.
+
+If the survey does not contain an activity that your team spends time on, 
+PLEASE DO NOT TYPE ANY ACTIVITIES IN THE SURVEY.  Contact Jennifer Reside at 
+#35971 to discuss how to proceed.
+
+If you have any questions relating to the model or this survey, or are unable 
+to meet the survey due date, please call myself x3-3859 or James Scribner 
+3-9641.
+
+Regards,
+Shari
+=== MESSAGE id=farmer-d/logistics/1244
+Date: 2000-06-27T02:18:00-07:00 | From: shari.mao@enron.com | To: bob.klein@enron.com, bryce.baxter@enron.com, carrie.hollomon@enron.com, cheryl.dudley@enron.com, daren.farmer@enron.com (+25 more)
+Subject: Activity Survey - June 2000
+--- own text ---
+Attached please find the Activity Survey for the month of June, 2000.
+
+The attached survey drives your costs from your activities to the commercial 
+teams.  Please select your RCs, and fill in the driver quantity for the 
+requested driver for the month of June. Please fill out the attached activity 
+driver survey with June numbers for your RC and return to Shari Mao by end of 
+day Friday, July 7,
+
+If your group currently generates a standard report that captures the 
+surveyed data, please send the report to Jennifer Reside and Shari Mao.  This 
+will eliminate your need to fill out this survey every month.  If you would 
+like us to collect this information from someone within your team beginning 
+next month, please let Jennifer know.
+
+Please contact Jennifer Reside x3-5971 or myself with questions or if you are 
+unable to complete the survey within the allotted time.
+
+Thanks,
+Shari
+3-3859

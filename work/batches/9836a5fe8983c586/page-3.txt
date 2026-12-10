@@ -1,0 +1,979 @@
+=== MESSAGE id=farmer-d/logistics/1554
+Date: 2000-12-07T06:47:00-08:00 | From: rebecca.griffin@enron.com | To: daren.farmer@enron.com
+Subject: TXU Lone Star
+--- own text ---
+I am working on clearing an old TXU Lone Star/Gas Distribution balance from 
+8/99 and 9/99.  We originally billed TXU on nominated quantities and they 
+have shortpaid us due to meter adjustments.  These are brokered deals where 
+we sold to TXU and purchased from ExxonMobil and Highland.  TXU has provided 
+meter support since the deals were on Lone Star pipeline, however, I am 
+unsure how to have Volume Management reallocate.  
+
+For example, we originally sold 10,000 mmbtu on 8/3/99 to TXU and purchased 
+1,200 mmbtu from Highland Energy and 8,800 mmbtu from ExxonMobil.  TXU shows 
+the total amount of gas on 8/3/99 was 9,240 mmbtu.  How should the purchase 
+piece be allocated between ExxonMobil and Highland since this was a brokered 
+deal?
+
+August 1999:
+
+Sale
+TXU Electric & Gas  deals# 104975, 104256, 104738
+Lone Star Gas Co. deal# 101985
+Purchase
+ExxonMobil Corp. deal#101522
+Highland Energy Co. deal#101530
+
+September 1999:
+
+Sale
+TXU Electric & Gas deal#109046
+Purchase
+ExxonMobil Corp. deals#101522, 108564
+Highland Energy Co. deals#101530, 108146
+
+
+Please let me know if I need to speak with someone else about this.  Thanks 
+for your help.
+
+Thanks,
+Rebecca
+=== MESSAGE id=giron-d/sent/409
+Date: 2000-12-07T08:53:00-08:00 | From: darron.giron@enron.com | To: george.grant@enron.com
+Subject: Re: NX1 Settlement dates
+--- own text ---
+I agree.
+
+DG    3-9573
+
+
+
+
+George Grant
+12/07/2000 01:42 PM
+To: William Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Jeffrey C Gossett/HOU/ECT@ECT
+cc: Scott Mills/HOU/ECT@ECT, Russ Severson/HOU/ECT@ECT, Torrey 
+Moorer/HOU/ECT@ECT, Tara Sweitzer/HOU/ECT@ECT, Dawn C Kenne/HOU/ECT@ECT 
+Subject: NX1 Settlement dates
+
+
+Based on December 27 for NX1 in the following example, I would like to see if 
+everyone is in agreement with the following:
+If there are any questions or concerns please let me know.
+
+Thanks
+GG
+=== MESSAGE id=giron-d/sent/408
+Date: 2000-12-07T09:14:00-08:00 | From: darron.giron@enron.com | To: andrea.richards@enron.com
+Subject: Re: Analyst Needs Assessment Form
+--- own text ---
+Andrea,
+
+If I left anything out, please let me know.  Also, we have an office in 
+Chicago and they are looking for an Analyst also.  I have some 
+responsibilities for the Chicago region as well as the West region here in 
+the Houston office.  Richard Tomaski (312-541-1231) is the lead trader in the 
+Chicago office and I told him I would mention this request to you.  Will you 
+please call him at your convenience so he can elaborate on the situation.  
+Thanks.
+
+DG    3-9573
+
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Andrea Richards @ ENRON                           12/06/2000 09:06 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc: Jana Giovannini/HOU/ECT@ECT 
+Subject: Analyst Needs Assessment Form
+
+Darron, per my conversation to you this morning, please complete the attached 
+"Needs Assessment Form " and return to me so that I may forward resumes to 
+you of candidates that fit your need.
+
+
+
+Thanks!
+Andrea
+x36499
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Andrea Richards/NA/Enron on 12/06/2000 
+09:05 AM ---------------------------
+
+
+Shelly Jones@ECT
+12/05/2000 06:32 PM
+To: Jana Giovannini/HOU/ECT@ECT, Andrea Richards/NA/Enron@Enron
+cc:  
+
+Subject: Analyst Recruiting
+
+for you
+---------------------- Forwarded by Shelly Jones/HOU/ECT on 12/05/2000 06:32 
+PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           12/04/2000 09:34 AM
+	
+
+To: Shelly Jones/HOU/ECT@ECT
+cc:  
+Subject: Analyst Recruiting
+
+Shelly,
+
+I am looking for an Analyst to fill a position in Gas Risk Management.  I am 
+the West Desk Controller and report to Jeff Gossett.  I think a Book 
+Administrator role is a good position for an Analyst.  We have had success in 
+with Analysts in our group.  I think it presents a good opportunity for them 
+as well.  Please let me know how I can get on a list to talk with potential 
+candidates.  I am ignorant of the process, so if I am presuming something 
+incorrect, I would appreciate info on how this is supposed to work.  Thanks 
+for your help.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/406
+Date: 2000-12-08T02:52:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com
+Subject: MGMT-WEST deal to be fixed
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/08/2000 
+10:52 AM ---------------------------
+
+
+Stacey Vallejo
+12/08/2000 10:43 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: MGMT-WEST deal to be fixed
+
+Hi Darron,
+Here's another deal that needs to be flipped to the FT-US/CAND-ERMS book 
+A.S.A.P.
+
+Q90614.1
+
+Thanks
+Stacey
+=== MESSAGE id=giron-d/sent/405
+Date: 2000-12-08T02:56:00-08:00 | From: darron.giron@enron.com | To: luchas.johnson@enron.com
+Subject: G-Daily-Est deals that need to be fixed
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/08/2000 
+10:56 AM ---------------------------
+
+
+Stacey Vallejo
+12/08/2000 10:46 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: G-Daily-Est deals that need to be fixed
+
+Hi again Darron
+
+Here are some more deals that need to be flipped out of the G-DAILY-EST book,
+
+QC3611.1
+QC4110.1
+QC4394.1
+QC4496.1
+QC4506.1
+
+Can you please also go through this book to see if there are any more deals 
+between ECC and another counterparty.  These need to be fixed right away this 
+morning as I need to invoice and settle them today.  Please call me if you 
+aren't the person who handles this book, and please forward this message on 
+to the person who does.
+
+Thanks for your help
+Stacey
+=== MESSAGE id=giron-d/sent/404
+Date: 2000-12-08T03:57:00-08:00 | From: darron.giron@enron.com | To: stacey.vallejo@enron.com
+Subject: G-Daily-Est deals that need to be fixed
+--- own text ---
+I forwarded your request to Luchas Johnson.  He runs the G-Daily-Est book.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/08/2000 
+11:56 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           12/08/2000 10:56 AM
+	
+
+To: Luchas Johnson/NA/Enron@Enron
+cc:  
+Subject: G-Daily-Est deals that need to be fixed
+
+
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/08/2000 
+10:56 AM ---------------------------
+
+
+Stacey Vallejo
+12/08/2000 10:46 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: G-Daily-Est deals that need to be fixed
+
+Hi again Darron
+
+Here are some more deals that need to be flipped out of the G-DAILY-EST book,
+
+QC3611.1
+QC4110.1
+QC4394.1
+QC4496.1
+QC4506.1
+
+Can you please also go through this book to see if there are any more deals 
+between ECC and another counterparty.  These need to be fixed right away this 
+morning as I need to invoice and settle them today.  Please call me if you 
+aren't the person who handles this book, and please forward this message on 
+to the person who does.
+
+Thanks for your help
+Stacey
+=== MESSAGE id=giron-d/sent/403
+Date: 2000-12-11T00:30:00-08:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fw: Xmas Suit
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/11/2000 
+08:30 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 12/09/2000 09:18:28 AM
+To: <Tompam1@aol.com>, "Steph and MO" <headbergms1@home.com>, "Stan & Katie 
+Wright" <stanchas@aol.com>, "Stacy Warren" <swarre02@coair.com>, "Sheri 
+Thomas" <Sheri.Thomas@enron.com>, "Shane Herzog" <SHERZOG@ridgways.com>, 
+"Rochelle Smith" <rochelle@waterengineers.com>, "Rick Couvillon" 
+<julierickcouv@hotmail.com>, "Rella Snetsinger \(E-mail\)" 
+<rella13@zebra.net>, "Raymond Paterson" <ray_paterson@hotmail.com>, "Randy 
+Howes" <rhowes@manistee-isd.k12.mi.us>, "Pete Weidler" <pweidle@enron.com>, 
+"Nicol, Gary" <nicolg@bp.com>, "Matt Frazier" <fraz2girls@ev1.net>, "Len" 
+<bigusdickus70@hotmail.com>, <KSowada@aol.com>, "KRISTI GIRON" 
+<KRISTI.GIRON@cfisd.net>, "JoJo" <jhenness@webtv.net>, "John Schmitz" 
+<jschm@telxon.com>, "Jim Miller" <jraggie1@pdq.net>, "Jim Henness \(E-mail\)" 
+<jhennes@c2i2.com>, "Jill Barnett" <barnett.grp@gateway.net>, "Janine Gregor" 
+<janine.gregor@talk21.com>, "Gary Wright" <wrightgr@udmercy.edu>, "Diego 
+Gotthelf" <dygotthelf@hotmail.com>, "Debbie \(Home\)" <jamoma3@cs.com>, 
+"Darron C Giron" <Darron.C.Giron@enron.com>, "Dana Smith" 
+<dsmith@s3ccpa.com>, "Charlene Anderson" <foxter@rionet.com.br>, "Caro 
+Paterson" <patersr@sinectis.com.ar>, "Brent Wallace" 
+<bwallace@zahrsecurities.com>, "Ben Schulein" <advantage@infovia.com.ar>, 
+"Barbara Denson" <bbdenson@pdq.net>, "Amanda Godley
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/402
+Date: 2000-12-11T02:31:00-08:00 | From: darron.giron@enron.com | To: anne.bike@enron.com
+Subject: GRMS Spreadsheet
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/11/2000 
+10:31 AM ---------------------------
+
+
+Robin Rodrigue
+12/08/2000 03:51 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: GRMS Spreadsheet
+
+Here's an example of the GRMS spreadsheet.
+=== MESSAGE id=giron-d/sent/401
+Date: 2000-12-11T03:00:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: How do officialized books make it to credit?
+--- own text ---
+Please read.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/11/2000 
+10:59 AM ---------------------------
+
+
+Jeffrey C Gossett
+12/11/2000 10:35 AM
+To: Kam Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON
+cc:  
+Subject: How do officialized books make it to credit?
+
+Please forward this to your groups. Thanks.
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 12/11/2000 
+10:38 AM ---------------------------
+
+From: Shona Wilson@ENRON on 12/11/2000 10:35 AM
+To: Bob M Hall/NA/Enron@Enron, Leslie Reeves/HOU/ECT@ECT, Jeffrey C 
+Gossett/HOU/ECT@ECT, Peggy Hedstrom/CAL/ECT@ECT, Kathy Reeves/CAL/ECT@ECT, 
+Stacey W White/HOU/ECT@ECT, Monica Lande/PDX/ECT@ECT, David 
+Maxwell/HOU/ECT@ECT, Martha Stevens/HOU/ECT@ECT, Scott Mills/HOU/ECT@ECT, 
+Scott Earnest/HOU/ECT@ECT, Michelle Bruce/HOU/ECT@ECT, Sheila 
+Glover/HOU/ECT@ECT, D Todd Hall/HOU/ECT@ECT, Brenda F Herod/HOU/ECT@ECT, 
+Michael E Moscoso/HOU/ECT@ECT, Kristin Albrecht/Enron Communications@Enron 
+Communications, Gary Stadler/Enron Communications@Enron Communications, 
+Meredith M Eggleston/HOU/EES@EES, James New/LON/ECT@ECT, Heidi 
+Mason/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jan-Erland Bekeng/AP/Enron@Enron, 
+Jay Knoblauh/HOU/ECT@ECT
+cc: Sally Beck/HOU/ECT@ECT, Brent A Price/HOU/ECT@ECT, Mike 
+Jordan/LON/ECT@ECT, Chris Abel/HOU/ECT@ECT, Kenneth 
+Thibodeaux/NA/Enron@ENRON, Michael Benien/Corp/Enron@ENRON, Burton 
+McIntyre/HOU/ECT@E
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1956
+Date: 2000-12-11T03:29:00-08:00 | From: heather.choate@enron.com | To: kathryn.bussell@enron.com, robert.superty@enron.com, katherine.kelly@enron.com, rita.wynne@enron.com, michael.eiben@enron.com (+12 more)
+Subject: Invitation to Dinner
+--- own text ---
+Music can be started by clicking on the sound icon.
+      To stop music, right click and end show :  ) Heather
+=== MESSAGE id=farmer-d/logistics/1557
+Date: 2000-12-11T03:32:00-08:00 | From: elsa.villarreal@enron.com | To: mcook@utilicorp.com, daren.farmer@enron.com
+Subject: Aquila Header - 12/12/00 Flow day
+--- own text ---
+This is to confirm that Houston Pipe Line will pay the  Aquila Storage and 
+Transportation .16/mmbtu for 50,000mmbtu's.  HPL will deliver the gas on 
+HPL/Aquila to be delivered to OPL/Aquila for 12/12/00.  Thanks.  EMV
+=== MESSAGE id=farmer-d/logistics/1558
+Date: 2000-12-11T03:50:00-08:00 | From: mcook@utilicorp.com | To: elsa.villarreal@enron.com, mcook@utilicorp.com, daren.j.farmer@enron.com, szimmerman@utilicorp.com
+Subject: RE: Aquila Header - 12/12/00 Flow day
+--- own text ---
+Thanks, Elsa! Also I cannot find where Enron or HPL has ever executed a base
+agreement with The Exchange Center so I will get one to you for review.
+Thanks, Cooker
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Elsa.Villarreal@enron.com [mailto:Elsa.Villarreal@enron.com]
+Sent: Monday, December 11, 2000 11:32 AM
+To: mcook@utilicorp.com
+Cc: Daren.J.Farmer@enron.com
+Subject: Aquila Header - 12/12/00 Flow day
+
+
+This is to confirm that Houston Pipe Line will pay the  Aquila Storage and
+Transportation .16/mmbtu for 50,000mmbtu's.  HPL will deliver the gas on
+HPL/Aquila to be delivered to OPL/Aquila for 12/12/00.  Thanks.  EMV
+=== MESSAGE id=farmer-d/logistics/1556
+Date: 2000-12-11T03:33:00-08:00 | From: mary.poorman@enron.com | To: michael.olsen@enron.com, tom.acton@enron.com, clem.cernosek@enron.com, robert.cotten@enron.com, jackie.young@enron.com (+11 more)
+Subject: Christmas Lunch - Texas Logistics
+--- own text ---
+The Texas Logistics desk has reservation at The Stables at Main and 
+Greenbriar  for Wed. the 13th at 11:45 am for our Christmas Luncheon.  We are 
+planning on having a Christmas gift fight at some point during the lunch, so, 
+please plan on bringing a present....net present value of $10.00.  This is 
+alot of fun, so I hope to see everyone there.  We will arrange some 
+carpooling on Tuesday or Wednesday am (if you can take four or more with you, 
+please let me know).
+
+Thank you,
+
+Mary
+=== MESSAGE id=farmer-d/logistics/1960
+Date: 2000-12-11T07:53:00-08:00 | From: jackie.young@enron.com | To: cynthia.franklin@enron.com, meredith.mitchell@enron.com, daren.farmer@enron.com
+Subject: 10/2000 - Days 6 and 19 (98-0439)
+--- own text ---
+The above referenced days have been placed on strangers gas due to (I guess) 
+the meter not being turned off in time.  The day prior to each of these days 
+that are assessed to strangers gas, the only active K is the HPL 216.
+
+Can these deals be rolled to cover these couple of days?
+
+Thanks
+-Jackie-
+3-9497
+=== MESSAGE id=farmer-d/logistics/1961
+Date: 2000-12-11T08:27:00-08:00 | From: clem.cernosek@enron.com | To: daren.farmer@enron.com, aimee.lannou@enron.com
+Subject: HPL Meter #980074 Bammel HPL D/P to Transco
+--- own text ---
+Daren
+
+During the period of 1/1/99 to 9/30/2000, the above meter has recorded flow 
+on the following days:
+
+   Days   Mmbtus
+
+ 11/12/99            (58)
+ 12/23/99          (133)
+ 2/1/00           (463)
+ 2/2/00           (463)
+ 2/3/00              (463)
+ 2/4/00           (463)
+ 2/5/00           (463)
+ 2/6/00           (463)
+ 2/7/00           (463)
+ 2/8/00           (463)
+ 2/9/00           (463)
+ 2/10/00           (463)
+ 2/11/00           (463)
+ 2/12/00           (463)
+ 2/13/00           (463)
+ 2/14/00                          (463)
+ 2/15/00           (464)
+ 2/16/00           (463)
+ 2/17/00           (463)
+ 2/18/00           (463)   
+ 2/19/00           (463)
+ 2/20/00           (463)
+ 2/21/00           (463)
+ 2/22/00           (463)
+ 2/23/00           (463)
+ 2/24/00           (463)
+ 2/25/00           (463)
+ 2/26/00           (463)
+ 2/27/00           (463)
+ 2/28/00           (463)
+ 2/29/00           (464)
+ 6/28/00               78
+ 9/14/00                 499  
+
+        (13,043) 
+
+Currently, these volumes are being booked to HPL Strangers Gas Contract.  
+Logistics needs approval to writeoff these volumes to Unaccounted for Gas.
+If you have any questions, please contact Aimee Lannou @ X-30506.
+
+Thanks,  Clem
+
+PS:                                                                           
+                                                        
+               APPROVAL to Writeoff the volumes to Unaccounted for Gas
+=== MESSAGE id=farmer-d/logistics/1963
+Date: 2000-12-12T05:44:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com, clem.cernosek@enron.com
+Subject: Re: HPL Meter #980074 Bammel HPL D/P to Transco
+--- own text ---
+Daren - What happened in Feb. was that Transco had allocated a different 
+amount other than our measurement. I had been working with Fred on getting 
+some allocations resolved for several different months.  Transco told us they 
+would not go back and reallocate due to the statute of limitations (6 
+months).  February had a significant amount not allocated.  We just need a 
+deal set up so we can write these volumes off.  Let me know if you have any 
+more questions.
+
+Aim
+
+
+
+
+
+Clem Cernosek
+12/12/2000 01:09 PM
+To: Aimee Lannou/HOU/ECT@ECT
+cc:  
+Subject: Re: HPL Meter #980074 Bammel HPL D/P to Transco
+
+Please response.
+
+Thanks, Clem
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Clem Cernosek/HOU/ECT on 12/12/2000 01:13 
+PM ---------------------------
+
+
+Daren J Farmer
+12/12/2000 12:35 PM
+To: Clem Cernosek/HOU/ECT@ECT
+cc:  
+Subject: Re: HPL Meter #980074 Bammel HPL D/P to Transco  
+
+What was going on in Feb?  
+
+D
+
+
+
+Clem Cernosek
+12/11/2000 04:27 PM
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Aimee Lannou/HOU/ECT@ECT 
+Subject: HPL Meter #980074 Bammel HPL D/P to Transco
+
+Daren
+
+During the period of 1/1/99 to 9/30/2000, the above meter has recorded flow 
+on the following days:
+
+   Days   Mmbtus
+
+ 11/12/99            (58)
+ 12/23/99          (133)
+ 2/1/00           (463)
+ 2/2/00           (463)
+ 2/3/00              (463)
+ 2/4/00           (463)
+ 2/5/00           (463)
+ 2/6/00           (463)
+ 2/7/00           (463)
+ 2/8/00           (463)
+ 2/9/00           (463)
+ 2/10/00           (463)
+ 2/11/00           (463)
+ 2/12/00           (463)
+ 2/13/00           (463)
+ 2/14/00                          (463)
+ 2/15/00           (464)
+ 2/16/00           (463)
+ 2/17/00           (463)
+ 2/18/00           (463)   
+ 2/19/00           (463)
+ 2/20/00           (463)
+ 2/21/00           (463)
+ 2/22/00           (463)
+ 2/23/00           (463)
+ 2/24/00           (463)
+ 2/25/00           (463)
+ 2/26/00           (463)
+ 2/27/00           (463)
+ 2/28/00           (463)
+ 2/29/00           (464)
+ 6/28/00               78
+ 9/14/00                 499  
+
+        (13,043) 
+
+Currently, these volumes are being booked to HPL Strangers Gas Contract.  
+Logistic
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1559
+Date: 2000-12-12T00:43:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com
+Subject: Nov 00
+--- own text ---
+Daren - I have flow at one meter with no nom in November and overflow on Dec. 
+1. 
+
+ Meter  last deal # last month of activity counterparty 
+
+ 1351  274772  Oct 00   Williams Terminals Holdings 
+
+
+ 1603  380664  Nov 00   Hilcorp Energy  (overflow from Nov)
+
+Please let me know if you create a deal for meter 1351 and if you extend the 
+deal for meter 1603.
+
+Thanks.
+
+Aimee
+=== MESSAGE id=giron-d/sent/400
+Date: 2000-12-12T06:19:00-08:00 | From: darron.giron@enron.com | To: greg.couch@enron.com
+Subject: Re: Lay's car
+--- own text ---
+Pretty nice.  I had never even heard of this vehicle.
+
+DG
+
+
+
+
+Greg Couch
+12/12/2000 01:56 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Lay's car
+
+Found this on a web site.
+
+
+The Gelaendewagen or "G-wagen" is something of a Land Rover on steroids with 
+German engineering. 
+Think of a cross between an S500 sedan and the Hummer. At $135,000 a copy and 
+with only a handful being 
+imported into the US, those lucky enough to get their hands on a G-Wagen are 
+assured exclusivity and an 
+all-terrain vehicle that means business.
+=== MESSAGE id=farmer-d/logistics/1560
+Date: 2000-12-12T06:58:00-08:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com
+Subject: Meter 8741/1587 Nov 00
+--- own text ---
+Daren,
+
+I need a deal set up for Nov 00.  Per Gary Hanks, gas is taken from South 
+Texas and put into Midtex Pipeline at Dewville and taken out at Sheridan - 
+HPL mtr 8741/Midtex mtr 1587.  Let me know if you need further information.  
+Thanks
+
+Thu
+=== MESSAGE id=giron-d/sent/399
+Date: 2000-12-12T10:23:00-08:00 | From: darron.giron@enron.com | To: daniel.falcone@enron.com, chris.abel@enron.com
+Subject: Schedule C
+--- own text ---
+We released $75M tonight.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/392
+Date: 2000-12-13T09:10:00-08:00 | From: darron.giron@enron.com | To: daniel.falcone@enron.com, chris.abel@enron.com
+Subject: Schedule C
+--- own text ---
+We released more tonight.
+
+DG
+=== MESSAGE id=giron-d/sent/200
+Date: 2001-02-23T09:27:00-08:00 | From: darron.giron@enron.com | To: chris.abel@enron.com
+Subject: Schedule C
+--- own text ---
+Chris,
+We are taking $100M to Schedule C tonight.  I don't know when it may be 
+released.
+
+DG
+=== MESSAGE id=giron-d/sent/197
+Date: 2001-02-26T02:11:00-08:00 | From: darron.giron@enron.com | To: kenneth.thibodeaux@enron.com
+Subject: Schedule C
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 02/26/2001 
+10:10 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           02/23/2001 05:27 PM
+	
+
+To: Chris Abel/HOU/ECT@ECT
+cc:  
+Subject: Schedule C
+
+Chris,
+We are taking $100M to Schedule C tonight.  I don't know when it may be 
+released.
+
+DG
+=== MESSAGE id=giron-d/sent/191
+Date: 2001-02-26T11:01:00-08:00 | From: darron.giron@enron.com | To: chris.abel@enron.com, kenneth.thibodeaux@enron.com
+Subject: Schedule C
+--- own text ---
+We are removing the $100M from Schedule C that was put there on Friday.
+
+DG
+=== MESSAGE id=giron-d/sent/109
+Date: 2001-03-28T12:01:00-08:00 | From: darron.giron@enron.com | To: chris.abel@enron.com
+Subject: Schedule C
+--- own text ---
+We added $75M so Schedule C tonight.
+
+DG
+=== MESSAGE id=giron-d/sent/398
+Date: 2000-12-13T00:25:00-08:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: (none)
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/13/2000 
+08:25 AM ---------------------------
+
+
+"Jim Miller" <jraggie1@pdq.net> on 12/13/2000 07:07:54 AM
+To: "Wayne Duncan" <Wayneduncan@hotmail.com>, "Tom Svec" 
+<tsvec@generalwelding.com>, "Steve Schmidt" <sschmidt@urjet.net>, "Reid 
+Harmon" <reid@gsihighway.com>, "Pete Miller (AOL)" <millerpw@aol.com>, "Pete 
+Miller" <pmiller@fciconnect.com>, "Paul Heidaker" <psheidaker@aol.com>, "Pat 
+Duncan" <wpduncanjr@aol.com>, "Mike Vineyard" <qcgi@qualitec.com>, "Mike. W. 
+Sowden" <Mike.W.Sowden@supervalu.com>, "Michael Murr" 
+<Michael.Murr@COMPAQ.com>, "Mcintyre" <mcintyre@tca.net>, "Julie Paxton" 
+<JuKaPa129@aol.com>, "Jim Lawler" <wb365@email.msn.com>, "Jesse Khangura" 
+<jskhangura@msn.com>, "Janey Sowden" <janebarb@aol.com>, "Holly Wright" 
+<hollyw@email.msn.com>, "Gene Stpierre" <Gene.Stpierre@COMPAQ.com>, "Fred 
+Valente" <fvalente@micro.ti.com>, "DAVID COOK" <DAVID.COOK@cfisd.net>, 
+"DARRON GIRON" <dgiron@ect.enron.com>, "Danny A Dequeant" 
+<Danny.Dequeant@cmcsg.com>, "CORINA DOMINGUEZ" <cdominguez@wbctx.com>, "Chris 
+Strong" <cstrong@strongpointe.net>, "Cheryl Sparkman" 
+<cheryl@keystoneexec.com>, "Carla Preston" <cdspreston@earthlink.net>, "Bob 
+Lanham" <blanham@wbctx.com>, "AKoebig" <AKoebig@aol.com>, "A. J. Sowden" 
+<ASowden@aol.com>
+cc:  
+Subject: 
+
+
+ - xmas1.exe
+=== MESSAGE id=giron-d/sent/396
+Date: 2000-12-13T06:54:00-08:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com
+Subject: TAGG # Needed
+--- own text ---
+Patrick,
+See if you can help this guy.  I don't have access to Denver deals.
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 12/13/2000 
+02:53 PM ---------------------------
+
+
+Genaro Mendoza@ENRON
+12/13/2000 10:13 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: TAGG # Needed
+
+Darron,
+
+ Can you provide me with a TAGG # for deal # 307287 (10/00 purchase from 
+Dynegy Marketing & Trade - Denver Desk)? The economics report has XXX.
+
+Thanks,
+Genaro
+=== MESSAGE id=giron-d/sent/395
+Date: 2000-12-13T06:55:00-08:00 | From: darron.giron@enron.com | To: russ.severson@enron.com
+Subject: Re: Gas Daily Curves
+--- own text ---
+Thanks for the info and letting us slide one in.
+
+DG    3-9573
+
+
+
+
+Russ Severson
+12/13/2000 11:49 AM
+To: Jeffrey C Gossett/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: George Grant/HOU/ECT@ECT 
+Subject: Gas Daily Curves
+
+When Gas Daily curves are created in ERMS, the rate server group has told me 
+that the GDP designated curves should be those that are 
+actually  published, that they can get an outside feed to pull in the rates.  
+Internally created curves used for gas daily purposes should be 
+designated as a GDC curve.  If curves created in the future could follow this 
+naming convention it would make the curve names more meaningful.
+
+Normal GDP curves need to be set up by the global rate server group, dummy 
+internal curves can be set up in global by us.
+
+Any questions, please give me a call.
+
+Thanks
+
+Russ
+x37386
+=== MESSAGE id=giron-d/sent/394
+Date: 2000-12-13T08:22:00-08:00 | From: darron.giron@enron.com | To: kam.keiser@enron.com
+Subject: Dinner
+--- own text ---
+I want to run something by you.  It sounds like we have some sort of budget 
+for Friday night.  I would like to offer everyone the opportunity to bring 
+someone with them but also explain that we may not be able to pay for it 
+all.  I guess the reason is I would like to have Kristi come with me, but am 
+willing to pay for her.  I would like to do the same for everyone else, but 
+don't want to offend anyone with the possibility that they may have to pay a 
+little $$.  Let me know what you think.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/393
+Date: 2000-12-13T09:06:00-08:00 | From: darron.giron@enron.com | To: kam.keiser@enron.com
+Subject: Re: Dinner
+--- own text ---
+I just would not want to be the only person to bring someone.  So if we don't 
+offer this to everyone, I won't bring her.  I don't have a problem with it, 
+just wanted to see what you thought.
+
+DG
+
+
+   
+	Enron North America Corp.
+	
+	From:  Kam Keiser                           12/13/2000 04:56 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Dinner  
+
+What would you think about just Kristi coming?  I'm sure no one would have 
+any problems with that.  Especially since they got to bring someone to the 
+party last weekend.  Jeff is going too, I asked him about the budget and he 
+is totally fine with that.  Have people been asking if they can bring someone?
+=== MESSAGE id=farmer-d/logistics/1967
+Date: 2000-12-13T09:39:00-08:00 | From: victor.lamadrid@enron.com | To: meredith.mitchell@enron.com, cynthia.franklin@enron.com, jackie.young@enron.com, daren.farmer@enron.com
+Subject: Re: HPL discrepancy
+--- own text ---
+Is this Enerfin gas we delivered?  What are the deal numbers in Sitara and 
+how much volume are we talking about?
+Darren, Isn't there an OBA set up in Enerfin that can handle small volumes?  
+THANKS
+
+
+   
+	
+	
+	From:  Meredith Mitchell                           12/12/2000 08:34 AM
+	
+
+To: Victor Lamadrid/HOU/ECT@ECT
+cc:  
+Subject: HPL discrepancy
+
+Victor,
+
+What's your opinion on this?  Can we go back and add days to prior month 
+deals?  Do we use the same price?  If we do decide to do this, we will need 
+to get TETCO to agree to do a retro for those days as well.
+
+
+
+Jackie Young
+12/11/2000 03:53 PM
+To: Cynthia Franklin/Corp/Enron@ENRON, Meredith Mitchell/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT 
+Subject: 10/2000 - Days 6 and 19 (98-0439)
+
+The above referenced days have been placed on strangers gas due to (I guess) 
+the meter not being turned off in time.  The day prior to each of these days 
+that are assessed to strangers gas, the only active K is the HPL 216.
+
+Can these deals be rolled to cover these couple of days?
+
+Thanks
+-Jackie-
+3-9497
+=== MESSAGE id=farmer-d/logistics/1971
+Date: 2000-12-14T01:51:00-08:00 | From: victor.lamadrid@enron.com | To: jackie.young@enron.com, clem.cernosek@enron.com, meredith.mitchell@enron.com, cynthia.franklin@enron.com, daren.farmer@enron.com
+Subject: Re: HPL discrepancy
+--- own text ---
+Hey Clem can you help us out with this one?  What are the volumes and deal 
+tickets in question for those two days and what is the location?  We 
+delivered to you at Centana and Enerfin.  Didn't we have that famous 
+HPL/TETCO OBA already set up to handle the small volumes that are leftover 
+after our deliveries to you?  Please let us know thanks!    
+
+
+
+
+Jackie Young
+12/14/2000 08:59 AM
+To: Victor Lamadrid/HOU/ECT@ECT
+cc:  
+Subject: Re: HPL discrepancy  
+
+Victor,
+
+I didn't know that this was you!  I just snapped at the name.  What's up?
+
+Here's the deal.  Enerfin has changed the OBA's effective date again.  It now 
+is not effective until 12/2000.  Clem says that it's okay but we have to go 
+back and change up previous months and have the OBA removed and show the 
+effective date for 12/2000.  Clem is the point person on this. 
+
+If need be, come on down and we'll talk.
+
+Bye
+
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Victor Lamadrid                           12/13/2000 05:39 PM
+	
+
+To: Meredith Mitchell/HOU/ECT@ECT, Cynthia Franklin/Corp/Enron@ENRON, Jackie 
+Young/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT
+cc:  
+Subject: Re: HPL discrepancy  
+
+Is this Enerfin gas we delivered?  What are the deal numbers in Sitara and 
+how much volume are we talking about?
+Darren, Isn't there an OBA set up in Enerfin that can handle small volumes?  
+THANKS
+
+
+   
+	
+	
+	From:  Meredith Mitchell                           12/12/2000 08:34 AM
+	
+
+To: Victor Lamadrid/HOU/ECT@ECT
+cc:  
+Subject: HPL discrepancy
+
+Victor,
+
+What's your opinion on this?  Can we go back and add days to prior month 
+deals?  Do we use the same price?  If we do decide to do this, we will need 
+to get TETCO to agree to do a retro for those days as well.
+
+
+Jackie Young
+12/11/2000 03:53 PM
+To: Cynthia Franklin/Corp/Enron@ENRON, Meredith Mitchell/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT 
+Subject: 10/2000 - Days 6 and 19 (98-0439)
+
+The above referenced days have been placed on strangers gas due to (I guess) 
+the meter not being turned off in time.  The day prior to each of these days 
+that are assessed to strangers gas, the only active K is the HPL 216.
+
+Can these deals be rolled to cover these couple of days?
+
+Thanks
+-Jackie-
+3-9497
+=== MESSAGE id=farmer-d/logistics/1972
+Date: 2000-12-14T02:37:00-08:00 | From: victor.lamadrid@enron.com | To: rita.wynne@enron.com, sherlyn.schumack@enron.com, clem.cernosek@enron.com, jackie.young@enron.com, meredith.mitchell@enron.com (+3 more)
+Subject: Re: HPL discrepancy
+--- own text ---
+Rita, Please help me with this. I have some questions regarding Enerfin.
+Why are we re-allocating prior month volumes at Enerfin after we matched your 
+original numbers back in October? Can't this be fixed in the actualization 
+process?  
+The numbers for October between ENA-TETCO and HPL vary a good bit.  Are we 
+your only customer at that point and why do we show volumes on days ENA had 
+no transactions with HPL?  Can we simply put zero paths in UNIFY and extend 
+our existing deals in Sitara with zero volumes and have you guys actualize 
+these small volumes to handle this?  We go round and round at this point 
+changing volumes two, three or more times. Call me if you have questions..  
+Thanks Victor
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Victor Lamadrid/HOU/ECT on 12/14/2000 
+08:50 AM ---------------------------
+From: Meredith Mitchell on 12/14/2000 09:28 AM
+To: Victor Lamadrid/HOU/ECT@ECT
+cc:  
+Subject: Re: HPL discrepancy  
+
+Victor,
+
+The sitara ticket that we were using for the month of October is #421415.  
+TETCO shows that the volumes that HPL was allocated on October 6th and 
+October 19th, were 9 dths and 44 dths, respectively.  Those volumes were 
+pulled off of our backhaul contract because there was no nomination in 
+place.  This is the same problem that we have had over and over with them.  
+Also, we just found out on Tuesday, that the OBA did not go into effect until 
+December 1, 2000.  We were originally told that they were putting the OBA in 
+effect retroactively to November of 1999.  In fact, I thought that HPL had 
+made a lot of retroactive changes in the system to adjust for the OBA, do you 
+remember that?  HPL told us that Ray Calles at TETCO is the one who decided 
+that the OBA would not be effective until December of 2000.  Nobody even 
+informed us of this change, I stumbled upon it when researching a November 
+issue for Alfonso Trabulsi and Brenda Fletcher.  In addition to all of this, 
+I received another email, which I will copy below, asking me to go in for the 
+month of October and adjust all of my estimated volumes in Unify to match 
+what HPL shows that we were allocated.  I had been going in all month long 
+and matching to their numbers, and we were c
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1968
+Date: 2000-12-13T11:53:00-08:00 | From: sabrae.zajac@enron.com | To: sharon.farrell@enron.com, carlos.rodriguez@enron.com, lauri.allen@enron.com, daren.farmer@enron.com
+Subject: Increase MDQ for contract 5910
+--- own text ---
+Sharon,
+
+ Can you please increase HPLC's MDQ for contract 5910 from 50,000 MMBTU's to 
+100,000 MMBTU's effective December 13, 2000?  I believe Lauri Allen already 
+spoke to you regarding this matter.  If any other information is needed 
+please contact me at ext. 3-6381 or Lauri Allen at ext. 3-7272.  Thank you 
+for your help.

@@ -1,0 +1,163 @@
+{
+  "batch_id": "d0e078e3d5fbe989",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "manual invoice adjustment",
+      "label_key": "manual invoice adjustment",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "FYI - When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.",
+      "message_id": "lokay-m/sent_items/45",
+      "seen_in_message_id": "lokay-m/sent_items/45",
+      "section": "quoted"
+    },
+    {
+      "label": "manual invoice adjustment",
+      "label_key": "manual invoice adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "ENA demand invoice will be adjusted for a capacity release credit of $56,700",
+      "message_id": "lokay-m/sent_items/20",
+      "seen_in_message_id": "lokay-m/sent_items/20",
+      "section": "quoted"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "Based on that list, here are some deals that need to be moved into the bankruptcy books.",
+      "message_id": "giron-d/inbox/115",
+      "seen_in_message_id": "giron-d/inbox/115",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please move the following six counterparties from NG-Price to Bankruptcy. Please move only financial deals.",
+      "message_id": "giron-d/inbox/84",
+      "seen_in_message_id": "giron-d/inbox/84",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "The deals have been moved to ENA-FT-WT-SOCAL and retranslated successfully.",
+      "message_id": "giron-d/inbox/58",
+      "seen_in_message_id": "giron-d/inbox/58",
+      "section": "own"
+    },
+    {
+      "label": "deal list reconciliation",
+      "label_key": "deal list reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "I am still waiting on a final list to cross reference with our calcs.",
+      "message_id": "giron-d/inbox/95",
+      "seen_in_message_id": "giron-d/inbox/95",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics.",
+      "message_id": "giron-d/inbox/112",
+      "seen_in_message_id": "giron-d/inbox/112",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I still need a list of people who need Netco Sitara access for the East and Central Regions.",
+      "message_id": "giron-d/inbox/114",
+      "seen_in_message_id": "giron-d/inbox/114",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 854 MMBtu/d (78%), with San Juan lateral throughput at 844 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/40",
+      "seen_in_message_id": "lokay-m/sent_items/40",
+      "section": "own"
+    },
+    {
+      "label": "data scrape outage",
+      "label_key": "data scrape outage",
+      "signal": "stall",
+      "note": "",
+      "quote": "I was not able to download HA finals from the ISO and finals were not created.",
+      "message_id": "williams-w3/inbox/102",
+      "seen_in_message_id": "williams-w3/inbox/102",
+      "section": "own"
+    },
+    {
+      "label": "data scrape outage",
+      "label_key": "data scrape outage",
+      "signal": "stall",
+      "note": "",
+      "quote": "When importing DA finals I received a \"Can't find Netscape Navigator\" error.",
+      "message_id": "williams-w3/inbox/93",
+      "seen_in_message_id": "williams-w3/inbox/93",
+      "section": "own"
+    },
+    {
+      "label": "shift schedule swap",
+      "label_key": "shift schedule swap",
+      "signal": "instance",
+      "note": "",
+      "quote": "Traded 1/29 day shift for 2/1 night shift.",
+      "message_id": "williams-w3/inbox/95",
+      "seen_in_message_id": "williams-w3/inbox/95",
+      "section": "own"
+    },
+    {
+      "label": "deal entry booking",
+      "label_key": "deal entry booking",
+      "signal": "instance",
+      "note": "",
+      "quote": "If you are still entering deals into Enpower for Jan 24 going forward, please use EPMI-WEST-PERFORMANCE for the trading desk.",
+      "message_id": "williams-w3/sent_items/16",
+      "seen_in_message_id": "williams-w3/sent_items/16",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity posting bids",
+      "label_key": "capacity posting bids",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Can you guys review this posting prior to Tuesday morning?",
+      "message_id": "lokay-m/sent_items/39",
+      "seen_in_message_id": "lokay-m/sent_items/39",
+      "section": "own"
+    },
+    {
+      "label": "misdirected payment correction",
+      "label_key": "misdirected payment correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Apparently we cut them a check for $19,937.35 (or thereabouts).",
+      "message_id": "williams-w3/sent_items/12",
+      "seen_in_message_id": "williams-w3/sent_items/12",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 15,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "0ad8bf1aba2ff8467f1b83642453ff905fc43ba6d353a3157d5f7bff57976a70",
+  "attempts": 1
+}

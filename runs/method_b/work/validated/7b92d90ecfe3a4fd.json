@@ -1,0 +1,264 @@
+{
+  "batch_id": "7b92d90ecfe3a4fd",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are trying to clear the feedback error report.",
+      "message_id": "farmer-d/logistics/1351",
+      "seen_in_message_id": "farmer-d/logistics/1351",
+      "section": "quoted"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please have 1/16 added to the deal so the error will clear.",
+      "message_id": "farmer-d/logistics/1354",
+      "seen_in_message_id": "farmer-d/logistics/1354",
+      "section": "quoted"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Nothing should be allocated or confirmed for Adonis on the 16th.",
+      "message_id": "farmer-d/logistics/1387",
+      "seen_in_message_id": "farmer-d/logistics/1387",
+      "section": "own"
+    },
+    {
+      "label": "deal approval request",
+      "label_key": "deal approval request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am uncomfortable putting a deal out there without more details.",
+      "message_id": "farmer-d/logistics/1356",
+      "seen_in_message_id": "farmer-d/logistics/1356",
+      "section": "own"
+    },
+    {
+      "label": "request status follow up",
+      "label_key": "request status follow up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Can you give us a status on this request?",
+      "message_id": "farmer-d/logistics/1377",
+      "seen_in_message_id": "farmer-d/logistics/1377",
+      "section": "own"
+    },
+    {
+      "label": "meter variance clearance",
+      "label_key": "meter variance clearance",
+      "signal": "stall",
+      "note": "",
+      "quote": "Please respond with a deal number, or further suggestions for resolution so that I can clear this up as soon as possible.",
+      "message_id": "farmer-d/logistics/1413",
+      "seen_in_message_id": "farmer-d/logistics/1413",
+      "section": "own"
+    },
+    {
+      "label": "deal book conversion",
+      "label_key": "deal book conversion",
+      "signal": "handoff",
+      "note": "",
+      "quote": "When you convert to ENA - IM Texas - don't forget to remove the evergreen flag on the old ECT - IM Waha deals.",
+      "message_id": "farmer-d/logistics/1371",
+      "seen_in_message_id": "farmer-d/logistics/1371",
+      "section": "own"
+    },
+    {
+      "label": "price discrepancy correction",
+      "label_key": "price discrepancy correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "When you get a chance could you please let me know what the correct price is for May 2000 production.",
+      "message_id": "farmer-d/logistics/1381",
+      "seen_in_message_id": "farmer-d/logistics/1381",
+      "section": "own"
+    },
+    {
+      "label": "price discrepancy correction",
+      "label_key": "price discrepancy correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "it is still causing a pricing difference this month too.",
+      "message_id": "giron-d/sent/680",
+      "seen_in_message_id": "giron-d/sent/680",
+      "section": "quoted"
+    },
+    {
+      "label": "price discrepancy correction",
+      "label_key": "price discrepancy correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "can you please change the full volume to be priced at NGPL.ILL-CITYGATE.NGI.M.I - .02 USD.",
+      "message_id": "giron-d/sent/655",
+      "seen_in_message_id": "giron-d/sent/655",
+      "section": "own"
+    },
+    {
+      "label": "origination discrepancy follow up",
+      "label_key": "origination discrepancy follow up",
+      "signal": "instance",
+      "note": "",
+      "quote": "Intracentral recognized $11,812 origination on their P&L that was not granted on the origination schedule.",
+      "message_id": "giron-d/sent/695",
+      "seen_in_message_id": "giron-d/sent/695",
+      "section": "quoted"
+    },
+    {
+      "label": "origination discrepancy follow up",
+      "label_key": "origination discrepancy follow up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Did you grant the $750 in orig from the ticket I gave you yesterday?",
+      "message_id": "giron-d/sent/675",
+      "seen_in_message_id": "giron-d/sent/675",
+      "section": "own"
+    },
+    {
+      "label": "demand charge approval",
+      "label_key": "demand charge approval",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have not received a response from Darron and I do not want to remove the demand charge unless he agrees.",
+      "message_id": "giron-d/sent/673",
+      "seen_in_message_id": "giron-d/sent/673",
+      "section": "own"
+    },
+    {
+      "label": "duplicate deal cleanup",
+      "label_key": "duplicate deal cleanup",
+      "signal": "rework",
+      "note": "",
+      "quote": "The deal was entered twice.",
+      "message_id": "giron-d/sent/673",
+      "seen_in_message_id": "giron-d/sent/673",
+      "section": "own"
+    },
+    {
+      "label": "meter deal setup request",
+      "label_key": "meter deal setup request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Daren - can you get a deal set up for meter 1459 for 8/00?",
+      "message_id": "farmer-d/logistics/1386",
+      "seen_in_message_id": "farmer-d/logistics/1386",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please extend the deal to cover September.",
+      "message_id": "farmer-d/logistics/1403",
+      "seen_in_message_id": "farmer-d/logistics/1403",
+      "section": "own"
+    },
+    {
+      "label": "new meter setup",
+      "label_key": "new meter setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Tetco Enerfin is going to be assigned meter #0439.",
+      "message_id": "farmer-d/logistics/1396",
+      "seen_in_message_id": "farmer-d/logistics/1396",
+      "section": "own"
+    },
+    {
+      "label": "pipeline maintenance notice",
+      "label_key": "pipeline maintenance notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "She has informed me that for this time period there should be no nominations at these points.",
+      "message_id": "farmer-d/logistics/1786",
+      "seen_in_message_id": "farmer-d/logistics/1786",
+      "section": "own"
+    },
+    {
+      "label": "monthly nomination submission",
+      "label_key": "monthly nomination submission",
+      "signal": "instance",
+      "note": "",
+      "quote": "Enron Methanol nominates the following natural gas requirements for the Methanol Plant for September 2000:",
+      "message_id": "farmer-d/logistics/1367",
+      "seen_in_message_id": "farmer-d/logistics/1367",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception query",
+      "label_key": "allocation exception query",
+      "signal": "stall",
+      "note": "",
+      "quote": "Previously, these volumes have been placed on the Strangers Agreement, but, I don't know that that is correct.",
+      "message_id": "farmer-d/logistics/1374",
+      "seen_in_message_id": "farmer-d/logistics/1374",
+      "section": "own"
+    },
+    {
+      "label": "deal reconciliation",
+      "label_key": "deal reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "I tried to reconcile them to the sheet you sent me but could not.",
+      "message_id": "giron-d/sent/654",
+      "seen_in_message_id": "giron-d/sent/654",
+      "section": "own"
+    },
+    {
+      "label": "usage ticket repath",
+      "label_key": "usage ticket repath",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "For 9/00 I will go back and repath it for the 1st through 12th so it should be correct when you allocate it.",
+      "message_id": "farmer-d/logistics/1796",
+      "seen_in_message_id": "farmer-d/logistics/1796",
+      "section": "own"
+    },
+    {
+      "label": "monthly volumetric variance review",
+      "label_key": "monthly volumetric variance review",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please review the analysis for August 2000 and provide explanations for all material changes (+/- 10%) for the year/year, quarter/quarter, and month/month variances.",
+      "message_id": "farmer-d/logistics/1416",
+      "seen_in_message_id": "farmer-d/logistics/1416",
+      "section": "own"
+    },
+    {
+      "label": "system access approval",
+      "label_key": "system access approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please review and act upon this request.",
+      "message_id": "farmer-d/logistics/1407",
+      "seen_in_message_id": "farmer-d/logistics/1407",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 19,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "meter data entry check",
+        "message_id": "farmer-d/logistics/1369",
+        "quote": "Please check all meters impacted to make sure that I Pop,d and Mop,d correctly.",
+        "signal": "manual_step"
+      }
+    }
+  ],
+  "total": 25,
+  "failure_rate": 0.04,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "47816eb6b598962ad5ff365f51556f781c090e37920e492257fcbe19a93ebf61",
+  "attempts": 1
+}

@@ -1,0 +1,1077 @@
+=== MESSAGE id=williams-w3/inbox/129
+Date: 2001-12-20T14:19:03-08:00 | From: alan.comnes@enron.com | To: sarah.novosel@enron.com, tim.belden@enron.com, richard.shapiro@enron.com, d..steffes@enron.com, l..nicolay@enron.com (+40 more)
+Subject: Details on the West-wide Price cap: now $108/MWh through April 30, 2002.
+--- own text ---
+To the West Desk et al:
+
+The FERC's west-wide price cap has been raised to at least $108/MWh beginning today through 30 April 02.  Please see the order excerpt below.  Although market prices are well below both the old and new cap, the new cap will give the markets more breathing room if there is an unexpected cold snap and/or supply disruption.
+
+I am happy to report that the one of Enron's advocacy messages made it into the order: any change to the cap must be applied West-wide.  PNW parties and Duke were willing to settle with region-specific caps but FERC rejected that concept in favor of a single, West-wide value.
+
+Alan Comnes
+
+Relevant Passage:
+
+"Effective on the trading day following the date of this order, through April 30, 2002, we will suspend the methodology used to calculate the current mitigated price and substitute the following West-wide winter season methodology. As a starting point, the
+mitigated price will be set at $108/MWh. This is the actual mitigated price set using the current methodology during the last reserve deficiency on May 31, 2001, based on a gas index of $6.641/MMBtu, a generating unit with a heat rate of approximately 15,360 Btu/MWh and $6.00 for the O&M adder. The new interim mitigated price will supersede the existing mitigated price (approximately $92/MWh), which was set at eighty-five percent of the originally calculated $108/MWh mitigated price for application during non-reserve deficiency hours. We find this adjustment necessary to set the price for the winter period and to track changes in the gas indices.
+
+The winter formula will maintain the current heat rate and O&M adder. The one variable in the formula will be tied to the current average of the mid-point for the monthly bid-week index prices reported for SoCal Gas (large packages), Malin and PG&E city-gate. Under the winter season formula, the mitigated price will be recalculated when the average gas price rises by a minimum factor of 10 percent (e.g., to $7.305/MMBtu) effective for the following trading day. The formula will also track subsequent
+cumulative changes of at least 10 percent (including reductions of 10 percent, but not less than a floor of $108/Mwh). Effective on May 1, 2002, the summer methodology will be reinstated along with the current mitigated price of approximately $92/Mwh for non-emergency periods."
+=== MESSAGE id=giron-d/inbox/312
+Date: 2001-12-21T07:03:45-08:00 | From: dmoore21@charter.net | To: UNKNOWN
+Subject: News from Jessie Fw:
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+----- Original Message -----  
+From: Saucier  
+To: darnell moore  
+Sent: Thursday, December 20, 2001 4:20 PM
+I was at the doctor's when you called today.  Doesn't  look like we will have a Christmas baby.  And probably not a tax-deduction  either according to her.  I have been so congested and coughing  terribly. I either pulled a chest wall muscle or broke a rib coughing  several nights ago.  Lots of pain to get around but otherwise I'm doing  fine.  
+ 
+The "12 days of Christmas" was cute.
+ 
+Do you have tickets to the Sugar Bowl yet?  That is  definately a hot ticket here.  
+ 
+Visited with Uncle Clark Tues. night.  He looks  good.  Connor got an Ants in the Pants game from him and he went  wild.  Of course, it doesn't take much to tip him over the edge  lately.  Cammie is calm and content as usual.  
+ 
+I will see you shortly.  
+ 
+Jessie
+=== MESSAGE id=lokay-m/sent_items/67
+Date: 2001-12-21T09:22:54-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 12/17-12/21
+--- own text ---
+Transwestern's average deliveries to California were 1059 MMBtu/d (97%), with San Juan lateral throughput at 839 MMBtu/d.  Total East deliveries averaged 292 MMBtu/d.  
+
+El Paso's average deliveries to California were 2064 MMBtu/d (70%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 692 MMBtu/d (61%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 910 MMBtu/d (73%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 462 MMBtu/d (86%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.575 (-.14)
+	PG&E, large pkgs	  2.545 (-.065)
+	TW San Juan		   n/a    
+	TW Permian		  2.30 (-.18)
+
+Enron basis:	n/a
+=== MESSAGE id=lokay-m/sent_items/66
+Date: 2001-12-21T09:52:37-08:00 | From: michelle.lokay@enron.com | To: lorraine.lindberg@enron.com, kimberly.watson@enron.com, lindy.donoho@enron.com, audrey.robertson@enron.com, jan.moore@enron.com (+1 more)
+Subject: Joke: Computer or Husband?
+--- own text ---
+Happy Holidays!  
+
+ 
+
+ 
+
+Dear Tech Support,
+
+Last year I upgraded from Boyfriend 5.0 to Husband 1.0 and noticed a
+slowdown in the performance of flower and jewelry applications that had
+operated flawlessly under Boyfriend 5.0. In addition, Husband 1.0
+uninstalled many other valuable programs, such as Romance 9.9,and installed
+undesirable programs such as NFL 5.0 and NBA 3.0.
+
+Conversation 8.0 no longer runs and Housecleaning 2.6 simply crashes
+the system. I've tried running Nagging 5.3 to fix these problems, but to
+no avail. What can I do?
+
+Desperate
+--- quoted/forwarded text (earlier messages) ---
+> >---------------------------------------------------------------------
+
+Dear Desperate,
+
+First, keep in mind that Boyfriend 5.0 is an entertainment package,
+while Husband 1.0 is an operating system. Install Tears 6.2 and enter the
+command <C:\ I THOUGHT YOU LOVED ME>.
+
+Husband 1.0 should then automatically run the applications Guilty 3.0 and
+Flowers 7.0. But remember, overuse can cause Husband 1.0 to default to
+Grumpy Silence 2.5, Happy Hour 7.0, or Beer 6.1. Beer 6.1 is a very bad
+program that will create Snoring Loudly.WAV files.
+
+DO NOT install Mother-in law 1.0 or reinstall another Boyfriend
+program. These are not supported applications and will crash Husband 1.0.
+
+In summary, Husband 1.0 is a great program, but it does have a
+limited memory and cannot learn new applications quickly. You might consider
+buying additional software to improve performance. I personally recommend
+Hot Food 3.0 and Lingerie 6.9.
+
+Good luck.
+=== MESSAGE id=lokay-m/sent_items/65
+Date: 2001-12-21T09:52:47-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: Computers
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Hitschel, Bonnie V. [mailto:BHitschel@tesoropetroleum.com]
+Sent: Friday, December 21, 2001 10:26 AM
+To: Lokay, Michelle; Goodell, Scott; 'bonbonmania@aol.com'
+Subject: FW: Computers
+
+
+
+Happy Holidays! 
+
+Bonnie Hitschel 
+210-283-2456 
+
+Subject: Computers
+
+Dear Tech Support,
+
+Last year I upgraded from Boyfriend 5.0 to Husband 1.0 and noticed a
+slowdown in the performance of flower and jewelry applications that had
+operated flawlessly under Boyfriend 5.0. In addition, Husband 1.0
+uninstalled many other valuable programs, such as Romance 9.9,and installed
+undesirable programs such as NFL 5.0 and NBA 3.0.
+
+Conversation 8.0 no longer runs and Housecleaning 2.6 simply crashes
+the system. I've tried running Nagging 5.3 to fix these problems, but to
+no avail. What can I do?
+
+Desperate
+
+> >---------------------------------------------------------------------
+
+Dear Desperate,
+
+First, keep in mind that Boyfriend 5.0 is an entertainment package,
+while Husband 1.0 is an operating system. Install Tears 6.2 and enter the
+command <C:\ I THOUGHT YOU LOVED ME>.
+
+Husband 1.0 should then automatically run the applications Guilty 3.0 and
+Flowers 7.0. But remember, overuse can cause Husband 1.0 to default to
+Grumpy Silence 2.5, Happy Hour 7.0, or Beer 6.1. Beer 6.1 is a very bad
+program that will create Snoring Loudly.WAV files.
+
+DO NOT install Mother-in law 1.0 or reinstall another Boyfriend
+program. These are not supported applications and will crash Husband 1.0.
+
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/42
+Date: 2001-12-24T15:00:44-08:00 | From: bill.williams@enron.com | To: wjwilliams3@hotmail.com
+Subject: email @ home
+--- own text ---
+fourknees@msn.com---
+
+JMF cell number 1-713-412-7529...
+=== MESSAGE id=williams-w3/sent_items/41
+Date: 2001-12-24T15:34:46-08:00 | From: bill.williams@enron.com | To: wjwilliams3@hotmail.com
+Subject: FW: You'll enjoy this
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Steve C. (Legal)  
+Sent:	Monday, December 24, 2001 11:31 AM
+To:	Williams III, Bill
+Subject:	FW: You'll enjoy this
+
+
+
+ -----Original Message-----
+From: 	Hall, Steve C. (Legal)  
+Sent:	Thursday, December 20, 2001 3:10 PM
+To:	Heizenrader, Tim
+Subject:	You'll enjoy this
+
+He notes that Enron management lacked an 'honor among thieves,' but predicts that Enron alumni will flourish.  I suspect he is working on the Enron book right now.---sch
+Is Enron the New Drexel? 
+By Michael Lewis, the author of ``Liar's Poker'' and ``The New New Thing.''
+Berkeley, California, Dec. 20 (Bloomberg) -- Enron Corp. is rapidly expanding the American business journalists' notion of what is possible: No story can ever again be said to be too outrageous to be true. 
+The boss, Kenneth Lay, was a friend of the current president of these United States, an adviser to his administration and one of his biggest financial backers. The company itself was rated ``strong buy'' by analysts at almost every Wall Street firm, considered a shining example of modern accounting by reputable accounting firms, and plugged endlessly by the business press. Six years running as Fortune's most innovative company! And all the while this same operation was, at the very top, a lie. 
+Understandably, people long for some analogy to help them grasp this situation, but really there isn't a good one. 
+Other than failed hedge fund Long-Term Capital Management, Michael Milken's junk bond department 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/38
+Date: 2001-12-27T12:53:26-08:00 | From: bill.williams@enron.com | To: ryan.slinger@enron.com
+Subject: FW: You'll enjoy this
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Steve C. (Legal)  
+Sent:	Thursday, December 20, 2001 3:10 PM
+To:	Heizenrader, Tim
+Subject:	You'll enjoy this
+
+He notes that Enron management lacked an 'honor among thieves,' but predicts that Enron alumni will flourish.  I suspect he is working on the Enron book right now.---sch
+Is Enron the New Drexel? 
+By Michael Lewis, the author of ``Liar's Poker'' and ``The New New Thing.''
+Berkeley, California, Dec. 20 (Bloomberg) -- Enron Corp. is rapidly expanding the American business journalists' notion of what is possible: No story can ever again be said to be too outrageous to be true. 
+The boss, Kenneth Lay, was a friend of the current president of these United States, an adviser to his administration and one of his biggest financial backers. The company itself was rated ``strong buy'' by analysts at almost every Wall Street firm, considered a shining example of modern accounting by reputable accounting firms, and plugged endlessly by the business press. Six years running as Fortune's most innovative company! And all the while this same operation was, at the very top, a lie. 
+Understandably, people long for some analogy to help them grasp this situation, but really there isn't a good one. 
+Other than failed hedge fund Long-Term Capital Management, Michael Milken's junk bond department at Drexel Burnham Lambert offers the closest parallels on Wall Street, and several people have written to me over the past week to suggest it. But it really i
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/40
+Date: 2001-12-24T15:41:58-08:00 | From: bill.williams@enron.com | To: bwilliamsjr4@attbi.com
+Subject: Read and make suggestions
+--- own text ---
+Check this out...you should read Liar's Poker by Michael Lewis, and Den of Thieves.
+Good stuff.
+ 
+ 
+He notes that Enron management lacked an 'honor among thieves,' but predicts that Enron alumni will flourish. I suspect he is working on the Enron book right now.---sch
+Is Enron the New Drexel? 
+By Michael Lewis, the author of ``Liar's Poker'' and ``The New New Thing.''
+Berkeley, California, Dec. 20 (Bloomberg) -- Enron Corp. is rapidly expanding the American business journalists' notion of what is possible: No story can ever again be said to be too outrageous to be true. 
+The boss, Kenneth Lay, was a friend of the current president of these United States, an adviser to his administration and one of his biggest financial backers. The company itself was rated ``strong buy'' by analysts at almost every Wall Street firm, considered a shining example of modern accounting by reputable accounting firms, and plugged endlessly by the business press. Six years running as Fortune's most innovative company! And all the while this same operation was, at the very top, a lie. 
+Understandably, people long for some analogy to help them grasp this situation, but really there isn't a good one. 
+Other than failed hedge fund Long-Term Capital Management, Michael Milken's junk bond department at Drexel Burnham Lambert offers the closest parallels on Wall Street, and several people have written to me over the past week to suggest it. But it really is unfair to Milken to compare him to Lay. 
+Alumni Will Flourish 
+True, in both cases profitable trading businesses collapsed because their creditors came to distrust the people who ran them. And in both cases the core business -- Drexel's junk bonds and Enron's energy trading -- remain viable in the hands of other companies that banks trust. 
+Just as the Drexel junk bond traders who didn't go to jail went to other Wall Street firms and created replicas of their former business, former Enron traders will soon be making lots of money for one-time rivals such as Dynegy Inc. and Duke Energy Corp. Well before Kenneth Lay emerges from his legal hell, the energy trading business will return to normal. 
+But the morality of the cases are entirely different. Whatever you think of Milken's junk bond department -- and I think its sins were minor beside its achievements -- you must admit the people in it exhibited a certain honor among thieves. 
+There was never a moment when Milken betrayed the broad interests of his traders for his own narrow ones. He paid himself huge sums of money, but he also made huge sums for his firm. He was careful to watch out for the little people who worked for him, and they loved him for it. The Enron bosses, by contrast, pillaged their firm and left the little people who worked for them holding the bag. 
+Different Motivations 
+Enron created the illusion that it was much more profitable than it actually was. Milken created an operation which was, if anything, much more profitable than it looked. What Milken hid was the thuggish manner in which he made his profits. What Enron hid was the sneaky way it made its losses. 
+(This is something I still don't understand, and would love for some enterprising reporter to explain, as Enron seems intent on explaining nothing. The off-the-books partnerships that brought Enron down appear to have been a mechanism for hiding bad investments in hard assets -- Turkish gas pipelines, Indian power plants and the like. Why did Enron, which made its money as an intermediary, invest in this stuff in the first place?) 
+The speed with which the markets have punished Enron reflects the differences between it and Drexel. In Drexel's case, it took a multiyear investigation by the U.S. government, together with a smear campaign in the press, to bring down the business. In Enron's case, all it took was a couple of articles in the Wall Street Journal pointing out, among other things, that senior executives were profiting at the company's expense. 
+In Drexel's case, the demise of the firm and the jailing of Milken was pretty much the end of the story. In Enron's, the fate of the company and its leaders may open up a much bigger scandal that reaches right up to the top. Anything is possible.
+=== MESSAGE id=williams-w3/sent_items/39
+Date: 2001-12-26T03:13:54-08:00 | From: bill.williams@enron.com | To: kpeterso@epelectric.com
+Subject: Model for 12/25
+--- own text ---
+Good morning,
+Hope you had a great holiday!
+
+Bill
+=== MESSAGE id=giron-d/inbox/306
+Date: 2001-12-26T06:28:27-08:00 | From: dmoore21@charter.net | To: giron.carlos@enron.com, c..giron@enron.com
+Subject: Fw: Up early for Christmas?
+--- own text ---
+News from Ralph.  Carlos, if you have never  gone to the levee to see the bonfires, put it on your list for next  Christmas...quite a sight...miles of huge bonfires.  MOM
+--- quoted/forwarded text (earlier messages) ---
+----- Original Message -----  
+From: ralph  mayers  
+To: Darnell Moore  
+Sent: Tuesday, December 25, 2001 7:35 AM
+Subject: Up early for Christmas?
+That was a very nice Christmas Eve, the calender was a really neat  idea..The turducken was featured in yesterdays Picayune, yes Virginia, we  finally have a real paper available in Gonzales, in several locations...We got  to freezing, so was busy freeze protecting the households, trailer, camp,  Norma's and peggys.  Forgot to go to the bonfires, but has visited during  Clarks speedy trip, featured was a destroyer, the USS Kickazz. Found a tape of  Jambalaya Cajun Band, found out what that Discovery show was about, the  Festivale De Acadiane?  Still have my pack of turkey wings/sausage for my  gumbo and four trash piles for bonfires.....Look up  www.noradsanta.org  and see the stops he  made...my favorite is the Persian Gulf....Merry rest of the  day...Ralph
+
+Get more from the Web. FREE MSN Explorer download : http://explorer.msn.com
+=== MESSAGE id=giron-d/inbox/307
+Date: 2001-12-26T07:03:30-08:00 | From: alex.villarreal@enron.com | To: lindsay.culotta@enron.com, bryant.frihart@enron.com, c..giron@enron.com, laura.luce@enron.com, l..mims@enron.com (+15 more)
+Subject: FW: Weather Class
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Moore, Kevin G.  
+Sent:	Wednesday, December 26, 2001 8:50 AM
+To:	Roberts, Mike A.; Kaminski, Vince J; Bennett, Stephen; Shively, Hunter S.; Villarreal, Alex; Black, Tamara Jae; Rangel, Ina; Rybarski, Amanda
+Subject:	Weather Class
+
+Good morning All ,
+
+The Research Weather Team will be presenting a new Weather Class. (Today)
+
+The Class will be conducted on Wednesdays  at 10: a.m. in room ECS-06980.
+
+The Speakers/Teachers today will be Mike Roberts and Stephen Bennett.
+
+Please join us.......
+
+
+
+Assistants : Please forward to your groups..     
+
+Everyone is invited.
+
+
+                                                                       Thanks
+                                                                    Kevin Moore
+=== MESSAGE id=lokay-m/sent_items/64
+Date: 2001-12-27T06:00:45-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: Picture
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Terri Dickerson [mailto:TDICKERS@westerngas.com]
+Sent: Friday, December 21, 2001 1:02 PM
+To: Lokay, Michelle
+Subject: Picture
+
+
+Hey Michelle:  I'm still waiting for my pictures of Megan.  (Is that how you spell it)? Don't forget.
+
+Have a Merry Christmas.
+
+Terri Dickerson
+=== MESSAGE id=giron-d/inbox/308
+Date: 2001-12-27T12:28:56-08:00 | From: auto-confirm@amazon.com | To: dgiron@enron.com
+Subject: Your Order with Amazon.com (#102-9280639-7011323)
+--- own text ---
+[IMAGE] 	[IMAGE] 	
+	     Thanks for your order, Darron Giron!  Thanks again for shopping with us.  Amazon.com Customer Service  Want to track your order status? Learn how with our animated demo!        Did you know you can view and edit your orders online? Click Your Account  to:   Access "Where's My Stuff?"  Combine orders  Change payment options  Change shipping address  Cancel unshipped items Change gift messaging   Do much more...          Purchasing Information:    Your purchase reads as follows:  E-mail Address:  dgiron@enron.com  Billing Address:    Darron Giron 14343 Millstone Estates Ln. Cypress, TX 77429 United States 281-304-8303      Items:     $    28.97  Shipping & Handling:              $     3.97     ------ Total Before Tax:   $    32.94  Estimated Tax:   $     0.00     ------ Total:   $    32.94  Gift Certificates: - $    25.00     ------ Purchase Total:    $     7.94          Order Summary:  Order #1:(Order #102-9280639-7011323 )   Darron Giron 14343 Millstone Estates Ln.  Cypress, TX 77429  United States  Shipping Method: Standard Shipping Shipping Preference: Ship when all items are available.      [IMAGE] 1  "Reservoir Dogs" Harvey Keitel; DVD; @ $9.98 each  Usually available in 24 hours  [IMAGE] 1  "The Usual Suspects" Gabriel Byrne; DVD; @ $18.99 each  Usually available in 24 hours     You can make changes to any unshipped orders in Your Account . If you've explored the links on that page but still have a question, please visit our online Help Department .  Please note: This e-mail was sent from a notification-only address that cannot accept incoming e-mail.  Please do not reply to this message.   Thanks again for shopping with us.   Amazon.com  Earth's Biggest Selection   [IMAGE] Prefer not to receive HTML mail? Click here       Recommendations for Your Next Visit: [IMAGE]  Traffic  DVD ~ Benicio Del Toro  Our Price: $15.99       [IMAGE]  Goodfellas  DVD ~ Robert De Niro  Our Price: $19.99       [IMAGE]  Snatch (Special Edition)  DVD ~ Brad Pitt  Our Price: $20.96       [IMAGE]  L.A. Confidential  DVD ~ Kevin Spacey  Our Price: $15.99        [IMAGE]See All Your Recommendations
+=== MESSAGE id=williams-w3/inbox/128
+Date: 2001-12-27T19:37:31-08:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: Please Read: Resolution Center to Disconnect Toll Free number
+--- own text ---
+The Resolution Center will be decommissioning one of its 888 numbers (888-877-7757) as of January 7, 2002.
+You can continue to contact the Resolution Center, Toll Free, by using the following steps: 
+To contact the ENW IT Resolution Center:
+? Call 1-800-973-6766 (1-800-97-ENRON)
+? Select 1 to transfer to an extension within the Enron Building
+? Select 31411 and you will be transferred to the helpdesk.
+The following options are also available through the toll-free number:
+0: Connect to voice directory
+1: Transfer to an extension in the Enron building
+2: Access voicemail in the Enron building
+3: Transfer to 3 Allen Center
+4: Transfer to Omaha
+5: Transfer modem or fax with 646 prefix
+6: Speak to an Enron operator
+7: Transfer to a fax machine in the message center
+8: Transfer to Aviation
+9: Leave a confidential message for Enron Chairman
+Please contact the Resolution Center at 3-1411 for assistance
+    
+ETS customers should continue to contact the ETS Solution Center-Houston at 713-345-4745 or 888-465-4745, and the ETS Solution Center-Omaha at 402-398-7454.
+=== MESSAGE id=lokay-m/sent_items/63
+Date: 2001-12-28T07:08:49-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 12/26-12/28
+--- own text ---
+Transwestern's average deliveries to California were 959 MMBtu/d (88%), with San Juan lateral throughput at 827 MMBtu/d.  Total East deliveries averaged 398 MMBtu/d.  
+
+El Paso's average deliveries to California were 2122 MMBtu/d (72%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 653 MMBtu/d (57%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 979 MMBtu/d (78%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 490 MMBtu/d (90%)
+
+Thursday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.885 (+.31)
+	PG&E, large pkgs	  2.84 (+.295)
+	TW San Juan		   n/a    
+	TW Permian		  2.74 (+.44)
+
+Enron basis:	n/a
+=== MESSAGE id=lokay-m/sent_items/62
+Date: 2001-12-28T07:21:03-08:00 | From: michelle.lokay@enron.com | To: kimberly.watson@enron.com
+Subject: FW: ROFR Capacity
+--- own text ---
+FYI.  Section 13(h) does state 3 months prior to expiration and 07/31/02 is 3 months before 10/31/02.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Y'barbo, Paul  
+Sent:	Wednesday, December 19, 2001 6:43 PM
+To:	'susan.jones@neg.pge.com'
+Cc:	Lokay, Michelle
+Subject:	ROFR Capacity
+
+
+Susan,
+
+Per our conversation today, Transwestern Pipeline and PG&E Trading can wait until after the upcoming holidays to discuss PG&E's right of first refusal on the 61,000 MMBtu per day that is currently posted. In fact, Section 13 (H) of Transwestern's FTS-1 rate schedule indicates that Transwestern could wait until July 31, 2002 to notify PG&E Trading as to the terms of the best offer. PG&E Trading would then have two weeks to notify Transwestern of its desire to match. I, however, suggest that we begin discussions of the outcome of the posting sometime in January.
+
+I hope that your Holiday Season is everything you are hoping it will be. Merry Christmas and Happy New Year!
+
+Best Regards,
+
+Paul
+=== MESSAGE id=giron-d/inbox/309
+Date: 2001-12-28T08:21:27-08:00 | From: laura.luce@enron.com | To: e.murrell@enron.com, bryant.frihart@enron.com, patrick.tucker@enron.com, c..giron@enron.com, gregg.penman@enron.com (+3 more)
+Subject: FW: Re-start/Integration Planning
+--- own text ---
+Group...
+Well the move to Netco begins.  I would like to schedule a meeting for Wednesday, January 2nd at 10:00 a.m. to discuss the below and map out our plan of action.  As I am sure you are aware, this is our course to set, so let's think outside the framework on the most effective way to start a new company.
+ 
+I am following e-mail from home.  If you have thoughts/concerns/questions prior to the meeting, let me know.
+ 
+Happy New Year to everyone!
+ 
+Laura
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message----- 
+From: Kitchen, Louise 
+Sent: Thu 12/27/2001 4:58 PM 
+To: Belden, Tim; Calger, Christopher F.; Presto, Kevin M.; Duran, W. David; Robinson, Mitch; Forster, David; Curry, Mike; Arnold, John; Shively, Hunter S.; Milnthorp, Rob; Zufferli, John; Luce, Laura; Vickers, Frank; Neal, Scott; Lagrasta, Fred; Aucoin, Berney C. ; Steffes, James D.; Roberts, Mike A.; Grigsby, Mike; Tycholiz, Barry; Allen, Phillip K.; Redmond, Brian; Martin, Thomas A. 
+Cc: Lavorato, John 
+Subject: Re-start/Integration Planning
+
+
+
+We have for the last couple of weeks started to compile the Re-start/Integration Plans for Netco.  So far, we have primarily focussed on the mid/back plans where the technology requirements have been the driving factors.  Several plans are in the final stages of completion including:-
+
++       Infrastructure          Jenny Rub 
++       Development             Jay Webb 
++       EnronOnline             Webb / Forster 
++       HR                      David Oxley 
++       Cash Management Tom Myers 
++       Credit                  Debbie Brackett 
+
+The rest will be completed shortly. 
+
+We now need to focus on the commercial plans which have a slightly different focus. John and I would like to receive the plans "Re-start/Integration"  plans by January 7th, 2002 in order to go through them individually with each of you or in groups.  The focus should be to ensure that we have as much of the business up and running in the shortest time possible.  I have a sugges
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/310
+Date: 2001-12-28T09:04:54-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_houston_employees@enron.com
+Subject: Metro Bus Passes and Woodlands Express Passes Available Effective Friday, December 28, 2001
+--- own text ---
+Enron employees not participating in contract parking are eligible to receive Metro Bus Passes or Woodlands Express Passes.  You may pick up a bus pass from the Parking & Transportation Desk, on Level 3 of the Enron Building, from 8:30 AM to 4:30 PM. 
+
+
+All Metro passes offered through the Enron Parking & Transportation desk will be the Metro 30 Day Zone Pass.  When you use a 30-day zone pass, bus service is divided into four zones w/ unlimited rides.  The zone pass is time activated, which means that it will not become active until the first time it is used and will not expire until 30 days after it was used for the first time.  New passes will be available to Enron employees upon expiration of the 30 day time period. Each zone does have a different fare values based on the distance the bus travels. This is important to any buser who wants to transfer to or travel in a higher-cost zone than the zone pass they have, in this case the difference must be paid in cash.  If they are traveling in a lower cost zone, then there is no extra cost.  
+
+Parking & Transportation Desk
+3-7060
+=== MESSAGE id=giron-d/inbox/314
+Date: 2001-12-28T13:13:15-08:00 | From: ship-confirm@amazon.com | To: dgiron@enron.com
+Subject: Your Amazon.com order has shipped (#102-9280639-7011323)
+--- own text ---
+Greetings from Amazon.com.
+
+We thought you'd like to know that we shipped your items today,
+and that this completes your order.
+
+Thanks for shopping at Amazon.com, and we hope to see you again soon.
+
+You can track the status of this order, and all your orders, online by
+visiting Your Account at http://www.amazon.com/your-account.
+There you can:
+        * Track order and shipment status
+        * Review estimated delivery dates
+        * Cancel unshipped items
+        * Return items
+        * And do much more
+
+The following items were included in this shipment:
+---------------------------------------------------------------------
+Qty      Item                           Price  Shipped  Subtotal
+---------------------------------------------------------------------
+1        Reservoir Dogs                 $9.98   1       $9.98
+
+1        The Usual Suspects             $18.99  1       $18.99
+
+---------------------------------------------------------------------
+               Item Subtotal:  $28.97
+         Shipping & Handling:  $3.97
+                       Total:  $32.94
+                Paid by Visa:  $7.94
+    Paid by Gift Certificate:  $25.00
+
+--------------------------------------------------------------------
+
+This shipment was sent to:
+
+	Darron Giron
+	14343 Millstone Estates Ln.
+	Cypress TX 77429
+
+via USPS (3-7 business days).
+
+For your reference, the number you can use to track your package is
+9102001206742017588919.  You can refer to our Web site's Help page or:
+
+http://www.amazon.com/wheres-my-stuff
+
+to retrieve current tracking information.  Please note that tracking
+information may not be available immediately.
+
+If you've explored the links on the Your Account page but still need
+to get in touch with us about your order, you can find an e-mail form
+in our Help department at http://www.amazon.com/help.
+---------------------------------------------------------------------
+Please note: This e-mail was sent from a notification-only address
+that cannot accept incoming e-mail. Please do not reply to this message.
+
+Thank you for shopping with us.
+
+---------------------------------------------------------------------
+Amazon.com
+Earth's Biggest Selection
+http://www.amazon.com/
+---------------------------------------------------------------------
+=== MESSAGE id=giron-d/inbox/311
+Date: 2001-12-29T05:15:43-08:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: La trip
+--- own text ---
+Leaving here around 6am for Baton Rouge  to attend a wedding.  Staying at Barrys' Sat, Sun and Mon.  Staying at  Carlos Tues nite. Returning on Wednesday.  Mike Newsome will be spending  nite here  Wed nite and I am taking him to airport on Thursday.  Happy  New Year to all the Girons.  MOM
+=== MESSAGE id=lokay-m/sent_items/61
+Date: 2001-12-31T06:21:38-08:00 | From: michelle.lokay@enron.com | To: dennis.lee@enron.com, tk.lohman@enron.com
+Subject: FW: Contract #27496
+--- own text ---
+This is the San Juan to San Juan contract, with alternates out of the path.  Same as December.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: ccarley@reliant.com [mailto:ccarley@reliant.com]
+Sent: Monday, December 31, 2001 8:11 AM
+To: Lokay, Michelle
+Subject: Contract #27496
+
+
+Per our phone conversation, Reliant requests to continue its use of
+contract  #27496 capacity for the period 1/1-1/31/2002.  Terms of this
+arrangement will be the same as December's.
+=== MESSAGE id=lokay-m/sent_items/60
+Date: 2001-12-31T06:40:50-08:00 | From: michelle.lokay@enron.com | To: dennis.lee@enron.com
+Subject: FW: TW transport
+--- own text ---
+Approved.  Amendment to increase TQ by 10,000 for 2 days.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Karen Swett [mailto:kswett@tmvgas.com]
+Sent: Monday, December 31, 2001 8:36 AM
+To: Lokay, Michelle
+Subject: TW transport
+
+
+Please increase the MDQ of TW #27792 by 10000 to 20000/d for January 1-2, 2002 at the same rates.
+=== MESSAGE id=lokay-m/sent_items/59
+Date: 2001-12-31T06:42:07-08:00 | From: michelle.lokay@enron.com | To: tk.lohman@enron.com
+Subject: FW: TW transport
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Lokay, Michelle 
+Sent: Monday, December 31, 2001 8:41 AM
+To: Lee, Dennis
+Subject: FW: TW transport
+
+
+Approved.  Amendment to increase TQ by 10,000 for 2 days.
+ 
+-----Original Message-----
+From: Karen Swett [mailto:kswett@tmvgas.com]
+Sent: Monday, December 31, 2001 8:36 AM
+To: Lokay, Michelle
+Subject: TW transport
+
+
+Please increase the MDQ of TW #27792 by 10000 to 20000/d for January 1-2, 2002 at the same rates.
+=== MESSAGE id=giron-d/inbox/313
+Date: 2001-12-31T07:11:59-08:00 | From: m..love@enron.com | To: kevin.bosse@enron.com, c..giron@enron.com
+Subject: what is going on in Aggie Land?
+--- own text ---
+http://www.click2houston.com/hou/news/stories/news-114261420011231-081253.html
+=== MESSAGE id=lokay-m/sent_items/58
+Date: 2001-12-31T09:11:58-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: Shopping Bag
+--- own text ---
+http://www.gap.com/asp/shopping_bag.asp?:=l&wdid=9006030&wpid=183028
+=== MESSAGE id=williams-w3/sent_items/37
+Date: 2001-12-31T15:32:42-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, linder.eric@enron.com, mark.guzman@enron.com (+10 more)
+Subject: DA and HA finals
+--- own text ---
+Group,
+We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports. If it is a weekend (or holiday), we first need to import DA finals and then create DA finals in CAPS. After this is done we can import HA finals, and create the HA report. If the boxes are not checked, the CISO may have missed publishing certain hours. Please look in the load zones to find what hour-ahead finals may not have been published, or where CAPS may have just missed pulling them in. Sometimes it helps to pull the missing hour-ahead finals in individually. Once all the finals are in the load zones and int. interchanges, you should be able to create the final report. Please give me a call if you have any questions.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/167
+Date: 2002-01-01T13:57:59-08:00 | From: dgiron1@houston.rr.com | To: c..giron@enron.com
+Subject: FW: Speakers
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: RSinBrilliance25@aol.com [mailto:RSinBrilliance25@aol.com] 
+Sent: Sunday, December 30, 20019:42 PM
+To: dgiron1@houston.rr.com
+Subject: Re: Speakers
+ 
+Well, Good news for you! I have a friend that works at Quart and he sent me an upgraded set of cross overs. Here is my address: Douglas E. Nelson 
+                                                                       24 Slater Park Ave. 
+                                                                       PawtucketRI02861
+If you can E-mail me your address I can have the package ready so as soon as I receive payment I will send them out. Thank you
+=== MESSAGE id=giron-d/inbox/166
+Date: 2002-01-01T13:58:17-08:00 | From: dgiron1@houston.rr.com | To: c..giron@enron.com
+Subject: FW: eBay Total for Item#1313598336 (MB Quart 6.5 RKC116 NEW)
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: aw-confirm@ebay.com [mailto:aw-confirm@ebay.com]
+Sent: Sunday, December 30, 2001 9:59 AM
+To: dgiron1@houston.rr.com
+Subject: eBay Total for Item#1313598336 (MB Quart 6.5 RKC116 NEW)
+
+Dear dgaustin,
+
+The seller, brilliant25,
+has entered a total price of 152.50 for the item below.
+
+To complete Checkout for this item, click here:
+http://cgi3.ebay.com/aw-cgi/eBayISAPI.dll?UnifiedCheckoutShippingDispatc
+her&item=1313598336&transactionid=0&quantity=1&editAddress=0&level=1
+
+Payment Details:
+---------------------
+Item name:       MB Quart 6.5 RKC116 NEW
+Item number:     1313598336
+
+Date entered:    Sat Dec 22 17:16:01 2001
+
+Item Price:           142.50
+Shipping & Handling:  10.00
+Additional Shipping:  0.00
+Sales Tax:            0.00
+
+                     -------------
+Total:                152.50
+
+Payment Instructions: I will accept money order, bank check (not
+personal), and paypal
+
+If you have any questions, you can contact the seller at
+rsinbrilliance25@aol.com.
+
+Remember: eBay will not ask you for sensitive personal information
+(such as your password, credit card and bank account numbers,
+Social Security numbers, etc.) in an email.
+
+Copyright 1995-2001 eBay Inc. All Rights Reserved. Designated trademarks
+and brands are the property of their respective owners.
+=== MESSAGE id=williams-w3/inbox/127
+Date: 2002-01-01T16:27:27-08:00 | From: albert.meyers@enron.com | To: geir.solberg@enron.com, bill.williams@enron.com, mgmt.dl-portland@enron.com
+Subject: DA ahead Cali schedule taken to the HA market 01/02/02
+--- own text ---
+To whom it may concern:
+
+For January 2, 2002, the in order to pass phase II within the CISO market, I agreed to take a schedule from the DA to the HA in NP15 with the APX.  The schedule is for 17mw on peak.  I built a load zone in PGE3 (ST Cali) and took the trade with the APX to zero.  Please be sure to reempliment the original schedule.  I spoke with Max @ the APX and the schedule was changed because the APX could not verify the schedule with their customer (Sierra Pacific Holdings).  If you have any questions please give me a call.
+
+Bert
+=== MESSAGE id=williams-w3/inbox/126
+Date: 2002-01-01T20:57:55-08:00 | From: albert.meyers@enron.com | To: craig.dean@enron.com, bill.williams@enron.com
+Subject: Imports for 01/02/02 @ Mead
+--- own text ---
+Craig and Bill:
+
+Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.  The On-peak needs to be a 35mw and the off-peak needs to be a 45mw.  You will want to change the load zones in SP15 to make us flat in position manager.
+
+Thanks,
+
+Bert Meyers
+=== MESSAGE id=williams-w3/inbox/125
+Date: 2002-01-02T06:23:19-08:00 | From: craig.dean@enron.com | To: bill.williams@enron.com
+Subject: FW: Imports for 01/02/02 @ Mead
+--- own text ---
+ENRJ_CISO_8000 has been corrected for the whole day.  There is now a load zone under the STSW book in SDG1 to reflect these changes.  Hourly templates are in for hours 1-24 and Isaac at the ISO is aware of the changes made.  No changes were/are necessary to the tags.
+
+Dean
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Meyers, Albert  
+Sent:	Tuesday, January 01, 2002 4:58 PM
+To:	Dean, Craig
+Cc:	Williams III, Bill
+Subject:	Imports for 01/02/02 @ Mead
+
+Craig and Bill:
+
+Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.  The On-peak needs to be a 35mw and the off-peak needs to be a 45mw.  You will want to change the load zones in SP15 to make us flat in position manager.
+
+Thanks,
+
+Bert Meyers
+=== MESSAGE id=williams-w3/sent_items/36
+Date: 2002-01-02T11:46:09-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, linder.eric@enron.com, mark.guzman@enron.com (+10 more)
+Subject: New EPE procedures.
+--- own text ---
+**Per Tony at EPE, the following is new for 2002. I will attempt to get more information and pass it on as I receive it.**
+
+First, TNP now has a 75 MW call on EPE.  The schedule you see on the unit commitment was called in by PNM on behalf of TNP. Lets keep checking TNP schedules real-time to minimize inadverdant on this sale.  Second, SPS exchange now is 130 MW light load, SPS provides EPE 130 MW at the Eddy tie and EPE returns the power 100 MW at PV and 30 at FC. Again, this schedule will have to be verified real time with SPS/PSCO.
+
+**The TNP schedule is verified with PNM and is delivered at Hidalgo. 25 is firm just like the last two years, 50 is econ. and can be varied by PNM each hour.**
+
+Please ask if you have any questions.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/35
+Date: 2002-01-02T11:57:52-08:00 | From: bill.williams@enron.com | To: kpeterso@epelectric.com
+Subject: Model for 12-28
+--- own text ---
+Good morning. Hope your new year is off to a great start!
+=== MESSAGE id=giron-d/inbox/165
+Date: 2002-01-02T12:09:43-08:00 | From: d..hogan@enron.com | To: bryant.frihart@enron.com, c..giron@enron.com, laura.luce@enron.com, l..mims@enron.com, e.murrell@enron.com (+12 more)
+Subject: Phone Bills Submitted for Payment before December 17th
+--- own text ---
+FYI,
+ 
+    If your cellular phone bill was submitted for payment prior to December 17th, it was covered under pre-petition.  Meaning that the invoices were processed and placed in the system, but not paid.  Let me know if you have any questions.
+ 
+
+Thank you,
+
+Irena Hogan 
+Sr. Administrative Assistant 
+Enron Americas 
+(713) 853-6143
+=== MESSAGE id=williams-w3/inbox/124
+Date: 2002-01-02T12:52:30-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, albert.meyers@enron.com (+4 more)
+Subject: Schedule Changes
+--- own text ---
+Group,
+There have been a fair amount of changes to the schedule recently--we need to start tracking these "off-schedule sheet" changes.
+So...
+If you will be unable to work a shift it is your responsibility to find a replacement, and then let me know through a phone call or an email regarding the switch.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/inbox/123
+Date: 2002-01-02T12:53:00-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, albert.meyers@enron.com (+4 more)
+Subject: Tracking Cuts
+--- own text ---
+Group,
+Enron is attempting to reconcile the daily activities of each counterparty with us. This includes when each counterparty cut us, and schedules that were moved. To facilitate these efforts please put all cuts and scheduling sheets in the accordion file on the RT overflow desk (where Kate used to sit).
+
+Also, stay tuned for new information on EPE. Apparently the information communicated by Tony was not completely correct.
+
+Thanks,
+
+Bill
+=== MESSAGE id=williams-w3/inbox/122
+Date: 2002-01-02T13:34:24-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, albert.meyers@enron.com (+4 more)
+Subject: EPE Hourly Deals 2002
+--- own text ---
+Group,
+
+There is a new binder for EPE hourly deals for 2002. The deal sheets MUST be kept in this binder. We are currently missing the deal sheet for 12/30/01 to 01/01/02. Please be on the lookout for this sheet or sheets. Those who were on shift for that period will need to coordinate what deals were done and will need to reconstruct a sheet. 
+
+These sheets are currently a main source of information on EPE for settlements. The deal sheets should be clear, concise, and should have information such as energy type, delivery point, who you spoke with and at what time.
+
+I will be sending another email regarding EPE procedure and model updates for 2002.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/34
+Date: 2002-01-02T14:00:47-08:00 | From: bill.williams@enron.com | To: snareles@hotmail.com
+Subject: Kuehn?
+--- own text ---
+Scotty,
+What's up? Checking to see if this was your email or not? Haven't heard from you in forever. Hope you had a good new year. Drop me a line and give me the word.
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/33
+Date: 2002-01-02T18:47:12-08:00 | From: bill.williams@enron.com | To: victor.bulbes@enron.com
+Subject: El Paso Unit Status
+--- own text ---
+http://dotect.ect.enron.com/genstat/epe/status/
+=== MESSAGE id=williams-w3/sent_items/32
+Date: 2002-01-02T19:20:10-08:00 | From: bill.williams@enron.com | To: scottkuehn@go2netmail.com
+Subject: What up?
+--- own text ---
+Scott,
+I had not heard from you in a while and was wandering what you might be up to?
+Still in Seattle? Coming down to Portland anytime soon? Let me know.
+word.
+
+B
+=== MESSAGE id=williams-w3/inbox/114
+Date: 2002-01-08T18:28:20-08:00 | From: scottkuehn@go2netmail.com | To: bill.williams@enron.com
+Subject: Re: What up?
+--- own text ---
+Awww Jeahh.  It's nice to hear from you.  Ive 
+been trying to get in touch with yall for quite 
+some time.
+
+Please reply back to this message and let me 
+know how "Things" are.  Yes, the question is 
+ambiguous, but try to go with it.
+
+In response to "What up?:"
+
+Everything has reached a new status quo. I live 
+in Gig Harbor and attend class at UW Tacoma 
+(UWT for short).  Class is great and their are 
+plenty of beautiful lasses for viewing 
+pleasure.  Hopefully I will be out of GH soon.  
+I will start looking for jobs in Portland, 
+Seattle, and SF (possibly) in Spring.  I have 
+not been working on my tan.
+
+I would really like to visit the city of Roses 
+in the next few weekends.  What are your 
+plans?   I hope everything is well with you.  
+Please write back soon.
+
+Buenos Nachos,
+Scott  
+
+Sent by Go2net Mail!
+=== MESSAGE id=williams-w3/inbox/121
+Date: 2002-01-02T22:06:09-08:00 | From: legal <.hall@enron.com> | To: tim.belden@enron.com, f..calger@enron.com, jake.thomas@enron.com, stewart.rosman@enron.com, paul.choi@enron.com (+10 more)
+Subject: NETCO Transmission File
+--- own text ---
+The master status file for NETCO transmission service agreements is located at:  P:\Legal\PROJECT NETCO\NETCO Transmission.
+=== MESSAGE id=lokay-m/sent_items/57
+Date: 2002-01-03T08:17:45-08:00 | From: michelle.lokay@enron.com | To: dennis.lee@enron.com, craig.buehler@enron.com
+Subject: PPL #27641
+--- own text ---
+Approved.  Please increase, on Amendment #4, the West Texas receipts from 14,265 to 18,000 effective Nov 2002-Feb 2003.  This will still leave a balance of 2,000 at the "East of Thoreau" area.  The Red Rock administration contract will also need to be adjusted.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: dlsmith@pplweb.com [mailto:dlsmith@pplweb.com]
+Sent: Thursday, January 03, 2002 8:25 AM
+To: Lokay, Michelle
+Cc: jacammarano@pplweb.com; baveety@pplweb.com
+Subject: West Texas Pool
+
+
+Michelle, 
+
+Per our conversation on January 2, please assign 3735/dth of available
+West Texas Pool receipts for contract 27641 during the four months
+beginning November, 2002 and ending February, 2003.  We will continue to
+look for the remaining 2000.
+
+
+As for Amendment 3 which increased our West Texas receipts to 14265
+during the period described above, I do not see anything.  Can you send
+me another copy and I will get that signed today.  Sorry for the
+confusion.
+
+If you have any questions, please give me a call.
+
+Best Regards
+David
+=== MESSAGE id=lokay-m/sent_items/56
+Date: 2002-01-03T08:57:51-08:00 | From: michelle.lokay@enron.com | To: arobertson@houston.rr.com
+Subject: RE: Please forward time reports!!
+--- own text ---
+Hope you are feeling better!  I took my last day of vacation on Wednesday, Dec 26.  I was even here and on call for New Year's!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Audrey Robertson [mailto:arobertson@houston.rr.com]
+Sent: Thursday, January 03, 2002 1:01 PM
+To: Lokay, Michelle; Lindberg, Lorraine; McConnell, Mark; Y'barbo, Paul; kim.watson@enron.com; Lohman, TK
+Cc: Audrey Robertson
+Subject: Please forward time reports!!
+
+
+Happy New Year!!
+ 
+Send me your time reports today.
+ 
+Thanks,
+ 
+adr
+=== MESSAGE id=giron-d/inbox/164
+Date: 2002-01-03T12:28:44-08:00 | From: m..love@enron.com | To: kam.keiser@enron.com, d..winfree@enron.com, john.valdes@enron.com, scott.palmer@enron.com, c..gossett@enron.com (+2 more)
+Subject: risk matrix
+--- own text ---
+I saved the file for us to send to Susan Trevino for all the book access requests.  I added the control group and put goss, kam, valdes and his people in there.  So make sure you add that group to your book requests.  Please take a look at this file and let me know if we need to make any changes.  I plan on sending this file to Susan Trevino by tomorrow afternoon.  The file in located in the Netco directory under controls/desk matrix.  Thanks.
+PL
+=== MESSAGE id=giron-d/inbox/163
+Date: 2002-01-03T12:43:35-08:00 | From: birgit@hiresynergy.com | To: birgit@hiresynergy.com
+Subject: WISHING YOU A HEALTHY AND HAPPY NEW YEAR!!!
+--- own text ---
+Cheers,
+
+Birgit D. Kamps
+HireSynergy, Inc.
+birgit@hiresynergy.com
+(713) 222-7667 phone
+(713) 222-7660 fax
+723 Main Street, Suite 511
+Houston, TX 77002
+www.hiresynergy.com
+
+This message (including any attachments) contains confidential information
+intended for a specific individual and purpose, and is protected by law.  If
+you are not the intended recipient, you should delete this message and are
+hereby notified that any disclosure, copying, or distribution of this
+message, or the taking of any action based on it, is strictly prohibited.
+=== MESSAGE id=williams-w3/inbox/120
+Date: 2002-01-03T14:29:57-08:00 | From: tim.heizenrader@enron.com | To: robert.anderson@enron.com, julie.sarnowski@enron.com, kathryn.sheppard@enron.com, maria.van@enron.com, kourtney.nelson@enron.com (+16 more)
+Subject: FW: Your Subscription to PIRA
+--- own text ---
+FYI:
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Jeff Steele [mailto:jsteele@pira.com]
+Sent: Thursday, January 03, 2002 7:59 AM
+To: PIRA Energy Group Colleague
+Subject: Your Subscription to PIRA
+
+
+
+
+Dear Colleague,
+
+This note is to inform you that, effective January 3, 2002, PIRA Energy
+Group will terminate delivery of the Energy Retainer Services, which we
+have been providing Enron for almost a decade.  This action is based on
+the instructions we received from your company last month. Your Online
+password will be deactivated and your emails will cease.
+
+We hope not only that you have found value and use from our comprehensive
+fundamental analysis of oil, natural gas, and electricity markets, but that
+you have enjoyed working with PIRA and its staff.  We have certainly
+appreciated our close working relationship with Enron and we regret the
+disruption. We certainly hope that we can restart a relationship with many
+of you who will remain with Enron or move on elsewhere. Should it be the
+case that you require continued delivery from, and Online access to, PIRA's
+services, please respond to this email or contact Jeff Steele at
+(212) 686-6808, or jsteele@pira.com.
+
+To all of you, we wish you the best of luck in your future endeavors.
+
+Regards,
+
+A.J. Conley
+Managing Director, Client Services
+PIRA Energy Group
+(212) 686-6808
+ajconley@pira.com
+=== MESSAGE id=giron-d/inbox/162
+Date: 2002-01-03T15:47:46-08:00 | From: dkenne@houston.rr.com | To: desmarais.patti@enron.com, barnard.amanda@enron.com, lorraine.becker@enron.com, kenne.bryon@enron.com, bythewood.michelle@enron.com (+3 more)
+Subject: Fw: Pretty Good --
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+----- Original Message -----
+From: <HeightsHappy@aol.com>
+To: <dkenne@houston.rr.com>; <sthomas@flash.net>; <DeannaSliger@msn.com>;
+<shookter@hotmail.com>; <LucieSA@worldnet.att.net>; <StylinPaulie@aol.com>;
+<mreed@bluegate.com>; <robert_phillips@valic.com>; <BTexHare@aol.com>;
+<mjpalma@yahoo.com>; <nancy.owens@westgroup.com>;
+<mullennex@mindspring.com>; <fmoller@flash.net>; <maclew333@yahoo.com>;
+<Bcmc15@aol.com>; <monak@gddcpa.com>; <jrjb@ix.netcom.com>;
+<Steven_Gaeta@dell.com>; <mfisette@siebel.com>; <bertfan@hal-pc.org>;
+<byte26@swbell.net>; <staceydi@msn.com>; <ricccruz@netscape.net>;
+<mark_conry@peoplesoft.com>; <Michael@michaelhcollins.com>;
+<polaris_tech@yahoo.com>; <Sidney_Braquet@itc.co.harris.tx.us>;
+<DRBHOU@yahoo.com>; <Dandrewss@cs.com>; <gwilson@salliemaesolutions.com>;
+<JC914065@aol.com>
+Sent: Thursday, January 03, 2002 11:35 AM
+Subject: Pretty Good --
+
+
+> A man and his wife were having some problems at home and
+> were giving each other the silent treatment.
+>
+> The next week the man realized that he would need his wife
+> to wake him at 5:00 AM for an early flight to Australia.
+> Not wanting to be the first to break the silence, he
+> finally wrote on a piece of paper, "Please wake me at
+> 5:00 AM."
+>
+> The next morning the man woke up, only to discover it was
+> 9:00 AM, and he had missed his flight.  Furious, he was
+> about to go and see why his wife hadn't gotten him when he
+> noticed a piece of paper by the bed.  It said... "It is
+> 5.00am, wake up!"
+>
+>
+=== MESSAGE id=lokay-m/sent_items/55
+Date: 2002-01-04T08:42:43-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 12/31-01/04
+--- own text ---
+Transwestern's average deliveries to California were 840 MMBtu/d (77%), with San Juan lateral throughput at 829 MMBtu/d.  Total East deliveries averaged 491 MMBtu/d.  
+
+El Paso's average deliveries to California were 1568 MMBtu/d (54%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 426 MMBtu/d (37%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 713 MMBtu/d (57%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 429 MMBtu/d (79%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.35 (-.535)
+	PG&E, large pkgs	  2.29 (-.55)
+	TW San Juan		   n/a    
+	TW Permian		  2.27 (-.47)
+
+Enron basis:	n/a
+=== MESSAGE id=lokay-m/sent_items/47
+Date: 2002-01-11T06:30:39-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: FW: California Capacity Report for Week of 12/31-01/04
+--- own text ---
+Transwestern's average deliveries to California were 855 MMBtu/d (79%), with San Juan lateral throughput at 839 MMBtu/d.  Total East deliveries averaged 468 MMBtu/d.  
+
+El Paso's average deliveries to California were 1673 MMBtu/d (57%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 343 MMBtu/d (30%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 854 MMBtu/d (68%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 476 MMBtu/d (88%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.135 (-.215)
+	PG&E, large pkgs	  2.09 (-.20)
+	TW San Juan		  2.01    
+	TW Permian		  2.04 (-.23)
+
+Enron basis:	n/a
+=== MESSAGE id=giron-d/inbox/161
+Date: 2002-01-04T11:00:43-08:00 | From: kam.keiser@enron.com | To: susan.trevino@enron.com, m..love@enron.com, d..winfree@enron.com, c..giron@enron.com, errol.mclaughlin@enron.com (+1 more)
+Subject: new book req
+--- own text ---
+Susan,
+
+These are book requests for the Netco books for all regions.
+
+Please let me know if you have any questions.  We put in some book and portfolio codes we would like if they are available.  If not, please call me.  We need all price, basis, index, and gas daily US books to be the same, all Canadian books to be the same and all physical books to have the same codes please.
+
+Thanks
+
+Kam
+=== MESSAGE id=giron-d/inbox/160
+Date: 2002-01-04T11:24:15-08:00 | From: m..love@enron.com | To: kam.keiser@enron.com, susan.trevino@enron.com, d..winfree@enron.com, c..giron@enron.com, errol.mclaughlin@enron.com (+1 more)
+Subject: RE: new book req
+--- own text ---
+Susan,
+attached is a new matrix for each desk.  This should replace the previous matrix you are using.  We are just putting our groups down in the access request list and this should be used to cross reference.  Please let me know if you have any questions.  Thanks.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Friday, January 04, 2002 1:01 PM
+To:	Trevino, Susan
+Cc:	Love, Phillip M.; Winfree, O'Neal D.; Giron, Darron C.; McLaughlin Jr., Errol; Palmer, B. Scott
+Subject:	new book req
+
+Susan,
+
+These are book requests for the Netco books for all regions.
+
+Please let me know if you have any questions.  We put in some book and portfolio codes we would like if they are available.  If not, please call me.  We need all price, basis, index, and gas daily US books to be the same, all Canadian books to be the same and all physical books to have the same codes please.
+
+Thanks
+
+Kam
+
+
+ << File: Book Request Form  Financial.xls >>  << File: Book Request Form Central.xls >>  << File: Book Request Form East.xls >>  << File: Book Request Form Texas.xls >>  << File: Book Request Form West.xls >>
+=== MESSAGE id=giron-d/inbox/159
+Date: 2002-01-04T11:26:15-08:00 | From: m..love@enron.com | To: kam.keiser@enron.com, susan.trevino@enron.com, d..winfree@enron.com, c..giron@enron.com, errol.mclaughlin@enron.com (+1 more)
+Subject: RE: new book req
+--- own text ---
+Please add Financial and Control group to these book requests if they are missing.  We would like for everyone to have access to these books that is on that matrix we sent you.  Thanks.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Friday, January 04, 2002 1:01 PM
+To:	Trevino, Susan
+Cc:	Love, Phillip M.; Winfree, O'Neal D.; Giron, Darron C.; McLaughlin Jr., Errol; Palmer, B. Scott
+Subject:	new book req
+
+Susan,
+
+These are book requests for the Netco books for all regions.
+
+Please let me know if you have any questions.  We put in some book and portfolio codes we would like if they are available.  If not, please call me.  We need all price, basis, index, and gas daily US books to be the same, all Canadian books to be the same and all physical books to have the same codes please.
+
+Thanks
+
+Kam
+
+
+ << File: Book Request Form  Financial.xls >>  << File: Book Request Form Central.xls >>  << File: Book Request Form East.xls >>  << File: Book Request Form Texas.xls >>  << File: Book Request Form West.xls >>
+=== MESSAGE id=lokay-m/sent_items/54
+Date: 2002-01-04T12:53:30-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: Disney link
+--- own text ---
+http://disney.go.com/digitalshowcase/sc_flash.html
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932

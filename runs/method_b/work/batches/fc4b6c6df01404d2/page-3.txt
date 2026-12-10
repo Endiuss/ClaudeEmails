@@ -1,0 +1,383 @@
+=== MESSAGE id=williams-w3/sent_items/271
+Date: 2001-08-30T12:31:58-07:00 | From: bill.williams@enron.com | To: virginia.thompson@enron.com
+Subject: (none)
+--- own text ---
+Virginia,
+
+All deals were originally sourced under ST-NW. Revenue was moved from ST-NW to ST-Whourly for 70/30 split between LP and ST-Whourly.
+
+Annuity to ST-Whourly from ST-NW #531524--$23468.76
+
+Annuity from ST-Whourly to LP #531549--$12597.73
+
+Annuity from ST-Whourly to LT-NW #531546--$5472--this compensated for original deal sold to LP (take or pay).
+
+ST-Whourly kept the difference between #531524 and #'s 531549, 531546.
+
+All deals were originally sourced under ST-NW.
+
+If you have questions, just let me know.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/270
+Date: 2001-08-30T13:20:08-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com, chris.mallory@enron.com
+Subject: Hour Ahead Congestion Charges
+--- own text ---
+Darren,
+Per our discussion, please allocate all Hour-Ahead Congestion charges or revenues to the ECTRT group. Hopefully this will simplify the management of our books. My understanding is that Chris will tell RT if there are cuts or some other need to put in Hour Ahead (24) schedules for the Cali desk and will allow us to allocate approriate charges or revenue to him if necessary. All Congestion charges/revenue at tie points should still be allocated to the desk entered in CAPS. If you have any questions please see me. RealTime will still try to notify you of Congestion revenue or charges.
+
+Thanks,
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/269
+Date: 2001-08-30T14:24:48-07:00 | From: bill.williams@enron.com | To: a..allen@enron.com, virginia.thompson@enron.com
+Subject: Lou Pac for Feb.
+--- own text ---
+Thresa,
+
+I have attached the spread sheet I created back in February. There are comments explaining the formulas. If you have questions please just give me a call and I will try to clear them up.
+
+Thanks,
+Bill
+
+
+503-464-3730
+=== MESSAGE id=williams-w3/sent_items/268
+Date: 2001-08-30T15:08:47-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: EOL Deal entry and status update.
+--- own text ---
+Group,
+
+We are continuing to refine our deal entry techniques and spreadsheet techniques. We are having great success with EOL so far. For further clarification.
+	
+
+
+	1. ALL DEALS UNDER ST-WHOURLY--except a lending/parking deal or cut. For example if we are lending with ST-SW and we buy for them in NP-15. The buy in NP-15 is under ST-WHOURLY, the EPMICALPOOL Buy/Resale from NP-15 to FC345 is under ST-WHOURLY, the INTER-DESK sale is made under ST-WHOURLY (at the end of the day--see #3), and the sale to EPE is under ST-SW. The export in CAPS is also under ST-SW.
+
+	2. ONE DEAL FOR AN ON-PEAK or OFF-PEAK PURCHASE or SALE.--For example one deal for a sale to the imbalance, one deal for a sale to EPE
+
+	3. ONE DEAL FOR AN INTER-DESK SALE or PURCHASE--done by the NIGHT SHIFT at the weighted average price for the entire strip, transmission costs should be included. We are just averaging the purchase price or sale price for specific deals. (see ST-WBOM SP-15 section of AUG TRADING sheet on 08/29/01 for an example)
+
+	4. INC SHEETS MUST BE MAINTAINED, DEALS ENTERED AND ROUTED EACH HOUR--only way to stay ahead
+
+	5. WE ARE GENERATING SIGNIFICANTLY MORE REVENUE AND PROFIT TRADING WITH EOL (over $130,000 in the last 5 days alone--does not include congestion revenue!)--530+ trades, 13,100 extra mws traded with EOL in 8 days.
+
+	6. MEETING ON TUESDAY 09/04 at 4PM
+
+
+Finally, I will be out of the office for Friday and will be in Seattle through Sunday. You should be able to reach me on my cell phone (503) 887-3449. If you can not reach me, please refer questions regarding trading to Ryan Slinger, (503) 789-1306.
+
+Thanks for the continued hard work and attention to detail,
+
+Bill
+=== MESSAGE id=giron-d/inbox/217
+Date: 2001-09-04T09:53:21-07:00 | From: greg_carrow@valic.com | To: c..giron@enron.com
+Subject: MNSU
+--- own text ---
+I think the D is very fast, but having said that, I still think we are a
+half-step slower than OU (OU has one of the fastest D's I have ever seen
+including the Miami hay-days).  My understanding is Mack held back much of
+the playbook in order to run the ball.  DD Lewis still overpursues.   We
+may be vulnerable up the middle.  You're right about the punting, OU
+specializes in blocking punts and/or returning them.  I am glad Mack forced
+the running game, we will need this part of the game to stand a chance
+against OU.  Benson was the bright spot - great acceleration through the
+hole, an uncanny ability to make people miss and the ability to change
+speeds while looking for the next hole to dart through.   He reminds me
+most of Marcus Allen.  Allen never looked fast but was always accelerating
+past tacklers and waiting for the next block to be set up.
+
+I know I shouldn't jinx this team, but I am very optimistic.  We will need
+Benson's running to actually make this a special season.   Simm's is not
+good enough to carry the team through the air only.   OU will have their
+DBs and backers facing him while he is in the pocket.   It appears he still
+locks on to the primary receiver.  I'm telling you now - a good running
+game will cure all our ills.
+
+Let me know what you think.  Let's try to go to lunch this week.  I am free
+any day.
+
+GC
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Greg Carrow/VALIC on 09/04/2001 11:00
+AM ---------------------------
+
+
+"Giron, Darron C." <Darron.C.Giron@ENRON.com> on 09/04/2001 10:55:46 AM
+
+To:   "Greg Carrow (E-mail)" <greg_carrow@valic.com>
+cc:
+
+Subject:  MNSU
+
+
+Did you watch the game?  What did you think?  The OL was either rusty,
+or just plain average.  The D looked fast, but still prone to
+overpursuit.  We will have at least one punt blocked this year.  I'm
+still not sure the best game QB is starting.  MB is a hell of a
+recruiter,  you can tell (especially on D) how fast the team is.
+
+DG
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate
+and may contain confidential and privileged material for the sole use of
+the intended recipient (s). Any review, use, distribution or disclosure by
+others is strictly prohibited. If you are not the intended recipient (or
+authorized to receive for the recipient), please contact the sender or
+reply to Enron Corp. at enron.messaging.administration@enron.com and delete
+all copies of the message. This e-mail (and any attachments hereto) are not
+intended to be an offer (or an acceptance) and do not create or evidence a
+binding and enforceable contract between Enron Corp. (or any of its
+affiliates) and the intended recipient or any other party, and may not be
+relied on by anyone as the basis of a contract by estoppel or otherwise.
+Thank you.
+*******************
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/67
+Date: 2001-09-04T12:13:24-07:00 | From: megan.parker@enron.com | To: j..farmer@enron.com
+Subject: Coral on ExxonKaty 6/01
+--- own text ---
+Darren:
+ENA was invoiced by Coral Energy for two deals on Tejas for June 2001 that I do not see in the system.  The first deal was on 6/1 for 5,400 at $3.87.  The second deal was on 6/13 for 22,000 at $4.25.  Do you know anything about these deals?  I think we would show it on ExxonKaty, but I can't find anything in path manager on ExxonKaty or Tejas.
+
+Megan
+=== MESSAGE id=williams-w3/sent_items/267
+Date: 2001-09-04T21:17:11-07:00 | From: bill.williams@enron.com | To: bert.meyers@enron.com, eric.linder@enron.com
+Subject: Short for HE 21 through HE 23
+--- own text ---
+Guys,
+
+We are short for HE 21 through HE 23 at Malin. We are short at $40. The sale is to Pacificorp Power Marketing. 20 mws of the 50 is going to SMUD and 30 mws of the 50 is going to CERS. You can reference tag#'s 31892 and 31889.
+If you have any questions just give me a call on my cell phone.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/218
+Date: 2001-09-05T07:45:17-07:00 | From: iris.mack@enron.com | To: john.arnold@enron.com, mike.maggi@enron.com, tom.donohoe@enron.com, kevin.ruscitti@enron.com, h..lewis@enron.com (+64 more)
+Subject: FW: New Multi-commodity Options Trading Products
+--- own text ---
+Hi,
+
+	My name is Iris Mack.  Currently I work on Enron's Power Options Trading desk.  
+
+	I am primarily responsible for building our business in long-term, derivatives structures/trades on multiple commodities and financials.  For example, we are exploring potential structures and trades which involve power, gas, crude oil, weather derivatives, metals, etc.  Some of the building blocks for these multi-commodity derivatives products may be found in the attached document.
+
+ 	We are looking to build this business via utilizing as many of Enron's internal resources as possible.  Hence, it would be most helpful to meet with the relevant individuals in Gas Trading who would be interested in the development of multi-commodity derivatives trades/structures which may used to develop customized risk management tools for our clients.
+	
+	Thank you in advance for your assistance.
+    
+Kind regards,
+Iris Mack, MBA/PhD
+Enron Power Options Trading Desk
+=== MESSAGE id=giron-d/inbox/220
+Date: 2001-09-10T11:06:02-07:00 | From: laura.luce@enron.com | To: bryant.frihart@enron.com, s..pollan@enron.com, e.murrell@enron.com, c..giron@enron.com, patrick.tucker@enron.com (+3 more)
+Subject: FW: New Multi-commodity Options Trading Products
+--- own text ---
+Please ensure you review the attached e-mail (most of you were on the original e-mail).  We will be discussing this at our weekly origination meeting and I will be setting a meeting with Iris to walk us through closed transactions YTD and specific structures.  Let's bring some specific ideas to the meeting.
+
+Thanx,
+Laura
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Mack, Iris  
+Sent:	Wednesday, September 05, 2001 9:45 AM
+To:	Arnold, John; Maggi, Mike; Donohoe, Tom; Ruscitti, Kevin; Lewis, Andrew H.; Martin, Thomas A.; Reitmeyer, Jay; Dempsey, Wes; Chang, Bonnie; Straight, Margie; White, Jessica; Kinsey, Lisa; Brady, Kevin; Wesneske, Brian; Pendergrass, Cora; Storey, Geoff; Cuilla, Martin; Mahmassani, Souad; Williams, Jason (Trading); Murrell, Russell E; Culotta, Lindsay; Pollan, Sylvia S.; Luce, Laura; Roberts, Linda; Mayor, Philip; Frihart, Bryant; Giron, Darron C.; Smith, Shauywn; Zivley, Jill T.; Jones, David; Muhl, Gil; Vickers, Frank W.; Hernandez, Jesse; Villarreal, Alexandra; Ramirez, Robert; Loocke, Kelly; Ferries, Nelson; Otto, Charles H.; Gilbert, George N.; Lagrasta, Fred; Chilkina, Elena; Ortiz, Lucy; Black, Troy; Shipos, Jennifer; Breslau, Craig; Perez, Agustin; Patel, Sheetal; Figueroa, Chris; Titus, Matthew; Smith, Mark; Quigley, Dutch; Griffith, John; May, Larry; Zipper, Andy; Barbe, Robin; Smith, Maureen; Taylor, Craig; Goodell, Scott; Sullivan, Colleen; Bronstein, Mara; Willis, Jim; Miller, Stephanie; Polsky, Phil; Ward, Kim; Tycholiz, Barry; Lucci, Paul T.; Concannon, Ruth; Presas, Jessica; Young, Becky
+Subject:	FW: New Multi-commodity Options Trading Products
+
+
+Hi,
+
+	My name is Iris Mack.  Currently I work on Enron's Power Options Trading desk.  
+
+	I am primarily responsible for building our business in long-term, derivatives structures/trades on multiple commodities and financials. 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/266
+Date: 2001-09-05T10:00:49-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: iso revenue/expenses true up for August 01'
+--- own text ---
+Good email Kate.
+Nice work. Way to get after "it"!
+
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Tuesday, September 04, 2001 6:24 PM
+To:	Reyes, Jim; Cavanaugh, Darren
+Cc:	Williams III, Bill
+Subject:	FW: iso revenue/expenses true up for August 01'
+
+Jim & Darren -
+
+It looks as though the only ISO true-up information Risk received was regarding our July variance of $86,743. This does not take into account the August variances totalling approx. $42,000 in revenue we did not receive throughout the month. Fran has informed me that as soon as she has this information she can account for the credit to the Short Term West Hourly book; but as you can see by the attached e-mail, Risk has only accounted for July variances, not August, in this PMA. 
+
+I did go over the Month End Variance report Jim gave me, and I have some questions about the totals listed in it - in particular having to do with charges 253, 405, 111, and 112. Let me know when one or both of you has a moment and I think we can clear this up.
+
+Again, I think the only variances we still have out there for the WHOURLY book are the four that occurred in August, which are as follows:
+
+8/11 - $990
+8/16 - $37,787.25
+8/18 - ($6,764.68)	
+8/22 - $9.495.25
+
+As long as we're all aware of the ISO charges and revenue still unaccounted for - and know they will be in the future - I think we can all sleep soundly. Let me know if you have any questions on this.
+
+Thanks,
+Kate
+
+ -----Original Message-----
+From: 	Chang, Fran  
+Sent:	Tuesday, September 04, 2001 5:02 PM
+To:	Symes, Kate
+C
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/265
+Date: 2001-09-05T16:38:23-07:00 | From: bill.williams@enron.com | To: david.steiner@enron.com
+Subject: RE: Turret Cable for Bill W
+--- own text ---
+Dave,
+Thanks for the update and I appreciate the work. I understand that moving turrets, and reconfiguring desks takes time. Just let me know what I can do to help on moving turrets, or changing the RT desk configuration.
+ 
+Thanks,
+ 
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Steiner, David 
+Sent: Wednesday, September 05, 2001 8:22 AM
+To: Cox, Chip; Kane, Paul
+Cc: Williams III, Bill
+Subject: Turret Cable for Bill W
+
+
+Guys,
+    We got cable (120 I think) moved from Mike Tully's area to between the 2 real-time guys last night.  it is coiled up and ready for the move of Kate's Turret,  Please verify the cable number and work out the move with Kate, Bill, and Ryan.
+ 
+Thanks
+ 
+Dave
+
+Dave Steiner
+Enron Net Works, LLC 
+Office - (503)464-3701
+Cell - (503)703-1553
+=== MESSAGE id=farmer-d/logistics/66
+Date: 2001-09-06T12:42:06-07:00 | From: dalton.hogan@enron.com | To: j..farmer@enron.com, j..farmer@enron.com
+Subject: The delivery of the equipment you ordered is rescheduled.
+--- own text ---
+--- Automatic Notification System ( Request #: NCHS-52BJS6 )
+Requested For: Daren J Farmer
+Requested By:  Daren J Farmer
+Your order (see below) has been assigned to Garza-TraderDeployments Tommy. Technician will contact you for information and delivery time. Please contact the technician if you have any question.
+EN 6600 DESKTOP P3-600 10GB 64MB 32X NT 4.0
+EN 6600 128MB INSTALLED IN DESKTOP
+=== MESSAGE id=williams-w3/sent_items/264
+Date: 2001-09-06T12:43:34-07:00 | From: bill.williams@enron.com | To: legal <.hall@enron.com>
+Subject: RE: CAISO claims generators not responding to orders 25% of time; generators blame excessive amounts of uninstructed CDWR power
+--- own text ---
+Steve,
+Can we contact this Steve Johnson guy and tell him he is a pawn for the state of California... Funny...I don't remember a "near-meltdown", just inept purchasing and load balancing by CERS at the start of August. CERS is consistently completely out of the market. EVERY DAY! They can't even manage to bury their bad trades in 35,000 mws of load!
+Humorous article though.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Steve C.  
+Sent:	Thursday, September 06, 2001 9:23 AM
+To:	Foster, Chris H.; Rawson, Lester; Yoder, Christian; Comnes, Alan; Williams III, Bill
+Subject:	CAISO claims generators not responding to orders 25% of time; generators blame excessive amounts of uninstructed CDWR power
+
+Published Thursday, Sept. 6, 2001, in the San Jose Mercury News 
+Increasingly, plants put grid at risk
+POTENTIAL FOR OUTAGES 
+: OPERATORS REFUSE
+STATE'S REQUESTS TO ADJUST POWER LEVELS 
+BY STEVE JOHNSON <mailto:sjohnson@sjmercury.com>
+Mercury News 
+More than a month after two generators refused state orders to deliver power as promised and triggered a near-meltdown of the Western power grid, California's electrical system continues to be hindered by a growing and potentially dangerous anarchy. 
+Officials with the California Independent System Operator say power-plant operators increasingly are refusing the state's directions to adjust their plant power levels up or down to keep the electrical system in balance. Nearly one-fourth of the orders were ignored in July and August, state officials say. 
+Refusals have increased steadily from about nine a day in May to more than 160 a day in August. The most serious incident occurred Aug. 2, when two power-plant operators declined to provide the power they promised. That resulted in what authorities called a major frequency drop across the West, with the potential to cause blackouts. 
+Concern grows 
+Although no outages have
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/263
+Date: 2001-09-06T13:02:23-07:00 | From: bill.williams@enron.com | To: roxy77_7@yahoo.com
+Subject: RE:
+--- own text ---
+Crystal,
+Seattle was sweet this weekend. I went and saw Brad at the Breakroom...what did you think of Husky Stadium? Woohoo!
+Man, Thursday...whoa...and think, I went out after that...whoa...but it was my birthday...sorry for calling late.
+Are you doing anything cool this weekend?  Motorcycle dirt track races are on Saturday night at Portland Speedway...
+I am stoked. Plus the first Husky football game is this weekend in Seattle against Michigan!
+ 
+How are other things going? Hopefully well.
+ 
+Later,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: crystal hyde [mailto:roxy77_7@yahoo.com]
+Sent: Wednesday, September 05, 2001 2:00 PM
+To: Williams III, Bill
+Subject: 
+
+
+
+Bill, 
+
+Hey how are you? How was Seattle? We had a blast at Bumbershoot. That was so cool. Plus we saw the Seahawks kick the Saints ass on saturday. What was up with you on thursday night dude?
+
+ 
+
+crystal    <http://us.i1.yimg.com/us.yimg.com/i/mesg/tsmileys/1.gif>
+
+
+
+  _____  
+
+Do You Yahoo!?
+Get email alerts & NEW webcam video instant messaging with Yahoo! Messenger <http://rd.yahoo.com/mail_us/tag/?http://im.yahoo.com/>.
+=== MESSAGE id=williams-w3/sent_items/262
+Date: 2001-09-06T19:40:35-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Generation Waiver's
+--- own text ---
+Group,
+Just a quick reminder.
+When we are notified by the CAISO Generation desk regarding a "waiver" for an Enron managed unit in California, we should notify the services desk if it is during the day, and should email the services desk (and me) if it is after normal work hours. If you have questions please just let me know.
+
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/65
+Date: 2001-09-07T07:56:50-07:00 | From: tommy.garza@enron.com | To: j..farmer@enron.com
+Subject: PC install P600
+--- own text ---
+Daren
+
+
+I'm working on the PC you requested.  Can you provide me with the following information so I can start imaging your pc:
+I will image it with  Windows 2000 unless you need NT 4.0
+
+user ID:
+password:
+Lotus note password:
+        or
+Outlook:
+Do you have a palm pilot or printer?
+Location?
+Do you have the monitor?
+Let me know.
+
+Tommy C. Garza
+Enron Networks IT
+713-853-6686
+=== MESSAGE id=farmer-d/logistics/64
+Date: 2001-09-07T10:33:25-07:00 | From: tommy.garza@enron.com | To: j..farmer@enron.com, j..farmer@enron.com
+Subject: The installation of the equipment you ordered is completed
+--- own text ---
+--- Automatic Notification System ( Request #: NCHS-52BJS6 )
+Requested For: Daren J Farmer
+Requested By:  Daren J Farmer
+The installation of the equipment (see below) has been completed.
+EN 6600 DESKTOP P3-600 10GB 64MB 32X NT 4.0
+EN 6600 128MB INSTALLED IN DESKTOP

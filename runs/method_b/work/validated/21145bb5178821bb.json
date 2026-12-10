@@ -1,0 +1,313 @@
+{
+  "batch_id": "21145bb5178821bb",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "deal pathing correction",
+      "label_key": "deal pathing correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "This deal expired 12/31/00, and the late pathing has caused a bridgeback error for January and February 2001.",
+      "message_id": "farmer-d/logistics/63",
+      "seen_in_message_id": "farmer-d/logistics/63",
+      "section": "own"
+    },
+    {
+      "label": "deal pathing correction",
+      "label_key": "deal pathing correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "Have you had a chance to look at this yet?",
+      "message_id": "farmer-d/logistics/59",
+      "seen_in_message_id": "farmer-d/logistics/59",
+      "section": "own"
+    },
+    {
+      "label": "deal pathing correction",
+      "label_key": "deal pathing correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "It has been taken care of.",
+      "message_id": "farmer-d/logistics/58",
+      "seen_in_message_id": "farmer-d/logistics/58",
+      "section": "own"
+    },
+    {
+      "label": "market list data request",
+      "label_key": "market list data request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please review this information and pull your relevant date.",
+      "message_id": "giron-d/inbox/219",
+      "seen_in_message_id": "giron-d/inbox/219",
+      "section": "own"
+    },
+    {
+      "label": "congestion adjustment bidding",
+      "label_key": "congestion adjustment bidding",
+      "signal": "instance",
+      "note": "",
+      "quote": "After reviewing this weekend, we must begin adjust bidding for congestion at ALL tie points.",
+      "message_id": "williams-w3/sent_items/261",
+      "seen_in_message_id": "williams-w3/sent_items/261",
+      "section": "own"
+    },
+    {
+      "label": "shift sales handoff",
+      "label_key": "shift sales handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The night shift will average the sales price and make one strip for the on-peak piece.",
+      "message_id": "williams-w3/sent_items/254",
+      "seen_in_message_id": "williams-w3/sent_items/254",
+      "section": "own"
+    },
+    {
+      "label": "tiered adjustment bid",
+      "label_key": "tiered adjustment bid",
+      "signal": "instance",
+      "note": "",
+      "quote": "When tiering, the top numbers (mw values) must be monotonically increasing and the last two numbers on the bottom of your tier ($ values) must be the same.",
+      "message_id": "williams-w3/sent_items/250",
+      "seen_in_message_id": "williams-w3/sent_items/250",
+      "section": "own"
+    },
+    {
+      "label": "real time tag entry",
+      "label_key": "real time tag entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please remember to put the Tag # in the inc sheet.",
+      "message_id": "williams-w3/sent_items/244",
+      "seen_in_message_id": "williams-w3/sent_items/244",
+      "section": "own"
+    },
+    {
+      "label": "deal entry procedure",
+      "label_key": "deal entry procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "It details how we will be entering our Enpower and CAPS 99% of the time.",
+      "message_id": "williams-w3/sent_items/239",
+      "seen_in_message_id": "williams-w3/sent_items/239",
+      "section": "own"
+    },
+    {
+      "label": "shift schedule change",
+      "label_key": "shift schedule change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please send Bert and I an email notifying us of the changes and be sure to write your changes on the schedule.",
+      "message_id": "williams-w3/sent_items/237",
+      "seen_in_message_id": "williams-w3/sent_items/237",
+      "section": "own"
+    },
+    {
+      "label": "tiered adjustment bid",
+      "label_key": "tiered adjustment bid",
+      "signal": "instance",
+      "note": "",
+      "quote": "When tiering adjustment bids, the CAISO system will not read more than 10 bids.",
+      "message_id": "williams-w3/sent_items/235",
+      "seen_in_message_id": "williams-w3/sent_items/235",
+      "section": "own"
+    },
+    {
+      "label": "desk coverage handoff",
+      "label_key": "desk coverage handoff",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "All submissions will have to be faxed to the Power Pool as we do not have a working digital certificate.",
+      "message_id": "williams-w3/sent_items/233",
+      "seen_in_message_id": "williams-w3/sent_items/233",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "farmer-d/logistics/57",
+      "seen_in_message_id": "farmer-d/logistics/57",
+      "section": "own"
+    },
+    {
+      "label": "deal change documentation",
+      "label_key": "deal change documentation",
+      "signal": "instance",
+      "note": "",
+      "quote": "This situation outlines the extreme importance of documenting changes in deals as they're being made.",
+      "message_id": "williams-w3/sent_items/226",
+      "seen_in_message_id": "williams-w3/sent_items/226",
+      "section": "quoted"
+    },
+    {
+      "label": "month end close schedule",
+      "label_key": "month end close schedule",
+      "signal": "instance",
+      "note": "",
+      "quote": "After discussions with Bryce, Rita and myself, attached is the revised schedule.",
+      "message_id": "farmer-d/logistics/55",
+      "seen_in_message_id": "farmer-d/logistics/55",
+      "section": "own"
+    },
+    {
+      "label": "outage product suspension",
+      "label_key": "outage product suspension",
+      "signal": "instance",
+      "note": "",
+      "quote": "We can then suspend or inactivate these products at 6 PM.",
+      "message_id": "williams-w3/sent_items/211",
+      "seen_in_message_id": "williams-w3/sent_items/211",
+      "section": "own"
+    },
+    {
+      "label": "deal path request",
+      "label_key": "deal path request",
+      "signal": "instance",
+      "note": "",
+      "quote": "A path is needed on Delivery 17054701 for 19087mmbtus with the Receipt point 175054701.",
+      "message_id": "farmer-d/logistics/53",
+      "seen_in_message_id": "farmer-d/logistics/53",
+      "section": "own"
+    },
+    {
+      "label": "deal path request",
+      "label_key": "deal path request",
+      "signal": "instance",
+      "note": "",
+      "quote": "This deal was not transported on contract 1856, the 15,000 was sold to El Paso Merchant directly at that point.",
+      "message_id": "farmer-d/logistics/52",
+      "seen_in_message_id": "farmer-d/logistics/52",
+      "section": "own"
+    },
+    {
+      "label": "scheduling id change",
+      "label_key": "scheduling id change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Their OLD SCID 'APX1' WILL NO LONGER BE VALID.",
+      "message_id": "williams-w3/sent_items/205",
+      "seen_in_message_id": "williams-w3/sent_items/205",
+      "section": "quoted"
+    },
+    {
+      "label": "transmission rate update",
+      "label_key": "transmission rate update",
+      "signal": "instance",
+      "note": "",
+      "quote": "SNOPud is charging $3.25 for point to point plus 1.9% losses.",
+      "message_id": "williams-w3/sent_items/203",
+      "seen_in_message_id": "williams-w3/sent_items/203",
+      "section": "own"
+    },
+    {
+      "label": "preschedule position notice",
+      "label_key": "preschedule position notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "This is due to parking by the NW Cash desk.",
+      "message_id": "williams-w3/sent_items/198",
+      "seen_in_message_id": "williams-w3/sent_items/198",
+      "section": "quoted"
+    },
+    {
+      "label": "load cut resupply note",
+      "label_key": "load cut resupply note",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Fortunately, there is a detailed cut note in the Lotus database, so you can refer to that if I've missed the mark entirely.",
+      "message_id": "williams-w3/sent_items/196",
+      "seen_in_message_id": "williams-w3/sent_items/196",
+      "section": "quoted"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "rework",
+      "note": "",
+      "quote": "We had two wheels that were not in the inc sheet but were awarded by the CAISO and are in finals in CAPS.",
+      "message_id": "williams-w3/sent_items/194",
+      "seen_in_message_id": "williams-w3/sent_items/194",
+      "section": "own"
+    },
+    {
+      "label": "cellular bill review",
+      "label_key": "cellular bill review",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need information regarding our monthly cell phone costs.",
+      "message_id": "williams-w3/sent_items/249",
+      "seen_in_message_id": "williams-w3/sent_items/249",
+      "section": "own"
+    },
+    {
+      "label": "cellular bill review",
+      "label_key": "cellular bill review",
+      "signal": "instance",
+      "note": "",
+      "quote": "Effective October 1st Real Time individuals will be responsible for anything over $55.00 on their AT&T bill.",
+      "message_id": "williams-w3/sent_items/245",
+      "seen_in_message_id": "williams-w3/sent_items/245",
+      "section": "quoted"
+    },
+    {
+      "label": "badge access request",
+      "label_key": "badge access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Requesting badge access activation for new contractor with SUN, Chuck Cooper who requires access to the Data Center on EB34th floor and the Ardmore facility.",
+      "message_id": "williams-w3/sent_items/243",
+      "seen_in_message_id": "williams-w3/sent_items/243",
+      "section": "quoted"
+    },
+    {
+      "label": "badge access request",
+      "label_key": "badge access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you replace card number 29776 with card number 37586.",
+      "message_id": "williams-w3/sent_items/259",
+      "seen_in_message_id": "williams-w3/sent_items/259",
+      "section": "quoted"
+    },
+    {
+      "label": "deal ticket request",
+      "label_key": "deal ticket request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need another deal ticket.",
+      "message_id": "farmer-d/logistics/60",
+      "seen_in_message_id": "farmer-d/logistics/60",
+      "section": "own"
+    },
+    {
+      "label": "meter data discrepancy",
+      "label_key": "meter data discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "This is the e-mail that we sent to you on the 27th of August.",
+      "message_id": "farmer-d/logistics/62",
+      "seen_in_message_id": "farmer-d/logistics/62",
+      "section": "quoted"
+    },
+    {
+      "label": "annual budget submission",
+      "label_key": "annual budget submission",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please update the rest of the 2002 plan column and enter all assumptions used to calculate the amounts.",
+      "message_id": "williams-w3/sent_items/253",
+      "seen_in_message_id": "williams-w3/sent_items/253",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 30,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "984b6ebae24a420510874a92e292c4cb0ed25ab7c6a6e7e4485d2a009dadc54c",
+  "attempts": 1
+}

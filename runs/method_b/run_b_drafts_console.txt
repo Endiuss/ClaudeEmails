@@ -1,0 +1,13 @@
+extract: 0 batch(es) still pending
+drafts: dispatching 5
+{
+  "hours_month": "7.4",
+  "dollars_month": "633",
+  "hourly_rate_usd": "85",
+  "draft_rule": "Top 5 opportunities by observed $/month among those with at least 30 observed occurrences",
+  "opportunities": 18,
+  "artifacts": 5,
+  "drafts_failed": [],
+  "seconds": 25
+}
+exit=0

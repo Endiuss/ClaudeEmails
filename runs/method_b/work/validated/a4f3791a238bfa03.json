@@ -1,0 +1,323 @@
+{
+  "batch_id": "a4f3791a238bfa03",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "schedule change tracking",
+      "label_key": "schedule change tracking",
+      "signal": "instance",
+      "note": "",
+      "quote": "There have been a fair amount of changes to the schedule recently--we need to start tracking these \"off-schedule sheet\" changes.",
+      "message_id": "williams-w3/inbox/124",
+      "seen_in_message_id": "williams-w3/inbox/124",
+      "section": "own"
+    },
+    {
+      "label": "shift swap handoff",
+      "label_key": "shift swap handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "If you will be unable to work a shift it is your responsibility to find a replacement, and then let me know through a phone call or an email regarding the switch.",
+      "message_id": "williams-w3/inbox/124",
+      "seen_in_message_id": "williams-w3/inbox/124",
+      "section": "own"
+    },
+    {
+      "label": "cut and schedule sheet filing",
+      "label_key": "cut and schedule sheet filing",
+      "signal": "instance",
+      "note": "",
+      "quote": "To facilitate these efforts please put all cuts and scheduling sheets in the accordion file on the RT overflow desk (where Kate used to sit).",
+      "message_id": "williams-w3/inbox/123",
+      "seen_in_message_id": "williams-w3/inbox/123",
+      "section": "own"
+    },
+    {
+      "label": "deal sheet documentation",
+      "label_key": "deal sheet documentation",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are currently missing the deal sheet for 12/30/01 to 01/01/02.",
+      "message_id": "williams-w3/inbox/122",
+      "seen_in_message_id": "williams-w3/inbox/122",
+      "section": "own"
+    },
+    {
+      "label": "final schedule report run",
+      "label_key": "final schedule report run",
+      "signal": "stall",
+      "note": "",
+      "quote": "We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports.",
+      "message_id": "williams-w3/sent_items/37",
+      "seen_in_message_id": "williams-w3/sent_items/37",
+      "section": "own"
+    },
+    {
+      "label": "final schedule report run",
+      "label_key": "final schedule report run",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "If it is a weekend (or holiday), we first need to import DA finals and then create DA finals in CAPS.",
+      "message_id": "williams-w3/sent_items/37",
+      "seen_in_message_id": "williams-w3/sent_items/37",
+      "section": "own"
+    },
+    {
+      "label": "schedule correction",
+      "label_key": "schedule correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.",
+      "message_id": "williams-w3/inbox/126",
+      "seen_in_message_id": "williams-w3/inbox/126",
+      "section": "own"
+    },
+    {
+      "label": "schedule correction",
+      "label_key": "schedule correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "ENRJ_CISO_8000 has been corrected for the whole day.",
+      "message_id": "williams-w3/inbox/125",
+      "seen_in_message_id": "williams-w3/inbox/125",
+      "section": "own"
+    },
+    {
+      "label": "schedule correction",
+      "label_key": "schedule correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please be sure to reempliment the original schedule.",
+      "message_id": "williams-w3/inbox/127",
+      "seen_in_message_id": "williams-w3/inbox/127",
+      "section": "own"
+    },
+    {
+      "label": "system outage notice",
+      "label_key": "system outage notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "You must re-boot your machines following this shut down to access any EnPower applications.",
+      "message_id": "williams-w3/inbox/110",
+      "seen_in_message_id": "williams-w3/inbox/110",
+      "section": "own"
+    },
+    {
+      "label": "EPE schedule verification",
+      "label_key": "epe schedule verification",
+      "signal": "instance",
+      "note": "",
+      "quote": "Again, this schedule will have to be verified real time with SPS/PSCO.",
+      "message_id": "williams-w3/sent_items/36",
+      "seen_in_message_id": "williams-w3/sent_items/36",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 840 MMBtu/d (77%), with San Juan lateral throughput at 829 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/55",
+      "seen_in_message_id": "lokay-m/sent_items/55",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "rework",
+      "note": "",
+      "quote": "Sorry, the effective date for this new report is 01/07-01/11.",
+      "message_id": "lokay-m/sent_items/46",
+      "seen_in_message_id": "lokay-m/sent_items/46",
+      "section": "own"
+    },
+    {
+      "label": "time report collection",
+      "label_key": "time report collection",
+      "signal": "instance",
+      "note": "",
+      "quote": "Send me your time reports today.",
+      "message_id": "lokay-m/sent_items/56",
+      "seen_in_message_id": "lokay-m/sent_items/56",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity nomination amendment",
+      "label_key": "capacity nomination amendment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please increase the MDQ of TW #27792 by 10000 to 20000/d for January 1-2, 2002 at the same rates.",
+      "message_id": "lokay-m/sent_items/60",
+      "seen_in_message_id": "lokay-m/sent_items/60",
+      "section": "quoted"
+    },
+    {
+      "label": "contract amendment paperwork",
+      "label_key": "contract amendment paperwork",
+      "signal": "stall",
+      "note": "",
+      "quote": "As for Amendment 3 which increased our West Texas receipts to 14265 during the period described above, I do not see anything.",
+      "message_id": "lokay-m/sent_items/57",
+      "seen_in_message_id": "lokay-m/sent_items/57",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity contract renewal",
+      "label_key": "capacity contract renewal",
+      "signal": "instance",
+      "note": "",
+      "quote": "Terms of this arrangement will be the same as December's.",
+      "message_id": "lokay-m/sent_items/61",
+      "seen_in_message_id": "lokay-m/sent_items/61",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Requests for RiskTrac have been sent.",
+      "message_id": "giron-d/inbox/153",
+      "seen_in_message_id": "giron-d/inbox/153",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "These are book requests for the Netco books for all regions.",
+      "message_id": "giron-d/inbox/161",
+      "seen_in_message_id": "giron-d/inbox/161",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please add Financial and Control group to these book requests if they are missing.",
+      "message_id": "giron-d/inbox/159",
+      "seen_in_message_id": "giron-d/inbox/159",
+      "section": "own"
+    },
+    {
+      "label": "trader book matrix update",
+      "label_key": "trader book matrix update",
+      "signal": "handoff",
+      "note": "",
+      "quote": "When you have decided can you please input that into the trader matrix and I'll then forward everything to Ramesh.",
+      "message_id": "giron-d/inbox/147",
+      "seen_in_message_id": "giron-d/inbox/147",
+      "section": "own"
+    },
+    {
+      "label": "curve mapping update",
+      "label_key": "curve mapping update",
+      "signal": "instance",
+      "note": "",
+      "quote": "Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.",
+      "message_id": "giron-d/inbox/155",
+      "seen_in_message_id": "giron-d/inbox/155",
+      "section": "own"
+    },
+    {
+      "label": "curve mapping update",
+      "label_key": "curve mapping update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I highlighted the rows to be changed in yellow.",
+      "message_id": "giron-d/inbox/154",
+      "seen_in_message_id": "giron-d/inbox/154",
+      "section": "own"
+    },
+    {
+      "label": "curve mapping update",
+      "label_key": "curve mapping update",
+      "signal": "instance",
+      "note": "",
+      "quote": "When you all are done identifying those curves could you please get me a list of the curves by risk type?",
+      "message_id": "giron-d/inbox/150",
+      "seen_in_message_id": "giron-d/inbox/150",
+      "section": "own"
+    },
+    {
+      "label": "EOL product mapping",
+      "label_key": "eol product mapping",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?",
+      "message_id": "giron-d/inbox/63",
+      "seen_in_message_id": "giron-d/inbox/63",
+      "section": "own"
+    },
+    {
+      "label": "EOL product mapping",
+      "label_key": "eol product mapping",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Per Grigsby, all ten traders have signed on and the products are fixed.",
+      "message_id": "giron-d/inbox/60",
+      "seen_in_message_id": "giron-d/inbox/60",
+      "section": "own"
+    },
+    {
+      "label": "trader book assignment",
+      "label_key": "trader book assignment",
+      "signal": "handoff",
+      "note": "",
+      "quote": "To keep things consistent all of the traders, except the financial group, will use their physical books to log in for EOL.",
+      "message_id": "giron-d/inbox/131",
+      "seen_in_message_id": "giron-d/inbox/131",
+      "section": "own"
+    },
+    {
+      "label": "system database cutover",
+      "label_key": "system database cutover",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "IT will have to go into each macro and change the database that it is using to the new one they are creating this weekend.",
+      "message_id": "giron-d/inbox/146",
+      "seen_in_message_id": "giron-d/inbox/146",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment cutoff",
+      "label_key": "invoice payment cutoff",
+      "signal": "instance",
+      "note": "",
+      "quote": "If your cellular phone bill was submitted for payment prior to December 17th, it was covered under pre-petition.",
+      "message_id": "giron-d/inbox/165",
+      "seen_in_message_id": "giron-d/inbox/165",
+      "section": "own"
+    },
+    {
+      "label": "ledger write off reconciliation",
+      "label_key": "ledger write off reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "We may have to write them off anyways, but we need to know what they relate to.",
+      "message_id": "giron-d/inbox/138",
+      "seen_in_message_id": "giron-d/inbox/138",
+      "section": "own"
+    },
+    {
+      "label": "intercompany balance booking",
+      "label_key": "intercompany balance booking",
+      "signal": "instance",
+      "note": "",
+      "quote": "I will complete this transaction and book it tomorrow.",
+      "message_id": "giron-d/inbox/123",
+      "seen_in_message_id": "giron-d/inbox/123",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 31,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "3d9ecc73e652026d4665352a5f7828d4849c575eeca7eb855a5b8a5cbb23adc9",
+  "attempts": 1
+}

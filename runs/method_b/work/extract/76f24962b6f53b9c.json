@@ -1,0 +1,22 @@
+{"batch_id": "76f24962b6f53b9c",
+ "observations": [
+   {"label": "daily imbalance check routing", "message_id": "williams-w3/sent_items/526", "quote": "Darron has owned the daily imbalance check since March. I only pick it up when he is out of the office, which has been maybe four days all year.", "signal": "handoff"},
+   {"label": "daily imbalance check routing", "message_id": "giron-d/inbox/483", "quote": "He is the only one with sign off authority on it, so anything you send me I have to walk over to him anyway.", "signal": "handoff"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/96", "quote": "We have recieved significant amounts of congestion revenue on real-time for 11/13. Please use the inc sheet or CAPS to settle in the morning.", "signal": "instance"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/90", "quote": "When the system comes up, I'll be sure this is reflected.", "signal": "stall"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/89", "quote": "You can find HE 10 through 18 at the bottom of the November Service Sheet.", "signal": "instance"},
+   {"label": "deal ticket entry", "message_id": "williams-w3/sent_items/88", "quote": "I have also decided to change our protocol for entering multiple EpmiCalPool deals.", "signal": "instance"},
+   {"label": "nightly schedule checkout", "message_id": "williams-w3/sent_items/86", "quote": "You must check out with all major marketers and utilities each night.", "signal": "instance"},
+   {"label": "transmission availability lookup", "message_id": "williams-w3/sent_items/95", "quote": "Extra ST-SW transmission can be viewed in the Available Transmission Sheet.", "signal": "instance"},
+   {"label": "daily position report", "message_id": "williams-w3/sent_items/97", "quote": "We are also long 10 mws in NP-15 for HE 7-22 at $25.", "signal": "instance"},
+   {"label": "average price report request", "message_id": "williams-w3/sent_items/75", "quote": "Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded.", "signal": "instance"},
+   {"label": "system access request", "message_id": "williams-w3/sent_items/91", "quote": "Could you look into my concur expense login/password.", "signal": "stall"},
+   {"label": "expense report approval", "message_id": "williams-w3/sent_items/91", "quote": "The following reports have been waiting for your approval for more than 4 days.", "signal": "stall"},
+   {"label": "purchase requisition processing", "message_id": "giron-d/inbox/482", "quote": "Nobody wants to touch it and it just sits with me.", "signal": "stall"},
+   {"label": "monthly position confirmation", "message_id": "farmer-d/logistics/3221", "quote": "Please pull your own meters out of this and confirm back to me by close of business Thursday.", "signal": "instance"},
+   {"label": "fixed forward gas purchase", "message_id": "giron-d/inbox/389", "quote": "Would you check with the traders on the price qoutes for 1,000 per day at Ventura.", "signal": "instance"},
+   {"label": "customer request routing", "message_id": "lokay-m/inbox/44", "quote": "If not, please let me know so that I can pass it on to someone else.", "signal": "handoff"},
+   {"label": "deal ticket reference handoff", "message_id": "williams-w3/sent_items/79", "quote": "The Enpower deal #'s for the Sunday deal is as follows:", "signal": "instance"},
+   {"label": "deal ticket entry", "message_id": "giron-d/inbox/395", "quote": "Bonnie said that we needed to wait until she could see all of the deal tickets in Sitara.", "signal": "stall"},
+   {"label": "standards document revision", "message_id": "farmer-d/logistics/19", "quote": "Put together a rec form and data dictionaries and bring back next meeting and vote.", "signal": "handoff"}
+ ]}

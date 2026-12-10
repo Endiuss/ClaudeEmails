@@ -1,0 +1,223 @@
+{
+  "batch_id": "76f24962b6f53b9c",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "congestion revenue settlement",
+      "label_key": "congestion revenue settlement",
+      "signal": "instance",
+      "note": "",
+      "quote": "We have recieved significant amounts of congestion revenue on real-time for 11/13. Please use the inc sheet or CAPS to settle in the morning.",
+      "message_id": "williams-w3/sent_items/96",
+      "seen_in_message_id": "williams-w3/sent_items/96",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue settlement",
+      "label_key": "congestion revenue settlement",
+      "signal": "instance",
+      "note": "",
+      "quote": "You can find HE 10 through 18 at the bottom of the November Service Sheet.",
+      "message_id": "williams-w3/sent_items/89",
+      "seen_in_message_id": "williams-w3/sent_items/89",
+      "section": "own"
+    },
+    {
+      "label": "daily imbalance check",
+      "label_key": "daily imbalance check",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Darron has owned the daily imbalance check since March.",
+      "message_id": "williams-w3/sent_items/526",
+      "seen_in_message_id": "williams-w3/sent_items/526",
+      "section": "own"
+    },
+    {
+      "label": "daily imbalance check",
+      "label_key": "daily imbalance check",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The daily imbalance check is Bill's and has been since the reorg.",
+      "message_id": "giron-d/inbox/483",
+      "seen_in_message_id": "giron-d/inbox/483",
+      "section": "own"
+    },
+    {
+      "label": "purchase requisition processing",
+      "label_key": "purchase requisition processing",
+      "signal": "stall",
+      "note": "",
+      "quote": "And between you and me the purchase requisition process eats half my week, every single week.",
+      "message_id": "giron-d/inbox/482",
+      "seen_in_message_id": "giron-d/inbox/482",
+      "section": "own"
+    },
+    {
+      "label": "nightly counterparty checkout",
+      "label_key": "nightly counterparty checkout",
+      "signal": "instance",
+      "note": "",
+      "quote": "You must check out with all major marketers and utilities each night.",
+      "message_id": "williams-w3/sent_items/86",
+      "seen_in_message_id": "williams-w3/sent_items/86",
+      "section": "own"
+    },
+    {
+      "label": "schedule confirmation tool change",
+      "label_key": "schedule confirmation tool change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Lotus Notes is being phased out of operation, and we are working with the Enpower team in Houston to develop a discussion database similar to the one we currently use in Notes.",
+      "message_id": "williams-w3/sent_items/86",
+      "seen_in_message_id": "williams-w3/sent_items/86",
+      "section": "own"
+    },
+    {
+      "label": "system outage blocking scheduling",
+      "label_key": "system outage blocking scheduling",
+      "signal": "stall",
+      "note": "",
+      "quote": "During the shutdown deal entry and scheduling that are essential to trading activities will be afffected.",
+      "message_id": "williams-w3/sent_items/83",
+      "seen_in_message_id": "williams-w3/sent_items/83",
+      "section": "quoted"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "stall",
+      "note": "",
+      "quote": "The following reports have been waiting for your approval for more than 4 days.",
+      "message_id": "williams-w3/sent_items/91",
+      "seen_in_message_id": "williams-w3/sent_items/91",
+      "section": "quoted"
+    },
+    {
+      "label": "system access blocking approvals",
+      "label_key": "system access blocking approvals",
+      "signal": "stall",
+      "note": "",
+      "quote": "Could you look into my concur expense login/password.",
+      "message_id": "williams-w3/sent_items/91",
+      "seen_in_message_id": "williams-w3/sent_items/91",
+      "section": "own"
+    },
+    {
+      "label": "meter position confirmation",
+      "label_key": "meter position confirmation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please pull your own meters out of this and confirm back to me by close of business Thursday.",
+      "message_id": "farmer-d/logistics/3221",
+      "seen_in_message_id": "farmer-d/logistics/3221",
+      "section": "own"
+    },
+    {
+      "label": "attachment delivery workaround",
+      "label_key": "attachment delivery workaround",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Pasting the full month position below since the attachment keeps bouncing off the gateway.",
+      "message_id": "farmer-d/logistics/3221",
+      "seen_in_message_id": "farmer-d/logistics/3221",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination cut resale",
+      "label_key": "pipeline nomination cut resale",
+      "signal": "instance",
+      "note": "",
+      "quote": "Reliant informed us that Domtar was not taking gas, and we had to get an additional 10/d for the weekend off their system.",
+      "message_id": "giron-d/inbox/395",
+      "seen_in_message_id": "giron-d/inbox/395",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket entry delay",
+      "label_key": "deal ticket entry delay",
+      "signal": "stall",
+      "note": "",
+      "quote": "Bonnie said that we needed to wait until she could see all of the deal tickets in Sitara.",
+      "message_id": "giron-d/inbox/395",
+      "seen_in_message_id": "giron-d/inbox/395",
+      "section": "own"
+    },
+    {
+      "label": "request handoff between desks",
+      "label_key": "request handoff between desks",
+      "signal": "handoff",
+      "note": "",
+      "quote": "If not, please let me know so that I can pass it on to someone else.",
+      "message_id": "lokay-m/inbox/44",
+      "seen_in_message_id": "lokay-m/inbox/44",
+      "section": "own"
+    },
+    {
+      "label": "deal entry business practice change",
+      "label_key": "deal entry business practice change",
+      "signal": "instance",
+      "note": "",
+      "quote": "EpmiCalPool deals have a $0 price in the buy and sell portions.",
+      "message_id": "williams-w3/sent_items/88",
+      "seen_in_message_id": "williams-w3/sent_items/88",
+      "section": "own"
+    },
+    {
+      "label": "deal entry report problems",
+      "label_key": "deal entry report problems",
+      "signal": "stall",
+      "note": "",
+      "quote": "Epmicalpool deals continue to provide problems with reports. Please see me with any questions.",
+      "message_id": "williams-w3/sent_items/88",
+      "seen_in_message_id": "williams-w3/sent_items/88",
+      "section": "own"
+    },
+    {
+      "label": "trader system access request",
+      "label_key": "trader system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I would like to obtain Global Trader ID's for the following traders on the Short Term West Hourly desk in Portland, Oregon.",
+      "message_id": "williams-w3/sent_items/80",
+      "seen_in_message_id": "williams-w3/sent_items/80",
+      "section": "own"
+    },
+    {
+      "label": "price quote request to traders",
+      "label_key": "price quote request to traders",
+      "signal": "instance",
+      "note": "",
+      "quote": "Would you check with the traders on the price qoutes for 1,000 per day at Ventura.",
+      "message_id": "giron-d/inbox/389",
+      "seen_in_message_id": "giron-d/inbox/389",
+      "section": "own"
+    },
+    {
+      "label": "average price report build",
+      "label_key": "average price report build",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded.",
+      "message_id": "williams-w3/sent_items/75",
+      "seen_in_message_id": "williams-w3/sent_items/75",
+      "section": "own"
+    },
+    {
+      "label": "deal reference handoff",
+      "label_key": "deal reference handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The Enpower deal #'s for the Sunday deal is as follows:",
+      "message_id": "williams-w3/sent_items/79",
+      "seen_in_message_id": "williams-w3/sent_items/79",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 21,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "d88ffb1c1942f54dee67c55fe457a393dad31a497f993dbce23a79ac429114c8",
+  "attempts": 1
+}

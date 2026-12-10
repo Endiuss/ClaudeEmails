@@ -1,0 +1,294 @@
+{
+  "batch_id": "6f8ab54b81ec3d34",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Due to loss of production from the SG Marshall leases, a nom change from 3,300 to 2,400 mmbtu/d at HPL Meter 98-6296 delivery @ HPL Thompsonville (PG&E Meter 834134) will be effective May 27, 2000.",
+      "message_id": "farmer-d/logistics/1151",
+      "seen_in_message_id": "farmer-d/logistics/1151",
+      "section": "quoted"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "We have received a revised nomination as follows:",
+      "message_id": "farmer-d/logistics/1161",
+      "seen_in_message_id": "farmer-d/logistics/1161",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Will you approve revising the volume in Unify down to 2,300?",
+      "message_id": "farmer-d/logistics/1163",
+      "seen_in_message_id": "farmer-d/logistics/1163",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please advise if you want me to adjust.",
+      "message_id": "farmer-d/logistics/1239",
+      "seen_in_message_id": "farmer-d/logistics/1239",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "This is to nominate 33,450 mmbtu/d into Eastrans for GD 6/22/2000 forward.",
+      "message_id": "farmer-d/logistics/1222",
+      "seen_in_message_id": "farmer-d/logistics/1222",
+      "section": "quoted"
+    },
+    {
+      "label": "deal ticket extension request",
+      "label_key": "deal ticket extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please extend deal ticket 274443 for cover this?",
+      "message_id": "farmer-d/logistics/1158",
+      "seen_in_message_id": "farmer-d/logistics/1158",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket extension request",
+      "label_key": "deal ticket extension request",
+      "signal": "rework",
+      "note": "",
+      "quote": "Can you please extend deal (one more time for me) for 5/31/2000.",
+      "message_id": "farmer-d/logistics/1174",
+      "seen_in_message_id": "farmer-d/logistics/1174",
+      "section": "own"
+    },
+    {
+      "label": "allocation discrepancy check",
+      "label_key": "allocation discrepancy check",
+      "signal": "instance",
+      "note": "",
+      "quote": "Sean in Gas Control called and said meter 9687 was flowing approx. 16,000 mmbtu/day.",
+      "message_id": "farmer-d/logistics/1169",
+      "seen_in_message_id": "farmer-d/logistics/1169",
+      "section": "own"
+    },
+    {
+      "label": "gas cut notification",
+      "label_key": "gas cut notification",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I will enter in MOPS as estimates.",
+      "message_id": "farmer-d/logistics/1182",
+      "seen_in_message_id": "farmer-d/logistics/1182",
+      "section": "own"
+    },
+    {
+      "label": "deal contract attachment",
+      "label_key": "deal contract attachment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Apply deal 269123 to contract 012-27049-201.",
+      "message_id": "farmer-d/logistics/1184",
+      "seen_in_message_id": "farmer-d/logistics/1184",
+      "section": "own"
+    },
+    {
+      "label": "allocation discrepancy check",
+      "label_key": "allocation discrepancy check",
+      "signal": "rework",
+      "note": "",
+      "quote": "Meter 6757 is done, redraft your invoice for both months and let me know if this meter is still an issue.",
+      "message_id": "farmer-d/logistics/1178",
+      "seen_in_message_id": "farmer-d/logistics/1178",
+      "section": "own"
+    },
+    {
+      "label": "deal entry request",
+      "label_key": "deal entry request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you please create a deal for this?",
+      "message_id": "farmer-d/logistics/1221",
+      "seen_in_message_id": "farmer-d/logistics/1221",
+      "section": "own"
+    },
+    {
+      "label": "deal entry request",
+      "label_key": "deal entry request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please add a spot sale for Feb 21 at $5.16 for 5K.",
+      "message_id": "farmer-d/logistics/199",
+      "seen_in_message_id": "farmer-d/logistics/199",
+      "section": "quoted"
+    },
+    {
+      "label": "deal entry request",
+      "label_key": "deal entry request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please add a deal in March for 17, 18, & 19th for 5,000 a day at HSC GD -.03",
+      "message_id": "farmer-d/logistics/165",
+      "seen_in_message_id": "farmer-d/logistics/165",
+      "section": "own"
+    },
+    {
+      "label": "allocation discrepancy check",
+      "label_key": "allocation discrepancy check",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please verify CP&L back to the first of June.",
+      "message_id": "farmer-d/logistics/1191",
+      "seen_in_message_id": "farmer-d/logistics/1191",
+      "section": "own"
+    },
+    {
+      "label": "allocation discrepancy check",
+      "label_key": "allocation discrepancy check",
+      "signal": "rework",
+      "note": "",
+      "quote": "This one has been corrected.",
+      "message_id": "farmer-d/logistics/1194",
+      "seen_in_message_id": "farmer-d/logistics/1194",
+      "section": "own"
+    },
+    {
+      "label": "allocation discrepancy check",
+      "label_key": "allocation discrepancy check",
+      "signal": "stall",
+      "note": "",
+      "quote": "Do you have any information on this?",
+      "message_id": "farmer-d/logistics/1241",
+      "seen_in_message_id": "farmer-d/logistics/1241",
+      "section": "own"
+    },
+    {
+      "label": "intercompany imbalance cleanup",
+      "label_key": "intercompany imbalance cleanup",
+      "signal": "handoff",
+      "note": "",
+      "quote": "All of these issues need to be resolved during the month of June.",
+      "message_id": "farmer-d/logistics/1187",
+      "seen_in_message_id": "farmer-d/logistics/1187",
+      "section": "own"
+    },
+    {
+      "label": "monthly activity survey",
+      "label_key": "monthly activity survey",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please return these surveys to Shari Mao by end of day Friday, June 2.",
+      "message_id": "farmer-d/logistics/1155",
+      "seen_in_message_id": "farmer-d/logistics/1155",
+      "section": "own"
+    },
+    {
+      "label": "monthly activity survey",
+      "label_key": "monthly activity survey",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached please find the Activity Survey for the month of June, 2000.",
+      "message_id": "farmer-d/logistics/1244",
+      "seen_in_message_id": "farmer-d/logistics/1244",
+      "section": "own"
+    },
+    {
+      "label": "monthly activity survey",
+      "label_key": "monthly activity survey",
+      "signal": "stall",
+      "note": "",
+      "quote": "So everyone, please get your info in ASAP.",
+      "message_id": "farmer-d/logistics/1188",
+      "seen_in_message_id": "farmer-d/logistics/1188",
+      "section": "own"
+    },
+    {
+      "label": "monthly activity survey",
+      "label_key": "monthly activity survey",
+      "signal": "handoff",
+      "note": "",
+      "quote": "These are the only stats that we need for now.",
+      "message_id": "farmer-d/logistics/1190",
+      "seen_in_message_id": "farmer-d/logistics/1190",
+      "section": "own"
+    },
+    {
+      "label": "monthly accrual breakdown",
+      "label_key": "monthly accrual breakdown",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is a breakdown by day of all of the counterparties.",
+      "message_id": "farmer-d/logistics/1215",
+      "seen_in_message_id": "farmer-d/logistics/1215",
+      "section": "own"
+    },
+    {
+      "label": "monthly volumetric variance report",
+      "label_key": "monthly volumetric variance report",
+      "signal": "instance",
+      "note": "",
+      "quote": "It's that time again for the monthly and quarterly volumetric explanations!",
+      "message_id": "farmer-d/logistics/1210",
+      "seen_in_message_id": "farmer-d/logistics/1210",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 22,
+      "reason": "message_not_in_batch",
+      "item": {
+        "label": "system book setup request",
+        "message_id": "farmer-d/logistics/772",
+        "quote": "Please add the following book to Tagg:",
+        "signal": "instance"
+      }
+    },
+    {
+      "index": 23,
+      "reason": "message_not_in_batch",
+      "item": {
+        "label": "system book setup request",
+        "message_id": "farmer-d/logistics/769",
+        "quote": "Befire a book can be added to TAGG, it has to be added to Global Counterparty.",
+        "signal": "handoff"
+      }
+    },
+    {
+      "index": 24,
+      "reason": "message_not_in_batch",
+      "item": {
+        "label": "system book setup request",
+        "message_id": "farmer-d/logistics/755",
+        "quote": "I wanted to show you when I sent this and how long it took to set it up.",
+        "signal": "stall"
+      }
+    },
+    {
+      "index": 25,
+      "reason": "message_not_in_batch",
+      "item": {
+        "label": "origination credit mismatch",
+        "message_id": "farmer-d/logistics/765",
+        "quote": "We recognized a total of $9,488 of Orig last night.",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 28,
+  "failure_rate": 0.1429,
+  "needs_retry": false,
+  "rejected_total": 4,
+  "extract_sha": "b598fee5a279c9bfc8cc1cae7b0d4a918341f207a893344636de797cef7e888d",
+  "attempts": 1
+}

@@ -1,0 +1,1144 @@
+=== MESSAGE id=williams-w3/sent_items/5
+Date: 2002-01-31T12:29:51-08:00 | From: bill.williams@enron.com | To: theresa.villeggiante@enron.com
+Subject: RE:
+--- own text ---
+Sure,
+The other members in the real-time group are:
+Ryan Slinger
+Geir Solberg
+Holden Salisbury
+Bert Meyers
+Craig Dean
+Casey Anderson
+Mike Mier
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Villeggiante, Theresa  
+Sent:	Thursday, January 31, 2002 8:28 AM
+To:	Williams III, Bill
+Subject:	RE: 
+
+No problem, is it possible for you to give me a list of names as I am not sure who does what just yet.
+
+Thanks,
+Theresa
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Thursday, January 31, 2002 8:27 AM
+To:	Villeggiante, Theresa
+Subject:	RE: 
+
+
+Theresa,
+Could you add DL-Portland Shift to this distribution. I would like the guys in Real-Time to be able to see this information when they come in.
+Thanks,
+Bill
+ -----Original Message-----
+From: 	Villeggiante, Theresa  
+Sent:	Thursday, January 31, 2002 7:44 AM
+To:	Badeer, Robert; Buerkle, Jim; Calger, Christopher F.; Clark, Ed; Donovan, Terry W.; Driscoll, Michael M.; Eriksson, Fredrik; Etringer, Michael; Gilbert, Jim; Hall, Steve C. (Legal); Lackey, Chris; Motley, Matt; Nelson, Kourtney; Page, Jonalan; Perry, Todd; Rosman, Stewart; Sarnowski, Julie; Shields, Jeff; Slaughter, Jeff G.; Swerzbin, Mike; Thomas, Jake; Thome, Stephen; Van houten, Maria; Wente, Laura; Williams III, Bill
+Subject:	
+
+ << File: gasdaily.01.31.2002.pdf >>  << File: powerdaily.01.31.2002.pdf >>
+=== MESSAGE id=williams-w3/inbox/66
+Date: 2002-01-31T13:05:02-08:00 | From: enron_update@concureworkplace.com | To: bwillia5@enron.com
+Subject: <<Concur Expense Document>> - Anderson, John 1/31/02
+--- own text ---
+The following expense report is ready for approval:
+
+Employee Name: John C. Anderson
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Anderson, John  1/31/02
+Report Total: $86.00
+Amount Due Employee: $86.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com
+=== MESSAGE id=williams-w3/inbox/141
+Date: 2002-01-31T13:10:30-08:00 | From: bill.williams@enron.com | To: julie.clyatt@enron.com, bill.williams@enron.com
+Subject: RE: Final Benefits Memo
+--- own text ---
+Julie - thanks very much for the information - and I do wish it pertained to me.  But I believe you want bill.williams.III@enron.com rather than me (his Dad).
+I'm with the ENA - Estate, Bill III is with UBS.  Please replace my address with his.
+
+I will forward this to him.
+
+Cheers
+Bill W. (The Elder)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Clyatt, Julie  
+Sent:	Thursday, January 31, 2002 8:34 AM
+To:	Allen, Thresa A.; Anderson, John; Bailey, Debra; Batrak, Genady; Baughman Jr., Don; Beck, Sally; Belmont, Michael; Bennett, Stephen W.; Bentley, Corry; Berger, Michael; Bharathi, Jaikishore; Bir, Marc; Blaylock Jr., Samuel; Boudreaux, Lori; Bowling, Chris; Brewer, Charles; Burleigh, Matt; Burnett, Lisa; Burra, Raghu; Calcagno, Suzanne; Cash, Michelle; Cashion, Jim; Champion, Andrew; Chang, Fran; Charbonnet, Clement; Chen, Alan; Cheung, Cecilia; Chitradurga, Sundar; Choate, Jason; Clark, Cynthia; Comnes, Alan; Cutsforth, Diane; Dahlke, Andrea; Dang, Ricky; Dasovich, Jeff; Dattani, Nayan; Davis, Angela; Davis, Patrick; Day, Smith L.; Dean, Craig; Dewett, Laura; Dhansinghani, Ajit; Dinh, Christine; Docwra, Anna M.; Dronet, David; D'Souza, Romeo; Dua, Jatinder; Dunton, Heather; Durham, Kim; Elbertson, Janette; Errigo, Joe; Evans, Casey; Fitzgerald, Genia; Fortney, Bill; Gadhavi, Vijay; Garcia, Miguel L.; Gilbert, Scotty; Govindasamy, Sivakumar; Gupta, Sanjeev; Haedicke, Mark E.; Hall, Steve C. (Legal); Hanse, Patrick; Harrell, Dan; Hawthorn, Andrew; Hayden, Frank; Heard, Marie; Hennessy, Sonia; Henry, Jane Hilburn; Hillier, Bob; Hodge, Jeffrey T.; Huntley, Kelley; Invedy, Tantra; Ji, George; Jones, Tana; Kandaswamy, Bala; Kannantha, Sudheer; Kasaru, Narasim; Kinkead, Mark; Kinser, John; Kitchen, Louise; Koehler, Anne C.; Krishnaswamy, Jayant; Kyle-Watson, Terris; Lallani, Moyez; Lattupa
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/inbox/65
+Date: 2002-01-31T13:19:22-08:00 | From: doug.gilbert-smith@enron.com | To: bill.williams@enron.com
+Subject: ERCOT opportunities
+--- own text ---
+Bill,
+
+As per our conversation today, I am sending you an outline of what we intend to be doing in Ercot and in particular on the real-time desk. For 2002 Ercot is split into 4 zones with TCRs between 3 of the zones. The zones are fairly diverse from a supply/demand perspective. Ercot has an average load of 38,000 MW, a peak of 57,000 MW with a breakdown of 30% industrial, 30% commercial and 40% residential. There are already several successful aggregators that are looking to pass on their wholesale risk to a credit-worthy QSE (Qualified Scheduling Entity). 
+
+Our expectation is that we will be a fully qualified QSE by mid-March with the APX covering us up to that point. Our initial on-line products will include a bal day and next day financial product. (There is no day ahead settlement in this market). There are more than 10 industrial loads with greater than 150 MW concentrated at single meters offering good opportunities for real-time optimization. Our intent is to secure one of these within the next 2 months.
+
+I have included some price history to show the hourly volatility and a business plan to show the scope of the opportunity. In addition, we have very solid analytics that use power flow simulations to map out expected outcomes in the real-time market.
+
+The initial job opportunity will involve an analysis of the real-time market as it stands today with a view to trading around our information. This will also drive which specific assets we approach to manage. As we are loosely combining our Texas gas and Ercot power desks our information flow will be superior and I believe we will have all the tools needed for a successful real-time operation.
+
+Let me know if you have any further questions.
+
+Thanks,
+
+Doug
+=== MESSAGE id=williams-w3/inbox/64
+Date: 2002-01-31T13:36:00-08:00 | From: julie.clyatt@enron.com | To: a..allen@enron.com, john.anderson@enron.com, debra.bailey@enron.com, genady.batrak@enron.com, don.baughman@enron.com (+165 more)
+Subject: Urgent - Drugs Test Reminder
+--- own text ---
+Records indicate that there are a significant number of employees who have yet to have a drug test.
+
+Here are the details of the locations in Houston, Portland and other locations.
+
+Please attend one as soon as possible to avoid delays in your your onboarding and payroll processing.
+
+
+HR
+=== MESSAGE id=lokay-m/sent_items/78
+Date: 2002-01-31T13:48:40-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: Well now there's a song about it...l
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Ott, Shana [mailto:Shana.Ott@ElPaso.com]
+Sent: Thursday, January 31, 2002 3:33 PM
+To: Lokay, Michelle
+Subject: FW: Well now there's a song about it...l
+
+
+
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso 
+Corporation are confidential and intended solely for the 
+use of the individual or entity to whom they are addressed. 
+If you have received this email in error please notify the 
+sender.
+******************************************************************
+=== MESSAGE id=williams-w3/inbox/63
+Date: 2002-01-31T14:05:03-08:00 | From: enron_update@concureworkplace.com | To: bwillia5@enron.com
+Subject: <<Concur Expense Document>> - Mier, Michael 1/31/02
+--- own text ---
+The following expense report is ready for approval:
+
+Employee Name: Michael G. Mier
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Mier, Michael  1/31/02
+Report Total: $91.00
+Amount Due Employee: $91.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com
+=== MESSAGE id=williams-w3/inbox/62
+Date: 2002-01-31T14:18:20-08:00 | From: jill.chatterton@enron.com | To: tom.alonso@enron.com, robert.badeer@enron.com, tim.belden@enron.com, sean.crandall@enron.com, m..driscoll@enron.com (+7 more)
+Subject: FW: Energy Market Report - 01/30/02
+--- own text ---
+Subject: Energy Market Report - 01/30/02
+
+
+Energy Market Report
+Wednesday, January 30, 2002
+
+*See attached pdf file.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+January 30, 2002 for January 31, 2002
+
+Peak(Heavy)
+                   Low      Change     High     Change
+NW/N. Rockies     18.90      0.00     20.50      1.00
+Mid-Columbia      18.90      0.00     20.50      1.00
+COB               21.25      0.25     22.95      0.95
+N. California     23.50      0.00     25.25      1.00
+Midway/Sylmar       NA        NA        NA        NA
+S. California     23.75      0.75     25.50      0.50
+Mead              25.00      0.50     26.25     -0.25
+Palo Verde        23.00     -0.50     26.00      0.50
+Inland SW         23.00     -0.50     26.25     -0.25
+4-Corners         23.75      0.75     26.75      1.50
+Central Rockies   20.75      0.25     23.50      0.50
+__________________________________________________________
+Off-Peak(Light)
+                   Low      Change     High     Change
+NW/N. Rockies     17.75      0.75     18.75     -0.25
+Mid-Columbia      17.75      0.75     18.75     -0.25
+COB               18.00      0.25     19.50      0.75
+N. California     19.00      0.75     21.00      1.25
+Midway/Sylmar       NA        NA        NA        NA
+S. California     18.50      0.75     21.00      0.50
+Mead              18.25      1.25     21.00      2.00
+Palo Verde        14.75      0.00     17.00      0.50
+Inland SW         14.75      0.00     21.00      2.00
+4-Corners         15.00      0.00     17.00      1.00
+Central Rockies   13.00      1.00     14.50      0.75
+_________________________________________________________
+Going Short for the Shortest Month
+
+Day-ahead electricity prices in the Western U.S. were mostly higher
+Wednesday on continued cold weather.  Some traders also said that rising
+spot gas prices lent support to the daily power market.  "The worst of this
+cold snap appears to be over, but the market will likely take a day or so to
+react," believed one marketer.  According to Weather Derivatives, heating
+demand throughout the West was forecast to fall to below-normal levels over
+the coming weekend, and the latest six-to-ten from the NWS was calling for
+mostly normal temperatures from February 5 through 9.  February contracts
+were trading a buck or two below the dailies at all of the major Western
+hubs on Wednesday.  "Historically, February has been a lighter load month
+than January, and that's why we're heading into the new month with a short
+position," said one matter-of-fact trader.  In other industry news,
+Wednesday's AGA inventory report showed that U.S. gas stocks fell 111 bcf
+last week, right in line with most industry estimates.  Total U.S.
+inventories of 2.294 tcf were still 1.053 tcf, or 85 percent, above last
+year.  Of the 111 bcf taken out of storage last week, 19 were drawn in the
+Western Consuming region.  Total inventories in the West stood at 360 bcf,
+or 71 percent of full.  Western stocks were at 222 bcf the same week a year
+ago, and have averaged 265 bcf over the past five years.
+
+Peak power prices in the Northwest rose marginally for Thursday delivery,
+despite a general sense that the worst of the cold snap was over.  "We were
+a little surprised to see prices rise today because it is supposed to begin
+warming up, and we are fairly bearish heading into February," said one
+Washington-based trader.  Heating demand in the region was forecast to
+steadily drop from 119 percent of normal on Thursday, to 99 percent of
+normal on February 6.  Flow forecasts for Chief Joseph were revised upward
+again on Wednesday, coming in at 115 kcfs Thursday, 110 kcfs Friday, 80 kcfs
+Saturday, 65 kcfs Sunday, 110 kcfs Monday and Tuesday, and 105 kcfs next
+Wednesday.  In unit news, Bridger #4 (520 MW) was shut Wednesday morning due
+to a plugged boiler.  While no ETR was given for the Wyoming-based unit,
+sources familiar with thermal plants said such a problem is usually fixed in
+48 hours or less.  While Colstrip #3 (700 MW) remained down with no official
+ETR, some parties believed it would not return until February 9.
+
+Amid continued below-normal forecasts for Thursday and stronger natural gas
+values at the SoCal border, day-ahead electricity prices for delivery on the
+last day of January gained ground in the Golden State.  Traders noted that
+spot gas and light load prices were particularly strong.  "I was surprised
+that gas was strong today.  The forecasts are warming gradually though, so
+gas should start to ease soon and electricity prices should fall off," said
+one California trader.  Prices at COB settled higher on Wednesday, with
+heavy load deals heard between 21.25 and 22.95$/MWh and light load changing
+hands from 18 to 19.5.  "We saw an opportunity to make some money at COB
+today," said one Western dealer.  February COB lingered about 2$/MWh cheaper
+than the dailies, with peak products heard trading near 20$/MWh and off-peak
+pieces reportedly going through from 16.75 to 16.95$/MWh.  Similarly,
+front-month deals at NP15 were heard about a dollar cheaper than the
+dailies, near 22.75$/MWh for heavy load goods.  CAISO reported little change
+in the overall generation landscape on Wednesday, with a difference of less
+than 100 MW off-line to a day ago.  Of note, San Luis (326 MW) exited the
+grid for planned maintenance.  Thursday temperatures were expected to reach
+highs in the low-60s at southern load centers, and about 50 degrees at
+mid-state.  The five-day forecast called for gradual warming, with
+temperatures still expected to be about four degrees below normal on Sunday.
+The most current six-to-ten predicted normal temperatures from February 5 to
+9.
+
+While peak power prices in the Southwest dipped by 50 cents on both the high
+and low ends, the bulk of deals were done at slightly higher levels than on
+the previous day.  Continued cold weather and rising spot gas values were
+the main factors lending support to the dailies on Wednesday.  Starting on
+Friday, heating demand in the desert region was forecast to drop sharply,
+dipping to below-normal levels by February 3.  Peak electricity prices at
+Palo Verde ranged from 23$/MWh early, to a late-session high of 26$/MWh,
+while February contracts were heard around the 21.65$/MWh mark.  Light load
+goods for Thursday delivery traded from 14.75 to 17$/MWh, while February off
+peak was seeing action near the 14.7$/MWh level.  There were no new outages
+of consequence to report in the Southwest on Wednesday, but looking further
+ahead, Palo Verde #2 (1,270 MW) was scheduled to shut for spring maintenance
+from March 16 through April 20.  Weather forecasts called for gradual
+warming over the coming weekend, and the latest six-to-ten from the NWS was
+predicting normal temperatures from February 5 through 9.
+
+
+
+
+Patrick O'Neill and Jessie Norris
+_________________________________________________________
+
+Western Generating Unit Outages
+
+Current                            Begins          Ends          Reason
+CAISO units <250/6390 total          NA             NA
+planned/unplanned*
+Alamitos #3/320/gas               26-Jan-02         ?            planned
+Alamitos #6/480/gas               20-Jan-02         ?            planned
+Big Creek Project/1020/hydro      28-Jan-02         ?        @710MW, planned
+Bridger #4/520/coal               30-Jan-02     1-Feb-02         repairs*
+Colstrip #3/700/coal              11-Jan-02         ?            repairs
+Corondado #1/395/coal             25-Jan-02     29-Jan-02        tube leak
+Encina #4/303/gas                 12-Jan-02         ?            unplanned
+Etiwanda #4/320/gas               21-Jan-02         ?            planned
+Four Corners #5                   09-Jan-02     14-Mar-02        maintenance
+Grand Coulee #19/600/hydro        10-Dec-01       March          repairs
+Haynes #6/341/gas                 07-Jan-02         ?            planned
+Helms PGP #2/407/hydro            01-Oct-01         ?            planned
+Hyatt/Thermalito/933/hydro        02-Oct-01         ?      @665 MW,
+unplanned
+Moss Landing #7/739/gas           29-Dec-01         ?            planned
+Ormond Beach #1/725/gas           28-Dec-01         ?            planned
+Ormond Beach #2/750/gas           05-Oct-01         ?      @350 MW,
+unplanned
+Pittsburg #6/317/gas              22-Nov-01         ?            planned
+San Luis PGP/326/hydro            30-Jan-02         ?            planned*
+Scattergood #3/445/gas            22-Jan-02         ?            maintenance
+
+Future
+Navajo #2/750/coal                02-Feb-02     25-Feb-02        maintenance
+Palo Verde #2/1270/nuclear        16-Mar-02     20-Apr-02
+maintenance*
+
+For unit owners refer to pdf version.
+*Indicates a change from previous EMR.
+______________________________________________________________________
+
+Eastern Markets Pre-Scheduled Firm Power Prices ($/MWh)
+
+January 30, 2002 for January 31, 2002
+
+Peak (Heavy) in $/MWh
+                 Low     Change   High      Change
+Into Cinergy    16.00    -1.00    18.50     -0.80
+Western PJM     21.20     0.20    22.20      0.70
+Into Entergy    16.00     1.00    17.50      0.35
+Into TVA        16.00     0.25    18.00      1.25
+ERCOT           18.50     1.00    19.25     -0.15
+___________________________________________________________
+Amid expectations of continued warm weather through Friday and a natural gas
+storage report within industry estimates, spot electricity prices were
+mostly steady across the Eastern Interconnect on Wednesday.  Saturday
+predictions called for below-normal temperatures, a break in the bearish
+weather pattern that has been depressing demand and prices for much of
+January.  The AGA weekly natural gas storage report listed a draw of 111
+bcf.  NYMEX Henry Hub natural gas futures were mixed, with March picking up
+1.3 cents to close at 2.08$/mmBtu, while April slipped 0.3 cent to end the
+day at 2.147$/mmBtu.
+
+While revised loads and forecasts met with skepticism from traders in the
+Mid-Atlantic on Wednesday, day-ahead electricity prices climbed slightly
+higher.  "Loads and temperatures were revised upwards today.  There's
+supposed to be some colder weather for the weekend, but bullish forecasts
+have been pushed back all month, so we'll see if the cold actually
+materializes this time," commented one PJM player with a wait-and-see
+attitude.  Western PJM goods for Thursday delivery changed hands between
+21.2 and 22.2$/MWh, with the bulk of deals done around 21.6$/MWh.  LMPs
+gradually increased from 09:00 through 11:30 EST reaching a high of 44$/MWh,
+but averaged only 20.17$/MWh through 15:00 EST.  In unit news, sources said
+Keystone #2 (850 MW) returned to the grid on Wednesday, back from a two-day
+maintenance outage.  High temperatures were expected in the upper-40s to
+low-50s on Thursday, with overnight lows in the 35 to 42-degree range.  The
+latest six-to-ten called for above-normal temperatures from February 5 to 9.
+
+Peak power prices settled lower in the Midwest on Thursday, as continued
+bearish fundamentals took their toll on the ECAR market.  Into Cinergy
+pieces were bought and sold between 16 and 18.5$/MWh, with the low end
+reached in late trade.  No new outages were reported on Thursday, although
+traders continued to speculate that many marginal units were off-line for
+load following.  Temperatures were predicted to be slightly warmer on
+Thursday.  However, the mercury was expected to drop about 15 degrees on
+Friday.  The most current six-to-ten predicted above-normal temperatures
+from February 5 to 9.
+
+With stronger than expected natural gas values, heavy load energy costs
+edged higher in the Southeast on Thursday.  "Prices were bouncing around
+quite a bit today.  It was hard to figure out where things were," commented
+one Entergy dealer.  Other sources said spring maintenance would start to
+affect the market soon, as operators push repairs forward in light of low
+prices and warm weather.  Into Entergy trades were heard between 16 and
+17.5$/M
+[... own text truncated by ingest at 12000 characters ...]
+=== MESSAGE id=williams-w3/inbox/61
+Date: 2002-01-31T14:47:21-08:00 | From: sap_security@enron.com | To: bill.williams@enron.com
+Subject: Your password has been reset
+--- own text ---
+Thank you for using our automated self service password reset option.    
+ 
+The user id and password in SAP (Apollo Production and HR Production), eHRonline, iBuyit and iPayit are all synchronized.  When you reset your password in eHRonline, it automatically synchronizes the password in the other systems.  
+ 
+Please follow the steps to reset and synchronize your passwords.
+ 
+1.        Go to ehronline.enron.com
+2.       Click on the   button
+3.       Enter your User Id (SAP Personnel Number) and temporary password (located at the bottom of this email)
+4.       You will then be asked to change your password
+5.       Enter your new password twice
+6.       Once you have successfully changed your password in eHRonline, you have synchronized your password for SAP (Apollo Production and HR Production), eHRonline, iBuyit and iPayit
+7.       If you were trying to access an application other than eHRonline, close eHRonline and proceed to the desired application.  You will now be able to log in with your NEW password.
+ 
+ THIS IS A GENERATED EMAIL - DO NOT REPLY!
+ 
+IF YOU NEED FURTHER ASSISTANCE, CONTACT THE ISC HELP DESK AT:  713-345-4727
+ 
+The password for your account: P00503927   has been reset to: 13397679  
+ 
+Go to eHRonline now: http://ehronline.enron.com <https://ehronline.enron.com/>
+=== MESSAGE id=williams-w3/sent_items/4
+Date: 2002-01-31T14:54:32-08:00 | From: bill.williams@enron.com | To: john.postlethwaite@enron.com
+Subject: Hourly Traders
+--- own text ---
+John,
+Here are the remaining hourly traders.
+
+Bill Williams
+Ryan Slinger
+Holden Salisbury
+Geir Solberg
+Bert Meyers
+Craig Dean
+Casey Anderson
+Mike Mier
+
+Let me know if you need anything else...
+
+Bill
+=== MESSAGE id=williams-w3/inbox/60
+Date: 2002-01-31T14:59:13-08:00 | From: john.oh@enron.com | To: shift.dl-portland@enron.com, david.steiner@enron.com
+Subject: RE: Profile Error Again
+--- own text ---
+Realtime group-
+This occurs when your H drive is not mapped.  To fix the mapping, follow the instructions at:
+
+http://172.17.172.62/rt/tips/mapHdrive.html
+
+Hope this helps!
+
+John Oh
+Enron North America		503.464.5066
+121 SW Salmon Street		503.701.1160 (cell)
+3WTC 0306			503.464.3740 (fax)
+Portland, OR 97204			John.Oh@Enron.com
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Anderson, John  
+Sent:	Wednesday, January 30, 2002 10:49 PM
+To:	Oh, John
+Subject:	Profile Error Again
+
+I had a problem with CAPS again (profile error).  Last time you said that is was a problem with the mapping of the H: drive.  Login:  janders3
+
+JohnAnderson
+Realtime
+=== MESSAGE id=williams-w3/inbox/59
+Date: 2002-01-31T16:01:05-08:00 | From: tim.belden@enron.com | To: center.dl-portland@enron.com
+Subject: Office Update
+--- own text ---
+Chris and I would like to take this opportunity to update everyone on what has been happening on the floor(s) during the last couple of weeks and what is likely to transpire in the weeks to come.  I'd like to begin by apologizing for the lack of broad e-mail communications or floor meetings over the last couple of weeks.  These have been very hard times and I know that people have wanted information.  It has taken us nearly a week to sort through who will be part of the UBS Warburg team and who continue with Enron.  
+
+In this e-mail I will explain: (1) who will be going to UBS Warburg, (2) who do the people working for Enron work for and what are they expected to do, (3) how will the physical separation between Enron and UBS Warburg happen, and (4) when will the sale of Netco to UBS Warburg be completed.  In addition to Chris Calger and me, the following Portland-based employees have accepted positions with UBS Warburg:
+
+Last Name	First Name	Last Name	First Name	
+Amador	Susan	Oh	John	
+Anderson	John	Platter	M	
+Bulbes	Victor	Postlethwaite	John	
+Chang	Fang-Tzu	Richter	Jeffrey	
+Chatterton	Jill	Robinson	Donald	
+Crandall	Sean	Salisbury	Holden	
+Cutsforth	Diane	Scholtes	Diana	
+Dasovich	Jeff	Semperger	Cara	
+Davidson	Debra	Sheidun	Donna	
+Dean	Craig	Shields	Jeffrey	
+Dunton	Heather	Slinger	Ryan	
+Etringer	Michael	Solberg	Geir	
+Gilbert	Michael "Scotty"	Steiner	David	
+Gustafson	Mollie	Stokley	Marlin "Chris"	
+Hall	Stephen	Swain	Stephen	
+Heizenrader	Timothy	Swerzbin	Michael	
+Kandaswamy	Balachandar	Thomas	Jacob	
+Lackey	Christopher	Thome	Stephen	
+Lee	Eugene	Van Houten	Maria	
+Mallory	Patrick "Chris"	Villeggiante	Theresa	
+McDonald	Michael	Wente	Laura	
+Meyer	James	Williams	William J	
+Meyers	Albert	Woodland	Andrea	
+Mier	Michael	Yoder	Christian	
+Nelson	Kourtney			
+
+While there are a few people who are still making up their minds, the rest of the people in our office will be working for the Enron estate.  It is not entirely clear to me right now what the management team for west power looks like for the Enron estate now.  As I understand it, there are two primary initiatives on the estate side that people in Portland may be a part of.  The first is the disposition of our development projects that are already well under way.  Dave Parquet in San Francisco has been leading this effort together with the Portland asset development team.  This effort has been ongoing since December.  The second is the disposition of our west power commodity positions.  Jim Fallon is in charge of this for the entire company.  People working on this for Jim include Don Miller, Paul Racicot, Brad Richter, Ed Baughman among others.  I have placed a call to Jim and to Paul to get advice on how people in Portland should proceed.  I would recommend talking to Ed, Brad, Paul, or Don to get direction.  I have placed a call to several of these people to get direction and am waiting for a response.  I am hopeful that they will designate a lead person in Portland to coordinate the power procurement and delivery efforts.
+
+As most of you know, the physical separation between UBS Warburg and Enron has already begun.  People who will continue to work for Enron will be located on the 4th Floor, while UBS Warburg will occoupy the 3rd Floor.  We hope to make the moves to the 4th Floor by the end of this week.  Moves within the 3rd Floor will take place the following week.
+
+The UBS Warburg transaction is subject to one last pro forma regulatory hurdle.  While I don't have an exact date, I am told that it will likely be on or about February 6th.
+
+Finally, I want to once again thank everyone for their help and cooperation over the last few weeks.  These have been really horrible times as the Enron story continues to unfold in the news at the same time that people are finding out about their future with Enron and UBS.  I know that this hasn't been easy for anyone.  I am deeply saddened overseeing the breakup of the awesome team that we have put together.  Whether you are going to UBS, remaining with Enron, or leaving the company, I wish everyone who worked on this team the best in their future endeavors.  It has been a distinct honor to work with each and every one of you.
+
+Regards,
+Tim
+=== MESSAGE id=williams-w3/inbox/58
+Date: 2002-01-31T17:50:08-08:00 | From: alan.comnes@enron.com | To: center.dl-portland@enron.com, tim.belden@enron.com
+Subject: RE: Office Update
+--- own text ---
+Just so there's no confusion: I, too, have accepted a position with UBS Warburg to be a part of its regulatory affairs team.
+
+Alan Comnes
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Belden, Tim  
+Sent:	Thursday, January 31, 2002 12:01 PM
+To:	DL-Portland World Trade Center
+Subject:	Office Update
+
+Chris and I would like to take this opportunity to update everyone on what has been happening on the floor(s) during the last couple of weeks and what is likely to transpire in the weeks to come.  I'd like to begin by apologizing for the lack of broad e-mail communications or floor meetings over the last couple of weeks.  These have been very hard times and I know that people have wanted information.  It has taken us nearly a week to sort through who will be part of the UBS Warburg team and who continue with Enron.  
+
+In this e-mail I will explain: (1) who will be going to UBS Warburg, (2) who do the people working for Enron work for and what are they expected to do, (3) how will the physical separation between Enron and UBS Warburg happen, and (4) when will the sale of Netco to UBS Warburg be completed.  In addition to Chris Calger and me, the following Portland-based employees have accepted positions with UBS Warburg:
+
+Last Name	First Name	Last Name	First Name	
+Amador	Susan	Oh	John	
+Anderson	John	Platter	M	
+Bulbes	Victor	Postlethwaite	John	
+Chang	Fang-Tzu	Richter	Jeffrey	
+Chatterton	Jill	Robinson	Donald	
+Crandall	Sean	Salisbury	Holden	
+Cutsforth	Diane	Scholtes	Diana	
+Dasovich	Jeff	Semperger	Cara	
+Davidson	Debra	Sheidun	Donna	
+Dean	Craig	Shields	Jeffrey	
+Dunton	Heather	Slinger	Ryan	
+Etringer	Michael	Solberg	Geir	
+Gilbert	Michael
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/79
+Date: 2002-02-01T08:17:21-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 01/28-02/01
+--- own text ---
+Transwestern's average deliveries to California were 1058 MMBtu/d (97%), with San Juan lateral throughput at 864 MMBtu/d.  Total East deliveries averaged 306 MMBtu/d.  
+
+El Paso's average deliveries to California were 1994 MMBtu/d (68%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 598 MMBtu/d (55%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 909 MMBtu/d (73%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 487 MMBtu/d (90%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.18 (+.025)
+	PG&E, large pkgs	  2.18 (+.05)
+	TW San Juan		  n/a   
+	TW Permian		  2.07 (+.085)
+=== MESSAGE id=giron-d/inbox/35
+Date: 2002-02-01T09:35:48-08:00 | From: elena.chilkina@enron.com | To: c..giron@enron.com, greg.couch@enron.com, patrick.ryder@enron.com, tom.moran@enron.com, bjorn.hagelmann@enron.com (+4 more)
+Subject: Financial Gas
+--- own text ---
+HI:
+
+Thank you for a productive meeting this morning! Per our discussion, we will need Risk and Credit Aggregation to pull the same Post IDs in order to have counterparties $ exposure to reconcile. In addition, corporations and its divisions should be matched to arrive to the similar counterparty list, as well as the decision should be made on whether to include ENA Affiliates for this particular exercise. 
+
+Below is the contact information:
+
+Ed McMichael	(cell) 713.582.8379
+Louis DiCarlo 	(cell) 713.444.9138
+Elena Chilkina	(cell) 713.302.2619
+
+Have a great weekend,
+
+Elena and Louis
+
+Elena E. Chilkina
+Enron Americas
+713.853.4305
+=== MESSAGE id=giron-d/inbox/34
+Date: 2002-02-01T11:36:27-08:00 | From: s..shively@enron.com | To: c..giron@enron.com
+Subject: FW: P&L responsibility
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Shively, Hunter S.  
+Sent:	Thursday, January 31, 2002 4:31 PM
+To:	Gorny, Vladimir
+Subject:	P&L responsibility
+
+
+P&L Responsibility 
+
+
+Midcontinent Region
+
+Andy Lewis - Basis and Gas Daily
+                    PEPL, ANR-ok, NNG-Demarc, NNG-Vent, NGPL-midcon
+
+Jason Williams - Cash trading and index
+                    PEPL, ANR-ok, NNG-Demarc, NNG-Vent, NGPL-midcon
+
+
+
+Market Area
+
+Hunter Shively - Basis and Gas Daily
+                        Chicago
+
+Geof Storey - Basis and Gas Daily
+                    Michcon and Dawn
+
+Vladi Pimenov - Cash trading and Index (no VAR)
+                        Chicago
+
+Souad Mahmassani - Cash trading and Index (no VAR)
+                                Michcon and Dawn
+=== MESSAGE id=giron-d/inbox/33
+Date: 2002-02-01T13:00:28-08:00 | From: s..shively@enron.com | To: c..giron@enron.com
+Subject: RE: P&L responsibility
+--- own text ---
+will most likely reside on the east desk
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Friday, February 01, 2002 1:52 PM
+To:	Shively, Hunter S.
+Subject:	RE: P&L responsibility
+
+No Gulf Coast?
+
+DG
+
+ -----Original Message-----
+From: 	Shively, Hunter S.  
+Sent:	Friday, February 01, 2002 1:36 PM
+To:	Giron, Darron C.
+Subject:	FW: P&L responsibility
+
+
+
+ -----Original Message-----
+From: 	Shively, Hunter S.  
+Sent:	Thursday, January 31, 2002 4:31 PM
+To:	Gorny, Vladimir
+Subject:	P&L responsibility
+
+
+P&L Responsibility 
+
+
+Midcontinent Region
+
+Andy Lewis - Basis and Gas Daily
+                    PEPL, ANR-ok, NNG-Demarc, NNG-Vent, NGPL-midcon
+
+Jason Williams - Cash trading and index
+                    PEPL, ANR-ok, NNG-Demarc, NNG-Vent, NGPL-midcon
+
+
+
+Market Area
+
+Hunter Shively - Basis and Gas Daily
+                        Chicago
+
+Geof Storey - Basis and Gas Daily
+                    Michcon and Dawn
+
+Vladi Pimenov - Cash trading and Index (no VAR)
+                        Chicago
+
+Souad Mahmassani - Cash trading and Index (no VAR)
+                                Michcon and Dawn
+=== MESSAGE id=williams-w3/inbox/57
+Date: 2002-02-01T12:31:26-08:00 | From: jill.chatterton@enron.com | To: tom.alonso@enron.com, robert.badeer@enron.com, tim.belden@enron.com, sean.crandall@enron.com, m..driscoll@enron.com (+7 more)
+Subject: FW: Energy Market Report - 01/31/02
+--- own text ---
+Subject: Energy Market Report - 01/31/02
+
+
+Energy Market Report
+Thursday, January 31, 2002
+
+*See attached pdf file.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+January 31, 2002 for February 1 and 2, 2002
+
+Peak(Heavy)
+                   Low      Change     High     Change
+NW/N. Rockies     19.00      0.10     21.00      0.50
+Mid-Columbia      19.00      0.10     21.00      0.50
+COB               21.75      0.50     24.50      1.55
+N. California     23.50      0.00     27.00      1.75
+Midway/Sylmar       NA        NA        NA        NA
+S. California     24.00      0.25     27.45      1.95
+Mead              24.00     -1.00     26.25      0.00
+Palo Verde        23.50      0.50     26.50      0.50
+Inland SW         23.50      0.50     27.25      1.00
+4-Corners         23.25     -0.50     24.50      -2.25
+Central Rockies   21.50      0.75     23.75      0.25
+__________________________________________________________
+Off-Peak(Light)
+                   Low      Change     High     Change
+NW/N. Rockies     17.50     -0.25     19.00      0.25
+Mid-Columbia      17.50     -0.25     19.00      0.25
+COB               18.00      0.00     19.25     -0.25
+N. California     20.25      1.25     22.50      1.50
+Midway/Sylmar       NA        NA        NA        NA
+S. California     20.00      1.50     22.75      1.75
+Mead              19.75      1.50     20.50     -0.50
+Palo Verde        16.75      2.00     19.50      2.50
+Inland SW         16.75      2.00     20.50     -0.50
+4-Corners         16.25      1.25     18.00      1.00
+Central Rockies   14.00      1.00     16.00      1.50
+_________________________________________________________
+SW Left Out in the Cold
+
+Peak power prices in the Western U.S. rose for the typically-discounted
+Friday/Saturday package on continued strong weather-related demand and
+new-month buying.  While temperatures in the Northwest have already begun to
+ease, the Southwest was forecast to remain firmly entrenched in heating
+demand country through Sunday.  Slightly stronger spot gas prices may also
+have lent support to the dailies.  Balance-of-February contracts were still
+trading below the dailies, but most players believed spot electricity prices
+would fall to meet the balance next week as warmer weather prevails.  In
+other industry news, the General Accounting Office (GAO) said Thursday that
+it would sue the White House to try to force Vice President Cheney to
+release documents detailing contacts between corporate executives and the
+administration's energy task force of which Cheney was the chairman.  David
+M. Walker, the comptroller general of the United States and director of the
+accounting office, said he intended to ask a federal judge to order Mr.
+Cheney to give Congress the identities of energy industry executives who
+helped the Bush administration formulate a national energy policy last year,
+detailing the subject that each executive discussed with task force members.
+
+The average price paid for day-ahead heavy load energy in the Northwest rose
+marginally Thursday on the last remnants of the region's most recent cold
+snap, as well as increased demand from the south.  Temperatures had begun to
+abate on Thursday, and the region's major load centers were forecast to
+return to normal territory by Saturday.  The much-anticipated release of the
+February Early Bird Water Supply Forecast from the Northwest River Forecast
+Center showed that supplies in the region had risen from the previous report
+issued on January 9, but remained mostly below normal on the Columbia and
+Snake Rivers.  April through September supply forecasts at The Dalles rose
+from 93 to 97 percent, while Grand Coulee gained one percent to 95 percent
+for the same period.  "The report may show that water supplies are still
+below normal, but there's still plenty of time to beef up these numbers, and
+we're already leaps and bounds ahead of where we were at this time last
+year," said one Northwest trader.  In unit news, a quasi-official ETR for
+Colstrip #3 (700 MW) emerged on Friday, calling for the unit to be back up
+between February 5 and 7.  Since we are talking about a Colstrip unit here,
+we have opted to err on the side of caution and go with the 7th.
+
+Despite the expectation of gradually easing temperatures over the weekend,
+day-ahead power prices firmed up for the Friday/Saturday package in the
+Golden State.  "Gas came up a little and new month jitters had everyone on
+edge," joked one California trader about the day's action.  SP15 saw the
+most strength, with heavy load deals heard between 24 and 27.45$/MWh.
+Similarly, NP15 peak goods changed hands from 24 to 27$/MWh, with the bulk
+of transactions in the 25 to 26$/MWh range.  Traders said BOM was, not
+unexpectedly, still trading at a discount to the dailies.  In political
+news, Governor Davis formally requested a FERC investigation into alleged
+price manipulation by Enron last summer.  Specifically, the Governor accused
+Enron of pushing prices up on long-term contracts.  The CPUC reached an
+agreement with the DWR, which would allow the department to issue bonds to
+repay the California general fund for power purchases it has made.  To date
+the DWR has bought $10 billion worth of electricity, and expects that total
+to reach $18 billion by the end of the year.   On the generation front,
+Alamitos #4 (320 MW) joined off-line sister units #3 and #6 off-line on
+Thursday.  Smaller units Huntington Beach #3 (225 MW) and Southbay #4 (222
+MW) also exited the grid for unplanned and planned maintenance,
+respectively.  Friday and Saturday forecasts called for highs to linger in
+the low-50s mid-state and the low-60s in the south, with overnight lows
+expected to be in the chilly 34 to 41 degree range.  Predictions for the new
+week called for near-normal conditions, and the latest six-to-ten called for
+normal temperatures from February 6 to 10.
+
+As Phoenix residents continued to bask in overnight temperatures in the
+mid-30s, peak power prices continued to rise for the Friday/Saturday combo.
+Temperatures were forecast to start warming up beginning on Sunday,
+prompting traders to expect falling loads and prices next week.  Peak power
+at Palo Verde ranged from 23.5 to 26.5$/MWh, with the bulk of deals going
+through at the 25$/MWh mark.  Light load goods at the Southwest hub gained
+as much as 2.5$/MWh with confirmed transactions anywhere between 16.75 and
+19.5$/MWh.  In unit news, Coronado #1 (395 MW) was still having trouble
+returning from a January 25 tube leak outage, but sources familiar with the
+Arizona-based unit were confident that it would begin to ramp up at 06:00
+MST on Friday (though they weren't willing to put money on it).  The latest
+six-to-ten from the NWS continued to call for normal temperatures to blanket
+the desert region from February 6 through 10.
+
+
+
+Patrick O'Neill and Jessie Norris
+_________________________________________________________
+
+Western Generating Unit Outages
+
+Current                            Begins          Ends          Reason
+CAISO units <250/7406 total          NA             NA
+planned/unplanned*
+Alamitos #3/320/gas               26-Jan-02         ?            planned
+Alamitos #4/320/gas               31-Jan-02         ?            planned*
+Alamitos #6/480/gas               20-Jan-02         ?            planned
+Big Creek Project/1020/hydro      28-Jan-02         ?        @710MW, planned
+Bridger #4/520/coal               30-Jan-02     1-Feb-02         repairs
+Colstrip #3/700/coal              11-Jan-02     07-Feb-02        repairs*
+Corondado #1/395/coal             25-Jan-02     01-Feb-02        tube leak*
+Encina #4/303/gas                 12-Jan-02         ?            unplanned
+Etiwanda #4/320/gas               21-Jan-02         ?            planned
+Four Corners #5                   09-Jan-02     14-Mar-02        maintenance
+Grand Coulee #19/600/hydro        10-Dec-01       March          repairs
+Haynes #6/341/gas                 07-Jan-02         ?            planned
+Helms PGP #2/407/hydro            01-Oct-01         ?            planned
+Hyatt/Thermalito/933/hydro        02-Oct-01         ?      @665 MW,
+unplanned
+Moss Landing #7/739/gas           29-Dec-01         ?            planned
+Ormond Beach #1/725/gas           28-Dec-01         ?            planned
+Ormond Beach #2/750/gas           05-Oct-01         ?      @350 MW,
+unplanned
+Pittsburg #6/317/gas              22-Nov-01         ?            planned
+Scattergood #3/445/gas            22-Jan-02         ?            maintenance
+
+Future
+Navajo #2/750/coal                02-Feb-02     25-Feb-02        maintenance
+Palo Verde #2/1270/nuclear        16-Mar-02     20-Apr-02        maintenance
+
+For unit owners refer to pdf version.
+*Indicates a change from previous EMR.
+______________________________________________________________________
+
+Eastern Markets Pre-Scheduled Firm Power Prices ($/MWh)
+
+January 31, 2002 for February 1, 2002
+
+Peak (Heavy) in $/MWh
+                 Low     Change   High      Change
+Into Cinergy    17.50     1.50    19.85      1.35
+Western PJM     21.70     0.50    22.00     -0.20
+Into Entergy    17.60     1.60    20.25      2.75
+Into TVA        18.50     2.50    20.00      2.00
+ERCOT           18.50     0.00    21.00      1.75
+___________________________________________________________
+With the return of ice storms in the Midwest and generally winter-like
+conditions to the entire East, peak power prices strengthened on Thursday.
+"Prices would have risen even more today, but recent bearish trends have
+prompted a wait-and-see attitude among traders," commented one Cinergy
+dealer.  NYMEX Henry Hub natural gas futures rose on Thursday.  March gained
+5.8 cents to close at 2.138$/mmBtu, while April climbed 4.3 cents to end at
+2.19$/mmBtu.
+
+Expectations of colder weather in the Mid-Atlantic sent day-ahead
+electricity prices higher on Thursday.  Western PJM goods changed hands
+between 21.7 and 22$/MWh, while early deals for Monday delivery were heard
+at 24.25$/MWh.  Traders said fewer Cinergy imports and more New York exports
+were the real movers on Thursday.  Forecasts called for little change on
+Friday, but substantial cooling over the weekend and into the new week.  The
+most current six-to-ten from the NWS called for above-normal temperatures
+for most of PJM and normal conditions along coast from February 6 to 10.
+
+Amid cold weather and winter storms, heavy load energy costs jumped up in
+the Midwest on Thursday.  Into Cinergy pieces for Friday were bought and
+sold between 17.5 and 19.85$/MWh.  "We only saw two trades below 19$/MWh
+today, and most of our volume went through very close to the high end,"
+commented one market player, an explanation echoed by most Cinergy traders
+on Thursday.  Talk also centered on the new MidwestISO that will take over
+transmission responsibilities on Friday.  Pointing to studies by the Edison
+Institute and others, most traders thought any changes to the market would
+happen gradually, and didn't expect any immediate affects on prices.  "The
+new rules will focus on generators for now," said one calm ECAR scheduler.
+Next week deals also rose on Thursday, and were heard mostly between 20.15
+and 20.35$/MWh.  "The near term was modestly stronger today," summed up one
+trader.  In unit news, Rockport (1,300 MW) was reportedly off-line for early
+spring maintenance.  Also of note, ECAR load estimates were up from
+approximately 31,000 for Friday to 34,000 for Monday.  Colder conditions
+finally rolled into ECAR, with forecasts for Friday calling for temperatures
+in the low-30s to mid-40s across most of the region.  The mercury was
+expected to dip more in the new week, and the latest six-to-ten predicted
+mostly above-normal temperatures from February 6 to 10.
+
+Anticipation of a break in the bearish warm weather and rumors of units
+coming off for early spring maintenance lent support to SERC and ERCOT spot
+prices.  Into Entergy deals were heard between 17.6 and 20.25$/MW
+[... own text truncated by ingest at 12000 characters ...]
+=== MESSAGE id=williams-w3/inbox/56
+Date: 2002-02-01T12:40:37-08:00 | From: daniel.diamond@enron.com | To: k..allen@enron.com, tim.belden@enron.com, robert.benson@enron.com, serena.bishop@enron.com, f..brawner@enron.com (+22 more)
+Subject: Waiting on your reply -Stack Users
+--- own text ---
+If you're receiving this email its because we're still waiting on a response from you.  Please reply to this message ASAP.  See below for details.
+
+Thanks,
+
+Dan
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop (stand alone computer).
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank you,
+
+Dan Diamond
+=== MESSAGE id=williams-w3/sent_items/3
+Date: 2002-02-01T13:38:00-08:00 | From: bill.williams@enron.com | To: daniel.diamond@enron.com
+Subject: RE: Waiting on your reply -Stack Users
+--- own text ---
+Through Terminal Server (1).
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Diamond, Daniel  
+Sent:	Friday, February 01, 2002 8:41 AM
+To:	Allen, Phillip K.; Belden, Tim; Benson, Robert; Bishop, Serena; Brawner, Sandra F.; Brodeur, Stephane; Coffing, Timothy; Crandall, Sean; Dorland, Chris; Ermis, Frank; Fischer, Mark; Gay, Randall L.; Griffith, John; Guzman, Mark; Holst, Keith; Mallory, Chris; May, Larry; Mckay, Jonathan; Olsen, Michael; Padron, Juan; Quigley, Dutch; Ring, Andrea; Schneider, Bryce; Storey, Geoff; Thomas, Paul D.; Williams III, Bill; Slinger, Ryan
+Subject:	Waiting on your reply -Stack Users
+
+If you're receiving this email its because we're still waiting on a response from you.  Please reply to this message ASAP.  See below for details.
+
+Thanks,
+
+Dan
+
+We are in the process of confirming that all traders are set up correctly and ready to trade when the system goes live. 
+
+We need to make sure that your Stack Managers are accessing the correct database. In order to do this, we need to know how you access Stack Manager:
+
+1) Through Terminal Server (the one that opens up a desktop within a desktop and it actually appears that you have two Start buttons). 
+or
+2) By opening the Stack Manager directly from your "native" desktop (stand alone computer).
+
+Please reply to this message with either a corresponding "1" or a "2" in the subject field.
+
+If you're not sure which one you have, please contact myself x39673, Teresa Mandola x39807 or Jennifer McQuade x53614 and we'll come by your desk to help you.
+
+Thank yo
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/inbox/55
+Date: 2002-02-01T13:07:56-08:00 | From: enron_update@concureworkplace.com | To: bwillia5@enron.com
+Subject: <<Concur Expense Document>> - Meyers, Bert 2/1/02
+--- own text ---
+The following expense report is ready for approval:
+
+Employee Name: Albert L. Meyers
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Meyers, Bert  2/1/02
+Report Total: $57.50
+Amount Due Employee: $57.50
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com
+=== MESSAGE id=giron-d/inbox/32
+Date: 2002-02-01T13:16:57-08:00 | From: russ.severson@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, scott.palmer@enron.com, d..winfree@enron.com (+1 more)
+Subject: Updating Curve Files for Netco Environment
+--- own text ---
+The curve files for Netco will need to be modified before they are used in the new environment.
+
+
+    1)   On the Publish tab in the Curve File sheet.
+Change the environment name on the 5th row to ermtp
+Change the service name on the 5th row to 7525
+Change the Network Address on the 5th row to ;239.44.16.1;     
+
+2) Then hit the   button on the publish sheet and save the new file.
+If the sheet does not have the button, just save the file, close it, and bring it back up.
+
+3)	Save your curves as normal
+
+4)	Any questions or problems, please give me a call 
+
+
+
+
+
+
+
+<Embedded Picture (Metafile)>
+=== MESSAGE id=giron-d/inbox/31
+Date: 2002-02-01T14:55:41-08:00 | From: robin.rodrigue@enron.com | To: c..giron@enron.com
+Subject: NSS Detail
+--- own text ---
+Darron, 
+
+Here's the detail we discussed.  Let me know if you have any questions.  The tabs labeled NSS1 Deals Killed and NSS2 Deals Killed are the PGL deals that were killed.  The sitara deals to book the 12 Bcf were 1194383, 1194384, 1194385, and 1194386.
+
+Let me know if you have any questions.  
+
+Robin
+=== MESSAGE id=giron-d/inbox/30
+Date: 2002-02-01T18:36:36-08:00 | From: smmayers@attbi.com | To: boehm@enron.com, gbmaverick@yahoo.com, brion@enron.com, jeremybrion@yahoo.com, daughtery@enron.com (+23 more)
+Subject: Fw: Are U a true beer drinker??
+--- own text ---
+Subject: Are U a true beer drinker??
+--- quoted/forwarded text (earlier messages) ---
+> Click on the following link:
+>
+>
+> http://www.chilliman.com/beer_labels_frame.htm
+>
+> __________________________________________________
+> Do You Yahoo!?
+> Great stuff seeking new owners in Yahoo! Auctions!
+> http://auctions.yahoo.com
+>
+=== MESSAGE id=williams-w3/inbox/54
+Date: 2002-02-02T08:03:05-08:00 | From: marketopsrealtimebeep@caiso.com | To: mktstathourahead@caiso.com
+Subject: Path 15
+--- own text ---
+Path 15 S-N flows are near the limit.  BEEP has been put into split region
+mode as of 0400 hours.  BEEP will dispatch in two zones and will produce two
+Ex-Post prices.  Sent by Market Operations, inquiries please call the Real
+Time Desk.
+
+The system conditions described in this communication are dynamic and
+subject to change.  While the ISO has attempted to reflect the most current,
+accurate information available in preparing this notice, system conditions
+may change suddenly with little or no notice.
+=== MESSAGE id=williams-w3/inbox/53
+Date: 2002-02-02T13:26:37-08:00 | From: aevanloon@hotmail.com | To: UNKNOWN
+Subject: Spring Season
+--- own text ---
+Dear Green Roomers,
+
+Registration for the spring season, which starts in April, is just around the corner, and we need to submit money to GPSD.  The cost of the ten-game is $50 per player.  Some of you have already paid $25 or so to Jon for the winter season, which unfortunately did not come to pass.  If I'm not mistaken, the following people have already paid: Jon Gail, Jon Bloomfield, Bill Williams, Jay Flint, Jake Fox, Rick Rezinas, Scott Gates, Scott H (the keeper) , Tristan Brunin, Frank Ma, and Declan.  These people need to pay and additional $25.  $50 for everyone else.
+
+Please give me an email in the next week or two if you plan on playing, and send checks or money to the address below.
+
+Additionally, you are encouraged to recruit solid skill players for the team.  Especially at the beginning of the season, more players is better, and fresh blood is always a way to build the team.
+
+See you all soon,
+Adam Van Loon
+
+
+ _____________________________________________________________________
+
+AVL | 1404 SW Broadway Drive | Portland, OR 97201 | home: 503.223.9636 | work: 503.221.0338
+=== MESSAGE id=williams-w3/inbox/52
+Date: 2002-02-02T17:32:08-08:00 | From: albert.meyers@enron.com | To: bill.williams@enron.com
+Subject: EPE Schedules for Saturday 02/02/02
+--- own text ---
+Bill:
+
+For yet another day we seem to be having problems including all the schedules in our EPE schedule sheet.  Tag 52159 was not included (25mw schedule to LADWP).  I think part of the problem is some counterparties are not including EPMIWE as a PSE.  Fortunately, the dispatchers had the schedule and informed me of the problem.  I then called LADWP and WESCO to checkout with them.  If this did not happen we wouldn't have known what the deal was.
+
+If you have any questions, please give me a call.
+
+Bert
+=== MESSAGE id=giron-d/inbox/29
+Date: 2002-02-04T06:52:35-08:00 | From: d..winfree@enron.com | To: kam.keiser@enron.com, c..giron@enron.com, m..love@enron.com, errol.mclaughlin@enron.com, scott.palmer@enron.com (+2 more)
+Subject: FW: UPDATE: FW: 02-01-2002 Key Points
+--- own text ---
+The messages below can better explain what's going on IT wise... O
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Qavi, Faheem  
+Sent:	Monday, February  4, 2002 8:43 AM
+To:	Winfree, O'Neal D.
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+Oneal,
+
+	Looks like they did not migrate the accounts over the weekend.  We can try again tomorrow to migrate the Netco directory over to the Netco environment.  Thanks.
+
+Faheem A. Qavi
+Enron Net Works
+IT Security & Controls
+* Faheem.Qavi@Enron.Com  
+(  (713) 345-8338
+
+
+ -----Original Message-----
+From: 	Martinez, Bob  
+Sent:	Saturday, February 02, 2002 3:57 PM
+To:	Adamik, Darren; Andrews, Stephen; Ballmer, Charles; Barber, Michael; Behney, Chris; Beyer, Troy; Bode, Gary; Brennan, Ryan; Burgess, Simon; Castrejana, Pete; Cheng, John; Coles, Frank; Cox, Paige; Croucher Jr., Mike; Deleon, Roberto; Dietrich, Dan; Harrelson, Mike; James, Matthew; Jameson, Lance; Kachinski, Joe; Larkin, Brian; Le, Rick; Link, Kathy; Marcinkowski, Danielle; Matson, Randy; McNair, Darren; Qavi, Faheem; Ray, Edward; Setliff, John; Shishido, Scott; Smith, Bruce; Staggs, Micah; Stevens, Wilford; Thelen, Todd; Van Arsdall, Leah
+Cc:	Cochinwala, Mustafa; Bucknell, Martin; Dopson, LaMetrice; Dziadek, Keith; Gubser, Marlin; McAuliffe, Bob
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+f.y.i.
+
+Just in case you are not on the distribution list.
+
+Bob
+
+
+
+ -----Original Message-----
+From: 	Henry, Jane Hilburn  
+Sent:	Friday, February 01, 2002 2:27 PM
+To:	Stock, Steve; Johnson, Jeff; Schomer, Chris; Smith, Regan M.; Ballme
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/28
+Date: 2002-02-04T07:51:25-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, robin.rodrigue@enron.com
+Subject: RE: GD Options
+--- own text ---
+thanks.  I'll look at the PGL deals in a few minutes
+
+We think we may have found part of the problem.  We believe that the problem may be in the way we booked annuities to zero Nov & Dec activity for NSS year 3.  I would like to bounce it off you when we pull all the info together.
+
+Once we correct the problem, we need to change Jan for EMW and enovate.  Phyllis said it was not too late.  Do you know of any reason that we couldn't restate Jan today?
+
+I'll call you later.
+
+Richard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Monday, February 04, 2002 9:43 AM
+To:	Tomaski, Richard; Rodrigue, Robin
+Subject:	GD Options
+
+The GD Options (both calls and puts) are booked year round.  They are all in N17872.9, N17872.A, N17872.B, N18064.6, and N18254.4.  I will begin looking at the unwind problem.
+
+DG
+=== MESSAGE id=giron-d/inbox/27
+Date: 2002-02-04T08:17:23-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, robin.rodrigue@enron.com
+Subject: RE: GD Options
+--- own text ---
+I agree.  Everything looks right
+
+we booked basedload summer sell of 95,000.  ENA calls of 50,000 and ENA puts of 30,000 for PGL
+
+we booked summer puts of 5,000 for NS
+
+we booked winter calls of 45,000 for PGL
+
+This all ties to the contract.
+
+Thanks for your help
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Monday, February 04, 2002 9:43 AM
+To:	Tomaski, Richard; Rodrigue, Robin
+Subject:	GD Options
+
+The GD Options (both calls and puts) are booked year round.  They are all in N17872.9, N17872.A, N17872.B, N18064.6, and N18254.4.  I will begin looking at the unwind problem.
+
+DG
+=== MESSAGE id=williams-w3/inbox/51
+Date: 2002-02-04T08:26:59-08:00 | From: custcare@production.palm.net | To: bill.williams@enron.com
+Subject: Credit Card Rejected
+--- own text ---
+Dear William Williams III,
+
+We were not able to process your credit card for your Palm.Net service.
+
+To avoid any interruption to your service, please update your credit card  
+information in the next two days by accessing the My Account/Update Credit 
+Card Info section of www.palm.net.  If you cannot access the web-site, 
+please call us at 1-888-756-7256.
+
+Thank you,
+
+Palm.Net Customer Care
+
+
+MAN reference number: 16502815
+=== MESSAGE id=giron-d/inbox/26
+Date: 2002-02-04T08:36:58-08:00 | From: john.valdes@enron.com | To: kam.keiser@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com, m..love@enron.com (+1 more)
+Subject: UBS SAP Profit Center Numbers
+--- own text ---
+Here are the UBS Profit Centers for your regions.  Let me know if you have any questions.
+
+John

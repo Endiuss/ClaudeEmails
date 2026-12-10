@@ -1,0 +1,42 @@
+{
+  "power-realtime-scheduling": {
+    "input_sha": "b4e7ad68da67e8c933123aa650b145a98609133263e04f7bcc115435bb970e60",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "9bd9b435078e6d8ff50dd63cce15308c48128f456c414f187e6c0d46f60e11e1",
+    "artifact_type": "checklist"
+  },
+  "nominations-scheduling": {
+    "input_sha": "f2e05745718f8dc678e0b72af386e0f0c763c037aff91ea7eece2e37d5c4d610",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "16baf32e11ec4d4d824b27f38d70e8661dce207c07f0786cb2637c7b2c0e66e5",
+    "artifact_type": "template"
+  },
+  "meter-allocation-exceptions": {
+    "input_sha": "65db731dd193345b32cea7111f2c12b0308920310a2b674955493a168407a77d",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "c83f2fac6bcc61e91b86be46cde2da685a47825200e2521efc6e1e64612a2bc1",
+    "artifact_type": "sop"
+  },
+  "volume-imbalance-reconciliation": {
+    "input_sha": "d0ae6b2a4dd372afac24845a28398310913b81c6b07a799baaa8664be9b90d1f",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "0dd62bc411cf071cfbe3d453f03a4917ef21641403ea316054d16828a3b84692",
+    "artifact_type": "checklist"
+  },
+  "deal-corrections": {
+    "input_sha": "4e687c3d3979103356c6145f3c9a760edc21fc790aa333a0bf2431772d5d8e08",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "e726b45f5fa3019845295884993cf4b7aac8e59cbe772a6899c91cd9e7d4bdf1",
+    "artifact_type": "sop"
+  }
+}

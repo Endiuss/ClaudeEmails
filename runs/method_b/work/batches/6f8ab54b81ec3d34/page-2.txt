@@ -1,0 +1,1497 @@
+=== MESSAGE id=farmer-d/logistics/204
+Date: 2001-03-28T17:34:00-08:00 | From: gary.lamphier@enron.com | To: daren.farmer@enron.com
+Subject: Re: CP&L
+--- own text ---
+I do not have a record of a spot deal in my notes or my deal sheet.  If Bob wants to call me with a tape that would be great.  The .085 difference results in $405 so I will call Bob and try to put this to bed.  As of now leave it allocated to a term deal.
+
+
+
+
+Daren J Farmer
+03/28/2001 01:55 PM
+To:	Rebecca Griffin/NA/Enron@ENRON, Gary W Lamphier/HOU/ECT@ECT, Ilene Erskine/HOU/AZURIX@AZURIX
+cc:	 
+Subject:	Re: CP&L   
+
+A volume of 6,289 Mmbtu flowed over the noms for CP&L.  I don't have a record of a spot deal with them for that day.
+
+Gary - Currently, that volume has been allocated to the Term agreement.  The price difference on that day is significant.  (HSC GD mid was 5.245).  If you don't have a record of a spot deal, the allocation should stand as it is.
+
+D
+--- quoted/forwarded text (earlier messages) ---
+Rebecca Griffin@ENRON
+03/27/2001 04:08 PM
+To:	Daren J Farmer/HOU/ECT@ECT
+cc:	 
+Subject:	Re: CP&L
+
+Daren,
+
+I am handling CP&L and am trying to resolve this issue from February production.  CP&L shows 5,000 mmbtu on February 21, but we do not have a deal.  Were you able to find anything out about this?
+
+Thanks for your help.
+
+Rebecca
+---------------------- Forwarded by Rebecca Griffin/NA/Enron on 03/27/2001 04:04 PM ---------------------------
+
+
+Katherine Herrera
+03/26/2001 09:57 AM
+To:	Rebecca Griffin/NA/Enron@Enron
+cc:	 
+
+Subject:	Re: CP&L
+
+
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 03/26/2001 09:46 AM ---------------------------
+   
+	  From:  Gary W Lamphier @ ECT                           03/26/2001 09:52 AM	
+		
+
+
+To:	Daren J Farmer/HOU/ECT@ECT
+cc:	Katherine Herrera/Corp/Enron@ENRON 
+
+Subject:	Re: CP&L   
+
+Can we verified this gas flowed?  If it did it should have been billed on his term deal if there was one in place.  If the gas flowed and we did not invoice for it on term let me know and I will put it in.
+
+
+
+Janet H Wallis
+03/22/2001 04:53 PM
+To:	Gary W Lamphier/HOU/ECT@ECT
+cc:	Katherine Herrera/Corp/Enron@ENRON 
+Subject:	CP&L
+
+Bob says he was not billed for a purchase he made from you at 5K  $5.16 on Feb 21st.  Will you check this out and get with
+Bob A and Katherine Herrera.
+
+JW
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<Embedded StdOleLink>
+<Embedded StdOleLink>
+=== MESSAGE id=farmer-d/logistics/199
+Date: 2001-03-30T19:12:00-08:00 | From: rebecca.griffin@enron.com | To: daren.farmer@enron.com
+Subject: CP&l
+--- own text ---
+Thanks for your help.
+
+Rebecca
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Rebecca Griffin/NA/Enron on 03/30/2001 04:11 PM ---------------------------
+
+
+Janet H Wallis@ECT
+03/29/2001 08:49 AM
+To:	Rebecca Griffin/NA/Enron@Enron
+cc:	 
+
+Subject:	CP&l
+
+Please add a spot sale for Feb 21 at $5.16 for 5K.
+
+Thanks Janet
+=== MESSAGE id=farmer-d/logistics/165
+Date: 2001-04-24T08:54:42-07:00 | From: h..wallis@enron.com | To: j..farmer@enron.com, rebecca.griffin@enron.com
+Subject: CP&L
+--- own text ---
+Please add a deal in March for 17, 18, & 19th for 5,000 a day at HSC GD -.03
+=== MESSAGE id=giron-d/sent/787
+Date: 2000-06-08T06:20:00-07:00 | From: darron.giron@enron.com | To: victor.guggenheim@enron.com, b.palmer@enron.com, shawna.johnson@enron.com, phillip.love@enron.com, cathy.sprowls@enron.com (+1 more)
+Subject: Survey
+--- own text ---
+Please detatch, resave, and run this file using your info and send it back to 
+me.  Thanks.
+Call if you have any questions.
+
+DG
+=== MESSAGE id=giron-d/sent/781
+Date: 2000-06-12T01:29:00-07:00 | From: darron.giron@enron.com | To: jackson.logan@enron.com
+Subject: Survey
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/12/2000 
+08:28 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           06/08/2000 01:20 PM
+	
+
+To: Victor Guggenheim/HOU/ECT@ECT, B Scott Palmer/HOU/ECT@ECT, Shawna 
+Johnson/Corp/Enron@ENRON, Phillip M Love/HOU/ECT@ECT, Cathy 
+Sprowls/HOU/ECT@ECT, Jeff Coates/HOU/ECT@ECT
+cc:  
+Subject: Survey
+
+Please detatch, resave, and run this file using your info and send it back to 
+me.  Thanks.
+Call if you have any questions.
+
+DG
+=== MESSAGE id=giron-d/sent/786
+Date: 2000-06-08T06:45:00-07:00 | From: darron.giron@enron.com | To: russ.severson@enron.com
+Subject: Re: Financial Cash Desk Deals
+--- own text ---
+Tagg
+IM-CENT-MID
+INTRA-CNT-GULF
+INTRA-NGPL-STRG
+INTRA-CNT-MKT
+INTRA-CNT-MKT2
+INTRA-PARKLOAN
+INTRA-GD-TRANS
+INTRA-CENTRAL
+INTRA-CNT-NEW
+
+INTRA-ONTARIO
+INTRA-ONT-CAD
+FT-ONT-CENTRAL
+FT-ONT-CEN-GDL
+
+FT-CENTRAL
+FT-CENTRAL-GD
+FT-CENTRAL-CAN
+
+ Sitara
+ENA-IM Central
+ENA-IM Mkt Central CG
+ENA-IM Mkt Central MICH
+ENA IM Central Transport
+ENA-IM Ontario
+
+
+
+
+
+
+Russ Severson
+06/07/2000 10:35 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Financial Cash Desk Deals
+
+The Sitara group is getting prepared to be converting all cash desk financial 
+deals into Sitara.  Could you have someone send me a list of the different 
+books used in Tagg to book deals for the Central cash desk.  We are also 
+working on an application to display the risks on the physical deals booked in
+Sitara.  Could you also have sent to me a list of the different regions that 
+your desk wants to have its physical positions broken up into.
+
+If you have any questions, please call me.
+
+Russ
+x37386
+=== MESSAGE id=farmer-d/logistics/1193
+Date: 2000-06-08T06:51:00-07:00 | From: ami.chokshi@enron.com | To: daren.farmer@enron.com
+Subject: Accomplishments
+--- own text ---
+Sorry for the delay...Ami
+
+
+1. Tom asked for a historical number for Entex the 2nd week on the job in the 
+morning meeting. He wasn,t expecting me to bring forth anything because I had 
+just started. No one provided any information after the first day, so I 
+decided to look it up and do it myself. Tom was very pleased.
+
+2. Tom gave that info to Ed, and he asked for further data:
+
+a. About Cinco ranch, Greatwood, and Spring interconnects
+
+I coordinated with Brad Blevins and applied it to the fact that origination 
+was booked for Nov, but the points had yet to be operational. Brad and I 
+remain in close contact to share any Entex interconnect info.
+
+b. Research transport info
+
+Documented why Entex Transport volumes decreased by 6000, and used info 
+towards the audit
+
+c. Check weather forecast for Nov
+
+I got weather info from Mike Roberts and developed some volumes that 
+corresponded with historical data related to the average of the forecast. Tom,
+s response was, "This is great. Why hasn,t anyone been able to do this 
+before."
+
+3. Prepare and present Entex info in morning meetings and prebid meetings.
+
+4. Work with weather research group to get better understanding of Entex 
+trends.
+
+5. Prepare information gathering Entex data including:
+
+Midcon Vols
+
+Price behavior
+
+Temperature and weather conditions
+
+HPL vols
+
+6. Thoroughly understand and apply Entex contracts:
+
+-Realize need for daily vols and mentor summer intern to put together data 
+base of historical information (winter cap)
+
+-Recognized accounting discrepancy that saved us $11,000
+
+-Reorganized Entex tracking spreadsheets to incorporate a variety of info, 
+including booked volumes, weather, and contract terms
+
+-Part of the audit team
+
+7. Managed weather hedge (swap and put)
+
+After doing some background work, I found out that the weather research group 
+was incorrect, and their files were feeding incorrect data (IAH temps instead 
+of HOU temps). This find resulted in a gain on of $3,376,780.
+ 
+
+8. Handle CES deals on the Texas Desk
+
+-Organized and facilitated a meeting with back office to review all CES deals
+
+-Incorporated all CES info with Enron systems
+
+-Fully gather all data
+
+-Liaison between Devon and Enron (whole trade floor)
+
+-Ensure all information was correct
+
+-Praised by:
+
+Joan Quick - "You went above and beyond the call of duty"
+
+Howard Camp - "When I met with the other regions, Texas was the only one that 
+had its the info in line and organized"
+
+9. Develop good relationship with Entex
+
+10. Facilitate monthly meeting with cross-functional Entex team to resolve 
+issues, discuss current happenings, and to keep everyone in the "know" 
+
+11. TUFCO
+
+Understand and apply daily, monthly, and annual contract obligations
+
+Develop relationship with TXU
+
+Meet with them to learn more about its operations
+
+12. Cross-training
+
+Run position and better understand HPL operations
+
+Back up trading for Craig
+
+Run economic firm books
+
+-After 3 weeks, prepared summary sheet detailing position and p/l for the 
+traders I support. Complimented by Tom
+=== MESSAGE id=giron-d/sent/783
+Date: 2000-06-09T06:07:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Re: Accomplishments
+--- own text ---
+*Ran Aruba and Sithe books in order to become familiar with risk procedures
+*Took over Intra Central book
+*Handled most of the OA issues on the desk
+*Run all calc sheet deals on the desk
+*Trained S. Palmer
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           06/06/2000 10:44 AM
+	
+
+To: Kam Keiser/HOU/ECT@ECT, Victor Guggenheim/HOU/ECT@ECT, Shawna 
+Johnson/Corp/Enron@ENRON, Jackson Logan/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Monique Sanchez/HOU/ECT@ECT, Dutch Quigley/HOU/ECT@ECT, 
+Kyle Etter/HOU/ECT@ECT, Burton McIntyre/HOU/ECT@ECT, Rahmaan 
+Mwongozi/Corp/Enron@ENRON, Gabriel Monroy/HOU/ECT@ECT, Robin 
+Rodrigue/HOU/ECT@ECT
+cc:  
+Subject: Accomplishments
+
+Please send me a list of your accomplishments for the last six months by 
+Friday.
+
+Thanks
+
+JG
+=== MESSAGE id=giron-d/sent/785
+Date: 2000-06-08T07:09:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net, kristi.giron@cfisd.net, hollyw@email.msn.com, bwallace@tcast.com
+Subject: Seinfeld Classic
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/08/2000 
+02:09 PM ---------------------------
+
+
+Scott Crowell <scott.crowell@oracle.com> on 06/08/2000 09:26:10 AM
+To: "Giron, Darron" <dgiron@enron.com>, "Liberman (work), Jay" 
+<jay_liberman@ml.com>, "Siddons (work), Chad" <csiddons@comscore.com>, 
+"Fowler, Jenny" <jennifer.fowler@kaiseral.com>
+cc:  
+Subject: Seinfeld Classic
+
+
+
+
+ - Reserve.wav
+ - scott.crowell.vcf
+=== MESSAGE id=giron-d/sent/784
+Date: 2000-06-08T07:34:00-07:00 | From: darron.giron@enron.com | To: robin.rodrigue@enron.com
+Subject: Central Books
+--- own text ---
+IM-CENT-MID
+INTRA-CNT-GULF
+INTRA-NGPL-STRG
+INTRA-CNT-MKT
+INTRA-CNT-MKT2
+INTRA-CNT-TRANS
+INTRA-PARKLOAN
+INTRA-GD-TRANS
+INTRA-CENTRAL
+INTRA-CNT-NEW
+=== MESSAGE id=farmer-d/logistics/1195
+Date: 2000-06-09T00:53:00-07:00 | From: hector.mcloughlin@enron.com | To: daren.farmer@enron.com
+Subject: Last Check
+--- own text ---
+Darren, 
+Please review the names below and let me know if there are any other names 
+that need to be added or subtracted from your group for PRC purposes.  Thanks 
+for your help, hgm
+
+Sr. Specialist
+Ami Chokshi
+Stacey Neuweiler
+=== MESSAGE id=farmer-d/logistics/3216
+Date: 2000-06-09T04:39:00-07:00 | From: brenda.herod@enron.com | To: lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com (+3 more)
+Subject: Re: PRC Meeting Agenda Recap
+--- own text ---
+To clarify the discussion below:  I will not be discussing the promotion 
+candidates with Sally prior to her PRC meeting on 6/19/00.
+
+As a reminder, our PRC meeting will be held on Tuesday, 6/13 in EB37C1, 
+beginning @ 12:00 Noon.  Lunch will be served, and Yvette has drinks and 
+snacks throughout the day.  Our goal will be NOT to have dinner, but if 
+necessary, we will.  I suggest each of you to make arrangements to stay as 
+late as needed to ensure we reach a quality work product.
+
+Our agenda:
+
+Review of ground rules and responsibilities of the committee.
+
+Each of you will provide a general business assessment of your team.  HR 
+challenges should be identified along with needed skill sets, gap analysis 
+and succession planning.  The template below should be used for the format.  
+I am not interested in discussing the business goals, but you probably need 
+to think through these in order to discuss the assessments that we will want 
+to discuss as a group.
+
+Review and discussion of exempt employees.  Each will be categorized into the 
+six descriptors used in the feedback process.  I am expecting each of you to 
+have a listing of accomplishments from your employees along with factual 
+feedback and observations which will allow you to place your employees into 
+appropriate categories.  I would like to stress that the data to sustantiate 
+the performance descriptor should be factual and documented.  The focus of 
+employee discussions must be on each employee's individual contribution 
+towards accomplishing our business goals.  We must safeguard our discussions 
+from "he said, she said" periferal distractors, and focus on the work product.
+
+Promotion candidates discussion.
+
+Once again, the PRC process is a valued process at Enron.  Each of you have 
+been through it, so you understand the importance of confidentiality.  
+Additionally, the Committee will be required to reach an unanimous vote.  
+Please come to the meeting with your "Enron" hat on - not your individual 
+group hat.  Our people are critical to our business.  Therefore, it is 
+important for us to be honest when evaluating our staff.  We must identify 
+our stengths and weaknesses, and work towards strengthening our people to 
+ensure the very best business service we can provide.  What this means is 
+that we should provide our employees with the very best constructive feedback 
+possible.  In some cases, you may be providing a tough message, but it is our 
+responsibility and obligation to ensure that each employee fully understands 
+expectations, where they are on point and where they are NOT on point of 
+meeting these expectations so that they can have the next six months to build 
+needed skill sets and/or correct behaviors.  This is your obligation as their 
+immediate supervisor.   If you have any questions, concerns or issues you 
+would like to talk about prior to the meeting on Tuesday, please contact me 
+or Hector.
+
+In advance, I appreciate your time, energy and professionalism in this 
+process.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Brenda F Herod/HOU/ECT on 06/09/2000 
+10:56 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Brenda F Herod                           06/05/2000 08:45 AM
+	
+
+To: Lisa Csikos/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Mary M 
+Smith/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Steve Venturatos/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Michael Eiben/HOU/ECT@ECT
+cc:  
+Subject: Re: PRC Meeting Agenda Recap
+
+FYI.  THe template to be used in our PRC process is below.  I am still trying 
+to get clarification around the promotion discussion.  I will let you all 
+know.
+---------------------- Forwarded by Brenda F Herod/HOU/ECT on 06/05/2000 
+08:43 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Hector McLoughlin                           06/02/2000 05:28 PM
+	
+
+To: Brenda F Herod/HOU/ECT@ECT
+cc:  
+Subject: Re: PRC Meeting Agenda Recap  
+
+The accomplishments by 6/19 is for Directors and above - to Sally.  
+Individual groups under Sally will probably set their deadlines PRIOR to the 
+smaller PRC's.    That is correct.
+I did not understand that Promotions are to be discussed prior to the meeting 
+with Sally  Our notes indicate that Sally wanted some prior discussions on 
+this subject.   nor did I understand that the employee had to be in their 
+role for 1 year.  Our notes indicate that this would be the general rule of 
+thumb.  I thought the Promotion discussion would be an agenda item of PRC.  
+We believe that discus
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/782
+Date: 2000-06-09T06:30:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: (none)
+--- own text ---
+pep.enron.com
+=== MESSAGE id=farmer-d/logistics/1197
+Date: 2000-06-11T07:42:00-07:00 | From: jackie.young@enron.com | To: daren.farmer@enron.com
+Subject: 98-6725 (Sitara deal 266149)
+--- own text ---
+Daren,
+
+I can't remember if I'd already sent you this request or not.  But can you 
+please roll the above deal to cover flow for the 10th and 11th of May 2000?
+
+Thanks
+-Jackie-
+3-9497
+=== MESSAGE id=farmer-d/logistics/1199
+Date: 2000-06-12T02:45:00-07:00 | From: lisa.csikos@enron.com | To: mary.solmonson@enron.com, daren.farmer@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com, michael.eiben@enron.com (+2 more)
+Subject: Texas Unfinaled Invoices - May 2000 Production
+--- own text ---
+Please find the attached spreadsheets listing the unfinaled sales invoices 
+for May production.  We have indicated which group is responsible for the 
+outstanding item in the "Responsible Department" column.  The Settlement 
+coordinator is also listed on these spreadsheets.  Please have your team 
+members contact the coordinators directly for the information needed to final 
+the invoice.
+
+As communicated last week in our meeting with Sally, the deadline for 
+completing this work so that the invoices can be finaled is Friday, June 16, 
+2000.  We appreciate any efforts your teams can make in expediting the 
+research to ensure we can final all May invoices by the end of day Friday.
+
+Thank you for your support and cooperation in these efforts. 
+
+Lisa
+=== MESSAGE id=giron-d/sent/780
+Date: 2000-06-12T06:10:00-07:00 | From: darron.giron@enron.com | To: hollyw@email.msn.com, bwallace@tcast.com, smmayers@earthlink.net, cgiron@mindspring.com, kristi.giron@cfisd.net (+2 more)
+Subject: Fw: Fw: direct line to Heaven
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/12/2000 
+01:09 PM ---------------------------
+
+
+Dawn C Kenne
+06/12/2000 09:37 AM
+To: Jennifer Baer <jbaer1@maine.rr.com>, "Amanda Barnard" 
+<ajbarnard@houston.rr.com>, Pam B Boxx/HOU/ECT@ECT, Michelle Bythewood 
+<rbwood@ix.netcom.com>, "Bythewood, Richard" <rbythewood@txi.com>, "derek 
+campbell" <derek.campbell@paslode.com>, dekenne@west.raytheon.com, 
+PMDESMAR@earthlink.net, Linda J Ewing/HOU/ECT@ECT, ExeterWest@aol.com, 
+mafrit@cvtv.net (Marie Fritsche), "garynkay" <GARYWGARRETT@email.msn.com>, 
+Darron C Giron/HOU/ECT@ECT, "Jinnette, Reed" <Reed.Jinnette@compaq.com>, 
+"Keeling, Ingelisa" <ikeeling@velaw.com>, "Kenne, CPT. R. Keith" 
+<Kenne@eglin.af.mil>, Jennifer Kern <Jennifer.Kern@aocnet.com> @ ENRON, 
+"Kistler, Kerry L" <KistlerKL@aetna.com> @ ENRON, "Dennis Mensinger" 
+<Dennis.Mensinger@globalone.net>, plmichaud <plmichaud@pdq.net>, "Rivera, 
+Susan J" <RiveraSJ@aetna.com> @ ENRON, "Mark Troyer" <mtroyer@computron.net>, 
+Eric Wardle/HOU/ECT@ECT, Gary Wilson <gxwilson@us.oracle.com>, "Tracey 
+Wilson" <twilson@officefurnishings.com> @ ENRON, Ed Zajicek 
+<e.zajicek@pentasafe.com>
+cc:  
+Subject: Fw: Fw: direct line to Heaven
+
+
+---------------------- Forwarded by Dawn C Kenne/HOU/ECT on 06/12/2000 09:35 
+AM ---------------------------
+
+
+maxnbev@wesnet.com (Max Fledderjohann) on 06/07/2000 07:25:20 PM
+To: <DAWN.C.Kenne@enron.com>, "GARY" <GARYWGARRETT@EMAIL.MSN.COM>
+cc:  
+
+Subject: Fw: Fw: direct line to Heaven
+
+
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/779
+Date: 2000-06-12T10:41:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fwd: FW: fish story
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/12/2000 
+05:41 PM ---------------------------
+
+
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net> on 06/12/2000 03:04:39 PM
+To: <Darron.C.Giron@enron.com>
+cc:  
+Subject: Fwd: FW: fish story
+
+
+Received: from mail01.entech.com ([208.150.225.121]) by gpwise01.cfisd.net; 
+Mon, 05 Jun 2000 08:23:07 -0500
+Received: from [208.166.241.6] by mail01.entech.com (NTMail 
+4.30.0013/ET0037.00.0b680ab1) with ESMTP id pqbbhaaa for 
+<ROBERT.BORNEMAN@cfisd.net>; Mon, 5 Jun 2000 08:31:08 -0500
+From: "Zelda Calhoun" <zcalhoun@txhs.com>
+To: "Andrea Allen" <andrea.l.allen@mail.sprint.com>, "Annette Allison" 
+<annette@txhs.com>, "Christine Ngo" <tramngo@txhs.com>, "Dory Soria" 
+<Dory@txhs.com>, "Gabe Gonzalez" <gabe@GPprint.com>, "Ignacio Hernandez" 
+<ihernandez@TRANSCOMUSA.net>, "Jae Kang" <Jae.kang@usop.com>, "Robert 
+Marshall" <rbmarshall@kpmg.com>, "Robert Wk" <ROBERT.BORNEMAN@cfisd.net>, 
+"Terri Clemons" <tclemons-smith@ops.oceaneering.com>, "Wathena Whatley" 
+<WWhatley@tetratec.com>
+Subject: FW: fish story
+Date: Mon, 5 Jun 2000 08:15:09 -0500
+Message-ID: <000b01bfcef0$13632200$0506010a@...>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; 
+boundary="----=_NextPart_000_000C_01BFCEC6.2A8D1A00"
+X-Priority: 3 (Normal)
+X-MSMail-Priority: Normal
+X-Mailer: Microsoft Outlook 8.5, Build 4.71.2173.0
+Importance: Normal
+X-MimeOLE: Produced By Microsoft MimeOLE V4.72.3110.3
+Disposition-Notification-To: "Zelda Calhoun" <zcalhoun@txhs.com>
+
+
+
+-----Origi
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1201
+Date: 2000-06-12T23:12:00-07:00 | From: mark.mccoy@enron.com | To: daren.farmer@enron.com, stacey.neuweiler@enron.com
+Subject: El Paso Cuts to Oasis
+--- own text ---
+FYI
+
+6/8/00
+9J49  Exxon 6,500 cut to 6,016
+(cut of 484)  
+202K
+Oasis kept delivery whole
+=== MESSAGE id=farmer-d/logistics/1202
+Date: 2000-06-13T01:14:00-07:00 | From: carey.metz@enron.com | To: daren.farmer@enron.com
+Subject: Midlothian forecast
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Carey M Metz/HOU/ECT on 06/13/2000 08:13 
+AM ---------------------------
+
+
+"Maillet, Lisa" <LMaillet@anpower.com> on 06/13/2000 07:42:32 AM
+To: Enron-Carey Metz <carey.m.metz@enron.com>, Peter Ash <PAsh@anpower.com>, 
+"PG&E-Biggs, Brian" <brian.biggs@gt.pge.com>, Sally Manning 
+<SMANNING@anpower.com>, Trey Christensen <TChristensen@anpower.com>, 
+TXU-David Avila <davila1@txu.com>, Vivian Liedtke <VLiedtke@anpower.com>
+cc:  
+Subject: Midlothian forecast
+
+
+ <<061300 short.xls>>
+
+13th = 57,000
+14th = 59,000
+
+
+
+
+ - 061300 short.xls
+=== MESSAGE id=giron-d/sent/794
+Date: 2000-06-13T01:24:00-07:00 | From: darron.giron@enron.com | To: bryce.baxter@enron.com
+Subject: Re: Feedback for Audrey Cook
+--- own text ---
+Bryce,
+
+I'll get it done today.  
+
+DG    3-9573
+
+
+   
+	
+	
+	From:  Bryce Baxter                           06/12/2000 07:15 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Feedback for Audrey Cook
+
+You were identified as a reviewer for Audrey Cook.  If possible, could you 
+complete her feedback by end of business Wednesday?  It will really help me 
+in the PRC process to have your input.  Thanks.
+=== MESSAGE id=giron-d/sent/778
+Date: 2000-06-13T02:35:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com, scott.mills@enron.com, kam.keiser@enron.com
+Subject: New Central Region Books
+--- own text ---
+We need to break out our Midcon region into two separate books starting with 
+July production.  We did this with the Market region a couple of months ago.  
+If possible, I would like to use these two names:
+
+ ENA-IM Mid Central South
+ ENA-IM Mid Central North
+
+Please let me know what needs to be done in order to expedite this request.  
+Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/777
+Date: 2000-06-13T06:45:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com
+Subject: Re: New ENA - IM Mid Business Units
+--- own text ---
+ENA-IM Mid Central South
+ANR SW
+PEPL
+OGT (ONG)
+Reliant
+Williams
+MRT
+Transok
+Enogex
+
+ENA-IM Mid Central North
+NNG
+Northern Border
+NGPL
+
+DG    3-9573
+
+
+
+Imelda Frayre
+
+06/13/2000 01:37 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc: George Smith/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT 
+Subject: New ENA - IM Mid Business Units
+
+Darron, do you know which pipes these two new business units will be 
+trading?  I need to make sure that all necessary pipes are mapped to these 
+business units in order for traders to be able to book deals on them.  Let me 
+know if there are specific ones they will be using or if they just need all 
+pipes that are currently mapped to the ENA - IM Central business unit also 
+mapped to these two new business units.  
+
+Imelda Frayre
+x35423
+=== MESSAGE id=giron-d/sent/776
+Date: 2000-06-13T07:07:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com
+Subject: Re: New ENA - IM Mid Business Units
+--- own text ---
+On second thought, it might be easier to allow the two books to have deals on 
+any Central pipe.  We will make sure that the deals are on the correct 
+counterparty (North or South)
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/13/2000 
+02:05 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           06/13/2000 01:45 PM
+	
+
+To: Imelda Frayre/HOU/ECT@ECT
+cc:  
+Subject: Re: New ENA - IM Mid Business Units  
+
+
+
+ENA-IM Mid Central South
+ANR SW
+PEPL
+OGT (ONG)
+Reliant
+Williams
+MRT
+Transok
+Enogex
+
+ENA-IM Mid Central North
+NNG
+Northern Border
+NGPL
+
+DG    3-9573
+
+
+
+Imelda Frayre
+
+06/13/2000 01:37 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc: George Smith/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT 
+Subject: New ENA - IM Mid Business Units
+
+Darron, do you know which pipes these two new business units will be 
+trading?  I need to make sure that all necessary pipes are mapped to these 
+business units in order for traders to be able to book deals on them.  Let me 
+know if there are specific ones they will be using or if they just need all 
+pipes that are currently mapped to the ENA - IM Central business unit also 
+mapped to these two new business units.  
+
+Imelda Frayre
+x35423
+=== MESSAGE id=farmer-d/logistics/1204
+Date: 2000-06-13T09:47:00-07:00 | From: mark.mccoy@enron.com | To: daren.farmer@enron.com
+Subject: Prior Month misnomination
+--- own text ---
+Daren----For 4/21 - 4/22, deal # 237415 has 6,400 MMBtu from Transwestern to 
+Oasis #6301, but it should have been from Northern #8724 (per Oasis, Karen 
+Lindely & our paper noms to Oasis)......how do I correct this since the deal 
+ticket is protected???
+
+Thanks,
+Mark
+=== MESSAGE id=giron-d/sent/775
+Date: 2000-06-14T03:04:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com, kam.keiser@enron.com
+Subject: ANR ML5
+--- own text ---
+Imelda,
+
+Please change the subregion code for all ANR ML5 deals from Market to 
+Midcon.  Also, the curve mapping needs to be changed as well.
+
+ Intramonth IF-ANR/OK
+ Mid Market IF-ANR/OK
+ Gas Daily GDP-ANR/OK
+
+If you have any questions, please call.  Also, will you please send me the 
+latest version of the Central curve mappings.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/774
+Date: 2000-06-14T04:19:00-07:00 | From: darron.giron@enron.com | To: jay_liberman@ml.com
+Subject: Account
+--- own text ---
+Jay,
+
+I want to set up a monthly automatic transfer from my checking account but 
+have had trouble getting a PIN number from the phone number that was mailed 
+to me.  I want to have $1,065 transferred into the CMA account; on the 15th 
+of each month if possible.  I would like $150 transferred into 226-27211 and 
+then used to purchase the mutual fund already in the account, $175 
+transferred into 226-27210 and then used to purchase the mutual fund already 
+in the account, and then have the remaining amount ($740) used to purchase 
+the mutual fund in the CMA account (226-27209).  Please help.  Thanks.
+
+DG
+713-853-9573
+=== MESSAGE id=giron-d/sent/771
+Date: 2000-06-14T09:59:00-07:00 | From: darron.giron@enron.com | To: jhliberman@pclient.ml.com
+Subject: RE: Account
+--- own text ---
+Sure.
+
+DG
+=== MESSAGE id=giron-d/sent/78
+Date: 2001-04-09T03:28:00-07:00 | From: darron.giron@enron.com | To: jay_liberman@ml.com
+Subject: Account
+--- own text ---
+Instead of sending $ in and pulling $ out every month, I am going to stop 
+sending $ into the CMA account starting this month.  I actually have already 
+done this on the web.  What I need you to do is to stop the monthly purchase 
+of APGCX for $340 begining this month.  Also, any idea if I am going to 
+receive a 1099 for the recharacterization of the IRAs?  I noticed online 
+that  the Roths are now zero.  Thanks.
+
+DG
+=== MESSAGE id=giron-d/sent/773
+Date: 2000-06-14T07:24:00-07:00 | From: darron.giron@enron.com | To: kam.keiser@enron.com, victor.guggenheim@enron.com, b.palmer@enron.com, shawna.johnson@enron.com, jackson.logan@enron.com (+1 more)
+Subject: Curve Mappings
+--- own text ---
+This is the latest from Imelda.
+=== MESSAGE id=giron-d/sent/772
+Date: 2000-06-14T08:02:00-07:00 | From: darron.giron@enron.com | To: ron.nolte@enron.com, kam.keiser@enron.com
+Subject: New Tagg Book
+--- own text ---
+Ron,
+Please add the following book to Tagg:
+
+ IM-CENT-MID2
+
+If you need any additional information, please call.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/769
+Date: 2000-06-15T02:29:00-07:00 | From: darron.giron@enron.com | To: gary.stadler@enron.com
+Subject: Re: New Tagg Book
+--- own text ---
+Gary,
+We need to add a new book in Tagg.  Kam suggested I send the request to you.  
+Please call me if you have any questions.  Thanks.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/15/2000 
+09:27 AM ---------------------------
+
+
+Ron Nolte
+06/15/2000 06:20 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: New Tagg Book  
+
+Darron,
+
+Befire a book can be added to TAGG, it has to be added to Global Counterparty.
+
+Attached please find an example of a request that is sent Global 
+Counterparty.  Once
+the book is added to Global Counterparty, an e-mail is sent to Ricky Dang 
+from Global
+and he adds to to TAGG.
+
+Give me a call if you have any questions.
+
+Thanks, Ron
+
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           06-14-2000 03:02 PM
+	
+
+To: Ron Nolte/HOU/ECT@ECT
+cc: Kam Keiser/HOU/ECT@ECT 
+Subject: New Tagg Book
+
+Ron,
+Please add the following book to Tagg:
+
+ IM-CENT-MID2
+
+If you need any additional information, please call.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/755
+Date: 2000-06-28T02:34:00-07:00 | From: darron.giron@enron.com | To: kam.keiser@enron.com
+Subject: Re: New Tagg Book
+--- own text ---
+I wanted to show you when I sent this and how long it took to set it up.  Go 
+home before 11pm today!
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/28/2000 
+09:28 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           06/15/2000 09:29 AM
+	
+
+To: Gary Stadler/HOU/ECT@ECT
+cc:  
+Subject: Re: New Tagg Book
+
+Gary,
+We need to add a new book in Tagg.  Kam suggested I send the request to you.  
+Please call me if you have any questions.  Thanks.
+
+DG    3-9573
+
+
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/15/2000 
+09:27 AM ---------------------------
+
+
+Ron Nolte
+06/15/2000 06:20 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: New Tagg Book  
+
+Darron,
+
+Befire a book can be added to TAGG, it has to be added to Global Counterparty.
+
+Attached please find an example of a request that is sent Global 
+Counterparty.  Once
+the book is added to Global Counterparty, an e-mail is sent to Ricky Dang 
+from Global
+and he adds to to TAGG.
+
+Give me a call if you have any questions.
+
+Thanks, Ron
+
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           06-14-2000 03:02 PM
+	
+
+To: Ron Nolte/HOU/ECT@ECT
+cc: Kam Keiser/HOU/ECT@ECT 
+Subject: New Tagg Book
+
+Ron,
+Please add the following book to Tagg:
+
+ IM-CENT-MID2
+
+If you need any additional information, please call.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1206
+Date: 2000-06-14T10:16:00-07:00 | From: rita.wynne@enron.com | To: daren.farmer@enron.com, jim.pond@enron.com, kenny.soignet@enron.com, fred.boas@enron.com
+Subject: CILCO
+--- own text ---
+Per our conversation, the months relating to the CILCO deal with ENA - Texas 
+are May 1999 - Sept 1999.  
+
+However, when Howard and I talked about correcting the allocation in POPS, 
+Howard is telling me that the CILCO sale is tied to the transport (206) 
+contract in POPS.  If we remove the sale b/t ENA -TX and CILCO and put the 
+sale b/t ENA-TX and the storage book, we no longer have a sale to tie to the 
+transport.  Let me know what you think as we did not discuss this.  
+
+Thanks!
+=== MESSAGE id=farmer-d/logistics/1241
+Date: 2000-06-26T03:14:00-07:00 | From: rita.wynne@enron.com | To: lisa.csikos@enron.com, fred.boas@enron.com, howard.camp@enron.com, daren.farmer@enron.com, kenny.soignet@enron.com
+Subject: Re: CILCO
+--- own text ---
+There have been so many CILCO issues until I'm not sure which one you are 
+referencing.  If it relates to the CILCO sale that has created the large 
+receivable balance, then we are waiting on a response from Daren.  I met with 
+Daren and Kenny and we all agree that the sale between ENA-TX and CILCO is 
+invalid and that the sale has to be with the storage book (your group will 
+not have to do anything with this sale).  The problem lies in the associated 
+transport with that sale.  This is the piece that we need Daren's help on.  I 
+will touch base with Daren and see if we can get this resolved this week.  If 
+this is not what you are referring to, please let me know.  Thanks!
+
+
+   
+	Enron North America Corp.
+	
+	From:  Lisa Csikos                           06/26/2000 09:53 AM
+	
+
+To: Fred Boas/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT
+cc:  
+Subject: Re: CILCO
+
+Do you have any information on this?  Fred, I know you were in the meeting we 
+had to discuss what needs to be done to resolve this issue.  I'm not sure who 
+the logistics representative was.
+Thanks.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Lisa Csikos/HOU/ECT on 06/26/2000 09:52 
+AM ---------------------------
+
+
+Jeff W Westover
+06/26/2000 08:53 AM
+To: Lisa Csikos/HOU/ECT@ECT
+cc: Audrey Cook/HOU/ECT@ECT 
+Subject: Re: CILCO  
+
+Lisa, no I have not seen the adjustments come across for the summer months 
+(off-peak) that we talked about at the meeting last month. Rita Wynn's group 
+(Fred B.) is making the volume adjustments in Unify volume management and 
+that has not been made as of last week when I talked to him. If you have any 
+questions about this you might get with Rita are Fred.
+
+Thanks, Jeff
+
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Lisa Csikos                           06/24/2000 07:30 AM
+	
+
+To: Audrey Cook/HOU/ECT@ECT, Jeff W Westover/HOU/ECT@ECT, John 
+Valdes/HOU/ECT@ECT
+cc: Jim Pond/Corp/Enron@Enron 
+Subject: CILCO
+
+Have you seen the CILCO adjustements come through that were discussed in the 
+meeting we had last month?  Please respond.
+Thanks.
+=== MESSAGE id=farmer-d/logistics/1207
+Date: 2000-06-14T12:03:00-07:00 | From: karen.lindley@enron.com | To: daren.farmer@enron.com
+Subject: Deal Number
+--- own text ---
+Darren,
+
+I understand that you can tell me the deal number for a spot deal you set up 
+for meter 988663 for 4/4-4/9 for Janet Wallis.  
+
+Let me know if you need any additional information from me.
+
+Thanks!
+
+Karen
+=== MESSAGE id=giron-d/sent/770
+Date: 2000-06-15T02:08:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fw: Meaning of Life
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/15/2000 
+09:07 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 06/15/2000 12:52:12 AM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Shane Herzog" 
+<SHERZOG@ridgways.com>, "Rochelle Smith" <rochelle@waterengineers.com>, "Lori 
+Horrocks" <loroks@yahoo.com>, "Janine Gregor" <janine.gregor@talk21.com>, 
+"Jacky Carson" <carson@mail.zuper.net>, "Gregor, Lynn C" <GregorLC@bp.com>, 
+"Debbie Hall" <gmind@icsi.net>, "Darron Giron" <dgiron@enron.com>, "Brent 
+Wallace" <bwallace@tcast.com>
+cc:  
+Subject: Fw: Meaning of Life
+
+
+ummm, yuck.
+
+----- Original Message -----
+From: <raymond.paterson@dfait-maeci.gc.ca>
+To: <derrick.stewart@dfait-maeci.gc.ca>;
+<haydee.wasserzug@dfait-maeci.gc.ca>; <bschulein@hotmail.com>;
+<GregorLC@bp.com>; <hollyw@email.msn.com>; <gonzalo@loadmedia.com>;
+<beatriz.barbaglia@dfait-maeci.gc.ca>
+Sent: Wednesday, June 14, 2000 2:09 PM
+Subject: FW: Meaning of Life
+
+
+>
+>
+> -----Original Message-----
+> From: Paul Steed [mailto:Paul.Steed@glencore-us.com]
+> Sent: June 14, 2000 4:05 PM
+> To: raymond.paterson@dfait-maeci.gc.ca
+> Subject: Meaning of Life
+>
+>
+>
+>
+> This is so true..............
+>
+>
+>
+>
+>
+>
+
+ - life.gif
+=== MESSAGE id=giron-d/sent/768
+Date: 2000-06-15T03:36:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com
+Subject: Re: GCP New Portfolio Request - Complete
+--- own text ---
+Does this mean that the two new Sitara books I requested are complete?  I 
+looked in Sitara and could not find the new names.  Please let me know.  
+Thanks.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/15/2000 
+10:34 AM ---------------------------
+   
+	
+	
+	From:  Samuel Schott                           06/14/2000 08:49 PM
+	
+
+To: Imelda Frayre/HOU/ECT@ECT
+cc: Richard Elwood/HOU/ECT@ECT, Judy Rose/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, 
+George Smith/HOU/ECT@ECT, Dave Nommensen/HOU/ECT@ECT, Melissa 
+White/HOU/ECT@ECT, Trang Le/HOU/ECT@ECT, Donna Greif/HOU/ECT@ECT, Kathryn 
+Cordes/HOU/ECT@ECT, Russ Severson/HOU/ECT@ECT, Regina Perkins/HOU/ECT@ECT, 
+Thomas Engel/HOU/ECT@ECT 
+Subject: Re: GCP New Portfolio Request - Complete  
+
+Hi Imelda,
+
+Your requests are complete as follows:
+
+
+
+Rgds.
+
+Samuel x3-9890
+(GCP_ENA)
+
+
+
+
+Imelda Frayre
+
+06/13/2000 01:02 PM
+To: Samuel Schott/HOU/ECT@ECT, Richard Elwood/HOU/ECT@ECT, Judy 
+Rose/HOU/ECT@ECT
+cc: Debbie R Brackett/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, George Smith/HOU/ECT@ECT, Dave Nommensen/HOU/ECT@ECT, 
+Melissa White/HOU/ECT@ECT, Trang Le/HOU/ECT@ECT, Donna Greif/HOU/ECT@ECT, 
+Kathryn Cordes/HOU/ECT@ECT, Russ Severson/HOU/ECT@ECT, Regina 
+Perkins/HOU/ECT@ECT, Thomas Engel/HOU/ECT@ECT 
+Subject: New Portfolio Request
+=== MESSAGE id=giron-d/sent/767
+Date: 2000-06-15T03:44:00-07:00 | From: darron.giron@enron.com | To: imelda.frayre@enron.com
+Subject: Re: GCP New Portfolio Request - Complete
+--- own text ---
+Thanks.  Sorry , I seem to be taking up alot of your time lately!
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1209
+Date: 2000-06-15T04:18:00-07:00 | From: gary.hanks@enron.com | To: cheryl.dudley@enron.com, pat.clynes@enron.com, daren.farmer@enron.com, shawna.flynn@enron.com, james.mckay@enron.com
+Subject: Shut-in of #986315
+--- own text ---
+Meter 0986315 Shawnee Spring Common Point was shut-in on 6/13/2000 due to 
+high dew point.  Repeated attempts by the pumper to dry out the gas have 
+failed.  The meter will remain shut-in until the dew point is within pipeline 
+quality specs. 
+
+Gary H.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 06/15/2000 10:47 
+AM ---------------------------
+   
+	
+	
+	From:  Sean J Smith                           06/14/2000 05:55 PM
+	
+
+To: Gary A Hanks/HOU/ECT@ECT
+cc:  
+Subject: #986315
+
+I received a call from Carl Drachenberg with HMS at approximately 1:45 PM on 
+6/13/00 stating that he pulled a stick on meter #986315 and it was wet and 
+flowing at 35 lb. I asked Gary Hanks what we want to do and he said to have 
+Carl notify the producer and shut it in.   I notified Carl and he got in 
+touch with the producer and they shut the compressor down at approx. 2 PM on 
+6/13 and at that time there wasn't any flow.  Carl came back out there at 8 
+AM on 6/14 and closed the valve and removed the chart. There was no flow 
+after they shut the unit down and it was flowing between 500 and 300 mcf.  
+The meter is now out of service.
+
+Any questions - you know where to find me.
+=== MESSAGE id=farmer-d/logistics/1214
+Date: 2000-06-16T03:42:00-07:00 | From: cheryl.dudley@enron.com | To: gary.hanks@enron.com, pat.clynes@enron.com, daren.farmer@enron.com, shawna.flynn@enron.com, james.mckay@enron.com
+Subject: Re: Shut-in of #986315
+--- own text ---
+FYI - We don't have any active contracts behind this meter.  There was a 
+dedicated reserves purchase contract with Phoenix Gas Pipeline Company that 
+terminated 7/31/99.  There was also a GTC - 1st Purchaser/Marketer with El 
+Sordo Gathering Systems, Inc. which expired 8/1/99.
+
+If you are aware of any other contract that we don't reflect in the Global 
+Contracts database, please let me know.  Otherwise, there isn't any action 
+that my group needs to take regarding this shut-in.
+
+
+   
+	Enron North America Corp.
+	
+	From:  Gary A Hanks                           06/15/2000 11:18 AM
+	
+
+To: Cheryl Dudley/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Daren J 
+Farmer/HOU/ECT@ECT, Shawna Flynn/HOU/ECT@ECT, James McKay/HOU/ECT@ECT
+cc:  
+Subject: Shut-in of #986315
+
+Meter 0986315 Shawnee Spring Common Point was shut-in on 6/13/2000 due to 
+high dew point.  Repeated attempts by the pumper to dry out the gas have 
+failed.  The meter will remain shut-in until the dew point is within pipeline 
+quality specs. 
+
+Gary H.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 06/15/2000 10:47 
+AM ---------------------------
+   
+	
+	
+	From:  Sean J Smith                           06/14/2000 05:55 PM
+	
+
+To: Gary A Hanks/HOU/ECT@ECT
+cc:  
+Subject: #986315
+
+I received a call from Carl Drachenberg with HMS at approximately 1:45 PM on 
+6/13/00 stating that he pulled a stick on meter #986315 and it was wet and 
+flowing at 35 lb. I asked Gary Hanks what we want to do and he said to have 
+Carl notify the producer and shut it in.   I notified Carl and he got in 
+touch with the producer and they shut the compressor down at approx. 2 PM on 
+6/13 and at that time there wasn't any flow.  Carl came back out there at 8 
+AM on 6/14 and closed the valve and removed the chart. There was no flow 
+after they shut the unit down and it was flowing between 500 and 300 mcf.  
+The meter is now out of service.
+
+Any questions - you know where to find me.
+=== MESSAGE id=farmer-d/logistics/1210
+Date: 2000-06-15T06:53:00-07:00 | From: david.baumbach@enron.com | To: misti.day@enron.com, daren.farmer@enron.com, brenda.herod@enron.com, steve.venturatos@enron.com
+Subject: Re: Wholesale Volumes
+--- own text ---
+Texas has a 42% increase Year to Year, a 22% increase Qtr. to Qtr. and a 30% 
+increase Mo. to Mo.  The Yr. to Yr. and Qtr to Qtr increases can be explained 
+by an increase in EOL transactions and Entex taking more gas.  The Mo. to Mo. 
+increase is attributable to increase EOL transactions and TUFCO taking more 
+gas.
+
+Dave
+
+
+   
+	Enron North America Corp.
+	
+	From:  Misti Day                           06/15/2000 12:19 PM
+	
+
+To: David Baumbach/HOU/ECT@ECT
+cc:  
+Subject: Wholesale Volumes
+
+
+It's that time again for the monthly and quarterly volumetric explanations!  
+The database for May is now ready for viewing.  Just as a reminder, this is 
+the shortcut on your desktop called "Statistical Database". 
+
+As there is continued investor focus on our Wholesale Operations, Investor 
+Relations requests that Business Analysis & Reporting provide monthly 
+volumetric analysis for Wholesale Operations in addition to the quarterly 
+analysis.  Please review the analysis for May 2000 and provide explanations 
+for all material changes (+/- 10%) for the year/year, quarter/quarter, and 
+month/month variances.  The current objective of Investor Relations is to use 
+this analysis as a resource to answer potential investor or analyst 
+questions, but it may be used for ad hoc requests and presentations.   It is 
+essential that the volumes be verified by commercial personnel.
+
+Please forward your verification and explanations via e-mail to me by 10:00am 
+on Monday, June 19.  Please feel free to call with any questions.
+
+Thanks,
+
+Misti Day
+x39525
+=== MESSAGE id=farmer-d/logistics/1211
+Date: 2000-06-15T07:38:00-07:00 | From: gary.hanks@enron.com | To: daren.farmer@enron.com
+Subject: McMullen Meter List
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 06/15/2000 02:35 
+PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Gary A Hanks                           12/09/99 11:10 AM
+	
+
+To: Shawna Flynn/HOU/ECT@ECT
+cc:  
+Subject: McMullen Meter List
+
+Per HMS this is supposed to be all meters in the affected section.  The file 
+I have attached has the meters that I believe are not producers highlighted 
+in yellow.  I also believe that some of the meters in this list are 
+inactive.  
+
+If you have any questions please call.  36449
+
+Thanks
+Gary
+
+
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 12/09/99 11:06 AM 
+---------------------------
+
+
+James McKay
+12/08/99 01:59 PM
+To: Gary A Hanks/HOU/ECT@ECT
+cc:  
+Subject: McMullen Meter List
+
+Gary,
+
+Please get this to the appropriate people.  You might check with the field 
+before you send it on to see where their at.
+
+James
+---------------------- Forwarded by James McKay/HOU/ECT on 12/08/99 01:53 PM 
+---------------------------
+
+
+Gary Besancon@ENRON
+12/08/99 11:54 AM
+To: James McKay/HOU/ECT@ECT
+cc:  
+Subject: McMullen Meter List
+
+James here is the list of meters requested the 2000 numbers will be affected.
+=== MESSAGE id=farmer-d/logistics/1212
+Date: 2000-06-15T07:38:00-07:00 | From: gary.hanks@enron.com | To: daren.farmer@enron.com
+Subject: McMullen Outage
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 06/15/2000 02:35 
+PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Gary A Hanks                           12/09/99 04:37 PM
+	
+
+To: Shawna Flynn/HOU/ECT@ECT, Connie Sutton/HOU/ECT@ECT, Mary 
+Solmonson/HOU/ECT@ECT, Mary M Smith/HOU/ECT@ECT, Lauri A Allen/HOU/ECT@ECT, 
+Daren J Farmer/HOU/ECT@ECT
+cc: James McKay/HOU/ECT@ECT 
+Subject: McMullen Outage
+
+Shawna -  In addition to the meters sent to you in the earlier memo on the 
+McMullen system, the following meters were shut in at approximately 12:00 PM 
+on Thursday, December 9, 1999.  These meters were shut in order to install 
+pigging facilities to remove liquids from the McMullen 12".  These producers 
+should be brought back on-line sometime in the afternoon of December 10. 1999.
+
+986847  Dolan Gas Unit #1
+989604  Baker Central Point (Pioneer)
+989638  Freeman Production - Maxine Field
+989698  Mclean Bowers Central Point (Cordell)
+989700  Tesoro Hoskins Central Point
+989737  Pickett Texan Central Point
+985853  Riser C/P Arco
+986181  Houdman #1 (Cokinos)
+986359  Sanger Heirs#351-1 CDP
+986581  Sanger Heirs CDP
+986682  Lynes J.R. Et Al #1
+986845  Swierc #1
+
+Once pigging facilities are in place, the McMullen 12" will be pigged 
+(sometime early next week, week of Dec. 13) and all of the producers in the 
+following attachment will be brought back on line.
+
+
+
+If you have any questions, please call me at 36449.
+
+Thanks
+Gary
+=== MESSAGE id=giron-d/sent/766
+Date: 2000-06-15T10:43:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net, smmayers@earthlink.net, cgiron@mindspring.com, hollyw@email.msn.com, bwallace@tcast.com
+Subject: My Homepage
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 06/15/2000 
+05:43 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Victor Guggenheim                           06/15/2000 11:10 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: My Homepage
+
+
+---------------------- Forwarded by Victor Guggenheim/HOU/ECT on 06/15/2000 
+11:10 AM ---------------------------
+   
+	Enron Capital Management
+	
+	From:  David Baumbach                           06/15/2000 11:06 AM
+	
+
+To: Kyle Etter/HOU/ECT@ECT, Victor Guggenheim/HOU/ECT@ECT
+cc:  
+Subject: My Homepage
+
+
+http://welcome.to/mytrailerparkpage
+=== MESSAGE id=giron-d/sent/765
+Date: 2000-06-16T02:31:00-07:00 | From: darron.giron@enron.com | To: gabriel.monroy@enron.com
+Subject: Re: ORIG 0615
+--- own text ---
+Gabriel, 
+We recognized a total of $9,488 of Orig last night.  All from FT-Central.  Is 
+the $468 from another book?
+
+DG    3-9573
+
+
+
+
+Gabriel Monroy
+06/15/2000 08:10 PM
+To: Michael Benien/Corp/Enron@ENRON, Chris Abel/HOU/ECT@ECT
+cc: Darron C Giron/HOU/ECT@ECT 
+Subject: ORIG 0615
+
+IM CENTRAL failed to recognize 468 (dollars) of the 9,488 that were granted 
+to them by FT-Central on 06/15
+
+Thanks 
+
+Gabriel
+3-6465

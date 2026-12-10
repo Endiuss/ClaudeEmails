@@ -1,0 +1,14 @@
+extract: dispatching 24 batch(es)
+extract: 0 batch(es) still pending
+consolidate: attempt 1
+{
+  "hours_month": "7.4",
+  "dollars_month": "633",
+  "hourly_rate_usd": "85",
+  "draft_threshold_usd_month": "1000",
+  "opportunities": 18,
+  "artifacts": 0,
+  "drafts_failed": [],
+  "seconds": 327
+}
+exit=0

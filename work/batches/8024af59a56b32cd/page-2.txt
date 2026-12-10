@@ -1,0 +1,1458 @@
+=== MESSAGE id=giron-d/sent/617
+Date: 2000-10-05T01:27:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: New email, address, and phone #
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/05/2000 
+08:27 AM ---------------------------
+
+
+Scott Crowell <scott.crowell@oracle.com> on 10/04/2000 06:45:00 PM
+To: undisclosed-recipients:;
+cc:  
+Subject: New email, address, and phone #
+
+
+As many of you already know, I have taken a job outside of Oracle and am
+now living in Dallas.  I will only have this email until Friday, October
+6, 2000.  After that, please use:
+
+scott_crowell@hotmail.com
+
+I will send my new email address as soon as I get hooked up at the new
+job.  My address and phone number in Dallas is:
+
+4233 Travis Street, #29
+Dallas, Texas 75205
+
+214.521.8878
+
+I will have the same cell phone for at least another couple of weeks,
+and I will send that new number at a later date.
+
+Scott
+
+ - scott.crowell.vcf
+=== MESSAGE id=farmer-d/logistics/1443
+Date: 2000-10-05T08:31:00-07:00 | From: mark.mccoy@enron.com | To: carlos.rodriguez@enron.com, mary.poorman@enron.com, sabrae.zajac@enron.com, aimee.lannou@enron.com, jackie.young@enron.com (+7 more)
+Subject: Out of Office
+--- own text ---
+Please note that I will be out of the office on Friday, 10/6/00.  In my 
+absence Tom Acton will be handling the Oasis & Lonestar interconnects at 
+Katy, and Mary Poorman will handle the nomination to Oasis and Cornhusker if 
+necessary, but it is already nominated for the weekend. 
+
+Thanks,
+Mark
+x33396
+=== MESSAGE id=giron-d/inbox/404
+Date: 2001-11-27T15:01:52-08:00 | From: alex.villarreal@enron.com | To: martin.cuilla@enron.com, tom.donohoe@enron.com, h..lewis@enron.com, souad.mahmassani@enron.com, denver.plachy@enron.com (+15 more)
+Subject: Out of office
+--- own text ---
+I will be out of the office for the rest of the week, and will return on Monday.
+
+Irena will be here should you need anything.    Have a great weekend everyone!
+
+
+
+Alex Villarreal
+=== MESSAGE id=giron-d/sent/616
+Date: 2000-10-06T01:03:00-07:00 | From: darron.giron@enron.com | To: richard.tomaski@enron.com
+Subject: stuff
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/06/2000 
+08:03 AM ---------------------------
+   
+	
+	
+	From:  Kevin P Radous @ ENRON                           10/05/2000 07:48 PM
+	
+
+To: Darron Giron
+cc:  
+Subject: stuff
+=== MESSAGE id=giron-d/sent/615
+Date: 2000-10-06T01:46:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com (+1 more)
+Subject: Gas Daily "four leg" Booking
+--- own text ---
+It looks like we need to be consistent in booking the GD spread deals.  Take 
+a look at the example and please remember to book all future deals in a 
+similar manner.  If you have any questions, please let me know.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/06/2000 
+08:23 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/06/2000 06:54 AM
+	
+
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, David 
+Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Gas Daily "four leg" Booking
+
+
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 10/06/2000 
+06:48 AM ---------------------------
+   
+
+
+From:  Torrey Moorer                                                          
+   10/05/2000 10:33 AM	
+	
+	
+	                           
+	
+
+To: Dutch Quigley/HOU/ECT@ECT
+cc: Jeffrey C Gossett/HOU/ECT@ECT, Jennifer deBoisblanc Denny/HOU/ECT@ECT, 
+Kevin Meredith/Corp/Enron@ENRON 
+Subject: Gas Daily "four leg" Booking
+
+Hi Dutch,
+
+I was hoping you could spread the word to the book admins regarding a data 
+entry methodology requirement for Gas Daily 4 legged deals. The Confirms 
+group is working with Ricky Dang to expand the logic and capabilities of 
+their systems to accomodate automated confirms on deals done in the new 
+format, but in order for this to work, it is critical that all Gas Daily 4 
+legged deals entered manually into TAGG be booked in the same leg order as 
+those which bridge automatically. Although the legs can technically be 
+entered in any order as far as Risk is concerned, such deviations will cause 
+failures from the confirm end. If the Gas Daily book admins can follow the 
+s
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/613
+Date: 2000-10-09T02:09:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Ugly
+--- own text ---
+I'm with you.  I told my wife I thought it would be a 3 touchdown game, but a 
+49 point margin is unacceptable.  I was at the game and it was as if the 
+Texas coaches got a bunch of guys from the frat houses this week and put 
+together a game plan on Saturday morning before kickoff.  They were out of 
+position, slow, unmotivated, and flat out not prepared to play.  I like Brown 
+and actually think he is a good fit, but at some point you actually have to 
+coach.  I lay this all at his feet.  Obviously the coordinators bear some 
+major responsibility as well.  I really don't know what to expect for the 
+remainder of the season.  They obviously are not as bad as they showed on 
+Saturday.  But the fact remains that they are capable of playing that poorly 
+on any Saturday, and I really did not think that with this defense they could 
+be humiliated.  I was very wrong.  Something has to change.  The fact is they 
+are 3-5 in the last 8 games.  And were favored in all but one.  Lack of 
+talent is no longer an excuse.  I think the entire remainder of the season 
+hinges on this Saturday.  If they play as poorly as they have all season 
+(they have beaten 3 terrible teams, and lost to a bad one) against Colorado, 
+they will lose and I could see them finishing at 6-5 and even 5-6 not out of 
+the question.  For this reason, I think that this could be the biggest game 
+of Brown's tenure at UT.  What do you think?
+=== MESSAGE id=giron-d/sent/612
+Date: 2000-10-09T04:19:00-07:00 | From: darron.giron@enron.com | To: greg.couch@enron.com, phillip.love@enron.com, dawn.kenne@enron.com, jackson.logan@enron.com
+Subject: Fw: Al Gore's 21 Lies
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/09/2000 
+11:18 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/09/2000 11:06:13 AM
+To: "Stan & Katie Wright" <stanchas@aol.com>, "Ron Jones" 
+<jonesr@tpi-sourcing.com>, "Rochelle Smith" <rochelle@waterengineers.com>, 
+"Raymond Paterson" <ray_paterson@hotmail.com>, "Nicol, Gary" <nicolg@bp.com>, 
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "Jim Henness \(E-mail\)" 
+<jhennes@c2i2.com>, "Emory & Joanne Peddicord" <epeddi1254@cs.com>, "Charlene 
+Anderson" <foxter@rionet.com.br>, "Darron C Giron" 
+<Darron.C.Giron@enron.com>, "Stacy Warren" <swarre02@coair.com>
+cc:  
+Subject: Fw: Al Gore's 21 Lies
+
+
+Dad'll love this.
+
+----- Original Message -----
+From: "Jim Miller" <jraggie1@pdq.net>
+To: "Wayne Duncan" <Wayneduncan@hotmail.com>; "Tom Svec"
+<tsvec@generalwelding.com>; "Steve Schmidt" <sschmidt@urjet.net>; "Randy T.
+Rogers" <rrogers@wbctx.com>; "Pete Miller" <pmiller@fciconnect.com>; "Paul
+Heidaker" <pheidak@yahoo.com>; "Pat Duncan" <wpduncanjr@aol.com>; "Mike. W.
+Sowden" <Mike.W.Sowden@supervalu.com>; "Mike Vineyard" <qcgi@qualitec.com>;
+"Michael Murr" <Michael.Murr@COMPAQ.com>; "Mcintyre" <mcintyre@tca.net>;
+"Julie Paxton" <JuKaPa129@aol.com>; "Jimmy Martin"
+<Jimmy.Martin@COMPAQ.com>; "Jim Lawler" <wb365@email.msn.com>; "Jesse
+Khangura" <jskhangura@msn.com>; "Janey Sowden" <janebarb@aol.com>; "Holly
+Wright" <hollyw@email.msn.com>; "Gene Stpierre" <Gene.Stpierre@COMPAQ.com>;
+"Fred Valente" <fvalente
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/611
+Date: 2000-10-09T06:52:00-07:00 | From: darron.giron@enron.com | To: smmayers@earthlink.net
+Subject: Fw: Al Gore's 21 Lies
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/09/2000 
+01:52 PM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/09/2000 11:06:13 AM
+To: "Stan & Katie Wright" <stanchas@aol.com>, "Ron Jones" 
+<jonesr@tpi-sourcing.com>, "Rochelle Smith" <rochelle@waterengineers.com>, 
+"Raymond Paterson" <ray_paterson@hotmail.com>, "Nicol, Gary" <nicolg@bp.com>, 
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "Jim Henness \(E-mail\)" 
+<jhennes@c2i2.com>, "Emory & Joanne Peddicord" <epeddi1254@cs.com>, "Charlene 
+Anderson" <foxter@rionet.com.br>, "Darron C Giron" 
+<Darron.C.Giron@enron.com>, "Stacy Warren" <swarre02@coair.com>
+cc:  
+Subject: Fw: Al Gore's 21 Lies
+
+
+Dad'll love this.
+
+----- Original Message -----
+From: "Jim Miller" <jraggie1@pdq.net>
+To: "Wayne Duncan" <Wayneduncan@hotmail.com>; "Tom Svec"
+<tsvec@generalwelding.com>; "Steve Schmidt" <sschmidt@urjet.net>; "Randy T.
+Rogers" <rrogers@wbctx.com>; "Pete Miller" <pmiller@fciconnect.com>; "Paul
+Heidaker" <pheidak@yahoo.com>; "Pat Duncan" <wpduncanjr@aol.com>; "Mike. W.
+Sowden" <Mike.W.Sowden@supervalu.com>; "Mike Vineyard" <qcgi@qualitec.com>;
+"Michael Murr" <Michael.Murr@COMPAQ.com>; "Mcintyre" <mcintyre@tca.net>;
+"Julie Paxton" <JuKaPa129@aol.com>; "Jimmy Martin"
+<Jimmy.Martin@COMPAQ.com>; "Jim Lawler" <wb365@email.msn.com>; "Jesse
+Khangura" <jskhangura@msn.com>; "Janey Sowden" <janebarb@aol.com>; "Holly
+Wright" <hollyw@email.msn.com>; "Gene Stpierre" <Gene.Stpierre@COMPAQ.com>;
+"Fred Valente" <fvalente
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/609
+Date: 2000-10-09T10:55:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Lunch
+--- own text ---
+Lets try to get together this week if possible.  Kyle wants to go as well.  
+Let me know.
+
+DG
+=== MESSAGE id=giron-d/sent/608
+Date: 2000-10-10T02:19:00-07:00 | From: darron.giron@enron.com | To: kyle.lilly@enron.com
+Subject: Lunch
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/10/2000 
+09:19 AM ---------------------------
+
+
+greg_carrow@valic.com on 10/10/2000 08:41:01 AM
+To: Darron.C.Giron@enron.com
+cc:  
+Subject: Lunch
+
+
+Either Thursday or Friday is good for me.   Let me know, but either day is
+good.
+
+
+---------------------- Forwarded by Greg Carrow/VALIC on 10/10/2000 08:40
+AM ---------------------------
+
+
+Darron.C.Giron@enron.com on 10/09/2000 05:55:18 PM
+
+To:   greg_carrow@valic.com
+cc:
+
+Subject:  Lunch
+
+
+Lets try to get together this week if possible.  Kyle wants to go as well.
+Let me know.
+
+DG
+=== MESSAGE id=giron-d/sent/606
+Date: 2000-10-10T05:25:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com, kyle.lilly@enron.com
+Subject: Re: Lunch
+--- own text ---
+Lets do it on Friday
+
+DG
+=== MESSAGE id=giron-d/sent/600
+Date: 2000-10-13T02:33:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Lunch
+--- own text ---
+Are we still on?  Where do you want to go?  I was thinking Mexican, but let 
+me know what you think.
+
+DG    713-853-9573
+=== MESSAGE id=giron-d/sent/290
+Date: 2001-01-26T01:43:00-08:00 | From: darron.giron@enron.com | To: sschroed@us.ca-indosuez.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Re: Lunch
+--- own text ---
+It's going to be wait and see for me.  I have a few issues this morning.  Let 
+me know where you're going to be and I'll try to make it.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+SSCHROED@us.ca-indosuez.com on 01/26/2001 09:00:34 AM
+To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, 
+mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:  
+Subject: Lunch
+
+
+Lunch still good for you guys?  Anytime is good for me, but noon or after
+would be better, if this meeting runs late.  What time is good for you
+guys?  Also, suggestions for where would be good.  It probably needs to be
+central downtown since Giron is on the south side.  Let me know.
+=== MESSAGE id=giron-d/sent/66
+Date: 2001-04-16T02:33:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Re: lunch
+--- own text ---
+The NYMEX was closed on Friday so I was off.  We can try this week if you're 
+available.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+Greg_Carrow@valic.com on 04/13/2001 09:43:54 AM
+To: Darron.C.Giron@enron.com
+cc:  
+Subject: lunch
+
+
+You have any lunch plans?  I should be available today.  If you can go, I
+can drive.  How's about 11:30?
+
+Let me know
+
+GC
+=== MESSAGE id=giron-d/sent/55
+Date: 2001-04-20T02:39:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Re: lunch
+--- own text ---
+Yes
+
+DG
+=== MESSAGE id=giron-d/sent/54
+Date: 2001-04-20T03:21:00-07:00 | From: darron.giron@enron.com | To: greg_carrow@valic.com
+Subject: Re: lunch
+--- own text ---
+11:30am it is
+
+DG
+=== MESSAGE id=giron-d/inbox/244
+Date: 2001-10-12T09:26:20-07:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Lunch
+--- own text ---
+How does Thursday the 18th sound to everybody?  I think it works for
+everybody except Todd, who I didn't hear from, which may mean he's out of
+town.  I'm flexible on time & place, but Giron's on the south side, Todd's
+by the Park shops (I think) and the rest are up north, so a central
+location would probably be best.  Let me know what you think and I'll
+coordinate or just reply to all and we'll work it out amongst ourselves.
+
+Schroeder
+
+PS - Bear had a baby girl last Friday named Reagan.  Mother and daughter
+are doing fine.
+=== MESSAGE id=giron-d/inbox/149
+Date: 2002-01-09T08:26:41-08:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Lunch
+--- own text ---
+OK you slackers (excluding Shaw), I'll give you another chance to respond.
+Lunch this week or next, let me know what's good.  If meeting after work is
+better for you, let me know.  Certainly all of you can stop shredding
+documents for 5 minutes to respond.
+
+Schroeder
+=== MESSAGE id=giron-d/inbox/148
+Date: 2002-01-09T08:49:25-08:00 | From: randy.g.kruger.jr@us.andersen.com | To: sschroed@us.ca-indosuez.com, dgiron@enron.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Re: Lunch
+--- own text ---
+This week is not good.  I have too large a pile of documents to shred.
+Next week is better. I suggest Wednesday, Thursday or Friday.
+
+
+To:   dgiron@enron.com, Randy G. Kruger Jr.@ANDERSEN WO,
+      mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:
+Date: 01/09/2002 10:26 AM
+From: SSCHROED@us.ca-indosuez.com
+Subject:  Lunch
+
+
+OK you slackers (excluding Shaw), I'll give you another chance to respond.
+Lunch this week or next, let me know what's good.  If meeting after work is
+better for you, let me know.  Certainly all of you can stop shredding
+documents for 5 minutes to respond.
+
+Schroeder
+
+
+
+
+
+
+
+
+*******************Internet Email Confidentiality Footer*******************
+
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+=== MESSAGE id=giron-d/inbox/130
+Date: 2002-01-11T09:22:39-08:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Lunch
+--- own text ---
+It doesn't look like there is a good day for everybody next week.  How
+about Thursday Jan 24?
+
+Schroeder
+=== MESSAGE id=giron-d/inbox/126
+Date: 2002-01-12T16:44:08-08:00 | From: randy.g.kruger.jr@us.andersen.com | To: sschroed@us.ca-indosuez.com, dgiron@enron.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Re: Lunch
+--- own text ---
+The 24th works for me.
+
+By the way, I was just as in the dark as you guys about the news that broke
+late in the week about Andersen.  In fact, the way I found out about it was
+from Schroeder after he read it on Bloomberg.
+
+
+To:   dgiron@enron.com, Randy G. Kruger Jr.@ANDERSEN WO,
+      mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:
+Date: 01/11/2002 11:22 AM
+From: SSCHROED@us.ca-indosuez.com
+Subject:  Lunch
+
+
+It doesn't look like there is a good day for everybody next week.  How
+about Thursday Jan 24?
+
+Schroeder
+
+
+
+
+
+
+
+
+*******************Internet Email Confidentiality Footer*******************
+
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+=== MESSAGE id=giron-d/inbox/87
+Date: 2002-01-24T06:52:19-08:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Lunch
+--- own text ---
+It seems everyone agreed to Ninfa's.  Let's meet at 11:45; let me know if a
+different time is better.  Ninfa's is located in the tunnel under the JP
+Morgan Chase Tower at 600 Travis.  See you there.
+
+Schroeder
+=== MESSAGE id=giron-d/sent/607
+Date: 2000-10-10T05:24:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: United HealthCare Contracting Update
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/10/2000 
+12:24 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Enron Human Resources @ ENRON                           10/06/2000 
+05:27 PM
+	
+
+Sent by: Enron Announcements@ENRON
+To: All Enron Downtown
+cc:  
+Subject: United HealthCare Contracting Update
+
+
+TO: Houston Area Employees Participating in Domestic Medical Plan Benefits
+
+FROM: Enron Human Resources
+
+
+We are pleased to pass along to you the fact that United HealthCare (UHC) and 
+Memorial Herman Health Systems (MHHS) reached agreement on a long-term 
+contract.   There will be no disruption in terms of accessing network 
+services from the hospital system or those providers who were scheduled to be 
+terminated.  Employees currently electing UHC will receive a confirming 
+letter shortly from UHC.
+
+As mentioned in our earlier memo, it is our understanding that Cigna has also 
+been contacted by MHHS and are now in contract negotiations. 
+
+Open Enrollment packages are in the mail and you should consider the above 
+facts when making your decision on your medical election.
+=== MESSAGE id=farmer-d/logistics/1448
+Date: 2000-10-10T10:34:00-07:00 | From: aimee.lannou@enron.com | To: liz.bellamy@enron.com, stacey.neuweiler@enron.com, daren.farmer@enron.com, fred.boas@enron.com
+Subject: Meter 0074
+--- own text ---
+Liz or Stacey - There is flow at meter 74 on 9/14 (499 dth).  The deal for 
+this meter (400289) did not start until 9/15.  Could one of you extend the 
+deal for this?  I would be greatly appreciated.
+
+Aimee
+=== MESSAGE id=giron-d/sent/605
+Date: 2000-10-11T02:30:00-07:00 | From: darron.giron@enron.com | To: charles.jacobs@enron.com, b.palmer@enron.com
+Subject: Eastman Chemical Demand Charge
+--- own text ---
+Chuck - I am now working on the West desk.  In the future you can send these 
+requests to Scott.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/11/2000 
+09:29 AM ---------------------------
+   
+	
+	
+	From:  Charles Jacobs @ ENRON                           10/11/2000 09:24 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Eastman Chemical Demand Charge
+
+Darron - I just got the demand charge for Eastman Chemical for September.  
+It's $11,137.05.  Can you input that on that deal #157584 and let me know 
+when you're done.
+
+Thanks,
+...Chuck
+=== MESSAGE id=farmer-d/logistics/1450
+Date: 2000-10-12T01:57:00-07:00 | From: rebecca.griffin@enron.com | To: daren.farmer@enron.com, danny.conner@enron.com, megan.parker@enron.com, sherlyn.schumack@enron.com
+Subject: Duke Energy deal #387571
+--- own text ---
+Please verify if Duke deal #387571 should be on HPL meter #1040.  This 
+purchase normally occurs on Centana meter #77455.  Last month, Duke deal 
+#351653 was changed due to the meter.
+
+Please let me know if you have any questions.
+
+Thanks,
+Rebecca
+=== MESSAGE id=giron-d/sent/604
+Date: 2000-10-12T02:28:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Risk vs Risk First Annual Paintball Wars
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/12/2000 
+09:24 AM ---------------------------
+
+
+Patrick Ryder@ENRON
+10/11/2000 08:30 AM
+To: Kyle Etter/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, O'Neal D Winfree/HOU/ECT@ECT, 
+Dutch Quigley/HOU/ECT@ECT
+cc:  
+Subject: Risk vs Risk First Annual Paintball Wars
+
+David, Will and myself have come up with a great team-building idea. We will 
+pit all the risk groups against each other in a game of paintball as there 
+are a number of people who would enjoy shooting each other with paint guns. I 
+have narrowed it down to two possible weekends and need your help in 
+identifying which would be the best for your respective groups.  
+
+Option one: October 21 or 22
+Option two:  November 18-19
+
+Please report back to me as soon as possible so that I may reserve the 
+facility. Thanks
+
+Pat Ryder
+=== MESSAGE id=giron-d/sent/602
+Date: 2000-10-12T03:29:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Risk vs Risk First Annual Paintball Wars
+--- own text ---
+Let me know sometime today if you want to do this.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/12/2000 
+10:29 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           10/12/2000 09:28 AM
+	
+
+To: Jason Wolfe/NA/Enron@ENRON, Anne Bike/Corp/Enron@Enron, Chris 
+Walker/HOU/ECT@ECT, Carole Frank/NA/Enron@ENRON, Jennifer 
+Bagwell/NA/Enron@ENRON
+cc:  
+Subject: Risk vs Risk First Annual Paintball Wars
+
+
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/12/2000 
+09:24 AM ---------------------------
+
+
+Patrick Ryder@ENRON
+10/11/2000 08:30 AM
+To: Kyle Etter/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, O'Neal D Winfree/HOU/ECT@ECT, 
+Dutch Quigley/HOU/ECT@ECT
+cc:  
+Subject: Risk vs Risk First Annual Paintball Wars
+
+David, Will and myself have come up with a great team-building idea. We will 
+pit all the risk groups against each other in a game of paintball as there 
+are a number of people who would enjoy shooting each other with paint guns. I 
+have narrowed it down to two possible weekends and need your help in 
+identifying which would be the best for your respective groups.  
+
+Option one: October 21 or 22
+Option two:  November 18-19
+
+Please report back to me as soon as possible so that I may reserve the 
+facility. Thanks
+
+Pat Ryder
+=== MESSAGE id=giron-d/sent/603
+Date: 2000-10-12T02:38:00-07:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com
+Subject: Re: Paint ball
+--- own text ---
+The date is good for the West desk.  I will forward a headcount later today.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/601
+Date: 2000-10-12T08:36:00-07:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com
+Subject: Re: Paint ball
+--- own text ---
+Put the West desk down for 5 people.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/12/2000 
+03:24 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           10/12/2000 09:38 AM
+	
+
+To: Patrick Ryder/NA/Enron@ENRON
+cc:  
+Subject: Re: Paint ball
+  
+
+The date is good for the West desk.  I will forward a headcount later today.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/598
+Date: 2000-10-13T02:38:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fw: This Is the Captain Speaking
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/13/2000 
+09:38 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/12/2000 03:41:28 PM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Raymond Paterson" 
+<ray_paterson@hotmail.com>, "Lori Horrocks" <loroks@yahoo.com>, "Len" 
+<bigusdickus70@hotmail.com>, "KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "John 
+Schmitz" <jschm@telxon.com>, "Jim Miller" <jraggie1@pdq.net>, "Janine Gregor" 
+<janine.gregor@talk21.com>, "Gregor, Lynn C" <GregorLC@bp.com>, "Diego 
+Gotthelf" <dygotthelf@hotmail.com>, "Debbie Hall" <gmind@icsi.net>, "Darron C 
+Giron" <Darron.C.Giron@enron.com>
+cc:  
+Subject: Fw: This Is the Captain Speaking
+
+
+
+----- Original Message -----
+From: "Warren, Stacy" <swarre02@coair.com>
+To: "Ugly Boo (E-mail)" <hollyw@email.msn.com>
+Sent: Thursday, October 12, 2000 10:27 AM
+Subject: FW: This Is the Captain Speaking
+
+
+>
+>
+> -----Original Message-----
+> From: Brian & Cyndi Clark [mailto:bcclarks@worldnet.att.net]
+> Sent: Wednesday, October 11, 2000 8:14 PM
+> To: Gary Nathanson; Jerry T. Clark; Jim McLatchie; Kim McColley; Lisa
+> Clark; Lori Coy; Larrry Remmert; Brian Clark
+> Subject: This Is the Captain Speaking
+>
+>
+> .
+>
+> A pilot got on the loudspeaker shortly after takeoff and said to the
+> passengers, "Folks, welcome aboard flight seven eighty-nine to Cleveland.
+> We'll be flying at thirty-five-thousand feet, and expect to land in an
+hour
+> and a half. Just sit back, relax, and enjoy the flight."
+>
+>
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/599
+Date: 2000-10-13T02:38:00-07:00 | From: darron.giron@enron.com | To: scrowell@us.oracle.com, cgiron@mindspring.com, smmayers@earthlink.net, mike.fultz@halliburton.com, jackson.logan@enron.com (+6 more)
+Subject: Fw: This Is the Captain Speaking
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/13/2000 
+09:36 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/12/2000 03:41:28 PM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Raymond Paterson" 
+<ray_paterson@hotmail.com>, "Lori Horrocks" <loroks@yahoo.com>, "Len" 
+<bigusdickus70@hotmail.com>, "KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "John 
+Schmitz" <jschm@telxon.com>, "Jim Miller" <jraggie1@pdq.net>, "Janine Gregor" 
+<janine.gregor@talk21.com>, "Gregor, Lynn C" <GregorLC@bp.com>, "Diego 
+Gotthelf" <dygotthelf@hotmail.com>, "Debbie Hall" <gmind@icsi.net>, "Darron C 
+Giron" <Darron.C.Giron@enron.com>
+cc:  
+Subject: Fw: This Is the Captain Speaking
+
+
+
+----- Original Message -----
+From: "Warren, Stacy" <swarre02@coair.com>
+To: "Ugly Boo (E-mail)" <hollyw@email.msn.com>
+Sent: Thursday, October 12, 2000 10:27 AM
+Subject: FW: This Is the Captain Speaking
+
+
+>
+>
+> -----Original Message-----
+> From: Brian & Cyndi Clark [mailto:bcclarks@worldnet.att.net]
+> Sent: Wednesday, October 11, 2000 8:14 PM
+> To: Gary Nathanson; Jerry T. Clark; Jim McLatchie; Kim McColley; Lisa
+> Clark; Lori Coy; Larrry Remmert; Brian Clark
+> Subject: This Is the Captain Speaking
+>
+>
+> .
+>
+> A pilot got on the loudspeaker shortly after takeoff and said to the
+> passengers, "Folks, welcome aboard flight seven eighty-nine to Cleveland.
+> We'll be flying at thirty-five-thousand feet, and expect to land in an
+hour
+> and a half. Just sit back, relax, and enjoy the flight."
+>
+>
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/597
+Date: 2000-10-13T02:39:00-07:00 | From: darron.giron@enron.com | To: victor.guggenheim@enron.com, phillip.love@enron.com, jackson.logan@enron.com, dgiron1@pdq.net
+Subject: Fw: La medaille d'or...
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/13/2000 
+09:39 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/12/2000 03:34:28 PM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Ron Jones" 
+<jonesr@tpi-sourcing.com>, "Rochelle Smith" <rochelle@waterengineers.com>, 
+"Matt Frazier" <fraz2girls@ev1.net>, "Darron C Giron" 
+<Darron.C.Giron@enron.com>, "Debbie Hall" <gmind@icsi.net>, "Jim Henness 
+\(E-mail\)" <jhennes@c2i2.com>, "Jim Miller" <jraggie1@pdq.net>, "John 
+Schmitz" <jschm@telxon.com>, "KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "Len" 
+<bigusdickus70@hotmail.com>, "Stacy Warren" <swarre02@coair.com>
+cc:  
+Subject: Fw: La medaille d'or...
+
+
+this is painful.......
+
+----- Original Message -----
+From: <raymond.paterson@dfait-maeci.gc.ca>
+To: <bschulein@hotmail.com>; <patersr@sinectis.com.ar>;
+<Florencia.Fornaroli@ARG.dupont.com>; <gonzalo@loadmedia.com>;
+<GregorLC@bp.com>; <hollyw@email.msn.com>; <ian@sinectis.com.ar>;
+<Patricio.Bonta@jwt.com>; <rcozzi@loadmedia.com>; <SRondoletto@elsitio.net>;
+<TRatchford@webtonetech.com>
+Sent: Thursday, October 12, 2000 10:01 AM
+Subject: FW: La medaille d'or...
+
+
+
+ - ouch.mpeg
+=== MESSAGE id=giron-d/sent/596
+Date: 2000-10-13T05:47:00-07:00 | From: darron.giron@enron.com | To: anne.bike@enron.com
+Subject: WeaponX
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/13/2000 
+12:46 PM ---------------------------
+
+
+Greg Couch
+10/13/2000 10:43 AM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Kyle Etter/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, 
+Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: WeaponX
+
+I would like each of your book admins using WeaponX to begin using the 
+following procedures at least once/week (if they aren't already).
+
+Open the database while holding down on the shift key.  This will open the 
+database, but prevent the main form from opening automatically.  Next, the 
+admin should go to Access menu selections and choose Tools/Database 
+Utilities/Compact Database.  After the database has completed compacting, you 
+can use the database as normal.
+
+Just a quick explanation:
+
+This is standard procedure for Access databases.  WeaponX imports and deletes 
+a lot of data on a daily basis.  When data is deleted, the space is not freed 
+up that was used by the data.  Therefore, as time goes by, the database size 
+grows and grows and needs to be periodically compacted.
+
+The Texas WeaponX file that I compacted reduced from 520 MB to 30 MB and one 
+for the west went from 400 MB to 12 MB.  You can see that we will save 
+several GB if everyone begins compacting the databases on a regular basis.
+
+Please note:  Even though this is standard Access procedure, I would 
+recommend that the book admin save a copy of their existing WeaponX file 
+pri
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/585
+Date: 2000-10-17T03:18:00-07:00 | From: darron.giron@enron.com | To: anne.bike@enron.com
+Subject: WeaponX
+--- own text ---
+Try this and see if it does any good.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:17 AM ---------------------------
+
+
+Greg Couch
+10/13/2000 10:43 AM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Kyle Etter/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, 
+Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: WeaponX
+
+I would like each of your book admins using WeaponX to begin using the 
+following procedures at least once/week (if they aren't already).
+
+Open the database while holding down on the shift key.  This will open the 
+database, but prevent the main form from opening automatically.  Next, the 
+admin should go to Access menu selections and choose Tools/Database 
+Utilities/Compact Database.  After the database has completed compacting, you 
+can use the database as normal.
+
+Just a quick explanation:
+
+This is standard procedure for Access databases.  WeaponX imports and deletes 
+a lot of data on a daily basis.  When data is deleted, the space is not freed 
+up that was used by the data.  Therefore, as time goes by, the database size 
+grows and grows and needs to be periodically compacted.
+
+The Texas WeaponX file that I compacted reduced from 520 MB to 30 MB and one 
+for the west went from 400 MB to 12 MB.  You can see that we will save 
+several GB if everyone begins compacting the databases on a regular basis.
+
+Please note:  Even though this is standard Access procedure, I would 
+recommend that the book admin save a copy of their existing WeaponX file 
+pri
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/595
+Date: 2000-10-16T04:14:00-07:00 | From: darron.giron@enron.com | To: michael.moscoso@enron.com, jeffrey.gossett@enron.com
+Subject: Official Books
+--- own text ---
+Mike,
+
+The reason my mistake was not caught on the benchmark signoff procedure is 
+that the postid in question did not have a net position.  The procedure 
+Rahmann showed you is where we check GERMS positions to the position reports 
+we run using Excel queries.  If a postid has a net position and is not 
+officialized, it will be caught using this procedure.  It will not, however, 
+if the postid does not have a position.  I understand the importance of 
+officializing postid's, as does the entire West desk.  Thanks.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/16/2000 
+11:07 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/16/2000 11:02 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Official Books
+
+
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 10/16/2000 
+11:01 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Michael E Moscoso                           10/16/2000 10:14 AM
+	
+
+To: Jeffrey C Gossett/HOU/ECT@ECT
+cc:  
+Subject: Official Books
+
+Jeff,
+
+FYI - Darron Giron didn't officialize the West-NW-GDL book on Friday.  Please 
+re-emphasize the importance of not forgetting.  Also, Rahmann showed me a 
+control he has to catch books not officialized each night which looked like 
+an effective tool.  I wonder why he didn't see this book on Friday.
+
+Mike
+---------------------- Forwarded by Michael E Moscoso/HOU/ECT on 10/16/2000 
+10:11 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Michael E Moscoso                           10/16/2000 09:59 AM
+	
+
+To: Jeffrey C Gossett/HOU/ECT@ECT, Stacey W White/HOU/ECT@ECT, John 
+Swinney/HOU/ECT@ECT, Eric Groves/HOU/ECT@ECT, Tracy Beardmore/NA/Enron@Enron, 
+Scott Mills/HOU/ECT@ECT
+cc:  
+Subject: Official Books
+
+We have been tracking books that are not officialized on a daily basis.  This 
+list goes to Sally Beck and is reviewed at the end of each week by Rick Buy.  
+Rick has been vocal about taking cor
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/590
+Date: 2000-10-17T02:57:00-07:00 | From: darron.giron@enron.com | To: michael.moscoso@enron.com
+Subject: Re: Official Books
+--- own text ---
+Mike,
+We are currently looking into a query which will allow us to see all of our 
+officialized books each night.  It is not ready now, but should be soon.  
+I'll let you know.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/586
+Date: 2000-10-17T03:15:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Official Books
+--- own text ---
+Please make sure we stay off the "list".  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:15 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/16/2000 11:03 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, Dutch Quigley/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc:  
+Subject: Official Books
+
+
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 10/16/2000 
+11:02 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Michael E Moscoso                           10/16/2000 09:59 AM
+	
+
+To: Jeffrey C Gossett/HOU/ECT@ECT, Stacey W White/HOU/ECT@ECT, John 
+Swinney/HOU/ECT@ECT, Eric Groves/HOU/ECT@ECT, Tracy Beardmore/NA/Enron@Enron, 
+Scott Mills/HOU/ECT@ECT
+cc:  
+Subject: Official Books
+
+We have been tracking books that are not officialized on a daily basis.  This 
+list goes to Sally Beck and is reviewed at the end of each week by Rick Buy.  
+Rick has been vocal about taking corrective action if people forget to 
+officialize.   It is imperative that we take extra care to ensure that all 
+books are marked official each night before going home.  A control process 
+should be implemented immediately to absolutely avoid being on the list.  
+
+Please contact me if you have any questions (x-35242).
+
+Thanks,
+Mike
+=== MESSAGE id=giron-d/sent/594
+Date: 2000-10-16T07:19:00-07:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net
+Subject: Photo taken during OU - Texas Game
+--- own text ---
+Have you seen this?  It's from Kevin, an Aggie.
+
+D
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/16/2000 
+02:18 PM ---------------------------
+
+
+Kevin Bosse
+10/16/2000 01:46 PM
+To: Derek Bailey/Corp/Enron@ENRON, Gregory Carraway/Corp/Enron@Enron, Darron 
+C Giron/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT
+cc:  
+Subject: Photo taken during OU - Texas Game
+
+
+---------------------- Forwarded by Kevin Bosse/HOU/ECT on 10/16/2000 01:41 
+PM ---------------------------
+
+
+Edmund_A_Bosse@comerica.com on 10/16/2000 01:07:13 PM
+To: Jaymckeown@westernintl.com, smckeown@hotmail.com, joeyland99@hotmail.com, 
+bosseb@navasota.k12.tx.us, casey_dacus@baylor.edu, gaschl@fabtexas.com, 
+kevin_bosse@enron.com, klfalco@yahoo.com, julie_gustafson@afcc.com, 
+HRknipstein@yahoo.com
+cc:  
+Subject: Photo taken during OU - Texas Game
+
+
+***************************************** (on the network)
+
+TexasFight.jpg was scanned and no virus found.
+*********************************************************
+
+ - TexasFight.jpg
+=== MESSAGE id=giron-d/sent/593
+Date: 2000-10-16T11:21:00-07:00 | From: darron.giron@enron.com | To: scott_crowell@hotmail.com
+Subject: Audio Numbers
+--- own text ---
+Scott,
+
+These places carry the Onkyo receiver.  I don't think they carry Polk, but 
+ask them who you should call for Polk speakers.  The place I got mine from a 
+couple of years ago no longer carries them.  I'm still looking.  Lee's Audio 
+& Video have the Onkyo listed at $629.  Their sight is at leesvideo.com
+
+J&R Music World 800-221-8180
+Lee's Audio & Video 425-643-5555
+Soundcity  800-370-3156
+
+DG
+=== MESSAGE id=giron-d/sent/592
+Date: 2000-10-17T02:38:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Re: EMW-IM Midwest
+--- own text ---
+It should reference the EOL number.  It looks af if Kevin did not link it 
+up.  I'll remind him.
+
+DG
+
+
+
+
+Dawn C Kenne
+10/17/2000 09:08 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: EMW-IM Midwest
+
+Darron,
+
+When you are manually entering the EMW deals into tagg, are you referencing 
+the EOL number?  
+
+I was looking at the tagg deal you gave me last Friday (Q40121) and it does 
+not reference it.  Should it?  Or, because it is funky, does it not have to?
+
+Dawn
+=== MESSAGE id=giron-d/sent/591
+Date: 2000-10-17T02:40:00-07:00 | From: darron.giron@enron.com | To: kevin.radous@enron.com
+Subject: Reminder
+--- own text ---
+Kevin,
+
+Please remember to link up all deals.  By this, I mean Tagg numbers in 
+Sitara, Sitara numbers in Tagg, Tagg numbers in SCI, and especially EOL 
+numbers in Tagg.  I just got a call about the park & loan on Friday.  You 
+need to put EOL as the system of origin and the EOL number.  Thanks.
+
+DG
+=== MESSAGE id=giron-d/sent/360
+Date: 2000-12-27T09:26:00-08:00 | From: darron.giron@enron.com | To: william.kelly@enron.com
+Subject: Re: Reminder
+--- own text ---
+974013
+
+DG
+
+
+   
+	
+	
+	From:  William Kelly                           12/27/2000 05:24 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Reminder
+
+Goss said you may have a calc set up to identify these deals.  Any chance I 
+could copy it?
+
+WK
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by William Kelly/HOU/ECT on 12/27/2000 05:27 
+PM ---------------------------
+
+
+Stacey Vallejo
+12/27/2000 05:24 PM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Laura Vargas/Corp/Enron@ENRON, 
+Sherry Dawson/NA/Enron@Enron, Luchas Johnson/NA/Enron@Enron
+cc: Cheryl Dawes/CAL/ECT@ECT 
+Subject: Reminder
+
+Hi,
+
+Just a friendly reminder for you to please go through all your books to make 
+sure
+there aren't any deals between ECC and a third counterparty.  If there are, 
+please
+flip them to the FT-US/CAND-ERMS book right away.  Especially those deals that
+are Nymex vs. a fixed price for January 2001, these need to be invoiced 
+tomorrow.
+
+Please let me know if you have any questions on this matter.
+
+Thanks for your help
+Stacey
+=== MESSAGE id=giron-d/sent/588
+Date: 2000-10-17T03:13:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: FW: WORTH SHARING
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:13 AM ---------------------------
+
+
+Greg Couch
+10/17/2000 10:04 AM
+To: Darron C Giron/HOU/ECT@ECT, bbernard@hypercon.com, 
+mafullerton@westernhubs.com, lbkudu@gateway.net
+cc:  
+Subject: FW: WORTH SHARING
+
+
+---------------------- Forwarded by Greg Couch/HOU/ECT on 10/17/2000 10:03 AM 
+---------------------------
+
+
+"Clark, Mike" <mclark@ARC-AG.COM> on 10/17/2000 07:24:27 AM
+To: "Berg, Cindy" <cberg@ARC-AG.COM>, "Miller, David" <dmiller@ARC-AG.COM>, 
+"Clark, Graydon" <gclark@arc-ag.com>, "'Greg Couch-Enron'" <gcouch@enron.com>
+cc:  
+Subject: FW: WORTH SHARING
+
+
+
+
+-----Original Message-----
+From: May, Dallas
+Sent: Tuesday, October 17, 2000 7:11 AM
+To: Clark, Mike; Graham, Annette; Kirksey, Andy; 'Wayne M.';
+'Tammy-Home'; 'rcamp'; 'Marlena'; 'Dean P.'; 'Dawn'
+Subject: FW: WORTH SHARING
+
+
+
+
+-----Original Message-----
+From: Bill Wallace [mailto:wallace@NSTEXAS.COM]
+Sent: Tuesday, October 17, 2000 6:40 AM
+To: Dallas May (E-mail); Brian Crawford (E-mail); Jay Yeaman (E-mail);
+J. D. Hancock (E-mail); George Cudworth (E-mail); Rob Hayes (E-mail)
+Subject: WORTH SHARING
+
+
+This one is worth sharing...Guess which global superpower these
+>statistics are from:
+>
+>
+>709,000 regular (active duty) service personnel
+>
+>293,000 reserve troops
+>
+>Eight standing Army divisions
+>
+>20 Air Force and Navy air wings with 2,000 combat aircraft
+>
+>232 strategic bombers
+>
+>13 strategic ballistic missile submarines with 3,114 nuclea
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/589
+Date: 2000-10-17T03:13:00-07:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net, hollyw@email.msn.com, phillip.love@enron.com, dawn.kenne@enron.com
+Subject: FW: WORTH SHARING
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:12 AM ---------------------------
+
+
+Greg Couch
+10/17/2000 10:04 AM
+To: Darron C Giron/HOU/ECT@ECT, bbernard@hypercon.com, 
+mafullerton@westernhubs.com, lbkudu@gateway.net
+cc:  
+Subject: FW: WORTH SHARING
+
+
+---------------------- Forwarded by Greg Couch/HOU/ECT on 10/17/2000 10:03 AM 
+---------------------------
+
+
+"Clark, Mike" <mclark@ARC-AG.COM> on 10/17/2000 07:24:27 AM
+To: "Berg, Cindy" <cberg@ARC-AG.COM>, "Miller, David" <dmiller@ARC-AG.COM>, 
+"Clark, Graydon" <gclark@arc-ag.com>, "'Greg Couch-Enron'" <gcouch@enron.com>
+cc:  
+Subject: FW: WORTH SHARING
+
+
+
+
+-----Original Message-----
+From: May, Dallas
+Sent: Tuesday, October 17, 2000 7:11 AM
+To: Clark, Mike; Graham, Annette; Kirksey, Andy; 'Wayne M.';
+'Tammy-Home'; 'rcamp'; 'Marlena'; 'Dean P.'; 'Dawn'
+Subject: FW: WORTH SHARING
+
+
+
+
+-----Original Message-----
+From: Bill Wallace [mailto:wallace@NSTEXAS.COM]
+Sent: Tuesday, October 17, 2000 6:40 AM
+To: Dallas May (E-mail); Brian Crawford (E-mail); Jay Yeaman (E-mail);
+J. D. Hancock (E-mail); George Cudworth (E-mail); Rob Hayes (E-mail)
+Subject: WORTH SHARING
+
+
+This one is worth sharing...Guess which global superpower these
+>statistics are from:
+>
+>
+>709,000 regular (active duty) service personnel
+>
+>293,000 reserve troops
+>
+>Eight standing Army divisions
+>
+>20 Air Force and Navy air wings with 2,000 combat aircraft
+>
+>232 strategic bombers
+>
+>13 strategic ballistic missile submarines with 3,114 nuclea
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/587
+Date: 2000-10-17T03:14:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Fw: FW: Does this skirt make my butt look big?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:14 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/17/2000 09:32:29 AM
+To: "Sheri Thomas" <Sheri.Thomas@enron.com>, "Rochelle Smith" 
+<rochelle@waterengineers.com>, "Rick Couvillon" <julierickcouv@hotmail.com>, 
+"Raymond Paterson" <ray_paterson@hotmail.com>, "Nicol, Gary" <nicolg@bp.com>, 
+"Matt Frazier" <fraz2girls@ev1.net>, "Len" <bigusdickus70@hotmail.com>, 
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "John Schmitz" <jschm@telxon.com>, 
+"Jim Miller" <jraggie1@pdq.net>, "Jim Henness \(E-mail\)" <jhennes@c2i2.com>, 
+"Darron C Giron" <Darron.C.Giron@enron.com>, "Ben Schulein" 
+<advantage@infovia.com.ar>, "Barbara Denson" <bbdenson@pdq.net>
+cc:  
+Subject: Fw: FW: Does this skirt make my butt look big?
+
+
+
+I'm sooooooo busted for not wearing  panties!!!!
+?
+----- Original Message -----  
+From: Burgess,  Diane 
+To: 'gmind@icsi.net' 
+Sent: Friday, October 13, 2000 3:47 PM
+Subject: FW: FW: Does this skirt make my butt look big?
+
+
+
+-----Original Message----- 
+From: Lisa  Bludau [mailto:lbludau@advtravel.com]  
+Sent: Thursday, October 12, 2000 12:43 PM  
+To: 'dburgess@owenhealth.com'  
+Subject: FW: FW: Does this skirt make my butt look big?  
+
+
+
+>? -----Original Message----- 
+> From: ??????? Claudia Osso?  
+> Sent: Thursday, October 12, 2000 12:32 PM  
+> To:?? Ann Pedersen; Lisa Bludau; Christene  Hayles 
+> Subject:????? FW:  FW: Does this skirt make my butt look big? 
+>  
+> HOLD ONTO YOUR
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/584
+Date: 2000-10-17T03:20:00-07:00 | From: darron.giron@enron.com | To: carlos.giron@psiusa.com
+Subject: Re: crutchfield
+--- own text ---
+I don't think I am in the market for any stereo equipment.  But I was 
+thinking about trying to sell that land we apparently have through mom.  What 
+do you think?  I will never use it.  Let me know.
+
+DG
+=== MESSAGE id=giron-d/sent/583
+Date: 2000-10-17T03:22:00-07:00 | From: darron.giron@enron.com | To: chris.walker@enron.com, jason.wolfe@enron.com
+Subject: Re: August P&L (2nd request)
+--- own text ---
+Gather this info when you get a chance and give it to me.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+10:20 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/12/2000 02:27 PM
+	
+
+To: Sharon Smith/AA/Corp/Enron@ENRON
+cc: Darron C Giron/HOU/ECT@ECT 
+Subject: Re: August P&L (2nd request)  
+
+Sharon -
+
+Darron has taken my position as west controller.  Please send him all future 
+requests for the west desk.  
+
+Thanks
+
+Darron -
+
+Can you forward this to the appropriate book admin?  
+
+Thanks
+
+
+
+Sharon Smith@ENRON
+10/12/2000 02:13 PM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, David 
+Baumbach/HOU/ECT@ECT
+cc:  
+Subject: August P&L (2nd request)
+
+Please provide the top sheets relating to the following desk:  West Firm, 
+North West Firm, Central Firm, Texas Intra-Month, and Central Intra-Month.  
+Additionally, if the primary P&L driver relates to curve shift, please 
+provide the curve shift reports for five of the largest days.  Thank you 
+again.
+
+Sharon
+5-7346
+=== MESSAGE id=giron-d/sent/582
+Date: 2000-10-17T05:22:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Post ID file
+--- own text ---
+The macro in this file will query all official books for given Portfolio and 
+Book codes.  Use it to make sure all your postid's that need to be, are 
+officialized each night.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+12:19 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Dutch Quigley                           10/17/2000 12:05 PM
+	
+
+To: Jeffrey C Gossett/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: Post ID file
+
+To run this file all that has to be done is enter the date and have the 
+Portfolio and Book CD entered in also.
+Information should only be entered into the yellow areas.
+
+Let me know if any one has any questions.
+
+
+
+Dutch
+3-9257
+=== MESSAGE id=giron-d/sent/581
+Date: 2000-10-17T05:48:00-07:00 | From: darron.giron@enron.com | To: chantelle.villanueva@enron.com
+Subject: Re: Farewell Luncheon Invite
+--- own text ---
+I will be there.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1456
+Date: 2000-10-17T06:34:00-07:00 | From: mark.mccoy@enron.com | To: daren.farmer@enron.com
+Subject: meter 5892 South Katy Gas Unit 2- Allocation
+--- own text ---
+Daren---
+
+I need some help with meter 5892 for September 00 due to a feedback error.  
+Deal 133196 (purchase from Duke on gathering contract) is erroring out due to 
+it's expiration date of 8/31/00......however it still showed up in POPS (w/o 
+a nom) on 9/1.  Volume management allocated volume to it according to the 
+allocation statement.  Should this deal be extended?  I noticed it is not out 
+there for October either.  I have the feedback error sheet & allocation if 
+you want to see them.
+
+Let me know,
+
+Mark
+x33396
+
+
+p.s. Fred Boas said you used to handle this and you were very wise in the art 
+of allocation......so I am expecting big results Grasshopper!

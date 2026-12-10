@@ -1,0 +1,1481 @@
+=== MESSAGE id=giron-d/sent/337
+Date: 2001-01-11T03:37:00-08:00 | From: darron.giron@enron.com | To: bill.fortney@enron.com, william.kasemervisz@enron.com
+Subject: Denver in TDS
+--- own text ---
+Bill,
+
+I need to have FT-DENVER set up in TDS.  The trader is Jay Reitmeyer.  There 
+are two Tagg books that need to be mapped to this:  FT-DENVER and 
+INTRA-DENVER.  The following people in Risk need access to the book:  Darron 
+Giron, Chris Walker, Pat Ryder, Jason Wolfe, Carole Frank, Anne Bike, and 
+Jennifer Bagwell.  I also want it to roll up into ALL-WEST.  Call me if you 
+have any questions.  Thanks for your help.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/11/2001 
+11:29 AM ---------------------------
+
+
+William E Kasemervisz
+01/09/2001 04:51 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Bill Fortney/Corp/Enron@ENRON 
+Subject: Denver in TDS
+
+To set up the Denver desk in TDS send a message to Bill Fortney with the 
+following:
+
+What to call it in TDS (it can be different than TAGG)
+The names of the TAGG books to map to it
+Who needs access
+A roll up desk if needed.  Does it need to be added to ALL-WEST, have a 
+different roll up or doesn't need a roll-up desk at all.
+
+Any questions give me a call x5-7579 or Bill Fortney x3-9952
+=== MESSAGE id=giron-d/sent/336
+Date: 2001-01-11T07:40:00-08:00 | From: darron.giron@enron.com | To: kevin.radous@enron.com
+Subject: (none)
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/11/2001 
+03:39 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           01/11/2001 10:24 AM
+	
+
+To: Chris Walker/HOU/ECT@ECT
+cc:  
+Subject:
+=== MESSAGE id=giron-d/sent/335
+Date: 2001-01-12T00:39:00-08:00 | From: darron.giron@enron.com | To: chris.walker@enron.com
+Subject: ClickAtHome Pilot 3 Program - An Invitation
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/12/2001 
+08:39 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  ClickAtHome Project Team @ ENRON                           01/11/2001 
+09:12 PM
+	
+
+Sent by: Enron Announcements@ENRON
+To: ClickAtHomePilot3 mailing
+cc:  
+Subject: ClickAtHome Pilot 3 Program - An Invitation
+
+Want to Get Innovative at Home?
+
+We are excited to extend an invitation to you to participate in Pilot 3 of 
+Enron's new ClickAtHome program.
+
+The ClickAtHome program is Enron's innovative solution to provide eligible 
+employees with a high-end computer and high-speed internet connection.
+
+If you are interested in participating in the ClickAtHome pilot program, 
+please read about  "How to get started in Pilot 3" by clicking the link below.
+
+http://home.enron.com:84/messaging/pilot3.ppt
+
+Details pilot member expectations, commitments, and a tentative pilot time 
+table.
+
+
+Ordering will begin on Friday, January 12th.    To get more information about 
+the program or place your order, visit http://clickathomepilot.enron.com 
+
+Dell will be in Houston to assist you with any questions you may have :
+ 1/16/2001  8:00:00 AM-5:00:00 PM
+ 1/17/2001  8:00:00 AM-5:00:00 PM
+ 1/18/2001  8:00:00 AM-5:00:00 PM
+ 1/19/2001  8:00:00 AM-2:30:00 PM
+ Location: EB568 and EB560
+
+If you have questions, please send them to clickathomepilot3@enron.com.
+
+We look forward to enabling you to Get Innovative at Home!
+
+ClickAtHome Project Team
+=== MESSAGE id=giron-d/sent/334
+Date: 2001-01-12T00:56:00-08:00 | From: darron.giron@enron.com | To: john.griffith@enron.com, eric.moon@enron.com
+Subject: Re: Entrada - Brazos VPP Deal Tic
+--- own text ---
+John,
+
+The Sitara deal for the West Region is 555798
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+John Griffith@ENRON
+01/11/2001 06:17 PM
+To: Kam Keiser/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT
+cc: Eric Moon/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT 
+Subject: Entrada - Brazos VPP Deal Tic
+
+Hey guys how are you doing?  Do you know the Sitara numbers for the Brazos 
+deals that we changed last week?  Please let me know.  Thanks.
+
+John Griffith
+
+---------------------- Forwarded by John Griffith/Corp/Enron on 01/11/2001 
+06:10 PM ---------------------------
+From: Joan Quick@ECT on 01/11/2001 06:11 PM
+To: John Griffith/Corp/Enron@Enron
+cc:  
+
+Subject: Entrada - Brazos VPP Deal Tic
+
+
+hi john,
+
+do you have the new sitara deal tic # for these vpp vols?
+
+thanks
+joan
+=== MESSAGE id=giron-d/sent/333
+Date: 2001-01-12T01:30:00-08:00 | From: darron.giron@enron.com | To: scott.crowell@us.cgeyc.com
+Subject: Re: Vegas
+--- own text ---
+I would love to go, in fact, PLove is going along with some other Enron 
+people.  But I'll be skiing in Colorado.  How's the system?  Did you get the 
+other speaker yet?  We have a Christmas present for you.  We want to find a 
+weekend when we can come up.  Most likely with the kids.  Let me know.
+
+DG
+=== MESSAGE id=giron-d/sent/332
+Date: 2001-01-12T03:26:00-08:00 | From: darron.giron@enron.com | To: chris.walker@enron.com
+Subject: December New Deals Request
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/12/2001 
+11:26 AM ---------------------------
+
+
+Mark C Austin@ENRON
+01/12/2001 11:13 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Kate Agnew/AA/Corp/Enron@ENRON 
+Subject: December New Deals Request
+
+Darron,
+
+Per our earlier conversation, the following is a list of new deals that we 
+have identified for further testing.  At your earliest convenience, could you 
+please provide the applicable deal ticket and forwards details for these two 
+deals?  Please let me know if you have any further questions or comments.
+
+Thank You,
+
+Mark Austin
+ext. 68680
+=== MESSAGE id=giron-d/sent/331
+Date: 2001-01-12T07:05:00-08:00 | From: darron.giron@enron.com | To: andrea.richards@enron.com
+Subject: (none)
+--- own text ---
+Andrea,
+
+We would like to bring Bradley D. Jones into the Risk Management group.  The 
+location may change.
+
+Sladana Anna Kulic
+EB3255C
+Energy Operations
+ENA
+083E
+103818
+Kam Keiser
+
+Thanks.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/2043
+Date: 2001-01-12T07:35:00-08:00 | From: edward.terry@enron.com | To: daren.farmer@enron.com, liz.bellamy@enron.com
+Subject: Link to the HPL Scheduling Mailbox
+--- own text ---
+Please follow the instructions below.
+
+Why:  A suggestion was made (by Carlos) to centralize transport nominations 
+we receive by email.  We now have an email account set up: 
+HPL.Scheduling@enron.com.  The group is to let our customers know this is 
+where all nominations need to be sent.  This way, if people are out (or no 
+longer with us), someone will be able to receive the nomination change.  I 
+have also created folders for each shipper.  As each nomination is addressed, 
+the file is to be moved to the folder for later reference.  If the file is 
+still in the "inbox", it has not been addressed.
+
+Any comments to this, I would greatly appreaciate feedback.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Edward Terry/HOU/ECT on 01/12/2001 03:27 
+PM ---------------------------
+   
+	
+	
+	From:  Enron Messaging Security @ ENRON                           01/09/2001 
+09:07 AM
+	
+
+To: HPL Scheduling Team
+cc:  
+Subject: Link to the HPL Scheduling Mailbox
+
+<=<=Double-click on the link and the mail box will be added to your Lotus 
+Notes Workspace.  Each of you are editors of this mailbox.  The Internet 
+address is hpl.scheduling@enron.com.   Just in case, the mailbox is located 
+NAHOU-LNMAI20/Enron under the Mail folder.
+
+The following have access:
+
+Michael Olsen/NA/Enron
+Tom Acton/Corp/Enron
+Mary Poorman/NA/Enron
+Eddie Janzen/NA/Enron
+Edward Terry/HOU/ECT
+Robert Cotten/HOU/ECT
+Aimee Lannou/HOU/ECT
+Jackie Young/HOU/ECT
+Carlos J Rodriguez/HOU/ECT
+Mark McCoy/Corp/Enron
+Sabrae Zajac/HOU/ECT
+
+Thanks,
+Sandy Rivas
+Enron Messaging Security
+=== MESSAGE id=farmer-d/logistics/2044
+Date: 2001-01-12T10:41:00-08:00 | From: robert.cotten@enron.com | To: clem.cernosek@enron.com, daren.farmer@enron.com, edward.terry@enron.com, anita.luong@enron.com
+Subject: HPL Meter # 98-1525 Texoma D/P - GSU HPL
+--- own text ---
+Clem,
+
+The recorded flow of 1,703 mmbtu on 1/5/99 has been moved from the Strangers 
+Gas Contract to 012-41500-02-004 for write-off purposes.
+
+Bob
+=== MESSAGE id=giron-d/sent/330
+Date: 2001-01-15T13:41:00-08:00 | From: darron.giron@enron.com | To: toni.graham@enron.com
+Subject: Re: Candidates
+--- own text ---
+Toni,
+
+The following people will interview the candidates:
+
+Jeff Gossett
+Darron Giron
+Kam Keiser
+Will Kelly
+Phillip Love
+Dave Baumbach
+Errol McLaughlin
+
+We will interview them two at a time.  Meaning two of the above referenced 
+people will be in the room at the same time interviewing the candidates.  You 
+can contact Irena Hogan for scheduling.  If you have any questions, let me 
+know.  I will be in Chicago Tues and Wed.  I will be back in the office on 
+Thurs.  Thanks.
+
+DG
+
+
+   
+	Enron North America Corp.
+	
+	From:  Toni Graham @ ENRON                           01/12/2001 08:17 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Candidates  
+
+Who would you like to have interview these people and is there an assistant 
+who controls the calendars?
+
+I am having these people phone screened next week and we'll arrange 
+interviews as we talk to them . 
+Thanks
+Toni 
+
+
+
+   
+	
+	
+	From:  Darron C Giron @ ECT                           01/12/2001 02:57 PM
+	
+
+To: Toni Graham/Corp/Enron@Enron
+cc:  
+
+Subject: Candidates
+
+Toni,
+
+Thanks again for the resumes.  We have identified the following candidates we 
+would like to interview:
+
+Wesley Wilder
+Kenneth Potochnic
+Michael Montgomery
+Bin Wang
+Richard Gonzales
+Angela Chen
+Michael Green
+Ryan Yarbrough
+Jennifer Chapman
+John Allison
+
+Let me know if there is anything else I need to do.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/329
+Date: 2001-01-16T07:30:00-08:00 | From: darron.giron@enron.com | To: derek.bailey@enron.com
+Subject: Re: NW2862
+--- own text ---
+This is a physical deal.  Leg 4 is unwinding Leg 1.  Leg 1 had the Price and 
+Basis components and Leg 3 had the Index component.  I am in Chicago today 
+and tomorrow.  If you have any further questions, please let me know.
+
+DG
+
+
+   
+	Enron North America Corp.
+	
+	From:  Derek Bailey @ ENRON                           01/16/2001 09:34 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: NW2862
+
+Darron:
+
+Leg 4 of this deal is in TAGG as a physical swap instead of a physical 
+forward.  Is this a physical or financial deal?
+
+Thank you:
+
+Derek
+=== MESSAGE id=giron-d/sent/328
+Date: 2001-01-16T07:31:00-08:00 | From: darron.giron@enron.com | To: sheri.thomas@enron.com
+Subject: Re:
+--- own text ---
+Both of us are out of town right now.  I'm in Chicago and Kristi is in 
+Roundtop (outside of Brenham).  I'll let you know.  We may be spending the 
+night at the lake.  But I'm not sure.
+
+DG
+
+
+   
+
+
+From:  Sheri Thomas                                                           
+  01/16/2001 09:35 AM	
+	
+	
+	                           
+	
+
+To: kristi.giron@cfisd.net, Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: 
+
+Hey!  Do you guys want to play bunko Sat night?   Let me know....
+
+Sheri
+=== MESSAGE id=giron-d/sent/327
+Date: 2001-01-16T07:33:00-08:00 | From: darron.giron@enron.com | To: mark.austin@enron.com
+Subject: Re: Monthly Natural Gas P & L Request
+--- own text ---
+Mark,
+
+I'm in Chicago right now and will return on Thursday.  Let me know if you can 
+wait until then.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+Mark C Austin@ENRON
+01/16/2001 10:57 AM
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Jennifer Stevenson/AA/Corp/Enron@ENRON, 
+Kate Agnew/AA/Corp/Enron@ENRON 
+Subject: Monthly Natural Gas P & L Request
+
+As part of our monthly testing we review the monthly Natural Gas P & L 
+Statement and identify specific regions for which we would like to review 
+additional documentation.  Please find below, the regions that we have 
+identified.  We are requesting that you supply the P & L top pages for the 
+last day of the month for those regions that are applicable to you.  Once we 
+have reviewed these top pages, we will be contacting you to discuss the 
+drivers of these regions.  Please let me know if you have any questions or 
+comments.
+
+Thank You,
+
+Mark Austin
+Arthur Andersen
+ext. 68680
+
+November  December
+
+IM-East   IM-East
+IM-Central  IM-Central
+IM-Texas  IM-Texas
+
+FT-West  FT-East
+FT--Nwest  FT-NY
+FT-MGMT-West FT-West
+   FT-Nwest
+West Gas Daily  FT-MGMT-West
+Storage
+   NYMEX
+   MANAGEMENT
+   Henry Hub Gas Daily
+   Texas Gas Daily
+   West Gas Daily
+=== MESSAGE id=giron-d/sent/326
+Date: 2001-01-16T07:44:00-08:00 | From: darron.giron@enron.com | To: chris.walker@enron.com, jason.wolfe@enron.com, jennifer.bagwell@enron.com
+Subject: Re: Monthly Natural Gas P & L Request
+--- own text ---
+Could you please read this request and get back to Mark with the info ASAP?  
+Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/16/2001 
+03:36 PM ---------------------------
+
+
+Mark C Austin@ENRON
+01/16/2001 03:38 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Monthly Natural Gas P & L Request  
+
+Darron,
+
+Is there someone else that can direct us to?  I would like to get this 
+information as soon as it is possible.  Please let me know.
+
+Mark
+
+
+   
+	
+	
+	From:  Darron C Giron @ ECT                           01/16/2001 03:33 PM
+	
+
+To: Mark C Austin/AA/Corp/Enron@ENRON
+cc:  
+
+Subject: Re: Monthly Natural Gas P & L Request  
+
+Mark,
+
+I'm in Chicago right now and will return on Thursday.  Let me know if you can 
+wait until then.  Thanks.
+
+DG
+
+
+
+Mark C Austin@ENRON
+01/16/2001 10:57 AM
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Jennifer Stevenson/AA/Corp/Enron@ENRON, 
+Kate Agnew/AA/Corp/Enron@ENRON 
+Subject: Monthly Natural Gas P & L Request
+
+As part of our monthly testing we review the monthly Natural Gas P & L 
+Statement and identify specific regions for which we would like to review 
+additional documentation.  Please find below, the regions that we have 
+identified.  We are requesting that you supply the P & L top pages for the 
+last day of the month for those regions that are applicable to you.  Once we 
+have reviewed these top pages, we will be contacting you to discuss the 
+drivers of these regions.  Please let me know if you have a
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/325
+Date: 2001-01-16T07:45:00-08:00 | From: darron.giron@enron.com | To: mark.austin@enron.com
+Subject: Re: Monthly Natural Gas P & L Request
+--- own text ---
+I asked people in my group to respond to you.  Let me know if you don't have 
+anything by tomorrow.
+
+DG
+=== MESSAGE id=giron-d/sent/322
+Date: 2001-01-17T00:32:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com
+Subject: Re: Monthly Natural Gas P & L Request
+--- own text ---
+Thanks.
+
+DG
+
+
+   
+	
+	
+	From:  Jason Wolfe @ ENRON                           01/16/2001 04:20 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Monthly Natural Gas P & L Request  
+
+I forwarded this to Carole to take care of Northwest as she was running it 
+Nov and Dec.
+I also sent off the Mgmt-West P&L
+
+Jason
+=== MESSAGE id=giron-d/sent/317
+Date: 2001-01-18T01:21:00-08:00 | From: darron.giron@enron.com | To: kam.keiser@enron.com
+Subject: Re: Monthly Natural Gas P & L Request
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/18/2001 
+09:21 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           01/16/2001 03:44 PM
+	
+
+To: Chris Walker/HOU/ECT@ECT, Jason Wolfe/NA/Enron@ENRON, Jennifer 
+Bagwell/NA/Enron@ENRON
+cc:  
+Subject: Re: Monthly Natural Gas P & L Request
+
+Could you please read this request and get back to Mark with the info ASAP?  
+Thanks.
+
+DG
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/16/2001 
+03:36 PM ---------------------------
+
+
+Mark C Austin@ENRON
+01/16/2001 03:38 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Monthly Natural Gas P & L Request  
+
+Darron,
+
+Is there someone else that can direct us to?  I would like to get this 
+information as soon as it is possible.  Please let me know.
+
+Mark
+
+
+   
+	
+	
+	From:  Darron C Giron @ ECT                           01/16/2001 03:33 PM
+	
+
+To: Mark C Austin/AA/Corp/Enron@ENRON
+cc:  
+
+Subject: Re: Monthly Natural Gas P & L Request  
+
+Mark,
+
+I'm in Chicago right now and will return on Thursday.  Let me know if you can 
+wait until then.  Thanks.
+
+DG
+
+
+
+Mark C Austin@ENRON
+01/16/2001 10:57 AM
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Jennifer Stevenson/AA/Corp/Enron@ENRON, 
+Kate Agnew/AA/Corp/Enron@ENRON 
+Subject: Monthly Natural Gas P & L Request
+
+As part of our monthly testing we review the monthly N
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/201
+Date: 2001-02-23T05:31:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, carole.frank@enron.com, patrick.ryder@enron.com, ryan.o'rourke@enron.com (+2 more)
+Subject: Monthly Natural Gas P & L Request
+--- own text ---
+Please make sure this guy gets what he needs.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 02/23/2001 
+01:30 PM ---------------------------
+
+
+Mark C Austin@ENRON
+02/23/2001 11:24 AM
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Jody Crook/Corp/Enron@ENRON, 
+Phillip M Love/HOU/ECT@ECT, Jason Wolfe/NA/Enron@ENRON, Chris 
+Walker/HOU/ECT@ECT, Carole Frank/NA/Enron@ENRON, Jennifer 
+Bagwell/NA/Enron@ENRON, O'Neal D Winfree/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Jennifer Stevenson/AA/Corp/Enron@ENRON, 
+Kate Agnew/AA/Corp/Enron@ENRON 
+Subject: Monthly Natural Gas P & L Request
+
+As part of our monthly testing, we review the monthly Natural Gas P & L 
+Statement and identify specific regions for which we would like to review 
+additional documentation.  Please find below, the regions that we have 
+identified.  We are requesting that you supply the P & L top pages for the 
+last day of the month for those regions that are applicable to you.  Once we 
+have reviewed these top pages, we will be contacting you to discuss the 
+drivers of these regions.  Please let me know if you have any questions or 
+comments.  As of February 28th, Arthur Andersen employees will no longer have 
+access to Enron Lotus Notes.  I am asking that all correspondence please be 
+sent to my Arthur Andersen Lotus Notes account at 
+mark.c.austin@us.arthurandersen.com.
+
+Thank You,
+
+Mark Austin
+Arthur Andersen
+ext. 68680
+=== MESSAGE id=giron-d/sent/324
+Date: 2001-01-16T07:46:00-08:00 | From: darron.giron@enron.com | To: chris.walker@enron.com
+Subject: December Originations Request
+--- own text ---
+AA is all over me today.  Please get this for Mark.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/16/2001 
+03:38 PM ---------------------------
+
+
+Mark C Austin@ENRON
+01/16/2001 08:43 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON, Jennifer Stevenson/AA/Corp/Enron@ENRON 
+Subject: December Originations Request
+
+Darren,
+
+As part of our monthly testing we review the Originations Report and identify 
+items for which we would like to view additional documentation.  Could you 
+please provide the deal ticket, confirmation, and applicable forwards detail 
+for deal#EC3952.32?  Any additional information on this deal would be 
+appreciated as well.
+
+Thank You,
+
+Mark Austin 
+Arthur Andersen
+ext. 68680
+=== MESSAGE id=giron-d/sent/323
+Date: 2001-01-17T00:32:00-08:00 | From: darron.giron@enron.com | To: sheri.thomas@enron.com
+Subject: Re:
+--- own text ---
+We can come.  It is cold up here.  I return later today.  See you later.
+
+DG
+=== MESSAGE id=giron-d/sent/321
+Date: 2001-01-17T00:48:00-08:00 | From: darron.giron@enron.com | To: mike.fultz@halliburton.com
+Subject: Re:
+--- own text ---
+How goes it?  I'm in Chicago right now.  I am back in Houston tomorrow.  I'll 
+follow up then.  See ya.
+
+DG
+=== MESSAGE id=giron-d/sent/320
+Date: 2001-01-17T01:16:00-08:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Risk Resume - Lawrence Clayton
+--- own text ---
+I didn't realize she sent it to the entire company.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/17/2001 
+09:07 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Toni Graham @ ENRON                           01/16/2001 06:48 PM
+	
+
+To: Chris Abel/HOU/ECT@ECT, Theresa T Brogan/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Dutch Quigley/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, 
+John Swinney/HOU/ECT@ECT, Shona Wilson/NA/Enron@Enron, D Todd 
+Hall/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, Michelle Bruce/HOU/ECT@ECT, 
+Timothy M Norton/HOU/ECT@ECT, Frank Prejean/HOU/ECT@ECT
+cc:  
+Subject: Risk Resume - Lawrence Clayton
+
+Please review this internal candidate for your Risk positions.    His 
+supervisor has ok'd him to search opportunities within Commercial Support.   
+He has a good recommendation from his current supervisor. He is not 
+comfortable on the commercial side.
+=== MESSAGE id=giron-d/sent/319
+Date: 2001-01-17T02:27:00-08:00 | From: darron.giron@enron.com | To: hector.mcloughlin@enron.com
+Subject: Re: Associates & Analysts Performance evaluations
+--- own text ---
+Thanks.  I think I can get them both done tomorrow.
+
+DG
+=== MESSAGE id=farmer-d/logistics/2047
+Date: 2001-01-17T03:28:00-08:00 | From: karen.lindley@enron.com | To: daren.farmer@enron.com
+Subject: Deals to be Extended on Meter 985097 - 12/00
+--- own text ---
+According to the meter statement, there was overflow from November  on meter 
+985097 and the following deals need to be extended for 12/1 only.
+
+118532
+101473
+138017
+
+Thanks and if you need further information, please let me know.
+
+Karen
+=== MESSAGE id=giron-d/sent/318
+Date: 2001-01-17T04:54:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, phillip.love@enron.com, chris.walker@enron.com, victor.guggenheim@enron.com, b.palmer@enron.com (+5 more)
+Subject: FW: Total Regret
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/17/2001 
+11:55 AM ---------------------------
+
+
+"Brent Wallace" <bwallace@zahrsecurities.com> on 01/17/2001 11:57:12 AM
+Please respond to <BWallace@zahrsecurities.com>
+To: "Philip Owens" <philipowens@hotmail.com>, "Mike Dickey" 
+<mikedickey@snpump.com>, "Maria Pokluda" <mpokluda@hotmail.com>, "Joe@gallup. 
+com" <Joe@gallup.com>, "James Conlee" <jconlee@tradecast.com>, "Jeff Young" 
+<jyoung@tcast.com>, "Greg Gillette" <greg@amveco.com>, "Doug Benditz" 
+<doug@cont-casing.com>, "DENFETTERS@aol. com" <DENFETTERS@aol.com>, "Darron. 
+C. Giron@enron. com" <Darron.C.Giron@enron.com>, "Chris Cooper" 
+<chris@savatech.com>, "Ben Rollman" <BRollman@protrader.com>
+cc:  
+Subject: FW: Total Regret
+
+
+Sunflower 
+> > 
+>  > 
+> > 
+> > 
+> >? A woman awoke during the  night to find that her 
+> >? husband was not in bed.? She put  on her robe and went 
+> >? downstairs. He was sitting at the  kitchen? table with 
+> >? a cup of coffee in front of him. He  appeared to be 
+> >? in deep thought,? just staring at the  wall. She saw him 
+> >? wipe a tear from his eye and take a sip of  his coffee. 
+> >? "What's the matter dear? Why are you down here  at this 
+> >? time of night?" she asked. 
+> >? "Do  you remember twenty years ago when we were dating, and you were 
+only  
+> >16?" he asked. 
+> >"Yes, I do," she replied. 
+>  >"Do you remember when your father caught us in the back seat of my car  
+> >making love?" 
+> >"Yes, I remember." 
+> >"D
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/316
+Date: 2001-01-18T05:07:00-08:00 | From: darron.giron@enron.com | To: phillip.love@enron.com, victor.guggenheim@enron.com, bruce.mills@enron.com, chris.walker@enron.com, jason.wolfe@enron.com
+Subject: Fw: Don't Do It!!!
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/18/2001 
+01:06 PM ---------------------------
+
+
+"Yvonne Haynes" <yhaynes@mindspring.com> on 01/18/2001 12:47:37 PM
+To: "Jennifer Iu" <jenniferiu@yahoo.com>, "Grant" <grant.w@mindspring.com>, 
+"Angela Teer-Williams" <angela.teerwilliams@gte.net>, <dgiron@enron.com>, 
+<gbohan@home.com>, <mmassimi@auduboninstitute.org>
+cc:  
+Subject: Fw: Don't Do It!!!
+
+
+
+?
+----- Original Message -----  
+From: danantom  
+To: Yvonne Haynes ; Scott Suzyn ;  Russel &  Jeannie ; Robert  Pompliano ; 
+Mom ;  Mimi & Chuck ; Matt Long ;  Josh Penick ;  Jonathan  Boroughs ; Jon & 
+Jody Boroughs ; Jay Flar ; Frank and Barb  ; Corina  Chiavati ; Danny  
+LaRocca ; Derek Abraham ; Chris Philipp ;  Cece and Mark  
+Sent: Thursday, January 18, 2001 12:29 AM
+Subject: Fw: Don't Do It!!!
+
+This is graphic....not profane or sexual, just graphic.?  I think it was 
+caught on camera in France.? Reminds me of the pizza man  .mpeg.? 
+Cheerioooooooooo,? Tom
+----- Original Message -----  
+From: aly 
+To: tom turney ; bill taft ; wesley patterson ; albert  neumann ; shawn hine 
+Sent: Wednesday, January 17, 2001 10:01 AM
+Subject: Don't Do It!!!
+
+?
+ - jump.mpeg
+=== MESSAGE id=giron-d/sent/302
+Date: 2001-01-23T03:15:00-08:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net, hollyw@email.msn.com
+Subject: Fw: Don't Do It!!!
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/23/2001 
+11:14 AM ---------------------------
+
+
+"Yvonne Haynes" <yhaynes@mindspring.com> on 01/18/2001 12:47:37 PM
+To: "Jennifer Iu" <jenniferiu@yahoo.com>, "Grant" <grant.w@mindspring.com>, 
+"Angela Teer-Williams" <angela.teerwilliams@gte.net>, <dgiron@enron.com>, 
+<gbohan@home.com>, <mmassimi@auduboninstitute.org>
+cc:  
+Subject: Fw: Don't Do It!!!
+
+
+
+?
+----- Original Message -----  
+From: danantom  
+To: Yvonne Haynes ; Scott Suzyn ;  Russel &  Jeannie ; Robert  Pompliano ; 
+Mom ;  Mimi & Chuck ; Matt Long ;  Josh Penick ;  Jonathan  Boroughs ; Jon & 
+Jody Boroughs ; Jay Flar ; Frank and Barb  ; Corina  Chiavati ; Danny  
+LaRocca ; Derek Abraham ; Chris Philipp ;  Cece and Mark  
+Sent: Thursday, January 18, 2001 12:29 AM
+Subject: Fw: Don't Do It!!!
+
+This is graphic....not profane or sexual, just graphic.?  I think it was 
+caught on camera in France.? Reminds me of the pizza man  .mpeg.? 
+Cheerioooooooooo,? Tom
+----- Original Message -----  
+From: aly 
+To: tom turney ; bill taft ; wesley patterson ; albert  neumann ; shawn hine 
+Sent: Wednesday, January 17, 2001 10:01 AM
+Subject: Don't Do It!!!
+
+?
+ - jump.mpeg
+=== MESSAGE id=giron-d/sent/315
+Date: 2001-01-18T05:29:00-08:00 | From: darron.giron@enron.com | To: luvarson@aol.com
+Subject: Re: Contact
+--- own text ---
+I just spoke with Toni.  She should call you soon.  Let me know if you don't 
+hear from her today.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+Luvarson@aol.com on 01/18/2001 01:22:39 PM
+To: <dgiron@enron.com>
+cc:  
+Subject: Contact
+
+
+Hi Darron,
+
+    This is Kristen Clause.  I have been trying to get in touch with Toni 
+Graham all day and have not had any luck.  Is there someone else I can 
+contact in Human Resources or should I just wait for her to call me?  I am 
+very anxious, can you tell???
+
+Thanks,
+Kristen Clause
+(409)766-6456 - Work
+(281)286-7005 - Home
+=== MESSAGE id=giron-d/sent/314
+Date: 2001-01-18T23:31:00-08:00 | From: darron.giron@enron.com | To: sschroed@us.ca-indosuez.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com
+Subject: Re:
+--- own text ---
+Sounds good.  I'm available just about any day over the next few weeks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+SSCHROED@us.ca-indosuez.com on 01/18/2001 04:35:19 PM
+To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, 
+mikeshaw@andrews-kurth.com
+cc:  
+Subject: 
+
+
+How about getting together for lunch in the next couple of weeks?
+=== MESSAGE id=giron-d/sent/313
+Date: 2001-01-19T01:15:00-08:00 | From: darron.giron@enron.com | To: tricia.truong@enron.com
+Subject: Re: Enervest - S# 27239
+--- own text ---
+Done.  Sorry it took so long.
+
+DG
+
+
+
+
+Tricia Truong
+01/18/2001 02:27 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Enervest - S# 27239
+
+Darron, 
+This is just a friendly reminder.....
+Thanks,
+T
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Tricia Truong/HOU/ECT on 01/18/2001 02:24 
+PM ---------------------------
+
+
+Tricia Truong
+01/09/2001 11:19 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Enervest - S# 27239
+
+Hi Daron,
+Could you please change rate on the above deal from $2.24246 to $2.156695 for 
+days 2/21/00 - 2/29/00?
+Please let me know if you have any questions.
+Thanks for your help,
+T  3-9852
+=== MESSAGE id=giron-d/sent/312
+Date: 2001-01-19T06:32:00-08:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Be Careful
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/19/2001 
+02:29 PM ---------------------------
+
+
+William E Kasemervisz
+01/19/2001 02:00 PM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, 
+Phillip M Love/HOU/ECT@ECT
+cc:  
+Subject: Re: TDS Position Flag
+
+Make sure your group is looking out for this.  
+
+1. If copying post ids to run mini books they need to take the TDS flag off
+2.  Since not everyone will do #1 - they should watch their position loads to 
+make sure they are bringing in the correct post ids (they are listed in the 
+load statement)   After they have closed this screen there isn't a way of 
+seeing this.
+
+
+Note I have changed working hours & currently come during lunch.  If you have 
+questions concerning TDS systems call Bill Fortney x39952, or you can talk to 
+Russ Severson.
+
+Thanks,
+Bill
+---------------------- Forwarded by William E Kasemervisz/HOU/ECT on 
+01/19/2001 01:55 PM ---------------------------
+From: Jeremy Wong on 01/19/2001 11:42 AM
+To: William E Kasemervisz/HOU/ECT@ECT
+cc: Jeffrey C Gossett/HOU/ECT@ECT, Errol McLaughlin/Corp/Enron@ENRON, Kam 
+Keiser/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, 
+Darron C Giron/HOU/ECT@ECT 
+Subject: Re: TDS Position Flag  
+
+
+Bill:
+
+The PortCalc screen has been changed in production to copy the TDS position 
+load flag as is,
+instead of setting it to 0. 
+
+Jeremy
+x3-0573
+
+
+
+
+William E Kasemer
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/311
+Date: 2001-01-19T06:34:00-08:00 | From: darron.giron@enron.com | To: jennifer.bagwell@enron.com, chris.walker@enron.com
+Subject: (none)
+--- own text ---
+Could you please let me have a signed original copy of your review.  Thanks.
+
+DG
+=== MESSAGE id=giron-d/sent/309
+Date: 2001-01-22T01:53:00-08:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com
+Subject: INTRA-DENVER-GDL
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/22/2001 
+09:52 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Nancy Hernandez @ ENRON                           01/22/2001 08:17 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: INTRA-DENVER-GDL
+
+Darron:
+
+I understand from Chris Abel that the deals contained within this book were 
+transferred to a new book.  Would that be the FT-Lonestar book recently 
+created?  If so, did you calc and officialize the book one last time to 
+insure that the positions are zeroed out for credit purposes?  If you did 
+not, can you please do so.  You can make the effective date the 19th as that 
+is the day the deals were moved to a new book.  It necessary for you to calc 
+and officialize one last time as the Credit system looks back at the last day 
+officialized to pick up credit information.  This will insure that duplicate 
+datat is not present for credit.
+
+
+Thanks for you help in this matter.
+
+
+Regards,
+
+
+Nancy
+=== MESSAGE id=farmer-d/logistics/2048
+Date: 2001-01-22T07:00:00-08:00 | From: megan.parker@enron.com | To: daren.farmer@enron.com
+Subject: PG&E Texas 11/00
+--- own text ---
+Never mind.  They are now changing their price to 6.23.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Megan Parker/Corp/Enron on 01/22/2001 
+02:58 PM ---------------------------
+   
+	
+	
+	From:  Megan Parker                           01/22/2001 02:50 PM
+	
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc:  
+
+Subject: PG&E Texas 11/00
+
+Just a heads up... you might be getting a call from PG&E regarding the price 
+difference on deal 510422.  Their trader is staying with 6.26.
+
+Megan
+=== MESSAGE id=farmer-d/logistics/2049
+Date: 2001-01-22T08:58:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com, sherlyn.schumack@enron.com
+Subject: meter 1386
+--- own text ---
+Daren - there is flow on meter 1386 for 1/4/01.  Deal 150325 expired on day 
+3.  Could you please extend this deal or create a new one?  Thanks.
+
+AL
+=== MESSAGE id=farmer-d/logistics/2050
+Date: 2001-01-22T09:25:00-08:00 | From: mary.poorman@enron.com | To: michael.olsen@enron.com, edward.terry@enron.com, tom.acton@enron.com, clem.cernosek@enron.com, robert.cotten@enron.com (+9 more)
+Subject: Weekend OnCall Notes
+--- own text ---
+Friday 1/19/01 - Received a call from Sheila at Basin regarding a well which 
+may be coming on this weekend (meter 9696).  Phone Lee in Gas Control 
+regarding same.  Lee informed me that HPL would prefer that the volumes are 
+not brought on until a field tech can pull a sample and verify that there are 
+no liquids involved.  Lee further informed me that the same day to Tejas at 
+Hardy was not in the system, and, per Gary Hanks, needed to be corrected.  
+Lee informed me that the volumes were actually split 10M at Hardy/Tejas and 
+10M at Lomax.  I went into Sitara and updated the deal ticket, pathed and 
+nominated over to Pops.
+
+Saturday 1/20/01 - 8:30 am  Sean paged regarding the nomination at Dow 
+Freeport, he was questioning the validity, as we do not often flow at this 
+meter.  I checked and the nomination was good for Saturday's gas day.  Sean 
+informed me that the Valero Refinery was up and down and would be going 
+completely down on Sunday.
+
+10:00 am  - Sean called regarding Tejas LaPorte, meter 665.  Apparently, the 
+meter had a confirmed volume of 20M and HPL/ENA had no deal at the meter.  
+Checked in POPS and discovered that the deal was confirmed at 20M on a deal 
+volume of zero.  Informed Sean that the Tejas volume was confirmed.  Also, 
+per Sean Koch George West (meter 6722) had a nomination increase of 10M, 
+which he wanted to confirm.
+
+Sunday 1/21/01  10:00 am  Sean paged regarding the Dow meter 1442, Pops still 
+showed a confirmed voume of 10M which Dow and Oasis showed at zero for 
+Sunday.  I  checked the system and confirmed that the meter was indeed at 
+zero and phoned Sean back to confirm.  Checked on MTP Hardy, Sean informed me 
+that we came in on rate for Saturday and that current meter activity looked 
+good.
+=== MESSAGE id=farmer-d/logistics/2051
+Date: 2001-01-22T10:27:00-08:00 | From: mary.poorman@enron.com | To: gary.hanks@enron.com, edward.terry@enron.com, daren.farmer@enron.com, david.baumbach@enron.com, aimee.lannou@enron.com (+1 more)
+Subject: Meter 8022 - Bad Scada Feedback to Sitara
+--- own text ---
+Beginning on January 14th at meter 988022 (United Salt), the BAV feed into 
+Pops shows excessive flow (over 200M/Day beginning the 15th).  O'Neal brought 
+this to my attention this evening.  This issue will blow out our UA4 number, 
+and probably our P & L.  I phoned Lee in Gas Control to make sure a tech was 
+sent out to check calibration and scada feed.  I would like to have better 
+estimates from the 14th through the 19th asap so that we can make corrections 
+to all pertinent numbers.
+
+Thank you,
+
+Mary
+=== MESSAGE id=giron-d/sent/306
+Date: 2001-01-23T00:37:00-08:00 | From: darron.giron@enron.com | To: francisco.dejesus@enron.com
+Subject: Needs Improvement
+--- own text ---
+Frank,
+
+I know this is late.  I appologize.  I need some help with the development 
+plan.  The review is complete.  Let me know if I need to change some items.
+
+Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/305
+Date: 2001-01-23T01:33:00-08:00 | From: darron.giron@enron.com | To: mike.fultz@halliburton.com
+Subject: Re:
+--- own text ---
+Mike,
+DVD time huh?  I like my player, but there is a substantial premium for it.  
+And actually, Sony has come out with the next evolution of the mega DVD 
+changer.  I think it lists for $900, but can probably be had for $600-$700 
+range.  It is also huge.  I'm not trying to talk you out of it, just let you 
+know of the downside.  Both models have identical specs, so quality is not an 
+issue.  Let me know if you have anymore questions.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+Mike Fultz <Mike.Fultz@HALLIBURTON.com> on 01/15/2001 10:14:40 AM
+To: dgiron@enron.com
+cc:  
+Subject: 
+
+
+Darron,
+
+What is going on??  Not much here...same old same old.  How is the Mustang
+running?  Looks like I will be getting rid of the TA within the next month
+or two.  I have been looking pretty hard at Tahoe's and finally have a firm
+price to work with.  Anyway, it is about time to get my DVD player and I was
+wondering if you are happy with your 200 disc DVD Player.  I can get it off
+the internet for ~$400 or I can get Scott's for ~$275.  Sony has released
+their next generation of DVD  - I think the 'S' series.  There is one that
+is designed to match the Wega tv's.  It is a single disc and costs about
+$330 on the internet.  I am not exactly sure what the differences between
+the new 'S' series and the 'C' series are.  I don't know if I should get the
+new one and pay the extra money or just get an older model.
+
+Michael Fultz
+Machinery Technology
+PHONE : (713) 753-4229
+FAX :      (713) 753-4132
+Email :    Mike.Fultz@Halliburton.com
+=== MESSAGE id=giron-d/sent/304
+Date: 2001-01-23T01:34:00-08:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net
+Subject: FW: Dead Man's Schlong
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/23/2001 
+09:34 AM ---------------------------
+
+
+"Brent Wallace" <bwallace@zahrsecurities.com> on 01/16/2001 08:55:34 AM
+Please respond to <BWallace@zahrsecurities.com>
+To: "Ben Rollman" <BRollman@protrader.com>, "Darron. C. Giron@enron. com" 
+<Darron.C.Giron@enron.com>, "Doug Benditz" <doug@cont-casing.com>, 
+"Joe@gallup. com" <Joe@gallup.com>, "Jeff Young" <jyoung@tcast.com>, "James 
+Conlee" <jconlee@tradecast.com>, "Hollyw" <hollyw@email.msn.com>
+cc:  
+Subject: FW: Dead Man's Schlong
+
+
+
+
+-> A mortician was working late one night.  It was his job to
+> examine the dead bodies before they were sent off to be
+> buried or cremated.  As he examined the body of Mr. Schwartz,
+> who was about to be cremated, he made an amazing discovery:
+> Schwartz had the longest penis he had ever seen!
+>
+> "I'm sorry Mr. Schwartz," said the mortician, "but I can't
+> send you off to be cremated with a tremendously huge penis
+> like this.  It has to be saved for posterity."  And the
+> coroner used his tools to remove the dead man's schlong.
+>
+> The coroner stuffed his prize into a briefcase and took it
+> home.  The first person he showed was his wife. "I have
+> something to show you that you won't believe," he said, and
+> he opened his briefcase.
+>
+> "Oh, my god!" she screamed, "Schwartz is dead!"
+=== MESSAGE id=giron-d/sent/303
+Date: 2001-01-23T02:26:00-08:00 | From: darron.giron@enron.com | To: bwallace@zahrsecurities.com
+Subject: Re: FW: Sooty
+--- own text ---
+You guys crack me up.  I've been out of town, and just generally swamped, so 
+I haven't looked at alot of email.  Just went through some.  Keep'em coming, 
+I need the entertainment!  How about Carruth?  Where's Cochran when you need 
+him?
+
+DG
+=== MESSAGE id=giron-d/sent/301
+Date: 2001-01-23T06:39:00-08:00 | From: darron.giron@enron.com | To: tricia.truong@enron.com
+Subject: Re: Enervest for 12/00
+--- own text ---
+Done
+
+DG
+
+
+
+
+Tricia Truong
+01/23/2001 11:02 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Pam B Boxx/HOU/ECT@ECT 
+Subject: Enervest for 12/00
+
+Hi Darron,
+As usual, could you please change rate on S# 27239 for 12/00 production to 
+$5.811329?  Please let me know if you have any questions.
+Thanks for your help,
+T   3-9852
+=== MESSAGE id=giron-d/sent/300
+Date: 2001-01-24T01:13:00-08:00 | From: darron.giron@enron.com | To: genaro.mendoza@enron.com, b.palmer@enron.com, phillip.love@enron.com
+Subject: Re: 12/00 Agave Pricing
+--- own text ---
+Genaro,
+
+This is a Central deal.  I work on the West Desk.  I am forwarding it to the 
+appropriate people.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+Genaro Mendoza@ENRON
+01/22/2001 03:35 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: 12/00 Agave Pricing
+
+Darron,
+
+ Can you please update the pricing for the 12/00 purchase from Agave (I 
+believe it still has the 11/00 pricing) ? It is deal # 312068.
+
+Thanks,
+Genaro
+=== MESSAGE id=farmer-d/logistics/2052
+Date: 2001-01-24T08:25:00-08:00 | From: michael.olsen@enron.com | To: daren.farmer@enron.com
+Subject: Deal #502952
+--- own text ---
+Daren,
+
+The above deal number expired at the end of November 2000 and needs to either 
+be extended through December, or a new deal inputted.  Can you assist me in 
+this?
+
+Thanks.
+
+Mike
+=== MESSAGE id=giron-d/sent/299
+Date: 2001-01-24T09:15:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com, jason.wolfe@enron.com, chris.walker@enron.com, mark.austin@enron.com, sharon.smith@enron.com
+Subject: Top Page P&L Support
+--- own text ---
+Please contact Mark and provide him with the documentation he needs.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/24/2001 
+05:12 PM ---------------------------
+
+
+Mark C Austin@ENRON
+01/24/2001 04:47 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Sharon Smith/AA/Corp/Enron@ENRON 
+Subject: Top Page P&L Support
+
+Darron,
+
+Per our earlier conversation, please direct me to the individual responsible 
+for each of the desks listed below.  As part of my testing, I will be looking 
+to identify the P&L drivers for each month as well as the days throughout the 
+month that have the largest P&L.  
+
+
+November  December
+FT-NWEST  FT-NWEST
+MGMT-WEST  MGMT-WEST
+FT-WEST  FT-WEST
+
+Thank You,
+
+Mark Austin
+ext. 68680
+=== MESSAGE id=giron-d/sent/297
+Date: 2001-01-25T00:53:00-08:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Your Alamo.com Reservation Confirmation
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/25/2001 
+08:53 AM ---------------------------
+
+
+<support@goalamo.com> on 01/25/2001 08:44:57 AM
+To: <dgiron@enron.com>
+cc:  
+Subject: Your Alamo.com Reservation Confirmation
+
+
+Darron,
+
+Thank you for using Alamo.com to make your car rental reservation.
+
+Your Confirmation Number is: 8506108
+
+You will need this number to pick up your car, make any changes to, or cancel 
+your reservation.
+Please print this e-mail message or record confirmation number to pick up 
+your rental.
+
+Here's what you do to pickup your car:
+
+oAlamo's airport rental
+    counters, located near Baggage Claim, operate daily from 7:30 a.m. to 
+11:30
+    p.m.
+
+  oIf the counter is closed,
+    exit the Baggage Claim area to the fourth island for convenient shuttle 
+service
+    to our rental facility, a 10-minute drive from the airport. Shuttles
+    begin operating at 5:00 a.m.
+
+  oLocal renters go directly
+    to our rental facility which is located at 24530 East 78 Avenue, a quick 
+10-minute
+    drive from the airport.
+
+  oAll cars are picked
+    up and dropped off at the rental facility.
+
+  oThe airport is located
+    30 miles from downtown.
+
+  oThe train station is
+    about 20 minutes from the airport.
+
+  oFor expedited Quicksilver
+    service, look for the Quicksilver signs at our rental facility.
+
+
+Save Time and Bypass the Counter...QuickRent:
+
+To change your reservation to a QuickRent & bypass the rental counter, follow 
+this link:
+http://res
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/298
+Date: 2001-01-25T00:53:00-08:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Your Alamo.com Reservation Confirmation
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/25/2001 
+08:52 AM ---------------------------
+
+
+<support@goalamo.com> on 01/25/2001 08:44:45 AM
+To: <dgiron@enron.com>
+cc:  
+Subject: Your Alamo.com Reservation Confirmation
+
+
+Darron,
+
+Thank you for using Alamo.com to make your car rental reservation.
+
+Your reservation has been confirmed!  When you complete the QuickRent 
+process, we will send you another email with the details of your online 
+rental.
+
+Your Confirmation Number is: 8506108
+
+To View, Modify or Cancel Your Reservation:
+
+You may use the Web site to modify your reservation by following the link 
+provided below. If you experience any problems, email the webmaster at 
+webmaster@goalamo.com or call 1-877-252-6600
+
+To view your Reservation, follow this link:
+http://res.alamo.com/default.asp?go=Frame&target=/Modify/modify_page0.asp?Conf
+irmNum=8506108%26LastName=Giron%26PUMonthYear=Mar-2001%26PUDay=10%26Mode=V
+
+To modify your Reservation, follow this link:
+http://res.alamo.com/default.asp?go=Frame&target=/Modify/modify_page0.asp?Conf
+irmNum=8506108%26LastName=Giron%26PUMonthYear=Mar-2001%26PUDay=10%26Mode=M
+
+To cancel your Reservation, follow this link:
+http://res.alamo.com/default.asp?go=Frame&target=/Modify/modify_page0.asp?Conf
+irmNum=8506108%26LastName=Giron%26PUMonthYear=Mar-2001%26PUDay=10%26Mode=C
+
+Reservation Information:
+
+Name:   Darron Giron
+E-mail: dgiron@enron.com
+
+Vehicle Type: Fullsize - Buick Century
+
+Pickup Location:
+Denver Intl, CO
+24530 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/296
+Date: 2001-01-25T04:23:00-08:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net
+Subject: Fwd: FW: Fwd[3]:FW: For the Sportsman in all of us...
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 01/25/2001 
+12:23 PM ---------------------------
+
+
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net> on 01/24/2001 11:34:18 AM
+To: <Darron.C.Giron@enron.com>, <Dgiron1@pdq.net>
+cc:  
+Subject: Fwd: FW: Fwd[3]:FW: For the Sportsman in all of us...
+
+
+Date: Tue, 16 Jan 2001 09:45:50 -0600
+From: "TERESA CARDAMONE" <TERESA.CARDAMONE@cfisd.net>
+To: "KRISTI GIRON" <KLG10425.CF005.DOM-HIG@cfisd.net>
+Subject: Fwd: FW: Fwd[3]:FW: For the Sportsman in all of us...
+Mime-Version: 1.0
+Content-Type: message/rfc822
+
+Received: from drolnw03.dresser-rand.com (mail.dresser-rand.com 
+[216.73.18.114]) by gpwise01.cfisd.net; Sat, 13 Jan 2001 16:59:28 -0600
+Received: by DROLNW03 with Internet Mail Service (5.5.2650.21) id <CXYR19K0>; 
+Sat, 13 Jan 2001 18:03:02 -0500
+Message-ID: <F3F25B56B06AD311B2F70000E897FE29B0A516@drhouw02>
+From: "Morehouse, Craig L (HOU)" <Craig_L_Morehouse@Dresser-Rand.com>
+To: "'bulldog1943@hotmail.com'" <bulldog1943@hotmail.com>, 'Christi C'  
+<ec9@qwest.net>, 'Dave Cardamone' <davecardamone@hotmail.com>,  'Ed Wilcox' 
+<W-Ed.Wilcox@usa.conoco.com>, 'Edgar Buerger'  <deburtwo@aol.com>, 'gina' 
+<ginaandbo@pdq.net>, 'Joe Ristuccia'  <RIST1@PDQ.NET>, 
+"'leann_vaughn@bakerbotts.com'"  <leann_vaughn@bakerbotts.com>, "'Louis P. 
+Lee'" <louisl@llelectric.com>,  "'superior@pdq.net'" <superior@pdq.net>, 
+"'TERESA.CARDAMONE@cfisd.net'"  <TERESA.CARDAMONE@cfisd.net>, "'Twyman, 
+Kent'"  <ktwyman@bsd.ci.houston.tx.us>
+Subject: FW: Fwd[3]:
+[... quoted text truncated by ingest at 1500 characters ...]

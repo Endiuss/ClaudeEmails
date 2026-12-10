@@ -1,0 +1,153 @@
+{
+  "batch_id": "bcb4f644f1341878",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "contract surcharge billing",
+      "label_key": "contract surcharge billing",
+      "signal": "instance",
+      "note": "",
+      "quote": "We still need to bill Conoco the TCR II Surcharges on 20,000 MMBtu per day.",
+      "message_id": "lokay-m/sent_items/126",
+      "seen_in_message_id": "lokay-m/sent_items/126",
+      "section": "quoted"
+    },
+    {
+      "label": "contract surcharge billing",
+      "label_key": "contract surcharge billing",
+      "signal": "handoff",
+      "note": "",
+      "quote": "then you need to contact someone in the contract group to see how we bill it since the contracts are expired",
+      "message_id": "lokay-m/sent_items/126",
+      "seen_in_message_id": "lokay-m/sent_items/126",
+      "section": "quoted"
+    },
+    {
+      "label": "contract clause revision",
+      "label_key": "contract clause revision",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is how I currently have paragraph 6 (tolerance level) in the OBA.",
+      "message_id": "lokay-m/sent_items/128",
+      "seen_in_message_id": "lokay-m/sent_items/128",
+      "section": "own"
+    },
+    {
+      "label": "contract name change request",
+      "label_key": "contract name change request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Contract Administration needs you to email them officially requesting a name change.",
+      "message_id": "lokay-m/sent_items/150",
+      "seen_in_message_id": "lokay-m/sent_items/150",
+      "section": "own"
+    },
+    {
+      "label": "contract amendment volume change",
+      "label_key": "contract amendment volume change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated 3/13/02 on the subject contract be changed from 2,500 Dth to 2,200 Dth.",
+      "message_id": "lokay-m/sent_items/154",
+      "seen_in_message_id": "lokay-m/sent_items/154",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 874 MMBtu/d (80%), with San Juan lateral throughput at 862 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/131",
+      "seen_in_message_id": "lokay-m/sent_items/131",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 989 MMBtu/d (91%), with San Juan lateral throughput at 877 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/146",
+      "seen_in_message_id": "lokay-m/sent_items/146",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 884 MMBtu/d (81%), with San Juan lateral throughput at 773 MMBtu/d.",
+      "message_id": "lokay-m/inbox/32",
+      "seen_in_message_id": "lokay-m/inbox/32",
+      "section": "own"
+    },
+    {
+      "label": "status bullets report",
+      "label_key": "status bullets report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please send me your bullets ASAP this morning.",
+      "message_id": "lokay-m/sent_items/132",
+      "seen_in_message_id": "lokay-m/sent_items/132",
+      "section": "quoted"
+    },
+    {
+      "label": "status bullets report",
+      "label_key": "status bullets report",
+      "signal": "instance",
+      "note": "",
+      "quote": "TW sold a total of 229,023 MMBtu/day of operational line pack at an average rate of $3.197/MMBtu.",
+      "message_id": "lokay-m/sent_items/160",
+      "seen_in_message_id": "lokay-m/sent_items/160",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance summary report",
+      "label_key": "imbalance summary report",
+      "signal": "instance",
+      "note": "",
+      "quote": "line pack has increased by approximately 253,000 mmbtus during March as a result of oba activity",
+      "message_id": "lokay-m/inbox/30",
+      "seen_in_message_id": "lokay-m/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "capacity posting delay",
+      "label_key": "capacity posting delay",
+      "signal": "stall",
+      "note": "",
+      "quote": "The posting went up late again and we had two shippers call about it before it was live.",
+      "message_id": "lokay-m/inbox/74",
+      "seen_in_message_id": "lokay-m/inbox/74",
+      "section": "own"
+    },
+    {
+      "label": "on-call schedule distribution",
+      "label_key": "on-call schedule distribution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Shelley, here is the current weekend on-call schedule for the TW marketers.",
+      "message_id": "lokay-m/sent_items/161",
+      "seen_in_message_id": "lokay-m/sent_items/161",
+      "section": "own"
+    },
+    {
+      "label": "meter volume recap",
+      "label_key": "meter volume recap",
+      "signal": "instance",
+      "note": "",
+      "quote": "Bill, recap for the meter is attached in the usual format.",
+      "message_id": "williams-w3/inbox/142",
+      "seen_in_message_id": "williams-w3/inbox/142",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 14,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "e9ec9bbb776da31fd52a27dc24b14d82432a1e0a1eaf4eec2b2f188c059f1b93",
+  "attempts": 1
+}

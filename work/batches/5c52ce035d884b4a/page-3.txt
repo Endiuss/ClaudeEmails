@@ -1,0 +1,511 @@
+=== MESSAGE id=giron-d/inbox/378
+Date: 2001-11-12T08:25:00-08:00 | From: patrick.tucker@enron.com | To: s..pollan@enron.com, lindsay.culotta@enron.com, e.murrell@enron.com, denver.plachy@enron.com, martin.cuilla@enron.com (+39 more)
+Subject: Highlights from this morning's ENE/DYN analyst conference call
+--- own text ---
+Listened in on the analyst call this morning.  Here are my notes.  Did not yet have a chance to organize them, so they're simply in chronological order.
+
+The call began with Watson, Bergstrom, and Whalley reading from prepared statements.  Watson spoke for c. 10 minutes, Bergstrom for 5, and Whalley spoke for perhaps 30 seconds.  Dynegy management was noticeably in control of the call.  Enron executives spoke when questions were directed to them.  
+
+Specific points:
+EES will be a part of the new company.  
+Enron assets will be revalued at closing.  
+The investment in Northern Natural takes the form of convertible preferred.  If the merger does not go through, Dynegy has the right to acquire Northern for 'very little' additional consideration.  If DYN terminates the merger and ENE 'has sufficient liquidity', ENE has right to repurchase the convertible preferred.  
+Debt/equity of combined company expected to be <45%.
+Both companies will remain on RatingsWatch negative.  
+ChevronTexaco will hold 169MM shares out of a total 650MM shares of the post-merger entity.  
+Watson reiterates that going forward, the new entity will be run with a focus on transparent and clear financial structure and disclosure, with a significant reduction in on- and off-balance-sheet leverage.  
+In what was termed a "new approach", the new entity will be run with a focus on cash flow rather than earnings.  
+Rumors that Dynegy did the deal because of an unhedged exposure to Enron are not true.  Dynegy owed Enron <$50MM.  
+Lay says that Enron had other options, 'particularly financial'.
+All of the discussion and activity has taken place over the last two weeks.
+Lay acknowledges that the number for exposure to securities lawsuits may be 'pretty big', but that the companies feel they're able to appropriately value this exposure.
+Lay says we have nothing else to hide, but internal investigation still under way.  
+Lay:  had the SPEs been capitalized with perhaps $30MM more of risk capital, there would have been no question that they would have qualified for off-balance-sheet treatment and there would have been no need to restate earnings last week to reflect consolidation of the SPEs.
+Dynegy says that 'several' internal investigations continue at Enron, and thus DYN/ENE cannot say with certainty that there's absolutely nothing else out there.
+Doty (Dynegy CFO) says that late last week, ENE had 'close to a billion' in cash.  
+Osprey will be unwound late next summer. Marlin will be unwound after closing.
+Many of the off-balance-sheet structures, including the credit-linked notes, are expected to be unwound/redeemed or at least significantly reduced prior to closing.
+With regard to ENE asset dispositions, these will be accelerated to the extent possible.  However, Doty says that 'our backs are not against the wall', and the company will continue to focus on getting value for its assets as well as cash.
+ENE will renew its 364-day facility (believe this is the $3Bn facility that we drew down a couple of weeks ago) within the next 6-8 weeks.  
+BBB-flat most likely rating for combined entity, according to initial comments from ratings agencies.
+McMahon says 'no comment' to WSJ article indicating that ENE's banks are preparing to make an equity infusion into ENE in the next few weeks.
+Consolidation of trading activity: Mid- and back-office consolidation will see substantial progress prior to closing, such that only the front office / trading books will need to be combined at closing.  EES, NNG and TW have no real overlap with existing DYN activity, so there won't be much integration work required there.  The big integration effort will be ENA.
+Watson says that the 'creative financing' surrounded non-core assets.  Doty adds that, 'frankly', DYN assigned zero economic value to non-core businesses in their valuation model.  They bracketed the maximum expected exposure from the non-core assets/businesses and left it at that.
+Watson mentions that DYN would not have gotten involved with Enron had they not been approached by 'Enron's top three executives', who said that they thought a combination with Dynegy made the most strategic sense for both companies.  Says that their approach evidenced a  willingness to work with DYN to integrate the two companies that made a big difference in Dynegy's deliberations on proceeding with the merger.
+Watson/Doty said that they're NOT 100% sure that no surprises remain in Enron's books--but that the risk/reward offered by the combination was compelling. 
+The deal does have material-adverse-change outs for Dynegy, covering any MAC regarding Enron's assets or businesses.  Dynegy's lawyers indicated that the MAC language was a 'blunt instrument' under which it would be difficult to bring a case, so Dynegy inserted a specific paragraph that gives Dynegy the right to terminate the merger if the Enron's total legal liability (from any source or cause of action) tops $3.5Bn prior to closing.
+McMahon adds that there 'could' be more restatements, but he 'does not expect' there to be more restatements.
+ENE international hard assets definitely on the asset disposition list.
+The merger structure calls for a new entity to take over Enron.
+Enron is planning to hold an Enron-specific conference call in the next few days, tentatively scheduled for Wednesday.
+Initial reaction of ratings agencies 'very positive' to combined entities.  
+McMahon acknowledges that Enron would have had to have an additional equity infusion prior to year-end, had the merger not materialized.
+Dynegy's earnings guidance places Enron-related earnings accretion at $0.90-0.95, which represents a '25% haircut' to Enron internal estimates.  Doty says that this is all operating earnings--figure does not include any amounts from expected synergies.
+Doty says that both Enron and Dynegy's books, as far as he understands, are relatively short-term in weight, and this will continue to be the weighting of the new entity.  Says a 'very very substantial' portion of future trading earnings will be expected to be cash.
+ChevronTexaco's investment in Dynegy was calculated at a 5% discount to public prices on the date of negotiation (not disclosed).  Given the runup in Dynegy stock last week, ChevronTexaco's investment is now at a 'more substantial' discount to market prices.  ChevronTexaco has provision to get 'different prices at closing if those prices are substantially better'.  (No further clarification given).
+Whalley believes that 'we'll retain' the Enron traders and marketers. They're used to being part of a winning team, and the combined entity will definitely be a winner.  They have talked with most of the Enron business leaders, and they are 'very excited' by the combination.  They will be working with the Enron business leaders to ensure talent is retained.  Whalley was asked if there will be any key employee retention provisions.  He says that 'to the extent necessary, yes.'
+Watson says that the trading strategy of the combined entity will be a combination of DYN and ENE--there will be more of an asset-backed trading focus, but by the same token the new Dynegy will be involved in much more financial market-making trading than the Dynegy of today.
+Watson says that if there were to be any change in culture, he's a strong team player.  He does not want to see an individual do well if the company or division does not do well.
+
+Give me a call if you'd like me to try to clarify any of these comments.
+
+Patrick Tucker
+x3-3055
+=== MESSAGE id=farmer-d/logistics/20
+Date: 2001-11-12T09:43:23-08:00 | From: richard.pinion@enron.com | To: robert.superty@enron.com, tammy.jaquet@enron.com, victor.lamadrid@enron.com, lisa.kinsey@enron.com, patti.sullivan@enron.com (+1 more)
+Subject: Pipelines that still have Dial in Access for Nominations
+--- own text ---
+Following are the responses I received to the question:  Please ask your schedulers to e-mail me which pipelines still maintain the ability to do Nominations via a dial up connection to their EBB (modem and a phone line).
+Please ask them to call their representatives if unsure.
+
+
+Pipelines that require or can use dial up for EBB access	
+from responses to an e-mail mailed out to all managers in Houston, Denver and Calgary	
+								
+								
+Cora	Nigas							
+	Michcon							
+	Peoples							
+Tammy Gilmore	Reliant Field Services					
+	Accunom							
+Michael Olsen	EPGT							
+	Oasis							
+	Lonestar							
+Patti Sullivan	PG&E							
+Robert Ramirez	CGULF							
+
+
+
+Richard Pinion
+713-853-7339
+=== MESSAGE id=giron-d/inbox/379
+Date: 2001-11-12T11:07:18-08:00 | From: csulzer@grenergy.com | To: c..giron@enron.com
+Subject: RE: Conference Call
+--- own text ---
+I will be I my office.  (763)241-2490
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Darron.C.Giron@enron.com [mailto:Darron.C.Giron@enron.com]
+Sent: Monday, November 12, 2001 10:01 AM
+To: Carl Sulzer GRE/ER Fuel/Plant
+Subject: Conference Call
+
+
+Carl,
+I was supposed to be traveling this morning, but because of the crash in NY
+it has been postponed to tomorrow.  I will be in a Dallas airport at the
+time of our call tomorrow morning.  Should I use 763-241-2490 as the number
+to use for our conference call?  If not, let me know.  I look forward to
+our conversation.  Thanks
+
+DG
+
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate and
+may contain confidential and privileged material for the sole use of the
+intended recipient (s). Any review, use, distribution or disclosure by
+others is strictly prohibited. If you are not the intended recipient (or
+authorized to receive for the recipient), please contact the sender or reply
+to Enron Corp. at enron.messaging.administration@enron.com and delete all
+copies of the message. This e-mail (and any attachments hereto) are not
+intended to be an offer (or an acceptance) and do not create or evidence a
+binding and enforceable contract between Enron Corp. (or any of its
+affiliates) and the intended recipient or any other party, and may not be
+relied on by anyone as the basis of a contract by estoppel or otherwise.
+Thank you.
+**********************************************************************
+=== MESSAGE id=giron-d/inbox/380
+Date: 2001-11-12T14:02:21-08:00 | From: drewbeckman@hotmail.com | To: dab312@hotmail.com
+Subject: NEW EMAIL ADDRESS
+--- own text ---
+Hello,
+I am sending you this note to let you know that my email address has
+changed. I have been having trouble receiving emails from different
+individuals and have been unable to correct it, so I created a new address.
+If you could please now address all emails to me at
+
+dab312@hotmail.com
+
+I would greatly appreciate it.
+
+Thanks and I look forward to hearing from you.
+
+Drew Beckman
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp
+=== MESSAGE id=giron-d/inbox/444
+Date: 2001-11-12T14:42:39-08:00 | From: kimberly.bates@enron.com | To: c..giron@enron.com
+Subject: FW: GIRON/DARRON 13NOV HOU to DAL
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Heather Davis <heather.davis@travelpark.com>@ENRON  
+Sent:	Monday, November 12, 2001 4:39 PM
+To:	Bates, Kimberly
+Subject:	GIRON/DARRON 13NOV HOU to DAL
+
+                                          AGENT CM/HM BOOKING REF YBB9FH
+
+                                          GIRON/DARRON
+                                          EB
+
+  ENRON CORP
+
+
+
+
+
+  DATE:  NOV 12 2001
+
+SERVICE               DATE  FROM           TO             DEPART  ARRIVE
+
+SOUTHWEST AIRLINES TE 13NOV HOUSTON TX     DALLAS TX      830A    925A
+WN 10      Y          TUE   HOBBY          LOVE FIELD
+                                           TERMINAL M
+                                                          NON STOP
+                            RESERVATION CONFIRMED         0:55 DURATION
+                  AIRCRAFT: BOEING 737-200/200 ADVANCED
+
+SOUTHWEST AIRLINES TE 13NOV DALLAS TX      HOUSTON TX     430P    525P
+WN 41      Y          TUE   LOVE FIELD     HOBBY
+                            TERMINAL M
+                                                          NON STOP
+                            RESERVATION CONFIRMED         0:55 DURATION
+                  AIRCRAFT: BOEING 737-300
+
+MISCELLANEOUS         13MAR HOUSTON TX
+                      WED   ** THANK YOU FOR USING THE TAP **
+
+GIRON/DARRON  S5C083ER1038
+
+ASSISTANT: IRENA D HOGAN
+*******************************************
+INTL TVLRS: CARRY SOS WALLET CARD W/ENRON ASSISTANCE INFO
+CALL SOS MEDICAL EMERGENCY:IN U.S 800 523-6586
+CAL
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/402
+Date: 2001-11-12T16:01:11-08:00 | From: anne.bike@enron.com | To: c..giron@enron.com
+Subject: I have moved, but my Phone has not .....
+--- own text ---
+Darron: 
+
+I got your message, but I must have missed you.  Try calling Debbie Delgado @ x39183.  She is the ADMIN who sits next to me.
+
+If you want to just call Kai directly about mortgages, his vital signs are below (just kidding).  The best place to reach him is at 713-816-1300.
+
+Kai Bike
+Executive Mortgage & Insurance
+6009 Richmond, Suite 125
+Houston, Texas  77057
+
+713-783-3400
+fax 713-783-9314
+Cellphone 713-816-1300
+www.execumortgage.com
+kaibike@flash.net
+
+See you soon.
+
+How are things in your world ?
+
+Pretty strange to be starting in a new group at such an uncertain time.
+
+I like my group.
+
+Thanks
+
+Anne
+=== MESSAGE id=giron-d/inbox/451
+Date: 2001-11-14T06:27:33-08:00 | From: anne.bike@enron.com | To: c..giron@enron.com
+Subject: RE: I have moved, but my Phone has not .....
+--- own text ---
+Excellent.  Kai will work hard to get you the right deal.  That is the advantage of using him instead of a bank.  He has multiple lenders available to chose from.
+
+Have a good day.
+
+Anne
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Wednesday, November 14, 2001 8:17 AM
+To:	Bike, Anne
+Subject:	RE: I have moved, but my Phone has not .....
+
+Thanks.  I wanted to see what refinancing to a 15 year would look like.  I just talked to him.  Things are wierd and I know it must be even worse moving to a new group.  I'm glad you like it over there.  I guess it's just wait and see.
+
+DG
+
+ -----Original Message-----
+From: 	Bike, Anne  
+Sent:	Monday, November 12, 2001 6:01 PM
+To:	Giron, Darron C.
+Subject:	I have moved, but my Phone has not .....
+
+Darron: 
+
+I got your message, but I must have missed you.  Try calling Debbie Delgado @ x39183.  She is the ADMIN who sits next to me.
+
+If you want to just call Kai directly about mortgages, his vital signs are below (just kidding).  The best place to reach him is at 713-816-1300.
+
+Kai Bike
+Executive Mortgage & Insurance
+6009 Richmond, Suite 125
+Houston, Texas  77057
+
+713-783-3400
+fax 713-783-9314
+Cellphone 713-816-1300
+www.execumortgage.com
+kaibike@flash.net
+
+See you soon.
+
+How are things in your world ?
+
+Pretty strange to be starting in a new group at such an uncertain time.
+
+I like my group.
+
+Thanks
+
+Anne
+=== MESSAGE id=giron-d/inbox/481
+Date: 2001-11-12T16:44:02-08:00 | From: brenda.herod@enron.com | To: darron.giron@enron.com
+Subject: RE: process write up
+--- own text ---
+Darron,
+
+When you do the write up for Sally, put down that the invoice approval piece is
+handled and leave it off the list. I don't want to open that one up before the
+audit closes. We can look at it properly in January when there's time.
+
+Everything else on your list is fine to send as is.
+
+B.
+=== MESSAGE id=giron-d/inbox/446
+Date: 2001-11-13T07:06:28-08:00 | From: enron@avenueb2e.com | To: c..giron@enron.com
+Subject: ClickAtHome Order Verification
+--- own text ---
+The ClickAtHome Database shows that you have placed an order with Dell Computer with an order number of 693291098. Please read below for instructions:
+
+1.  If this is correct, enjoy your computer!
+    You can check your order status by clicking here:
+      http://wwwapp.us.dell.com/us/en/ordstat/index.asp
+
+      ** For questions about your order/changes/problems,
+         call 1-866-220-3355 **
+
+2.  If you did NOT place an order with Dell for the ClickAtHome program,
+    please email enron@avenueb2e.com or call 713-895-9001 to report
+    the incorrect order on your behalf.
+
+3.  DELL OFFERS A 30 DAY NO QUESTIONS ASKED RETURN POLICY.
+    THE 30 DAYS BEGINS FROM THE DAY YOUR PC IS SHIPPED FROM DELL.
+    YOU WILL NOT BE ABLE TO RETURN YOUR PC AFTER THE 30 DAY PERIOD HAS PASSED.
+    IF FOR ANY REASON, YOU BELIEVE YOU MAY NEED TO RETURN YOUR PC
+    (INCLUDE FOR REPAIR OR SERVICE ISSUES), YOU MUST CALL DELL AT
+    1-866-220-3355 BEFORE THE END OF THE 30 DAY PERIOD AND RECEIVE
+    A RETURN AUTHORIZATION NUMBER. YOU MUST HAVE THIS NUMBER
+    BEFORE THE END OF THE 30 DAYS.
+
+Thank you!
+
+ClickAtHome Team!
+=== MESSAGE id=giron-d/inbox/447
+Date: 2001-11-13T07:08:55-08:00 | From: lisa_quintanilla@dell.com | To: c..giron@enron.com
+Subject: Enron Order Confirmation
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+> DELL & ENRON ClickAtHome ORDER CONFIRMATION
+>
+> Thank you for your Enron ClickAtHome order!  Please read and retain this
+> e-mail for your records.  It contains important information relating to
+> your order that should be used in any future communications with Dell.
+>
+> Your Dell customer number is: 16621098
+>
+> Your order number is:  693291098
+>
+> Your total "Out of Pocket" amount:  $37.92
+> The total "Out of Pocket" amount includes upgrade costs, shipping and
+> taxes.
+>
+>
+> Your Online Sales Point of Contact:
+> We are here to assist you with your order if needed. Our office hours are
+> Monday- Friday, 8am-7pm Central Standard Time.  You can reach our office
+> by calling 1-866-220-3355 or through e-mail at:
+> US_EPP_Clickathome@dell.com <mailto:US_EPP_Clickathome@dell.com> .
+>
+> Estimated Ship Date:
+> We estimate that your order should be shipped on or before 11-03-01.
+> Although we do not anticipate a delay in your order, we cannot guarantee
+> the shipping date as we occasionally run into unexpected delays in
+> manufacturing.  Your order is being shipped to you under Dell's terms and
+> conditions of sale found at: www.dell.com <http://www.dell.com>.
+>
+> Total Satisfaction Policy:
+> If you wish to cancel your order for any reason within 30 days, we'll
+> refund amounts paid by you, minus shipping costs, no questions asked.  You
+> are responsible for the cost of shipping your system back to us.
+> EPP Customer Care contact options: 1-866-220-3355,  option 4 or use the
+> e-ma
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/381
+Date: 2001-11-13T09:56:16-08:00 | From: m..love@enron.com | To: c..giron@enron.com, jimmy.simien@enron.com, greg.couch@enron.com, scott.palmer@enron.com, kevin.bosse@enron.com
+Subject: FW: !!
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Mills, Bruce  
+Sent:	Tuesday, November 13, 2001 11:54 AM
+To:	Love, Phillip M.; Doan, Jad
+Subject:	FW: !!
+
+
+
+ -----Original Message-----
+From: 	Morse, Brad  
+Sent:	Tuesday, November 13, 2001 11:49 AM
+To:	Mills, Bruce; Best, Kristine
+Subject:	FW: !!
+
+Kind of makes you feel warm all over, doesn't it?
+
+ -----Original Message-----
+From: 	Denning, Terri  
+Sent:	Tuesday, November 13, 2001 11:04 AM
+To:	Morse, Brad
+Subject:	FW: !!
+
+i have to forward you this article if only because of my friend eva's response! haha, at least it made me laugh!
+
+ -----Original Message-----
+From: 	Rainer, Eva  
+Sent:	Tuesday, November 13, 2001 11:03 AM
+To:	Denning, Terri; Koepke, Gwyn; Korioth, Ann; Clark, Catherine
+Subject:	RE: !!
+
+Sonofabitch.
+
+ -----Original Message-----
+From: 	Denning, Terri  
+Sent:	Tuesday, November 13, 2001 11:02 AM
+To:	Koepke, Gwyn; Korioth, Ann; Clark, Catherine; Rainer, Eva
+Subject:	!!
+
+Enron's Lay could get $80M from deal 
+Lay's employment agreement with Enron, which is set to expire Dec. 31, 2005, allows the executive to terminate his employment with the company 60 days prior to the Dynegy merger and receive a lump-sum payment of up to $80.8 million, according to a regulatory filing Tuesday.
+According to the terms of the employment contract, if Lay quits before a change of control at the company, he is entitled to a lump sum payment equal to the number of years left in his contract multiplied by $20.2 million.
+The agreement also allots an amou
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/101
+Date: 2001-11-13T11:40:04-08:00 | From: bill.williams@enron.com | To: kate.symes@enron.com, kysa.alport@enron.com
+Subject: Import at Mead--and NP-15 purchase.
+--- own text ---
+ST-WBOM is importing 20 mws for HE 2 and 3, and 10 mws for HE 4 and 5 at MEAD 230. I have made the Enpower deals (868223, 868224, 868234) to buy from PinWest and sell to the imbalance in SP-15. I have entered the schedule in CAPS and it should be good to go.
+
+ST-WBOM also purchased 10 mws from Redding in NP-15 for HE 7-22 at $25. Chris Mallory brokered this deal.
+
+Thanks
+Bill
+=== MESSAGE id=williams-w3/sent_items/100
+Date: 2001-11-13T13:19:48-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: E-TAG Survey
+--- own text ---
+Group,
+We all knew it was coming. NERC Compliance surveys are continuining. Everything must be tagged both light load and heavy load. THIS INCLUDES SCHEDULES IN THE SOUTHWEST. Templates and POR/POD sheets are available. If you have any questions regarding our policy please let me know.
+Let's be especially sharp for HE 14 on the 17th.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Scholtes, Diana  
+Sent:	Tuesday, November 13, 2001 8:25 AM
+To:	Williams III, Bill
+Subject:	E-TAG Survey
+
+Bill, 
+
+There's going to be a NERC E-Tag survey on Saturday 17th for HE 1400 PST.  CA's will be reporting who is and who isn't in compliance.  I received a call today to remind us of this from PGE transmission.  Apparently, they have been noting, as practice who's in compliance and who isn't, and I guess our stats aren't looking good.  We just need to make sure we submit tags for every transaction whether is on time or late.  
+
+ds
+=== MESSAGE id=williams-w3/sent_items/99
+Date: 2001-11-13T14:17:28-08:00 | From: bill.williams@enron.com | To: mike.purcell@enron.com
+Subject: RE: $10
+--- own text ---
+Dude--
+It was $5. My total bet for the game was $40. $5 to you, $20 to Porter, $15 to Mark Fisher.
+
+Come on...don't try to run me over.
+The gloating has to be worth $5.
+
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Purcell, Mike  
+Sent:	Tuesday, November 13, 2001 10:01 AM
+To:	Williams III, Bill
+Subject:	$10
+
+Upon further review from witnesses in the area at the time, the bet was actually $10.  Please deposit at my desk.  
+
+Thanks
+
+Mike P. Purcell
+Settlements Coordinator
+Volume Management-Portland
+503-464-8297
+=== MESSAGE id=williams-w3/sent_items/98
+Date: 2001-11-13T14:20:33-08:00 | From: bill.williams@enron.com | To: mike.purcell@enron.com
+Subject: RE: $10
+--- own text ---
+Of course.
+
+Deez nuts.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Purcell, Mike  
+Sent:	Tuesday, November 13, 2001 10:19 AM
+To:	Williams III, Bill
+Subject:	RE: $10
+
+what ever ...just pay up,  interest is 100% a day.  
+
+MP
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Tuesday, November 13, 2001 10:17 AM
+To:	Purcell, Mike
+Subject:	RE: $10
+
+Dude--
+It was $5. My total bet for the game was $40. $5 to you, $20 to Porter, $15 to Mark Fisher.
+
+Come on...don't try to run me over.
+The gloating has to be worth $5.
+
+B
+
+ -----Original Message-----
+From: 	Purcell, Mike  
+Sent:	Tuesday, November 13, 2001 10:01 AM
+To:	Williams III, Bill
+Subject:	$10
+
+Upon further review from witnesses in the area at the time, the bet was actually $10.  Please deposit at my desk.  
+
+Thanks
+
+Mike P. Purcell
+Settlements Coordinator
+Volume Management-Portland
+503-464-8297

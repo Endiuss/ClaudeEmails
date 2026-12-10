@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pipeline:*)",
+      "Bash(python -m unittest:*)",
+      "Bash(python run.py:*)",
+      "Read(/work/**)",
+      "Read(/out/**)",
+      "Edit(/work/extract/**)",
+      "Edit(/work/consolidation.json)",
+      "Edit(/out/artifacts/**)"
+    ],
+    "deny": [
+      "Edit(/corpus/**)",
+      "Edit(/work/validated/**)",
+      "Edit(/work/batches/**)",
+      "Edit(/out/report.json)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_output.py\"",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

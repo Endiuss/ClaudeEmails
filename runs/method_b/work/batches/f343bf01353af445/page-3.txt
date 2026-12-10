@@ -1,0 +1,819 @@
+=== MESSAGE id=giron-d/sent/76
+Date: 2001-04-10T02:26:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/10/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/10/2001 
+09:26 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/10/2001 09:14 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/10/01
+=== MESSAGE id=farmer-d/logistics/188
+Date: 2001-04-10T09:33:11-07:00 | From: michael.olsen@enron.com | To: UNKNOWN
+Subject: deal 83389
+--- own text ---
+FYI
+
+I added meter 987195 to the above deal for August 1999 to clean up a strangers gas issue for Clem.  No deal volume was put in, I just needed the point to show up in Unify for Volume Managment to assign a track ID.
+
+MIke
+=== MESSAGE id=farmer-d/logistics/187
+Date: 2001-04-10T10:08:48-07:00 | From: bob.hall@enron.com | To: brian.redmond@enron.com, sally.beck@enron.com, james.coffey@enron.com, anne.koehler@enron.com, barbara.gray@enron.com (+8 more)
+Subject: AEP_HPL Transition Issues
+--- own text ---
+Attached is an updated transitions list.
+
+Please review and send any changes so I can update.
+
+I will update again Thursday and will include a column for status.
+
+We are in the process of drafting procedures which will have to become a formal protocol for AEP.
+
+These are:
+
+Request for New/maintenance of counterparties.  Once Web page is developed, procedures will
+be completed.
+
+Request for new portfolios (books) after close.  Drafting procedures.
+
+Request for new employee security.
+
+Request to change curve mapping in ERMS/CPS.  Drafting procedures.
+
+Also, it appears the IT service agreement may have to be amended to cover the 
+Web pages used to push operational data to customers (If AEP wants to continue
+the service) and the Tariff filing system we just put into production.
+
+Also, we will need to resolve how we handle counterparties that Enron credit has request we suspend trading when
+AEP wants to continue trading.
+
+We have had discussions with AEP about all of these issues and procedures.
+=== MESSAGE id=farmer-d/logistics/186
+Date: 2001-04-10T11:12:15-07:00 | From: janet.wallis@enron.com | To: gary.lamphier@enron.com, lee.papayoti@enron.com, gerald.lofton@enron.com, michael.bilberry@enron.com, brian.redmond@enron.com (+1 more)
+Subject: Bad Debt
+--- own text ---
+Please plan to attend a meeting with Brian Redmond and Bob Hall on Thursday at 4:00 in conference room 3567.
+  Each person should be prepared to discuss the current status of each "Bad Debt" account that was assigned to them in February.
+
+If you are unable to attend you will need to schedule a private meeting with Brian Redmond at a later date.
+
+
+Janet
+=== MESSAGE id=farmer-d/logistics/185
+Date: 2001-04-10T16:20:34-07:00 | From: brian.redmond@enron.com | To: janet.wallis@enron.com, a..martin@enron.com, edward.gottlob@enron.com, gary.lamphier@enron.com, lee.papayoti@enron.com (+3 more)
+Subject: Re: Bad Debt
+--- own text ---
+Team:
+
+Our objective is to define an action plan for each account and dedicate resources to implement the collection process.
+
+Regards,
+Brian
+
+
+
+
+
+Janet H Wallis
+04/10/2001 01:12 PM
+To:	Gary W Lamphier/HOU/ECT@ECT, Lee L Papayoti/HOU/ECT@ECT, Gerald Lofton/HOU/ECT@ECT, Michael C Bilberry/HOU/ECT@ECT, Daren Farmer
+cc:	Brian Redmond/HOU/ECT@ECT, Bob M Hall/NA/Enron@Enron 
+Subject:	Bad Debt
+
+Please plan to attend a meeting with Brian Redmond and Bob Hall on Thursday at 4:00 in conference room 3567.
+  Each person should be prepared to discuss the current status of each "Bad Debt" account that was assigned to them in February.
+
+If you are unable to attend you will need to schedule a private meeting with Brian Redmond at a later date.
+
+
+Janet
+=== MESSAGE id=giron-d/sent/75
+Date: 2001-04-11T02:11:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report -4/11/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/11/2001 
+09:10 AM ---------------------------
+From: Russell Diamond/ENRON@enronXgate on 04/11/2001 09:04 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron, Veronica Espinoza/ENRON@enronXgate
+cc:  
+Subject: Credit Report -4/11/01
+
+
+
+Counterparty     TAGG#   Action                                            
+AEP Energy Services Ltd.   v26767.1  Rebook to AEP Energy Services, Inc.
+             "     v28098.3.4                                   "
+Anadarko Energy Services Corp   v28837.
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/74
+Date: 2001-04-11T02:16:00-07:00 | From: darron.giron@enron.com | To: christy.lobusch@enron.com
+Subject: Re: Global Standards Exception Reporting
+--- own text ---
+I get an error when I launch the program in Access.
+
+DG
+
+
+   
+	Enron North America Corp.
+	
+	From:  Christy Lobusch @ ENRON                           04/10/2001 10:35 AM
+	
+
+To: Phillip M Love/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, David 
+Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON
+cc: Kelly Tisman/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT 
+Subject: Global Standards Exception Reporting
+
+Dear all-
+
+I wanted to follow up with you to see if you had started using the Exception 
+reporting databases.  I know that initially we had some security problems, 
+but I think that we resolved those.  I have not seen any files for the gas 
+group, so I wanted to follow up.  Please let me know or if you have any 
+problems, please let myself (ext. 31781) or Kelly (ext. 39962) know.  Thanks, 
+
+Christy
+=== MESSAGE id=farmer-d/logistics/183
+Date: 2001-04-11T08:31:23-07:00 | From: lauri.allen@enron.com | To: carlos.rodriguez@enron.com, edward.terry@enron.com, danny.conner@enron.com
+Subject: Duke Deliveries to Mobil
+--- own text ---
+Apparently, we inadvertently rolled the Duke delivery to Mobil refinery into April and gas flowed to Mobil via Centana from Duke April 1, 2, and 3.  I understand that there were no tickets entered into Sitara to cover that flow, so I have captured the transaction in Sitara utilizing the following tickets:
+
+#727481  reflects the HPLC purchase from Duke on Centana's pipe April 1,2,3 total volume estimated to be 21,490mm
+#538950  has been updated to show deliveries to Mobil refinery off Centana's pipe for the same time period, same volume
+#727497  reflects HPLC selling the gas back to Duke (payback) at the same price it was purchased, a volume of 10,000mm for 4/12, at meter 7001
+
+Please let me know if there are any questions.  If I've screwed something up, my apologies!!
+=== MESSAGE id=giron-d/sent/73
+Date: 2001-04-11T09:00:00-07:00 | From: darron.giron@enron.com | To: bwallace@zahrsecurities.com
+Subject: Re: FW: Prison Bitch Name Generator
+--- own text ---
+Nipple Nibbler
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+"Brent Wallace" <bwallace@zahrsecurities.com> on 04/11/2001 02:52:49 PM
+To: "James Conlee \(E-mail\)" <jconlee@tradecast.com>, 
+<brollman@protrader.com>, <darron.c.giron@enron.com>
+cc: <joe@gallup.com>, <fallen@zahrsecurities.com>, <chris@savatech.com> 
+Subject: FW: Prison Bitch Name Generator
+
+
+
+
+What's yo name, biznitch?
+
+ http://members.iglou.com/lyons/bitchGen.html
+ <<Oz Prison Bitch Name Generator.url>>
+
+ - Oz Prison Bitch Name Generator.url
+=== MESSAGE id=giron-d/sent/69
+Date: 2001-04-12T03:06:00-07:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com, phillip.love@enron.com, bruce.mills@enron.com, victor.guggenheim@enron.com
+Subject: Re: FW: Prison Bitch Name Generator
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/12/2001 
+10:04 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           04/11/2001 04:00 PM
+	
+
+To: "Brent Wallace" <bwallace@zahrsecurities.com> @ ENRON
+cc:  
+Subject: Re: FW: Prison Bitch Name Generator  
+
+Nipple Nibbler
+
+DG
+
+
+
+"Brent Wallace" <bwallace@zahrsecurities.com> on 04/11/2001 02:52:49 PM
+To: "James Conlee \(E-mail\)" <jconlee@tradecast.com>, 
+<brollman@protrader.com>, <darron.c.giron@enron.com>
+cc: <joe@gallup.com>, <fallen@zahrsecurities.com>, <chris@savatech.com> 
+Subject: FW: Prison Bitch Name Generator
+
+
+
+
+What's yo name, biznitch?
+
+ http://members.iglou.com/lyons/bitchGen.html
+ <<Oz Prison Bitch Name Generator.url>>
+
+ - Oz Prison Bitch Name Generator.url
+=== MESSAGE id=giron-d/sent/68
+Date: 2001-04-12T07:38:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Re: FW: Prison Bitch Name Generator
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/12/2001 
+02:37 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           04/12/2001 10:06 AM
+	
+
+To: Patrick Ryder/NA/Enron@Enron, Phillip M Love/HOU/ECT@ECT, Bruce 
+Mills/Corp/Enron@ENRON, Victor Guggenheim/HOU/ECT@ECT
+cc:  
+Subject: Re: FW: Prison Bitch Name Generator
+
+
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/12/2001 
+10:04 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           04/11/2001 04:00 PM
+	
+
+To: "Brent Wallace" <bwallace@zahrsecurities.com> @ ENRON
+cc:  
+Subject: Re: FW: Prison Bitch Name Generator  
+
+Nipple Nibbler
+
+DG
+
+
+
+"Brent Wallace" <bwallace@zahrsecurities.com> on 04/11/2001 02:52:49 PM
+To: "James Conlee \(E-mail\)" <jconlee@tradecast.com>, 
+<brollman@protrader.com>, <darron.c.giron@enron.com>
+cc: <joe@gallup.com>, <fallen@zahrsecurities.com>, <chris@savatech.com> 
+Subject: FW: Prison Bitch Name Generator
+
+
+
+
+What's yo name, biznitch?
+
+ http://members.iglou.com/lyons/bitchGen.html
+ <<Oz Prison Bitch Name Generator.url>>
+
+ - Oz Prison Bitch Name Generator.url
+=== MESSAGE id=giron-d/sent/71
+Date: 2001-04-11T09:09:00-07:00 | From: darron.giron@enron.com | To: ryan.o'rourke@enron.com
+Subject: TW transportation index hedges entered into 1/2001
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/11/2001 
+04:09 PM ---------------------------
+
+
+Jeffrey C Gossett
+04/11/2001 02:37 PM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: TW transportation index hedges entered into 1/2001
+
+More Deals.
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 04/11/2001 
+02:36 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Dan Fancler @ ENRON                           04/11/2001 02:33 PM
+	
+
+To: Georgeanne Hodges/HOU/ECT, Jeffrey C Gossett/HOU/ECT@ECT
+cc: Vincent Strohmeyer/ET&S/Enron@Enron, James Saunders/FGT/Enron, Bob 
+Chandler/ET&S/Enron@Enron, Roger G 
+Leworthy/ENRON_DEVELOPMENT@ENRON_DEVELOPMENt, Ron Baker/Corp/Enron 
+Subject: TW transportation index hedges entered into 1/2001
+
+Thanks for your assistance and that of Jeff.   In addition to the 8 trades 
+sent yesterday (see below), which Jeff is assisting on the offsetting 
+positions, we have another done on March 7, 2001  ticket # QV8401.1, please 
+add it to the list.
+
+At year end Ron Baker worked with your group to document the offsetting third 
+party positions on the following trades.
+
+NI8156.1
+NK4742.1
+NT6154.1
+NV5358.1
+
+
+I understand that as a result of that work about 97 third party trades were 
+identified to offset these 4 Transwestern trades.  Somehow an effectiveness 
+test was done.  We were not involved in any of that work and I hope all 97 
+trades (If that is the correct number) are still on ENA's books and are still 
+effe
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/70
+Date: 2001-04-12T03:02:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/12/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/12/2001 
+10:02 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/12/2001 09:38 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/12/01
+=== MESSAGE id=farmer-d/logistics/182
+Date: 2001-04-12T09:35:24-07:00 | From: michael.olsen@enron.com | To: UNKNOWN
+Subject: deal 557695
+--- own text ---
+Meter 985688 recorded flow from March 14th to the end of the month, averaging around 130 per day.  The above deal has a zero volume in it, creating an allocation exception at that point.  Bob is out and this is a gathering point, so do you have any objection with me inserting a deal volume of 130 per day for that time period?
+
+Thanks.
+=== MESSAGE id=farmer-d/logistics/181
+Date: 2001-04-12T12:24:23-07:00 | From: cynthia.hakemack@enron.com | To: UNKNOWN
+Subject: HPL/Conoco - Teco Waha 03/23/01 Purchase
+--- own text ---
+Daren, Conoco invoiced HPL at $5.87 for 03/23 at PGEV/Waha and deal ticket 685350 shows $4.87.  Can you confirm the price?  Thanks.
+=== MESSAGE id=giron-d/sent/67
+Date: 2001-04-16T02:27:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/13/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/16/2001 
+09:27 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/13/2001 09:31 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/13/01
+=== MESSAGE id=giron-d/sent/65
+Date: 2001-04-16T02:41:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: RE: Needs assesment for Analyst and Associate pool
+--- own text ---
+No interns.  As long as my group stays intact I won't need anyone in August.  
+I think Anne will stay past her 1 year and everyone else is relatively new.  
+I do like having analysts though and think we would rather be long than short.
+
+DG
+
+DG
+
+
+
+
+Jeffrey C Gossett
+04/12/2001 01:32 PM
+To: Kam Keiser/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON
+cc:  
+Subject: RE: Needs assesment for Analyst and Associate pool
+
+Let me know your needs in this area so I can return this ASAP.  I will assume 
+none of you want a Summer intern,  unless I hear otherwise.  I am mainly 
+interested in what you think each of your groups will need in August.
+
+Thanks
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 04/12/2001 
+01:31 PM ---------------------------
+From: Hector McLoughlin/ENRON@enronXgate on 04/12/2001 01:29 PM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Bob M Hall/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Beth Apollo/ENRON@enronXgate, James 
+Scribner/Corp/Enron@Enron, Shona Wilson/NA/Enron@Enron, Sheri 
+Thomas/HOU/ECT@ECT, Thresa A Allen/HOU/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, 
+Jeff Kinneman/ENRON@enronXgate, Craig Chaney/HOU/ECT@ECT, Kimberly 
+Friddle/NA/Enron@ENRON, Bill Haggerty/HOU/EES@EES, Bruce 
+Harris/NA/Enron@Enron, Paul Pizzolato/ENRON@enronXgate
+cc: Sunjay Arya/ENRON@enronXgate, John Blaylock/ENRON@enronXgate, Frank De 
+Jesus/ENRON@enronXgate, Janet De La Paz/ENRON@enronXgate, Toni 
+Graham/ENRON@enronXgate, Dave Hill/ENRON@enronXgate, Molly 
+Magee/ENRON@enronXgate, Kathy Neal/ENRON@enronXgate, Melissa 
+Prihoda/ENRON@enronXgate, Ryan Seleznov/ENRON@enronXgate, Norma 
+Yeverino/ENRON@enronXgate 
+Subject: RE: Needs assesment for Analyst and Associate pool
+
+The Associate and Analyst program will be brining both summer interns and 
+full time hires in the near future.     They would like your help in placing 
+new hires.    Additionally, they are in the process of planning for next 
+year's recruiting needs and will also need an indication of the business 
+units requirements for the 2001-2002 hiring cycle.  The AA Program would like 
+your best indication by April 17th.  A suggested format is outlined below:
+
+Summ
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/180
+Date: 2001-04-16T06:48:38-07:00 | From: mark.mccoy@enron.com | To: edward.terry@enron.com, carlos.rodriguez@enron.com, michael.olsen@enron.com, mary.poorman@enron.com, robert.cotten@enron.com (+5 more)
+Subject: On Call Notes April 13th-15th
+--- own text ---
+Friday - April 13th
+
+6:00pm Notified by gas control that we needed to deliver to Centana for operational reasons, approx. 30-50 MMBTU rate.  Contacted Carlos to see if it was possible since we are over are storage capacity at Centana...he spoke with Ron with Centana and it was approved.  
+
+Saturday - April 14th
+
+8:30am  Notified by gas control that the Freeport delivery to Dow was increased to 10.0.  Also, Exxon Katy was over delivering approx. 7-9 MMBTU, and they had over delivered a similar volume on Friday.  Confrimed with Jackie that it was ok for Saturday.
+
+Sunday - April 15th  
+
+No calls - except from the Easter Bunny!
+=== MESSAGE id=giron-d/sent/64
+Date: 2001-04-16T08:15:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Ticket app here
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/16/2001 
+03:15 PM ---------------------------
+
+
+<david.plaisance@us.pwcglobal.com> on 04/16/2001 03:09:51 PM
+To: dgiron@enron.com
+cc:  
+Subject: Ticket app here
+
+
+Darin - Great talking with you.
+
+Mail the check to 11621 Rydalwater Lane, Austin, TX 78754-5720.
+
+You wanted two season tix at $195 each and 4 OU tix at $55 each for a total
+of $610.  I take it you didn't want any other individual game tickets.  (I
+forgot to ask).
+
+We'll find out about the OU tix in late August/early September.  If we
+don't get them, we'll get a refund.
+
+d
+
+----------------------------------------------------------------
+The information transmitted is intended only for the person or entity to
+which it is addressed and may contain confidential and/or privileged
+material.  Any review, retransmission, dissemination or other use of, or
+taking of any action in reliance upon, this information by persons or
+entities other than the intended recipient is prohibited.   If you received
+this in error, please contact the sender and delete the material from any
+computer.
+=== MESSAGE id=farmer-d/logistics/179
+Date: 2001-04-16T10:43:13-07:00 | From: katherine.herrera@enron.com | To: UNKNOWN
+Subject: Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+--- own text ---
+Janet- 
+
+Per Southern Union's confirmation sheet, the 15,000 mmbtus spot deal on days 03/25 & 3/26 should be priced at  HSC GDP DA +.05 ( at Tuesday, 3/27/01 pricing- which was $ 5.235). Currently, Sitara is showing a price of  HSC GDP +.05.
+
+ Is this Tuesday pricing correct?  If so, pls forward this to Daren so that he can change the price in Sitara to $ 5.235 +.05 ( Totaling $5.285).
+
+
+Thanks- Katherine
+5-8643
+=== MESSAGE id=farmer-d/logistics/178
+Date: 2001-04-16T13:24:26-07:00 | From: katherine.herrera@enron.com | To: UNKNOWN
+Subject: Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+--- own text ---
+Daren - 
+
+Per Janet, the price of $5.235 +.05 for deal # 690249 is correct. 
+Could you pls change the price in the system to $5.285 for days 25 & 26?
+
+Thanks- Katherine
+5-8643
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 04/16/2001 03:06 PM ---------------------------
+
+
+Katherine Herrera
+04/16/2001 12:43 PM
+To:	Janet H Wallis/HOU/ECT
+cc:	Daren J Farmer/HOU/ECT 
+
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+Janet- 
+
+Per Southern Union's confirmation sheet, the 15,000 mmbtus spot deal on days 03/25 & 3/26 should be priced at  HSC GDP DA +.05 ( at Tuesday, 3/27/01 pricing- which was $ 5.235). Currently, Sitara is showing a price of  HSC GDP +.05.
+
+ Is this Tuesday pricing correct?  If so, pls forward this to Daren so that he can change the price in Sitara to $ 5.235 +.05 ( Totaling $5.285).
+
+
+Thanks- Katherine
+5-8643
+=== MESSAGE id=farmer-d/logistics/177
+Date: 2001-04-16T13:56:45-07:00 | From: katherine.herrera@enron.com | To: elizabeth.hernandez@enron.com, julie.meyers@enron.com
+Subject: Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+--- own text ---
+Elizabeth-
+
+Deal # 690249 - Sale
+
+Could you pls the pricing on this deal for March 2001 Production for days 25 & 26 to  $ 5.285?
+
+I think Daren is out for the remainder of the day and I need to send out my invoice this afternoon.
+
+Thanks- Katherine
+
+5-8643
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 04/16/2001 03:31 PM ---------------------------
+
+
+Katherine Herrera
+04/16/2001 03:24 PM
+To:	Daren J Farmer/HOU/ECT
+cc:	Janet H Wallis/HOU/ECT 
+
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+Daren - 
+
+Per Janet, the price of $5.235 +.05 for deal # 690249 is correct. 
+Could you pls change the price in the system to $5.285 for days 25 & 26?
+
+Thanks- Katherine
+5-8643
+
+
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 04/16/2001 03:06 PM ---------------------------
+
+
+Katherine Herrera
+04/16/2001 12:43 PM
+To:	Janet H Wallis/HOU/ECT
+cc:	Daren J Farmer/HOU/ECT 
+
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+Janet- 
+
+Per Southern Union's confirmation sheet, the 15,000 mmbtus spot deal on days 03/25 & 3/26 should be priced at  HSC GDP DA +.05 ( at Tuesday, 3/27/01 pricing- which was $ 5.235). Currently, Sitara is showing a price of  HSC GDP +.05.
+
+ Is this Tuesday pricing correct?  If so, pls forward this to Daren so that he can change the price in Sitara to $ 5.235 +.05 ( Totaling $5.285).
+
+
+Thanks- Katherine
+5-8643
+=== MESSAGE id=farmer-d/logistics/176
+Date: 2001-04-17T05:49:37-07:00 | From: elizabeth.hernandez@enron.com | To: katherine.herrera@enron.com, julie.meyers@enron.com
+Subject: Re: Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+--- own text ---
+I was not aware that Julie was out yesterday.  I left early yesterday and this did not get done till this morning.
+--- quoted/forwarded text (earlier messages) ---
+Katherine Herrera@ENRON
+04/16/2001 03:56 PM
+To:	Elizabeth L Hernandez/HOU/ECT@ECT
+cc:	Julie Meyers/HOU/ECT@ECT, Daren J Farmer/HOU/ECT 
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+
+Elizabeth-
+
+Deal # 690249 - Sale
+
+Could you pls the pricing on this deal for March 2001 Production for days 25 & 26 to  $ 5.285?
+
+I think Daren is out for the remainder of the day and I need to send out my invoice this afternoon.
+
+Thanks- Katherine
+
+5-8643
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 04/16/2001 03:31 PM ---------------------------
+
+
+Katherine Herrera
+04/16/2001 03:24 PM
+To:	Daren J Farmer/HOU/ECT
+cc:	Janet H Wallis/HOU/ECT 
+
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+Daren - 
+
+Per Janet, the price of $5.235 +.05 for deal # 690249 is correct. 
+Could you pls change the price in the system to $5.285 for days 25 & 26?
+
+Thanks- Katherine
+5-8643
+
+
+---------------------- Forwarded by Katherine Herrera/Corp/Enron on 04/16/2001 03:06 PM ---------------------------
+
+
+Katherine Herrera
+04/16/2001 12:43 PM
+To:	Janet H Wallis/HOU/ECT
+cc:	Daren J Farmer/HOU/ECT 
+
+Subject:	Southern Union- 03/01 prod- Austin Spot deal # 690249 (sale)
+
+Janet- 
+
+Per Southern Union's confirmation sheet, the 15,000 mmbtus spot deal on days 03/25 & 3/26 should be priced at  HSC GDP DA +.05 ( at Tuesday, 3/27/01 pricing- which was $ 5.235). Currently, Sitara is showing a price of  HSC GDP +.05.
+
+ Is this Tuesday pricing correct?  If so, pls fo
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/62
+Date: 2001-04-17T05:49:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/16/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/17/2001 
+12:49 PM ---------------------------
+From: Darren Vanek/ENRON@enronXgate on 04/17/2001 09:00 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/16/01
+
+Today's credit report
+=== MESSAGE id=giron-d/sent/63
+Date: 2001-04-17T05:49:00-07:00 | From: darron.giron@enron.com | To: shirley.mcdowell@enron.com
+Subject: RE: Trader Web-site Access Project
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+From: Shirley McDowell/ENRON@enronXgate on 03/16/2001 04:10 PM
+To: Kam Keiser/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON
+cc: Jeffrey C Gossett/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Patrick Ryder/NA/Enron@Enron, Stephen 
+Stock/ENRON@enronXgate 
+Subject: RE: Trader Web-site Access Project
+
+Kam, David, and Errol -
+Please forward to me your region's access criteria no later than 11:00 am, 
+Monday, March 19  (see request below from Tuesday). We need to pull 
+everyone's access information together in order to plan Security requirements 
+for the Trader Web-site. Thank you for your help!
+Shirley 
+
+
+ -----Original Message-----
+From:  McDowell, Shirley  
+Sent: Tuesday, March 13, 2001 4:05 PM
+To: Keiser, Kam; Giron, Darron; Baumbach, David; McLaughlin, Errol
+Cc: Gossett, Jeffrey; Love, Phillip
+Subject: Trader Web-site Access Project
+
+Team -
+Please provide me your list of names for each trader that should have "View 
+Access" for your region on the Trader web-site to be developed.  If you also 
+need "Update Access, in addition to view access" please provide a separate 
+list for those as well. 
+
+Please send me your lists by end of day tomorrow (Wed, 3/14) if possible, or 
+let me know when you can provide the information.  Thank you for your help!!
+Shirley
+=== MESSAGE id=farmer-d/logistics/175
+Date: 2001-04-17T08:19:44-07:00 | From: julie.meyers@enron.com | To: UNKNOWN
+Subject: Re: GLO/EGM Gas/Crude Swap
+--- own text ---
+What do you think?
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Julie Meyers/HOU/ECT on 04/17/2001 10:16 AM ---------------------------
+
+
+Joanie H Ngo
+04/16/2001 10:07 AM
+To:	Julie Meyers/HOU/ECT@ECT
+cc:	Katherine Herrera/Corp/Enron@ENRON 
+Subject:	Re: GLO/EGM Gas/Crude Swap
+
+Julie,
+
+Deal 640685 for March 01 production:  per Daren Farmer (in the Audit field in Sitara), this was copied from deal #547201.  This deal is the Crude Swap where volume stayed but price got zeroed out and booked as a demand charge under 679847 and 679848.
+
+Please confirm that it is the Crude Swap and rebook as necessary.
+
+If you have any questions or need additional clarification, please let me or Katherine H. know.
+
+Thanks in advance for your help on this matter.
+
+Joanie
+x36574
+---------------------- Forwarded by Joanie H Ngo/HOU/ECT on 04/16/2001 09:52 AM ---------------------------
+
+
+Julie Meyers
+03/19/2001 05:33 PM
+To:	Katherine Herrera/Corp/Enron@ENRON
+cc:	Joanie H Ngo/HOU/ECT@ECT, George Weissman/HOU/ECT@ECT, Bryce Baxter/HOU/ECT@ECT, Donnie Myers/NA/Enron@ENRON, Kam Keiser/HOU/ECT@ECT, Elizabeth L Hernandez/HOU/ECT@ECT 
+Subject:	Re: GLO/EGM Gas/Crude Swap   
+
+
+547201 & 591307 has been zeroed out.  679847 & 679848 have been created between ENA & HPLC.  679859 has been created for the sale to EGM from ENA Wellhead.  I have placed both January and February on that deal.
+
+If this will not work, please let me know.
+
+Thanks!!
+
+Julie
+
+
+
+
+Katherine Herrera@ENRON
+03/06/2001 03:36 PM
+To:	Julie Meyers/HOU/ECT@ECT
+cc:	 
+Subject:	GLO/
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/174
+Date: 2001-04-17T11:37:07-07:00 | From: rebecca.griffin@enron.com | To: UNKNOWN
+Subject: TXU Gas Distribution deal #589007
+--- own text ---
+Could you verify the pricing on TXU Gas Distribution deal #589007 for the following days?  
+
+Sitara shows:
+2/6 - 2/6		5,000 mmbtu @ 6.62
+2/10 - 2/12	30,000 mmbtu @ KATY.HUB.GDP.D.A
+		40,000 mmbtu @ WAHA.HUB.GDP.D.A
+
+TXU Gas paid based on:
+2/6 - 2/6		5,000 mmbtu @ 5.62
+2/10 - 2/12	40,000 mmbtu @ KATY.HUB.GDP.D.A
+		50,000 mmbtu @ WAHA.HUB.GDP.D.A
+
+Thanks for your help.  Let me know if this should go to someone else.
+
+Rebecca

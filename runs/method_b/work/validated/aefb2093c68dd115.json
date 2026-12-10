@@ -1,0 +1,353 @@
+{
+  "batch_id": "aefb2093c68dd115",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "misdirected meeting invite",
+      "label_key": "misdirected meeting invite",
+      "signal": "rework",
+      "note": "",
+      "quote": "I'm sure this was meant for you rather than me.",
+      "message_id": "williams-w3/inbox/85",
+      "seen_in_message_id": "williams-w3/inbox/85",
+      "section": "own"
+    },
+    {
+      "label": "document resend request",
+      "label_key": "document resend request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Could you resend me the original with the attachment?",
+      "message_id": "williams-w3/sent_items/11",
+      "seen_in_message_id": "williams-w3/sent_items/11",
+      "section": "own"
+    },
+    {
+      "label": "schedule record keeping",
+      "label_key": "schedule record keeping",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please put all information from the previous day (ie printed dispatch, EPE preschedulng sheet) into the appropriate folder on Kate Symes' old desk.",
+      "message_id": "williams-w3/sent_items/8",
+      "seen_in_message_id": "williams-w3/sent_items/8",
+      "section": "own"
+    },
+    {
+      "label": "schedule error correction",
+      "label_key": "schedule error correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Lending is wrong in the EPE schedules (it is 75mw from PSCO instead of 50mw).",
+      "message_id": "williams-w3/inbox/79",
+      "seen_in_message_id": "williams-w3/inbox/79",
+      "section": "own"
+    },
+    {
+      "label": "schedule error correction",
+      "label_key": "schedule error correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "For yet another day we seem to be having problems including all the schedules in our EPE schedule sheet.",
+      "message_id": "williams-w3/inbox/52",
+      "seen_in_message_id": "williams-w3/inbox/52",
+      "section": "own"
+    },
+    {
+      "label": "schedule preparation handoff",
+      "label_key": "schedule preparation handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Bill and I are considering having Real time do the EPE preschedules since they are the ones that live and die by them anyway.",
+      "message_id": "williams-w3/inbox/76",
+      "seen_in_message_id": "williams-w3/inbox/76",
+      "section": "quoted"
+    },
+    {
+      "label": "distribution list update",
+      "label_key": "distribution list update",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Could you add DL-Portland Shift to this distribution.",
+      "message_id": "williams-w3/sent_items/7",
+      "seen_in_message_id": "williams-w3/sent_items/7",
+      "section": "own"
+    },
+    {
+      "label": "distribution list update",
+      "label_key": "distribution list update",
+      "signal": "handoff",
+      "note": "",
+      "quote": "No problem, is it possible for you to give me a list of names as I am not sure who does what just yet.",
+      "message_id": "williams-w3/inbox/67",
+      "seen_in_message_id": "williams-w3/inbox/67",
+      "section": "own"
+    },
+    {
+      "label": "system login problem report",
+      "label_key": "system login problem report",
+      "signal": "stall",
+      "note": "",
+      "quote": "I had a problem with CAPS again (profile error).",
+      "message_id": "williams-w3/inbox/60",
+      "seen_in_message_id": "williams-w3/inbox/60",
+      "section": "quoted"
+    },
+    {
+      "label": "system login problem report",
+      "label_key": "system login problem report",
+      "signal": "stall",
+      "note": "",
+      "quote": "Last night as I was trying to log onto the ADS machine I kept getting a server error.",
+      "message_id": "williams-w3/inbox/78",
+      "seen_in_message_id": "williams-w3/inbox/78",
+      "section": "own"
+    },
+    {
+      "label": "system access password reset",
+      "label_key": "system access password reset",
+      "signal": "instance",
+      "note": "",
+      "quote": "Thank you for using our automated self service password reset option.",
+      "message_id": "williams-w3/inbox/61",
+      "seen_in_message_id": "williams-w3/inbox/61",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "williams-w3/inbox/66",
+      "seen_in_message_id": "williams-w3/inbox/66",
+      "section": "own"
+    },
+    {
+      "label": "daily market report distribution",
+      "label_key": "daily market report distribution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Note: See correction in California paragraph for the issue dated Monday, January 28, 2002.",
+      "message_id": "williams-w3/inbox/75",
+      "seen_in_message_id": "williams-w3/inbox/75",
+      "section": "own"
+    },
+    {
+      "label": "daily market report distribution",
+      "label_key": "daily market report distribution",
+      "signal": "stall",
+      "note": "",
+      "quote": "They do not have Gas daily loaded yet, I will check back periodically, if and when it becomes available I will send it.",
+      "message_id": "williams-w3/inbox/50",
+      "seen_in_message_id": "williams-w3/inbox/50",
+      "section": "own"
+    },
+    {
+      "label": "ISO report distribution",
+      "label_key": "iso report distribution",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please distribute the attached cover letter along with the appropriate reports to your various clients.",
+      "message_id": "williams-w3/inbox/48",
+      "seen_in_message_id": "williams-w3/inbox/48",
+      "section": "quoted"
+    },
+    {
+      "label": "data feed url change",
+      "label_key": "data feed url change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Going forward, all El Paso data WILL be collected.",
+      "message_id": "williams-w3/inbox/80",
+      "seen_in_message_id": "williams-w3/inbox/80",
+      "section": "own"
+    },
+    {
+      "label": "system access termination list",
+      "label_key": "system access termination list",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please send these lists to these three people in lieu of Darron and I.",
+      "message_id": "giron-d/inbox/37",
+      "seen_in_message_id": "giron-d/inbox/37",
+      "section": "own"
+    },
+    {
+      "label": "deal book move request",
+      "label_key": "deal book move request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached is the list of counterparties we need moved today.",
+      "message_id": "giron-d/inbox/39",
+      "seen_in_message_id": "giron-d/inbox/39",
+      "section": "own"
+    },
+    {
+      "label": "deal book move request",
+      "label_key": "deal book move request",
+      "signal": "stall",
+      "note": "",
+      "quote": "can you tell me why EH6453.2 is not on the list?",
+      "message_id": "giron-d/inbox/42",
+      "seen_in_message_id": "giron-d/inbox/42",
+      "section": "own"
+    },
+    {
+      "label": "deal book move request",
+      "label_key": "deal book move request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached are some additional phy gas deals that need to be moved over to the bankruptcy books.",
+      "message_id": "giron-d/inbox/46",
+      "seen_in_message_id": "giron-d/inbox/46",
+      "section": "own"
+    },
+    {
+      "label": "deal book move request",
+      "label_key": "deal book move request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "These are interbook deals and I need to confirm the following:",
+      "message_id": "giron-d/inbox/44",
+      "seen_in_message_id": "giron-d/inbox/44",
+      "section": "quoted"
+    },
+    {
+      "label": "p&l spreadsheet macro update",
+      "label_key": "p&l spreadsheet macro update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "You may need to hit the \"Refresh Booklist\" button on the QueryPage tab in you hedgestrips.",
+      "message_id": "giron-d/inbox/47",
+      "seen_in_message_id": "giron-d/inbox/47",
+      "section": "own"
+    },
+    {
+      "label": "p&l spreadsheet macro update",
+      "label_key": "p&l spreadsheet macro update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Looks like we also need to modify the OA tabs - John has anyone in OA come up with a new template?",
+      "message_id": "giron-d/inbox/48",
+      "seen_in_message_id": "giron-d/inbox/48",
+      "section": "own"
+    },
+    {
+      "label": "p&l reporting summary build",
+      "label_key": "p&l reporting summary build",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "To simplify and speed up the reporting process, I added buttons that will link to the P&L's.",
+      "message_id": "giron-d/inbox/36",
+      "seen_in_message_id": "giron-d/inbox/36",
+      "section": "own"
+    },
+    {
+      "label": "curve file environment update",
+      "label_key": "curve file environment update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "The curve files for Netco will need to be modified before they are used in the new environment.",
+      "message_id": "giron-d/inbox/32",
+      "seen_in_message_id": "giron-d/inbox/32",
+      "section": "own"
+    },
+    {
+      "label": "daily positions file delivery",
+      "label_key": "daily positions file delivery",
+      "signal": "instance",
+      "note": "",
+      "quote": "The positions file for last night is saved out to o_dropbox and is attached.",
+      "message_id": "giron-d/inbox/40",
+      "seen_in_message_id": "giron-d/inbox/40",
+      "section": "own"
+    },
+    {
+      "label": "counterparty exposure reconciliation",
+      "label_key": "counterparty exposure reconciliation",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Per our discussion, we will need Risk and Credit Aggregation to pull the same Post IDs in order to have counterparties $ exposure to reconcile.",
+      "message_id": "giron-d/inbox/35",
+      "seen_in_message_id": "giron-d/inbox/35",
+      "section": "own"
+    },
+    {
+      "label": "month-end p&l correction",
+      "label_key": "month-end p&l correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "We add erroneously added back Nov and Dec liquidations into Jan for NSS1.",
+      "message_id": "giron-d/inbox/25",
+      "seen_in_message_id": "giron-d/inbox/25",
+      "section": "own"
+    },
+    {
+      "label": "month-end p&l correction",
+      "label_key": "month-end p&l correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "We have restated our p&l for 1/31/02.",
+      "message_id": "giron-d/inbox/21",
+      "seen_in_message_id": "giron-d/inbox/21",
+      "section": "own"
+    },
+    {
+      "label": "deal booking tie-out",
+      "label_key": "deal booking tie-out",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "This all ties to the contract.",
+      "message_id": "giron-d/inbox/27",
+      "seen_in_message_id": "giron-d/inbox/27",
+      "section": "own"
+    },
+    {
+      "label": "product book mapping",
+      "label_key": "product book mapping",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please fill out the book and trader name.",
+      "message_id": "giron-d/inbox/43",
+      "seen_in_message_id": "giron-d/inbox/43",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1058 MMBtu/d (97%), with San Juan lateral throughput at 864 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/79",
+      "seen_in_message_id": "lokay-m/sent_items/79",
+      "section": "own"
+    },
+    {
+      "label": "imbalance data sharing",
+      "label_key": "imbalance data sharing",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Here are the historical measured versus scheduled volumes for the Mojave OBA imbalances.",
+      "message_id": "lokay-m/sent_items/76",
+      "seen_in_message_id": "lokay-m/sent_items/76",
+      "section": "own"
+    },
+    {
+      "label": "sales confirmation forwarding",
+      "label_key": "sales confirmation forwarding",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am not sure how this info gets to you; but, attached is the sales confirm I executed this morning.",
+      "message_id": "lokay-m/sent_items/80",
+      "seen_in_message_id": "lokay-m/sent_items/80",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 34,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "e1f45c206f9e57ef0a99731e3ee74273159d9b6413b74cb53a39521ba57e5f1d",
+  "attempts": 1
+}

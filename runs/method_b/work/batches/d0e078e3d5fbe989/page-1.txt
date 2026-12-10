@@ -1,0 +1,1206 @@
+=== MESSAGE id=giron-d/inbox/118
+Date: 2002-01-16T20:47:13-08:00 | From: carole_frank@excite.com | To: UNKNOWN
+Subject: RE:
+--- own text ---
+Hi, 
+Good to hear from you.  I have been taking some time off recently while making phone calls to NYC.  The job market is not good up there, of course.  I want to try something new in finance, like venture capital, hedge funds, or public finance.  So, I continue to make calls. I don't suppose you have any contacts in NYC?  I plan to move to NYC in late February with or w/o a job to start really pounding the pavement. 
+I heard that you moved back to Risk.  How is it treating you?  I also heard that Kam got a kind of promotion.  Interesting.  Are you guys excited about UBS?  Started trading yet?   
+Well, I hope that you and your family are doing well.  Say hi to everyone for me.   
+Talk later. 
+Carole 
+17 Woodsborough Circle 
+Houston, TX 77055 
+(713)446-9307 (cell) 
+(713)345-3960 (work) 
+(713)467-3860 (home) 
+"I believe in Christianity as I believe that the sun has risen; not only because I see it, but because by it I see everything else."  
+- C.S. Lewis 
+--- On Jan 16, 2002, Giron, Darron C. wrote: 
+I just wanted to drop you a note and ask what's going on and what you plan 
+on doing.  I hope all is well and that you had a good Holiday under the 
+circumstances.  Take care. 
+DG 
+********************************************************************** 
+This e-mail is the property of Enron Corp. and/or its relevant affiliate 
+and may contain confidential and privileged material for the sole use of 
+the intended recipient (s). Any review, use, distribution or disclosure by 
+others is strictly prohibited. If you are not the intended recipient (or 
+authorized to receive for the recipient), please contact the sender or 
+reply to Enron Corp. at enron.messaging.administration@enron.com and delete 
+all copies of the message. This e-mail (and any attachments hereto) are not 
+intended to be an offer (or an acceptance) and do not create or evidence a 
+binding and enforceable contract between Enron Corp. (or any of its 
+affiliates) and the intended recipient or any other party, and may not be 
+relied on by anyone as the basis of a contract by estoppel or otherwise. 
+Thank you.  
+**********************************************************************
+=== MESSAGE id=lokay-m/sent_items/45
+Date: 2002-01-17T06:29:14-08:00 | From: michelle.lokay@enron.com | To: richard.hanagriff@enron.com, elizabeth.brown@enron.com, amy.mulligan@enron.com
+Subject: RE: Transwestern Capacity Release - ENA/Burlington
+--- own text ---
+Let's discuss this prior to billing.  I agree that ENA owes us money, but there were certain conditions agreed to before we could get this capacity back!...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hanagriff, Richard  
+Sent:	Tuesday, January 15, 2002 7:26 PM
+To:	Brown, Elizabeth; Mulligan, Amy
+Cc:	Lokay, Michelle
+Subject:	RE: Transwestern Capacity Release - ENA/Burlington 
+
+Since ENA owes us $$$$$ I wouldn't think that we would send them $$$$$$.
+
+ -----Original Message-----
+From: 	Brown, Elizabeth  
+Sent:	Thursday, January 10, 2002 2:02 PM
+To:	Mulligan, Amy; Hanagriff, Richard
+Cc:	Lokay, Michelle
+Subject:	FW: Transwestern Capacity Release - ENA/Burlington 
+Importance:	High
+
+FYI - When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.  The deal was structured whereby TW would receive a marketing fee equal to 50% of the rate negotiated in excess of the original contracted rate between ENA and TW; the other 50% goes to ENA.
+
+Here's the basics:
+ENA's contract with TW is at a daily rate of $0.0600 (one-part)
+The release to Burlington is at a daily rate of $0.0650 (demand only plus applicable commodity and fuel based on usage)
+TW will bill Burlington through normal course of business (reservation of $34,125 [$0.0650 x 25,000 x 21days] plus applicable commodity fees)
+ENA demand invoice will need to be adjusted so that they only receive a capacity release credit of $32,812.50  [($0.0650 - $0.0025) x 25,000 x 21days]
+TW will need to book marketing fee revenues of $1,312.50 [$0.0025 x 25,000 x 21 days]  (Richard - do we need/have a separate account for these revenues??)
+
+Michelle
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/44
+Date: 2002-01-17T08:09:43-08:00 | From: michelle.lokay@enron.com | To: jan.moore@enron.com
+Subject: FW: Transwestern Capacity Release - ENA/Burlington
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Brown, Elizabeth  
+Sent:	Thursday, January 10, 2002 2:02 PM
+To:	Mulligan, Amy; Hanagriff, Richard
+Cc:	Lokay, Michelle
+Subject:	FW: Transwestern Capacity Release - ENA/Burlington 
+Importance:	High
+
+FYI - When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.  The deal was structured whereby TW would receive a marketing fee equal to 50% of the rate negotiated in excess of the original contracted rate between ENA and TW; the other 50% goes to ENA.
+
+Here's the basics:
+ENA's contract with TW is at a daily rate of $0.0600 (one-part)
+The release to Burlington is at a daily rate of $0.0650 (demand only plus applicable commodity and fuel based on usage)
+TW will bill Burlington through normal course of business (reservation of $34,125 [$0.0650 x 25,000 x 21days] plus applicable commodity fees)
+ENA demand invoice will need to be adjusted so that they only receive a capacity release credit of $32,812.50  [($0.0650 - $0.0025) x 25,000 x 21days]
+TW will need to book marketing fee revenues of $1,312.50 [$0.0025 x 25,000 x 21 days]  (Richard - do we need/have a separate account for these revenues??)
+
+Michelle - I know you indicated that ENA is looking to get a payment of $1,312.50 for their portion of the incremental fee charged.  However, we will need to discuss further.  The invoice that will be generated to ENA will not represent a credit due them since we would still be billing them for 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/20
+Date: 2002-01-30T13:05:16-08:00 | From: michelle.lokay@enron.com | To: paul.y'barbo@enron.com
+Subject: FW: Transwestern Capacity Release - ENA/Burlington
+--- own text ---
+FYI.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Brown, Elizabeth  
+Sent:	Wednesday, January 30, 2002 3:02 PM
+To:	Lokay, Michelle
+Subject:	RE: Transwestern Capacity Release - ENA/Burlington 
+
+looks accurate to me...
+
+ -----Original Message-----
+From: 	Lokay, Michelle  
+Sent:	Tuesday, January 29, 2002 4:01 PM
+To:	Brown, Elizabeth
+Subject:	Transwestern Capacity Release - ENA/Burlington 
+
+Here is how I see the February release, with the 50/50 sharing mechanism:
+
+ENA's contract with TW is at a daily rate of $0.0600 (one-part)
+The release to Burlington is at a daily rate of $0.1020 (demand only plus applicable commodity and fuel based on usage)
+TW will bill Burlington through normal course of business (reservation of $71,400 [$0.1020 x 25,000 x 28 days] plus applicable commodity fees)
+ENA demand invoice will be adjusted for a capacity release credit of $56,700  [($0.1020 - $0.021) x 25,000 x 28 days]
+TW will need to book marketing fee revenues of $14,700 [$0.021 x 25,000 x 28 days]
+ENA will be looking for a payment of $14,700 for their portion of the shared upside
+
+
+I'd copied your format for January...what do you think of the February numbers?
+=== MESSAGE id=lokay-m/sent_items/43
+Date: 2002-01-18T05:25:31-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: San Antonio Stock Show & Rodeo.htm
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Hitschel, Bonnie V. [mailto:BHitschel@tesoropetroleum.com]
+Sent: Thursday, January 17, 2002 1:28 PM
+To: Lokay, Michelle
+Subject: San Antonio Stock Show & Rodeo.htm
+
+
+
+<<San Antonio Stock Show & Rodeo.htm>>
+=== MESSAGE id=lokay-m/sent_items/42
+Date: 2002-01-18T05:57:19-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: Job for Kathi?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Armstrong, Julie  
+Sent:	Thursday, January 17, 2002 1:59 PM
+To:	Spiller, Tina; Lokay, Michelle; Ann Bynum (E-mail); Barbara Callender (E-mail); Bernice Lancols (E-mail); Betty Stolarski (E-mail); Carolyn Noack (E-mail); Charlene Floyd (E-mail); Dana Denton (E-mail); Debbie Casey (E-mail); Deborah Jones (E-mail); Debra Hayes (E-mail); Dee Elliott (E-mail); Diane Lavender (E-mail); Doyleene Harris (E-mail); Janelle Daniel (E-mail); Jerry Lyons (E-mail); Joannie Williamson (E-mail); Karen Pena (E-mail); Karen Stanford (E-mail); Karen Summers (E-mail); Katherine Brown (E-mail); Kathy Hibbard (E-mail); Kay Bart (E-mail); Kay Poe (E-mail); Kay-La Hughes (E-mail); Kristy Stone (E-mail); LeeAnn Hinson (E-mail); Linda Morriss (E-mail); Lorraine Evans (E-mail); Marilyn Blackburn (E-mail); Mary Ewing (E-mail); Mary Speltz (E-mail); Mary Sue Patronella (E-mail); Mayte' Sera Weitzman (E-mail); Nicki Leeds (E-mail); Norma Williams (E-mail); Renee Balke (E-mail); Sandy Bertram (E-mail); Sandra Dixon (E-mail); Sandy Hatcher (E-mail); Sara McPhillips (E-mail); Sarah Day (E-mail); Sherri Sera (E-mail); Susan Henson (E-mail); Susan Holloway (E-mail); Talley Mayes (E-mail); Tara Null (E-mail); Terri Simmons (E-mail); Tina Freeman (E-mail); Vicky Tarpey (E-mail); Levingston, Maxine E.
+Cc:	'pwilliford@projectgrad.org'
+Subject:	
+
+Attached is an administrative position available at a non-profit, Project GRAD.  The assistant will work with the Director of the non-pro
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/77
+Date: 2002-01-31T08:56:39-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: Job for Kathi?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Armstrong, Julie  
+Sent:	Thursday, January 31, 2002 10:55 AM
+To:	Levingston, Maxine E.; Lindberg, Lorraine; Lokay, Michelle; Lohman, TK; Watson, Kimberly; Tara Null (E-mail); Susan Henson (E-mail); Sarah Day (E-mail); Sandy Hatcher (E-mail); Sandy Bertram (E-mail); Sandra Dixon (E-mail); Renee Balke (E-mail); Peggy McCurley (E-mail); Norma Williams (E-mail); Mary Speltz (E-mail); Linda Morriss (E-mail); Lorraine Evans (E-mail); Kay-La Hughes (E-mail); Katherine Brown (E-mail); Karen Stanford (E-mail); Jodi Doughty (E-mail); Jeff Fawcett (E-mail); Diane Lavender (E-mail); Dee Elliott (E-mail); Dana Denton (E-mail); Charlene Floyd (E-mail); Carolyn Noack (E-mail)
+Subject:	job opening
+
+Listed below is a position available.  If interested please contact Janelle Daniel at jdaniel@allianceworldwide.com
+
+
+ -----Original Message-----
+From: 	Janelle Daniel <jdaniel@allianceworldwide.com>@ENRON  
+Sent:	Wednesday, January 30, 2002 5:57 PM
+To:	TAP Net Users; Armstrong, Julie; Sherri Sera (E-mail) (E-mail); 'Tramsey@enron.com'
+Subject:	job opening
+
+I have a family friend who is trying to fill an accounting/office
+administration position.  It is a family who has oil and gas interests,
+partnership interests and other family investments.  They use KPMG as their
+accountants but they need someone in house to input data and prepare monthly
+reports for them and to give to the accounting firm.  Salary range is around
+$40,000 and includes health insurance and park
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/41
+Date: 2002-01-18T06:17:26-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: As A Promising Energy Professional...
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Alice Barton [mailto:energy_list@spencerstuart.com]
+Sent: Wednesday, January 16, 2002 1:18 PM
+To: Lokay, Michelle
+Subject: As A Promising Energy Professional...
+
+
+Industry sources have identified you as a promising energy professional and we invite you to join our free and exclusive Spencer Stuart Talent Network (SSTN) member database.  SSTN is a leadership development and recruitment service from one of the premier executive search firms in the world.  We invite you to register today at http://www.spencerstuart.com/?promoCode=ENERGY
+
+As you may know, Spencer Stuart is one of the world's most exclusive executive search firms.  SpencerStuart.com is our award winning web site and it leverages the quality senior-level relationships and expertise that have been Spencer Stuart's hallmark for over 45 years.  As one of the world's most experienced and trusted executive recruitment firms, we'll provide access to the world's best clients and most desirable positions.
+
+It takes only ten minutes to join this community of rising stars. You will be asked to complete a simple four-step registration process.  Register today and you'll immediately gain access to a wealth of leadership development and recruitment services. 
+
+If you have registered, we thank you. You have already taken a major step on your path to professional development and we look forward to providing compelling leadership development and recruitment services to enrich your career endeavors.
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/117
+Date: 2002-01-18T10:30:34-08:00 | From: scott.palmer@enron.com | To: m..love@enron.com, c..giron@enron.com
+Subject: FW: ENA Upstream deals to move
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Richardson, Stacey  
+Sent:	Friday, January 18, 2002 12:05 PM
+To:	Gossett, Jeffrey C.; Palmer, B. Scott
+Cc:	Theriot, Kim S.; Hall, Bob M; Wallumrod, Ellen; Balfour-Flanagan, Cyndie; Elledge, Susan; Anderson, Bridgette
+Subject:	ENA Upstream deals to move
+
+With the bankruptcy filing of ENA Upstream yesterday, please find a listing of auto-terminating deals that need to be moved into the bankruptcy books. 
+
+Please let me know if you have any questions.
+
+Thanks,
+SBR x30569
+=== MESSAGE id=giron-d/inbox/116
+Date: 2002-01-18T12:11:01-08:00 | From: stacey.richardson@enron.com | To: m..love@enron.com, kam.keiser@enron.com, c..giron@enron.com
+Subject: RE: ENA Upstream deals to move
+--- own text ---
+Will do!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Love, Phillip M.  
+Sent:	Friday, January 18, 2002 1:28 PM
+To:	Richardson, Stacey; Keiser, Kam; Giron, Darron C.
+Subject:	RE: ENA Upstream deals to move
+
+I just left you a voice mail and wanted to follow it up with an email regarding the termination of deals.  Please start forwarding these requests to myself and Darron Giron.  Scott is heading another project for Gossett and Darron and I will be handling terminations from today forward.  Thanks for your help and let me know if you have any questions.  Thanks.
+PL
+
+
+ -----Original Message-----
+From: 	Palmer, B. Scott  
+Sent:	Friday, January 18, 2002 12:31 PM
+To:	Love, Phillip M.; Giron, Darron C.
+Subject:	FW: ENA Upstream deals to move
+
+
+
+ -----Original Message-----
+From: 	Richardson, Stacey  
+Sent:	Friday, January 18, 2002 12:05 PM
+To:	Gossett, Jeffrey C.; Palmer, B. Scott
+Cc:	Theriot, Kim S.; Hall, Bob M; Wallumrod, Ellen; Balfour-Flanagan, Cyndie; Elledge, Susan; Anderson, Bridgette
+Subject:	ENA Upstream deals to move
+
+With the bankruptcy filing of ENA Upstream yesterday, please find a listing of auto-terminating deals that need to be moved into the bankruptcy books. 
+
+Please let me know if you have any questions.
+
+Thanks,
+SBR x30569
+
+ << File: ENA Upstream physicaldeals 120101 SBR.xls >>
+=== MESSAGE id=lokay-m/sent_items/40
+Date: 2002-01-18T12:02:50-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 01/14-01/18
+--- own text ---
+Transwestern's average deliveries to California were 854 MMBtu/d (78%), with San Juan lateral throughput at 844 MMBtu/d.  Total East deliveries averaged 473 MMBtu/d.  
+
+El Paso's average deliveries to California were 1783 MMBtu/d (61%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 374 MMBtu/d (33%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 954 MMBtu/d (76%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 455 MMBtu/d (84%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.345 (+.21)
+	PG&E, large pkgs	  2.28 (+.19)
+	TW San Juan		  2.20 (+.19)   
+	TW Permian		  2.225 (+.185)
+
+Enron basis:	n/a
+=== MESSAGE id=williams-w3/sent_items/18
+Date: 2002-01-18T12:43:39-08:00 | From: bill.williams@enron.com | To: scottkuehn@go2netmail.com
+Subject: Man down...
+--- own text ---
+Yo!!!
+It's cold, its wet, its raining. But at least in Portland we have F-15 fighter jets being scrambled over the city. Gotta love it. what's the word. Drop me a line on the cellular--(503) 887-3449.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Scott Kuehn [mailto:scottkuehn@go2netmail.com]
+Sent: Tuesday, January 08, 2002 2:28 PM
+To: Williams III, Bill
+Subject: Re: What up?
+
+
+Awww Jeahh.  It's nice to hear from you.  Ive 
+been trying to get in touch with yall for quite 
+some time.
+
+Please reply back to this message and let me 
+know how "Things" are.  Yes, the question is 
+ambiguous, but try to go with it.
+
+In response to "What up?:"
+
+Everything has reached a new status quo. I live 
+in Gig Harbor and attend class at UW Tacoma 
+(UWT for short).  Class is great and their are 
+plenty of beautiful lasses for viewing 
+pleasure.  Hopefully I will be out of GH soon.  
+I will start looking for jobs in Portland, 
+Seattle, and SF (possibly) in Spring.  I have 
+not been working on my tan.
+
+I would really like to visit the city of Roses 
+in the next few weekends.  What are your 
+plans?   I hope everything is well with you.  
+Please write back soon.
+
+Buenos Nachos,
+Scott  
+
+Sent by Go2net Mail!
+=== MESSAGE id=williams-w3/inbox/90
+Date: 2002-01-28T19:14:37-08:00 | From: scottkuehn@go2netmail.com | To: bill.williams@enron.com
+Subject: Re: Man down...
+--- own text ---
+Good day Bill.  
+I just wanted to double check and make sure your weekend was open.  
+Im looking forward to visiting the city of 'Roses'.  Let me know if 
+our secret plans are in order.  
+Agent Kuehn.
+
+Sent by Go2net Mail!
+=== MESSAGE id=lokay-m/sent_items/39
+Date: 2002-01-18T14:12:36-08:00 | From: michelle.lokay@enron.com | To: bill.rapp@enron.com, teb.lokey@enron.com, robert.kilmer@enron.com
+Subject: AVAILABLE FIRM CAPACITY ON TRANSWESTERN
+--- own text ---
+Can you guys review this posting prior to Tuesday morning?  Thanks.
+=== MESSAGE id=lokay-m/sent_items/38
+Date: 2002-01-22T07:07:25-08:00 | From: michelle.lokay@enron.com | To: dlsmith@pplweb.com
+Subject: AVAILABLE FIRM CAPACITY ON TRANSWESTERN
+--- own text ---
+Due today at 5:00 CST...hope you guys bid!
+=== MESSAGE id=lokay-m/sent_items/37
+Date: 2002-01-22T07:08:34-08:00 | From: michelle.lokay@enron.com | To: tdickers@westerngas.com
+Subject: AVAILABLE FIRM CAPACITY ON TRANSWESTERN
+--- own text ---
+Due today at 5:00...hope you guys bid!
+=== MESSAGE id=giron-d/inbox/115
+Date: 2002-01-18T16:15:05-08:00 | From: stacey.richardson@enron.com | To: c..gossett@enron.com, c..giron@enron.com, m..love@enron.com, s..theriot@enron.com, m.hall@enron.com (+5 more)
+Subject: more terminated deals to move
+--- own text ---
+Cyndie Balfour-Flanagan and I have been working from a report provided by Russell Diamond that lists "live" deals for counterparties and our current exposure.  Based on that list, here are some deals that need to be moved into the bankruptcy books.  There will be many more deals listed to move on Tuesday.  Please note that deals for many of the counterparties listed on Russell's report have already been moved into the bankruptcy books due to auto-termination.
+
+Once we finish looking at the "live" counterparties, we will continue providing deal information for new contracts that are added to the Master Log report compiled by Legal.  I will be adding the deals from Cyndie's sheets on Tuesday.  I have 8 more counterparties to review from Russell's report and that information will be provided on Tuesday as well.
+
+Please call if you have any questions.  
+
+Thanks,
+SBR x30569
+=== MESSAGE id=williams-w3/inbox/104
+Date: 2002-01-18T17:30:20-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_domestic@enron.com
+Subject: Membership rewards announcement - Pls distribute 1/18/02
+--- own text ---
+AMERICAN EXPRESS MEMBERSHIP REWARDS ANNOUNCEMENT
+
+All Membership Rewards accounts were cancelled when American Express cancelled the Enron/American Express Corporate Cards.  To redeem Membership Rewards Points earned, the Corporate Card Account must be paid to a zero balance.  Upon paying the account  to a zero balance you have two options to redeem the points:
+
+1)  Establish a Personal Card account with American Express and have the points that were accrued on the Corporate Card transferred to the Personal Card.  To apply for a Personal Card over the phone you can call 1-800-The-Card (843-2273).  Cardmembers must transfer Membership Rewards points to the new card by March 1, 2002.
+
+2) If you do not have a Personal Card and do not want to establish a Personal Card, you should call the American Express Membership Rewards Redemption Line at 1-800-297-3276 and ask to speak with the Executive Consumer Relations Desk.  You should identify yourself as an Enron employee and request that your Membership Rewards be reinstated.  Reinstated points must be redeemed before March 1, 2002.  
+
+For information on all travel services, please contact Tracy Ramsey at (713) 853-6457.
+=== MESSAGE id=williams-w3/inbox/103
+Date: 2002-01-18T18:42:22-08:00 | From: lester.rawson@enron.com | To: shift.dl-portland@enron.com
+Subject: SUNDAY ON PEAK LEADING DEAL
+--- own text ---
+REAL TIME TRADERS,
+
+SPS HAS MANAGED TO OVER SCHEDULE BY 100MW PER HOUR ON PEAK HOURS SUNDAY 1/20 AT PV THEIR EDDY/PV SWAP WITH EPE. Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE. El Paso already has tags out there showing EPE as the source for SPS sales. 
+
+SPS/PSCO will supply the energy to El Paso at PV and El Paso should show it going to their system. Steve was supposed to let the dispatchers know all the details.
+
+Les
+=== MESSAGE id=williams-w3/sent_items/17
+Date: 2002-01-18T19:30:42-08:00 | From: bill.williams@enron.com | To: lester.rawson@enron.com
+Subject: RE: SUNDAY ON PEAK LEADING DEAL
+--- own text ---
+Thank you Les.
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Rawson, Lester  
+Sent:	Friday, January 18, 2002 2:42 PM
+To:	DL-Portland Real Time Shift
+Subject:	SUNDAY ON PEAK LEADING DEAL
+
+REAL TIME TRADERS,
+
+SPS HAS MANAGED TO OVER SCHEDULE BY 100MW PER HOUR ON PEAK HOURS SUNDAY 1/20 AT PV THEIR EDDY/PV SWAP WITH EPE. Steve at EPE has agreed to a leading deal with SPS where SPS/PSCO will supply 100 mw at PV real time to EPE. El Paso already has tags out there showing EPE as the source for SPS sales. 
+
+SPS/PSCO will supply the energy to El Paso at PV and El Paso should show it going to their system. Steve was supposed to let the dispatchers know all the details.
+
+Les
+=== MESSAGE id=williams-w3/inbox/102
+Date: 2002-01-20T04:23:34-08:00 | From: john.anderson@enron.com | To: bill.williams@enron.com
+Subject: Problems on Saturday
+--- own text ---
+We had some problems with Netscape on Saturday.  The El Paso scrape was down from 5AM through the end of my night shift.  Dave Steiner was notified early in the afternoon and I was told it was a problem in Houston.  The problem should be solved by Sunday.  Problem it caused:  I was not able to download HA finals from the ISO and finals were not created.
+=== MESSAGE id=lokay-m/sent_items/36
+Date: 2002-01-22T07:20:39-08:00 | From: michelle.lokay@enron.com | To: mark.mcconnell@enron.com, paul.y'barbo@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com
+Subject: TW - available capacity
+--- own text ---
+Here is the internet link from TW's EBB.
+ 
+ http://www.tw.enron.com/twdb/etfr_avcap.html
+=== MESSAGE id=lokay-m/sent_items/35
+Date: 2002-01-22T07:29:55-08:00 | From: michelle.lokay@enron.com | To: pabercrombie@txu.com
+Subject: TW - available capacity
+--- own text ---
+Due today at 5:00...hope you guys bid!
+ 
+ http://www.tw.enron.com/twdb/etfr_avcap.html
+=== MESSAGE id=lokay-m/sent_items/34
+Date: 2002-01-22T07:45:50-08:00 | From: michelle.lokay@enron.com | To: rvhamman@aep.com
+Subject: TW - available capacity
+--- own text ---
+Bids are due today at 5:00...hope you guys bid!
+ 
+ http://www.tw.enron.com/twdb/etfr_avcap.html
+=== MESSAGE id=giron-d/inbox/114
+Date: 2002-01-22T08:01:22-08:00 | From: kam.keiser@enron.com | To: c..giron@enron.com, scott.palmer@enron.com
+Subject: FW: Netco Sitara Access
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Severson, Russ  
+Sent:	Tuesday, January 22, 2002 9:42 AM
+To:	Keiser, Kam; Palmer, B. Scott
+Subject:	FW: Netco Sitara Access
+
+
+I still need a list of people who need Netco Sitara access for the East and Central Regions.
+
+Russ
+ -----Original Message-----
+From: 	Severson, Russ  
+Sent:	Tuesday, January 08, 2002 4:05 PM
+To:	Keiser, Kam; Love, Phillip M.; Palmer, B. Scott; Winfree, O'Neal D.
+Cc:	Gossett, Jeffrey C.
+Subject:	Netco Sitara Access
+
+Security access for the "Estate" will be the same as Production currently is.
+Access for "Netco" will have to be set up from scratch.
+Can each of you give me a list of the people that should have access to  "Netco".
+Access is still preliminarily being set up on a West, East, Central and Texas regional basis.
+Included in the list should be Risk, Logistics, Trading and anyone else that you know of that you want to have access to your region..
+
+The plan is to have a large mass set up,  additional updates will be handled under eRequest, under the new application region code "Houston - Netco"
+(This name will be changed later)
+
+Any questions or comments, please give me a call.
+
+Russ
+x37386
+=== MESSAGE id=giron-d/inbox/113
+Date: 2002-01-22T08:18:13-08:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com, randy.g.kruger.jr@arthuranderson.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Lunch 1/24/02
+--- own text ---
+Let me know if you can still make lunch this Thursday, 1/24/02.  If you
+have suggestions for time & place, let me know that as well.
+
+Schroeder
+=== MESSAGE id=giron-d/inbox/110
+Date: 2002-01-22T13:32:11-08:00 | From: randy.g.kruger.jr@us.andersen.com | To: sschroed@us.ca-indosuez.com, dgiron@enron.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Subject: Re: Lunch 1/24/02
+--- own text ---
+Count me in.  How about Ninfa's over by your office in the tunnels?
+
+
+To:   dgiron@enron.com, Randy G. Kruger Jr.@ANDERSEN WO,
+      mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:
+Date: 01/22/2002 10:18 AM
+From: SSCHROED@us.ca-indosuez.com
+Subject:  Lunch 1/24/02
+
+
+Let me know if you can still make lunch this Thursday, 1/24/02.  If you
+have suggestions for time & place, let me know that as well.
+
+Schroeder
+
+
+
+
+
+
+
+
+*******************Internet Email Confidentiality Footer*******************
+
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+=== MESSAGE id=giron-d/inbox/109
+Date: 2002-01-22T13:41:02-08:00 | From: todd.w.taylor@bakernet.com | To: randy.g.kruger.jr@us.andersen.com, sschroed@us.ca-indosuez.com, dgiron@enron.com, mikeshaw@andrews-kurth.com
+Subject: RE: Lunch 1/24/02
+--- own text ---
+Count me in too.  Ninfa's is good for me.  Just where is the one by his
+offices?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: randy.g.kruger.jr@us.andersen.com
+[mailto:randy.g.kruger.jr@us.andersen.com]
+Sent: Tuesday, January 22, 2002 3:32 PM
+To: SSCHROED@us.ca-indosuez.com
+Cc: dgiron@enron.com; mikeshaw@andrews-kurth.com;
+todd.w.taylor@bakernet.com
+Subject: Re: Lunch 1/24/02
+
+
+
+Count me in.  How about Ninfa's over by your office in the tunnels?
+
+
+To:   dgiron@enron.com, Randy G. Kruger Jr.@ANDERSEN WO,
+      mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:
+Date: 01/22/2002 10:18 AM
+From: SSCHROED@us.ca-indosuez.com
+Subject:  Lunch 1/24/02
+
+
+Let me know if you can still make lunch this Thursday, 1/24/02.  If you
+have suggestions for time & place, let me know that as well.
+
+Schroeder
+
+
+
+
+
+
+
+
+*******************Internet Email Confidentiality Footer*******************
+
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+=== MESSAGE id=giron-d/inbox/112
+Date: 2002-01-22T10:18:39-08:00 | From: russ.severson@enron.com | To: c..giron@enron.com, kam.keiser@enron.com
+Subject: Sitara Netco Access
+--- own text ---
+Security for Sitara Netco is being set up from scratch.  We are trying to do a mass set up to start, later additional access will be granted
+utilizing eRequest.
+
+Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics.
+
+Thanks
+Russ
+=== MESSAGE id=giron-d/inbox/111
+Date: 2002-01-22T12:56:54-08:00 | From: russ.severson@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, d..winfree@enron.com, scott.palmer@enron.com
+Subject: Netco Sitara Cash desks
+--- own text ---
+The Cash desks in Sitara for Netco are being revised to take off the 'IM' in front of the names.
+All Cash desks will start with 'PB'  as in "PB-EAST1"
+=== MESSAGE id=giron-d/inbox/108
+Date: 2002-01-22T13:58:20-08:00 | From: c..gossett@enron.com | To: c..giron@enron.com, m..love@enron.com
+Subject: FW: termination list for deals to be moved to bankruptcy book
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Mulvany, Patrick  
+Sent:	Tuesday, January 22, 2002 3:58 PM
+To:	Cheung, Cecilia
+Cc:	Gossett, Jeffrey C.; Theriot, Kim S.; Miller, Don (Asset Mktg)
+Subject:	termination list for deals to be moved to bankruptcy book
+
+Cecilia,
+
+Here is the list of Counterparties that have been requested:
+
+
+CP ID	     Counterparty 
+
+504	     Alabama Gas Corporation
+8	     Amerada Hess Corporation
+64516	     Avista Corporation
+55265	     Avista Energy, Inc.
+68247	     Bankers Trust International PLC
+65291	     BP Corporation North America Inc.
+410	     Burlington Resources, Inc.
+23848	     Cabot Oil & Gas Marketing Corporation
+79689	     Calpine Energy Services, L.P.
+5264	     Cargill, Incorporated
+881	     Central Illinois Light Company	
+65599	     CMS Field Services Inc.
+69	     Columbia Energy Services Corporation
+56630	     Consolidated Energy Solutions, Inc.
+26427	     Consumers Gas Company, LTD.
+74362	     Continental Gas, Inc.
+52577	     Cornerstone Propane, L.P.
+1424	Florida Power Corporation	
+55109	Hess Energy Trading Company LLC	
+3796	Hunt Petroleum Corporation	
+1901	Kaztex Energy Management Inc.	
+2094	Marathon Oil Company	
+53782	National Energy & Trade, L.L.C.	
+5563	New York Mercantile Exchange	
+64141	NJR Energy Services Company	
+155	Noble Gas Marketing Inc.	
+151	Northern Illinois Gas Company	
+69121	NRG Power Marketing Inc.	
+63665	Occidental Energy Marketing, Inc.	
+54438	PG&E Energy Trading, Canada Corporation	
+58402	PG&E Energy Trading-Gas Corporation	
+
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/94
+Date: 2002-01-23T13:54:31-08:00 | From: m..love@enron.com | To: ed.mcmichael@enron.com, c..giron@enron.com
+Subject: FW: termination list for deals to be moved to bankruptcy book
+--- own text ---
+We can now calc the price book and we will cross reference the list with a fwd detail of the price book to verify there are no deals with terminated counter parties.  Because of the translation to the bankruptcy book, we can not calc the bankruptcy book for a while, so we will cross reference those in the morning.  I will keep you posted.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Cheung, Cecilia  
+Sent:	Wednesday, January 23, 2002 3:50 PM
+To:	Mulvany, Patrick
+Cc:	Theriot, Kim S.; Miller, Don (Asset Mktg); Gossett, Jeffrey C.; Lim, Francis S.; Love, Phillip M.
+Subject:	RE: termination list for deals to be moved to bankruptcy book
+
+The deals associated with the counterparties below have been moved to the bankruptcy book.  The deals are currently being retranslated.  There are more than 10,000 deals and it's going to take a while to complete the retranslation.
+
+Cecilia  
+
+ -----Original Message-----
+From: 	Mulvany, Patrick  
+Sent:	Wednesday, January 23, 2002 2:29 PM
+To:	Cheung, Cecilia
+Cc:	Theriot, Kim S.
+Subject:	FW: termination list for deals to be moved to bankruptcy book
+
+Here is the updated list, sorry for the confusion.
+
+Patrick
+
+ -----Original Message-----
+From: 	Mulvany, Patrick  
+Sent:	Tuesday, January 22, 2002 3:58 PM
+To:	Cheung, Cecilia
+Cc:	Gossett, Jeffrey C.; Theriot, Kim S.; Miller, Don (Asset Mktg)
+Subject:	termination list for deals to be moved to bankruptcy book
+
+Cecilia,
+
+Here is the list of Counterparties that have been requested:
+
+
+CP ID	     Counterparty 
+
+
+8	     Amerada Hess Corporation
+64516	     Avista Corporation
+55265	     Avista Energy, Inc.
+65291	     BP Corporation North America Inc.
+23848	     Cabot Oil & Gas Marketing Corporation
+79689	     Calpine Energy Services, L.P.
+5264	     Cargill, Incorporated	
+65599	     CMS Field Services Inc.
+56630	     Consolidated Edison Solutions, Inc.
+52577	
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/107
+Date: 2002-01-22T15:14:47-08:00 | From: chairman.enron@enron.com | To: dl-ga-all_enron_houston@enron.com
+Subject: Employee Meeting Postponed
+--- own text ---
+We know you have questions about recent events impacting Enron and our plans for the future.  Ongoing investigations and pending litigation have made it difficult, if not impossible, to share information in a timely manner.  While we can't address certain issues, we can tell you about our initial plans to move Enron forward and emerge from bankruptcy, and we are eager to do that.
+
+We had planned to hold an all-employee meeting tomorrow, January 23, at the Hyatt Regency.  However, we don't want to subject you to the media frenzy that would certainly surround such a meeting, so we've decided to postpone it.  We are currently making arrangements to hold a series of employee meetings within the building to protect your privacy.  We will provide the date and times to you as soon as the logistics for those meetings are finalized.
+
+Prior to the employee meetings, we will provide an overview of Enron's new organizational structure.  You can expect that memo shortly.
+=== MESSAGE id=giron-d/inbox/106
+Date: 2002-01-22T15:31:40-08:00 | From: exchange.administrator@enron.com | To: dgiron@enron.com
+Subject: Undeliverable: RE: Lunch 1/24/02
+--- own text ---
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=DGIRON>
+To: 'randy.g.kruger.jr@us.andersen.com@ENRON', SSCHROED@us.ca-indosuez.com
+CC: dgiron@enron.com, mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+Date: Tuesday, January 22, 2002 11:31:39 GMT
+Subject: 
+
+I'm in.  I'll be shredding 'till 11am so I should have plenty of time to make it.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	randy.g.kruger.jr@us.andersen.com@ENRON  
+Sent:	Tuesday, January 22, 2002 3:32 PM
+To:	SSCHROED@us.ca-indosuez.com
+Cc:	dgiron@enron.com; mikeshaw@andrews-kurth.com; todd.w.taylor@bakernet.com
+Subject:	Re: Lunch 1/24/02
+
+
+Count me in.  How about Ninfa's over by your office in the tunnels?
+
+
+To:   dgiron@enron.com, Randy G. Kruger Jr.@ANDERSEN WO,
+      mikeshaw@andrews-kurth.com, todd.w.taylor@bakernet.com
+cc:
+Date: 01/22/2002 10:18 AM
+From: SSCHROED@us.ca-indosuez.com
+Subject:  Lunch 1/24/02
+
+
+Let me know if you can still make lunch this Thursday, 1/24/02.  If you
+have suggestions for time & place, let me know that as well.
+
+Schroeder
+
+
+
+
+
+
+
+
+*******************Internet Email Confidentiality Footer*******************
+
+
+Privileged/Confidential Information may be contained in this message.  If
+you are not the addressee indicated in this message (or responsible for
+delivery of the message to such person), you may not copy or deliver this
+message to anyone. In such case, you should destroy this message and kindly
+notify the sender by reply email. Please advise immediately if you or your
+employer do not consent to Internet email for messages of this kind.
+Opinions, conclusions and other information in this message that do not
+relate to the official business of my firm shall be understood as neither
+given nor endorsed by it.
+=== MESSAGE id=giron-d/inbox/105
+Date: 2002-01-22T15:35:31-08:00 | From: stacey.richardson@enron.com | To: c..gossett@enron.com, scott.palmer@enron.com, c..giron@enron.com, m..love@enron.com, s..theriot@enron.com (+3 more)
+Subject: deals to move
+--- own text ---
+Here are more deals that need to be moved into the bankruptcy books.  Please skim across the spreadsheet to the column for the date reported to risk.  I've also changed the font color for deals added today.
+
+ 
+
+Please let me know if you have any questions.
+
+SBR x30569
+=== MESSAGE id=giron-d/inbox/104
+Date: 2002-01-22T16:54:43-08:00 | From: deirdre.mccaffrey@enron.com | To: c..giron@enron.com
+Subject: RE: Summary
+--- own text ---
+Darron- 
+
+This looks way too high - can we get together in the morning.
+
+Deirdre
+39685
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Tuesday, January 22, 2002 6:12 PM
+To:	McCaffrey, Deirdre
+Subject:	Summary
+
+This is it.  It should be self explanatory.  There are values for Jan02 and Feb02 in the file.  The value increased a little more than I expected.  I didn't have time to compare the numbers from my last run at it in December.  I will in the morning.  I also still need to find the true value on the weather deal.
+
+DG
+
+
+ << File: PeoplesSummary.xls >>
+=== MESSAGE id=giron-d/inbox/103
+Date: 2002-01-22T18:01:27-08:00 | From: cyndie.balfour-flanagan@enron.com | To: c..gossett@enron.com, scott.palmer@enron.com, c..giron@enron.com, m..love@enron.com, m.hall@enron.com (+3 more)
+Subject: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+--- own text ---
+The attached deal list are the deals behind those contracts, for those deals that are currently not included in the bankruptcy books. Please note that there are still several deals that I am trying to reconcile back to Sitara numbers. Assuming that I can do so, I will send supplemental information tomorrow afternoon.
+
+Please feel free to contact me if you have any additional questions or concerns.
+
+Thank you,
+Cyndie
+ext. 3-1443
+=== MESSAGE id=giron-d/inbox/95
+Date: 2002-01-23T13:47:58-08:00 | From: m..love@enron.com | To: c..gossett@enron.com, ed.mcmichael@enron.com, c..giron@enron.com
+Subject: FW: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+--- own text ---
+FYI - here is the info I have.  As she said, not exactly the answer we wanted.  I am still waiting on a final list to cross reference with our calcs.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Balfour-Flanagan, Cyndie  
+Sent:	Wednesday, January 23, 2002 2:33 PM
+To:	Love, Phillip M.
+Subject:	RE: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+
+Stacey Richardson is researching additional transactions & we are receiving daily updates from legal regarding counterparties who have terminated either their agreements or specific transactions due to the bankruptcy. However, the deal count should begin to reduce.
+
+Not the answer you were looking for, but the best I can give for today.
+
+Cyndie
+
+ -----Original Message-----
+From: 	Love, Phillip M.  
+Sent:	Wednesday, January 23, 2002 1:34 PM
+To:	Balfour-Flanagan, Cyndie
+Subject:	RE: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+
+Is this the last list we are going to get?  Jeff Gossett wants to know if we are done so that we can assure Don Miller that all of the CP's have been taken care of.  Thanks.
+PL
+
+
+ -----Original Message-----
+From: 	Balfour-Flanagan, Cyndie  
+Sent:	Wednesday, January 23, 2002 9:47 AM
+To:	Love, Phillip M.
+Subject:	RE: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+
+According to the letters rec'd from Legal, applicable contract status - - - - yes.
+
+Thank you!
+
+ -----Original Message-----
+From: 	Love, Phillip M.  
+Sent:	Wednesday, January 23, 2002 9:03 AM
+To:	Balfour-Flanagan, Cyndie
+Subject:	RE: Deals to be moved to Bankruptcy Books (From Russell's Exposure Report)
+
+I just want to be crystal clear on the
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/inbox/99
+Date: 2002-01-22T18:38:42-08:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: EFCU Offers IRAs
+--- own text ---
+Which IRA is right for you?
+
+Whether you are saving for a new home, college, or retirement,
+Enron Federal Credit Union offers 
+Traditional, Roth, and Education IRAs to fit your needs.
+
+12 Month Term IRA Certificate	2.75% APY
+24 Month Term IRA Certificate	3.25% APY
+36 Month Term IRA Certificate	3.75% APY
+IRA Savings				1.75% APY
+
+An IRA Savings Account can be opened with only $25,
+or open a Term IRA Certificate with $500.
+
+To set up an IRA or for more information,
+please visit www.enronfcu.com
+or call 713.853.6902.
+
+<Embedded Picture (Metafile)>
+=== MESSAGE id=williams-w3/inbox/100
+Date: 2002-01-22T19:47:19-08:00 | From: john.oh@enron.com | To: shift.dl-portland@enron.com
+Subject: El paso temp URL
+--- own text ---
+http://localhost/elpaso/current.asp
+
+http://localhost/elpaso/
+
+Hope this helps,
+
+John Oh
+Enron North America		503.464.5066
+121 SW Salmon Street		503.701.1160 (cell)
+3WTC 0306			503.464.3740 (fax)
+Portland, OR 97204			John.Oh@Enron.com
+=== MESSAGE id=giron-d/inbox/102
+Date: 2002-01-22T19:56:29-08:00 | From: tammie.schoppe@enron.com | To: k..allen@enron.com, chuck.ames@enron.com, sherry.anastas@enron.com, john.anderson@enron.com, eric.bass@enron.com (+74 more)
+Subject: URGENT REQUIRES IMMEDIATE ACTION : Welcome to UBS meeting tomorrow 10.15 am @ the Houstonian
+--- own text ---
+UBS have organized an important meeting  will be held tomorrow for all employees who : 
+
+1) have accepted offers or 
+2) intend to accept offers ( to the best of their knowledge) but who have issues that are being resolved
+
+All employees in these categories should attend
+
+Buses will be provided for those who do not have their own transport and will pick up from the south side of the north building - please assemble in the Java plaza area from 8.30am  to 9.30am ( last bus leaves  @ 9.30 am )
+
+The meeting will last until approximately 1pm  and will be presented by senior managers from UBS on the firm and it's strategy.
+
+There will be breakfast available at the Hotel from 9am to 10am and there will be sandwiches afterwards.  
+
+If traveling independently please make sure you leave sufficient time to park (it will be very busy) and get to the Grand ballroom
+
+Employees need to bring their id's or drivers license with them to gain access to the meeting
+
+I'm sorry for the short notice on this - please call out to anyone who should be attending who will not get this message in time 
+
+
+Tammie Schoppe 
+on behalf of UBS HR
+=== MESSAGE id=giron-d/inbox/101
+Date: 2002-01-22T21:27:18-08:00 | From: dgiron1@houston.rr.com | To: c..giron@enron.com
+Subject: FW: Tracking #
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: RSinBrilliance25@aol.com [mailto:RSinBrilliance25@aol.com]
+Sent: Monday, January 21, 2002 7:49 PM
+To: dgiron1@houston.rr.com
+Subject: Tracking #
+
+I have to first apologize. I gave the speakers to my shipper at work who
+felt
+he could ship the items whenever he felt up to it. So I had to FedEx 2nd
+day
+air the speakers to you. I am truly sorry. Here is the tracking number
+816911343059 go to www.fedex.com to see where they are. Thanks for you
+patience.
+=== MESSAGE id=lokay-m/sent_items/33
+Date: 2002-01-23T08:48:26-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com, bhitschel@tesoropetroleum.com
+Subject: FW: Rodeo Tickets
+--- own text ---
+I was just awarded 4 tickets for Clay Walker for Friday, February 15th.  Wanna go?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lokay, Michelle  
+Sent:	Wednesday, January 09, 2002 11:35 AM
+To:	Wehring, Linda
+Subject:	RE: Rodeo Tickets
+
+Of course I'm interested, (thanks for asking)!  My first choice would be George, followed by Clay, then the Chicks.  What are the chances?!!  
+
+ -----Original Message-----
+From: 	Wehring, Linda  
+Sent:	Wednesday, January 09, 2002 11:26 AM
+To:	Burleson, Bob; Bolks, Sean; Cabrera, Reyna; Herber, Stephen; Jones, Dana; McCarran, Penny; Mercaldo, Vernon; Neville, Sue; Powell, Don; Ramirez, Pilar; Riehm, Richard; Roobaert, Preston; Stage, Michael G.; Threet, Kay; Torres, India; Weller, Steve; Donoho, Lindy; Harris, Steven; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Robertson, Audrey; Watson, Kimberly; McConnell, Mark; Y'barbo, Paul
+Subject:	Rodeo Tickets
+
+Below is the scheduled of the performers for the Houston Livestock Show and Rodeo.  We have a limit of 4 tickets per person, let me know who you would like to see and indicate by First Choice, Second Choice and Third Choice.  These seat are located on the field level.  I must receive all request by email and no later than January 18th and will try to accommodate all request.
+
+Tuesday, Feb. 12    	Dixie Chicks, sponsored by Ford
+Wednesday, Feb. 13  	Neil Diamond
+Thursday, Feb. 14   	Alan Jackson
+Friday, Feb. 15	    	Clay Walker
+Saturday, Feb. 16   	Pat Green
+Sunday, Feb. 17	    	Kumbia Kings and Juanes
+Monday, Feb. 18	Lyle Lovett and Martina McBride
+Tuesday, Feb. 19    	Brooks & Dunn
+We
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/32
+Date: 2002-01-23T08:49:42-08:00 | From: michelle.lokay@enron.com | To: linda.wehring@enron.com
+Subject: FW: Rodeo Tickets
+--- own text ---
+I just got the Clay Walker tickets....thanks again.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lokay, Michelle  
+Sent:	Wednesday, January 09, 2002 11:35 AM
+To:	Wehring, Linda
+Subject:	RE: Rodeo Tickets
+
+Of course I'm interested, (thanks for asking)!  My first choice would be George, followed by Clay, then the Chicks.  What are the chances?!!  
+
+ -----Original Message-----
+From: 	Wehring, Linda  
+Sent:	Wednesday, January 09, 2002 11:26 AM
+To:	Burleson, Bob; Bolks, Sean; Cabrera, Reyna; Herber, Stephen; Jones, Dana; McCarran, Penny; Mercaldo, Vernon; Neville, Sue; Powell, Don; Ramirez, Pilar; Riehm, Richard; Roobaert, Preston; Stage, Michael G.; Threet, Kay; Torres, India; Weller, Steve; Donoho, Lindy; Harris, Steven; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Robertson, Audrey; Watson, Kimberly; McConnell, Mark; Y'barbo, Paul
+Subject:	Rodeo Tickets
+
+Below is the scheduled of the performers for the Houston Livestock Show and Rodeo.  We have a limit of 4 tickets per person, let me know who you would like to see and indicate by First Choice, Second Choice and Third Choice.  These seat are located on the field level.  I must receive all request by email and no later than January 18th and will try to accommodate all request.
+
+Tuesday, Feb. 12    	Dixie Chicks, sponsored by Ford
+Wednesday, Feb. 13  	Neil Diamond
+Thursday, Feb. 14   	Alan Jackson
+Friday, Feb. 15	    	Clay Walker
+Saturday, Feb. 16   	Pat Green
+Sunday, Feb. 17	    	Kumbia Kings and Juanes
+Monday, Feb. 18	Lyle Lovett and Martina McBride
+Tuesday, Feb. 19    	Brooks & Dunn
+We
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/100
+Date: 2002-01-23T12:21:22-08:00 | From: deirdre.mccaffrey@enron.com | To: c..giron@enron.com
+Subject: RE: Peoples Cash Flow 1-22-02 - Russell.xls
+--- own text ---
+thanks - it all makes sense!! Scary
+
+Deirdre
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Giron, Darron C. 
+Sent: Wednesday, January 23, 2002 1:48 PM
+To: McCaffrey, Deirdre
+Subject: RE: Peoples Cash Flow 1-22-02 - Russell.xls
+
+
+His list does not include any of the transport positions.  It also includes some deals with the Chicago office that should not be included in the deal value.
+
+DG
+
+-----Original Message-----
+From: McCaffrey, Deirdre 
+Sent: Wednesday, January 23, 2002 1:30 PM
+To: Giron, Darron C.
+Subject: Peoples Cash Flow 1-22-02 - Russell.xls
+=== MESSAGE id=giron-d/inbox/96
+Date: 2002-01-23T13:28:45-08:00 | From: deirdre.mccaffrey@enron.com | To: c..giron@enron.com
+Subject: RE: Peoples Cash Flow 1-22-02 - Russell.xls
+--- own text ---
+Darron - if it's not too much trouble - could we get the supply deal valued as of 1/16/01.  That's the date the other deals were valued from.
+
+If not - can I see the Nymex curve and just estimate the value differential from the 16th to yesterday.
+
+Thanks - 
+Deirdre
+39685
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Giron, Darron C. 
+Sent: Wednesday, January 23, 2002 1:48 PM
+To: McCaffrey, Deirdre
+Subject: RE: Peoples Cash Flow 1-22-02 - Russell.xls
+
+
+His list does not include any of the transport positions.  It also includes some deals with the Chicago office that should not be included in the deal value.
+
+DG
+
+-----Original Message-----
+From: McCaffrey, Deirdre 
+Sent: Wednesday, January 23, 2002 1:30 PM
+To: Giron, Darron C.
+Subject: Peoples Cash Flow 1-22-02 - Russell.xls
+=== MESSAGE id=lokay-m/sent_items/31
+Date: 2002-01-23T12:32:16-08:00 | From: michelle.lokay@enron.com | To: dennis.lee@enron.com
+Subject: RE: PPL EnergyPlus Amendments
+--- own text ---
+Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lee, Dennis  
+Sent:	Wednesday, January 23, 2002 11:02 AM
+To:	Lokay, Michelle
+Subject:	PPL EnergyPlus Amendments
+
+Amendments # 3 & 4 to Cr 27641 (PPL EnergyPlus) are being routed.  As soon as they're back, I'll get you executed copies.
+
+
+
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com
+=== MESSAGE id=giron-d/inbox/99
+Date: 2002-01-23T12:51:34-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_domestic@enron.com
+Subject: IMPORTANT MESSAGE TO ALL EMPLOYEES PARTICIPATING IN THE ENRON CORP SAVINGS & ESOP PLANS
+--- own text ---
+PLEASE READ THIS IMPORTANT INFORMATION CONCERNING THE ENRON STOCK FUND IN THE ENRON CORP. SAVINGS AND ESOP PLANS
+
+On Friday, January 11, trading of Enron stock was suspended on the New York Stock Exchange (NYSE).  All Savings and ESOP Plan transactions, including 401(k) payroll contributions,  involving this fund were placed in a pending status until trading resumed.
+
+As announced by Enron's Office of the Chair on Wednesday, January 16, Enron stock would now be traded Over The Counter (OTC).  Upon receiving this information, work began immediately to develop a process that allows for OTC trades in the plans.
+
+On Thursday, January 17, Enron initiated a process to facilitate OTC trades of Enron stock inside the 401(k) and ESOP and all pending transactions were processed using Thursday's closing price.  
+
+Now that trading has resumed, we urge you to review your investment elections to ensure that they are consistent with your investment goals.  
+
+As things change, we will continue to update you.
+
+Enron Benefits Department
+=== MESSAGE id=giron-d/inbox/98
+Date: 2002-01-23T13:02:42-08:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: Copier Commitment Information Requested
+--- own text ---
+Houston Offices Bankrupt and Non-Bankrupt Business Units:
+If you own, lease, rent, or receive invoices for copiers or have questions regarding copiers 
+Please call Harry Grubbs at 713-853-5417, or harry.grubbs@enron.com.
+
+
+All Bankrupt entities outside Houston, or other Offices outside Houston that are closing:
+If you own, lease, rent, or receive invoices for copiers or have questions regarding copiers 
+Please contact Paula Corey at 713-853-9948, or paula.corey@enron.com.
+
+
+Non-Bankrupt Entities Outside Houston:
+Please call Harry Grubbs at 713-853-5417, or harry.grubbs@enron.com.
+=== MESSAGE id=giron-d/inbox/97
+Date: 2002-01-23T13:17:25-08:00 | From: jackson.logan@enron.com | To: ragan.bond@enron.com, m..love@enron.com, c..giron@enron.com
+Subject: FW: If men designed bras...
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Jordan Arriaga <JArriaga@NorthMarq.com>@ENRON  
+Sent:	Wednesday, January 23, 2002 2:17 PM
+To:	'Alison Moore'; 'allensons@hotmail.com'; 'Andy'; 'Armand'; 'Brian'; 'Brian_Thorp@aimfunds.com'; 'Brian Burden (E-mail)'; 'Carey Ford'; 'catherine'; 'Dwayne'; 'Grace'; 'Ellen'; Logan III, Jackson; 'jknight@knightrealestate.com'; 'Kerry'; 'Lacey'; 'Lauri'; 'MacKenna'; 'Michele'; 'Mary Worth'; 'Robyn Simonton'; 'Sarah Obexer-Fields'; 'tifftalbot@hotmail.com'
+Subject:	If men designed bras...
+
+
+>  <<IfMenDesignedBras.jpg>>
+> ..
+
+ - IfMenDesignedBras.jpg
+=== MESSAGE id=giron-d/inbox/93
+Date: 2002-01-23T14:37:06-08:00 | From: stacey.richardson@enron.com | To: c..gossett@enron.com, m..love@enron.com, c..giron@enron.com, scott.palmer@enron.com, cyndie.balfour-flanagan@enron.com (+3 more)
+Subject: More deals to move
+--- own text ---
+Attached please find an updated list with deals I have added today that need to be moved into the bankruptcy books per the counterparty's termination.
+
+ 
+
+This evening, Cyndie Balfour-Flanagan will combine all our spreadsheets so that we are working off one document.  Any future deal listings sent you will be in that format.
+
+Thanks,
+SBR x30569
+=== MESSAGE id=giron-d/inbox/92
+Date: 2002-01-23T14:42:48-08:00 | From: david.oxley@enron.com | To: k..allen@enron.com, chuck.ames@enron.com, sherry.anastas@enron.com, john.anderson@enron.com, eric.bass@enron.com (+74 more)
+Subject: URGENT - REQUIRES IMMEDIATE ACTION - UBS Orientation tomorrow @The Houstonian
+--- own text ---
+Date: Thursday, January 24, 2002
+
+Location: The Houstonian Hotel
+
+Orientation will be split into two sessions and divided by alpha-order. Sessions will run 10am-1pm and 2pm-5pm.
+
+We encourage all of you to attend your designated session as valuable information will be presented, and you will have the opportunity to get answers to your questions.
+
+You will need to bring your Enron ID card or drivers license.
+
+You can speed things up tomorrow by filing in the attached forms - alternatively you can complete them there tomorrow
+
+10am Session   Letters A- K
+
+2pm Session Letters L-Z
+
+
+Registration will be outside of the Juniper Room.
+
+Bus Transportation
+
+Buses will depart from the Java Plaza area on the ground floor of the north building at:
+
+First session 				Second session
+8:45am-9am				12:45pm-1pm
+=== MESSAGE id=giron-d/inbox/91
+Date: 2002-01-23T15:43:34-08:00 | From: cyndie.balfour-flanagan@enron.com | To: russell.diamond@enron.com, c..giron@enron.com, c..gossett@enron.com, m.hall@enron.com, t..hodge@enron.com (+6 more)
+Subject: Calpine Energy Services, LP
+--- own text ---
+Per the terms of the 11/14/01 Master Netting Agreement, the following contracts are terminated effective 12/30/01.
+
+K#96056886,  12/1/00 Enfolio Master Purchase/Sale Firm Agreement
+K#96035737, 12/27/99 Power Bilateral Agreement (Master Energy Purchase/Sale Agreement)
+K#96038365, 10/20/99 ISDA Master Agreement
+
+
+Attached are the outstanding (12/1/01 forward) Financial Transactions listed in TAGG for Calpine Energy Services, LP (shortname = CALPINEENESER)
+
+ 
+
+TAGG did not show any outstanding Physical deals for CALPINEENESER
+=== MESSAGE id=giron-d/inbox/88
+Date: 2002-01-24T06:37:19-08:00 | From: m..love@enron.com | To: cyndie.balfour-flanagan@enron.com, russell.diamond@enron.com, c..giron@enron.com, c..gossett@enron.com, m.hall@enron.com (+6 more)
+Subject: RE: Calpine Energy Services, LP
+--- own text ---
+This is complete.  These deals have been moved previously.  Thanks.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Balfour-Flanagan, Cyndie  
+Sent:	Wednesday, January 23, 2002 5:44 PM
+To:	Diamond, Russell; Giron, Darron C.; Gossett, Jeffrey C.; Hall, Bob M; Hodge, Jeffrey T.; Love, Phillip M.; Palmer, B. Scott; Richardson, Stacey; Theriot, Kim S.
+Cc:	Denton, Rhonda L.; Anderson, Diane
+Subject:	Calpine Energy Services, LP
+
+Per the terms of the 11/14/01 Master Netting Agreement, the following contracts are terminated effective 12/30/01.
+
+K#96056886,  12/1/00 Enfolio Master Purchase/Sale Firm Agreement
+K#96035737, 12/27/99 Power Bilateral Agreement (Master Energy Purchase/Sale Agreement)
+K#96038365, 10/20/99 ISDA Master Agreement
+
+
+Attached are the outstanding (12/1/01 forward) Financial Transactions listed in TAGG for Calpine Energy Services, LP (shortname = CALPINEENESER)
+
+ << File: Calpine Tagg deal Listing (Outstanding deals 12-1-01 forward).xls >> 
+
+TAGG did not show any outstanding Physical deals for CALPINEENESER

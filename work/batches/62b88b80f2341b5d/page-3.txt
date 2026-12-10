@@ -1,0 +1,791 @@
+=== MESSAGE id=giron-d/sent/168
+Date: 2001-03-05T09:02:00-08:00 | From: darron.giron@enron.com | To: stacey.vallejo@enron.com
+Subject: Re: Q50979.1
+--- own text ---
+Done
+
+DG
+
+
+
+
+Stacey Vallejo
+03/05/2001 04:51 PM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Q50979.1
+
+Hi guys,
+
+I've come across this deal that needs to be flipped right away.
+This deal is in the MGMT-WEST book with Aquila Canada Corp. and
+ENA.  It needs to be in the FT-US/CAND-ERMS book settling between
+ECC and Aquila Canada Corp.  This is causing problems with the 
+February Liquidations as I settled this deal with Aquila, but it isn't coming
+through the liquidations correctly.  Please let me know when this is done
+so I can let Shannon McPearson know that she needs to re-run the 
+February Liquidations.
+
+Thanks
+Stacey
+=== MESSAGE id=giron-d/sent/167
+Date: 2001-03-06T01:22:00-08:00 | From: darron.giron@enron.com | To: patrick.ryder@enron.com
+Subject: Credit Report--3/6/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/06/2001 
+09:22 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 03/06/2001 09:19 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--3/6/01
+=== MESSAGE id=giron-d/sent/166
+Date: 2001-03-06T02:26:00-08:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Re: NGI
+--- own text ---
+Dawn,
+
+NGI-SOCAL
+NGI-PGE/CG
+
+Didn't you used to work on the West desk?
+
+DG
+
+
+
+
+Dawn C Kenne
+03/06/2001 10:21 AM
+To: Anne Bike/Corp/Enron@Enron
+cc: Darron C Giron/HOU/ECT@ECT, Tara Sweitzer/HOU/ECT@ECT, Melba 
+Lozano/HOU/ECT@ECT 
+Subject: NGI
+
+Can you please provide the index that should be mapped to the EOL indexes 
+requested by Mike Grigsby?
+
+Thanks,
+Dawn
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Dawn C Kenne/HOU/ECT on 03/06/2001 10:19 
+AM ---------------------------
+From: Melba Lozano on 03/06/2001 10:16 AM
+To: Dawn C Kenne/HOU/ECT@ECT, Tara Sweitzer/HOU/ECT@ECT
+cc:  
+
+Subject: NGI
+
+Please map the attached Indices in TEST.
+
+Thanks,
+
+Melba
+
+
+Index:	Socal, Southern Border NGI 
+Abb:	NGI SoBorder, Socal
+	
+Desc:	The Index for a month shall be the Bidweek Average Price in the row 
+entitled "Southern Border, Socal" located in the "California" section of the 
+table entitled "Spot Gas Prices", published in the first issue in such month 
+of Natural Gas Intelligence Weekly Gas Price Index.
+EOL:	TEST
+REQ'D BY:	Mike Grigsby
+
+Index:	PG&E, Southern Border NGI 
+Abb:	NGI SoBorder, Socal
+	
+Desc:	The Index for a month shall be the Bidweek Average Price in the row 
+entitled "Southern Border, PG&E" located in the "California" section of the 
+table entitled "Spot Gas Prices", published in the first issue in such month 
+of Natural Gas Intelligence Weekly Gas Price Index.
+EOL:	TEST
+REQ'D BY:	Mike Grigsby
+=== MESSAGE id=farmer-d/logistics/2112
+Date: 2001-03-06T07:34:00-08:00 | From: melissa.graves@enron.com | To: eric.bass@enron.com, john.grass@enron.com, george.weissman@enron.com, gary.bryan@enron.com, daren.farmer@enron.com (+1 more)
+Subject: Exxon Bids
+--- own text ---
+Eric, 
+
+Daren suggested that I forward this request to you:
+
+Per my voice mail, attached below, please find a spreadsheet detailing 
+locations/delivery points/meter numbers and available volumes for each 
+package of gas in the Texas Gulf Coast/WAHA Area.  Please provide Firm gas 
+bids for each package for the period April 2001 - October 2001 and April 2001 
+- March 2002 in the available columns "B" and "C" on the spreadsheet.  
+
+
+
+After completing the spreadsheet, please return to me via e:mail.
+
+Thank you, 
+Melissa Graves
+X39173
+=== MESSAGE id=farmer-d/logistics/2113
+Date: 2001-03-06T10:06:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com, juliann.kemp@enron.com
+Subject: Meter 1351 - Feb 01
+--- own text ---
+Daren - Meter 1351 has flow everyday for Feb. '01.  The last deal associated 
+with this meter was 559843 in Jan. '01.  Let me know if you extend the deal 
+or create a new one.  This meter has an average daily flow of  102.
+
+Thanks.
+AL
+=== MESSAGE id=giron-d/sent/165
+Date: 2001-03-08T00:39:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--3/7/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/08/2001 
+08:39 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 03/07/2001 09:09 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--3/7/01
+=== MESSAGE id=giron-d/sent/164
+Date: 2001-03-08T00:40:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Deal in WEST SJ book to be flipped
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/08/2001 
+08:40 AM ---------------------------
+
+
+Stacey Vallejo
+03/07/2001 09:57 AM
+To: Jeffrey C Gossett/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Deal in WEST SJ book to be flipped
+
+Hi guys,
+
+Deal QP6086.1 in the WEST SJ book needs to be flipped
+to the FT-US/CAND-ERMS book right away.  I need to 
+settle this deal with Engage Energy Canada tomorrow.
+
+Please let me know if you have any questions on this.
+
+Thanks
+Stacey
+=== MESSAGE id=giron-d/sent/163
+Date: 2001-03-08T00:54:00-08:00 | From: darron.giron@enron.com | To: jim.little@enron.com
+Subject: Volumes
+--- own text ---
+Jim,
+This file has the volumes for the liquidations.
+DG
+=== MESSAGE id=giron-d/sent/162
+Date: 2001-03-08T01:37:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--3/8/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/08/2001 
+09:36 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 03/08/2001 09:14 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--3/8/01
+=== MESSAGE id=farmer-d/logistics/2114
+Date: 2001-03-08T04:47:00-08:00 | From: cheryl.dudley@enron.com | To: lauri.allen@enron.com, debbie.brackett@enron.com, clem.cernosek@enron.com, donna.consemiu@enron.com, robert.cotten@enron.com (+35 more)
+Subject: 03/01 Assignment, Termination, Expiration Report - Houston Pipe Line
+--- own text ---
+Since I did the revision to the February 2001 report so late last month, I 
+accidentally failed to do the report for March 2001.  Attached is a report 
+for March 2001 which covers all assignments, terminations & expirations 
+entered since the last report was done on 2/15/01.  There will be a new 
+report done around March 22nd in preparation for Bid Week.
+=== MESSAGE id=giron-d/sent/161
+Date: 2001-03-08T06:51:00-08:00 | From: darron.giron@enron.com | To: anita.luong@enron.com
+Subject: Re: Prelim Enovate DPR for 3-7-2001
+--- own text ---
+OK
+
+DG
+
+
+
+
+	Anita Luong
+	03/08/2001 11:09 AM
+	
+To: Darron C Giron/HOU/ECT@ECT, Kevin P Radous/Corp/Enron@Enron, Richard 
+Tomaski/Corp/Enron@Enron
+cc:  
+Subject: Prelim Enovate DPR for 3-7-2001
+
+
+For your approval
+
+Thanks,
+Anita
+=== MESSAGE id=giron-d/sent/159
+Date: 2001-03-09T06:08:00-08:00 | From: darron.giron@enron.com | To: kim.mayers@mail.sprint.com
+Subject: Sean
+--- own text ---
+Hey,
+
+How goes it?  I need your brother's phone numbers.  I am staying with him 
+tomorrow night, but don't have directions.  We have only been communicating 
+via email.  I hope you get this today.  Thanks.
+
+DG
+=== MESSAGE id=giron-d/sent/146
+Date: 2001-03-19T05:09:00-08:00 | From: darron.giron@enron.com | To: kim.mayers@mail.sprint.com
+Subject: RE: Sean
+--- own text ---
+Yes we did.  We had a great time.  I heard Christine is pregnant again.  How 
+are you doing?  After a week off, I realize how much work sucks!
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+Kim.Mayers@mail.sprint.com on 03/19/2001 09:07:06 AM
+To: Darron.C.Giron@enron.com
+cc:  
+Subject: RE: Sean
+
+
+Hello,
+It sounds like you got hooked up with Sean.  I went to Dallas on Friday
+and just got your message.  How was Colorado?
+
+Kim Mayers
+Product Manager
+Sprint Broadband Wireless Group
+Phone: (913) 315-9132
+PCS: (913) 269-8197
+Fax: (913) 315-0760
+kim.mayers@mail.sprint.com
+
+
+-----Original Message-----
+From: Darron.C.Giron [mailto:Darron.C.Giron@enron.com]
+Sent: Friday, March 09, 2001 2:08 PM
+To: Darron.C.Giron; kim.mayers
+Subject: Sean
+
+
+Hey,
+
+How goes it?  I need your brother's phone numbers.  I am staying with
+him
+tomorrow night, but don't have directions.  We have only been
+communicating
+via email.  I hope you get this today.  Thanks.
+
+DG
+=== MESSAGE id=giron-d/sent/157
+Date: 2001-03-09T06:46:00-08:00 | From: darron.giron@enron.com | To: burton.mcintyre@enron.com
+Subject: XL Book
+--- own text ---
+Burton,
+The file will be called GD_NEW
+DG
+=== MESSAGE id=giron-d/sent/156
+Date: 2001-03-09T07:27:00-08:00 | From: darron.giron@enron.com | To: burton.mcintyre@enron.com
+Subject: Re: XL Book
+--- own text ---
+Users will be the entire West Desk:
+
+Darron Giron
+Anne Bike
+Pat Ryder
+Ryan O'Rourke
+Carole Frank
+Elizabeth Shim
+Kristen Clause
+
+Thanks.
+
+DG
+
+
+To: Darron C Giron/HOU/ECT@ECT
+cc: Wei Hu/Enron@EnronXGate, Susan D Trevino/HOU/ECT@ECT, Nancy 
+Hernandez/NA/Enron@ENRON, Chris Abel/HOU/ECT@ECT 
+Subject: Re: XL Book  
+
+Who are going to be users (people uploading the file into RiskTrac)?
+
+
+BM
+
+
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           03/09/2001 02:46 PM
+	
+
+To: Burton McIntyre/HOU/ECT@ECT
+cc:  
+Subject: XL Book
+
+Burton,
+The file will be called GD_NEW
+DG
+=== MESSAGE id=giron-d/sent/155
+Date: 2001-03-09T09:26:00-08:00 | From: darron.giron@enron.com | To: anita.luong@enron.com
+Subject: Re: Prelim Enovate DPR for 3-8-2001
+--- own text ---
+OK
+=== MESSAGE id=farmer-d/logistics/2116
+Date: 2001-03-12T06:05:00-08:00 | From: david.baumbach@enron.com | To: daren.farmer@enron.com
+Subject: Re: Physical Storage
+--- own text ---
+We don't have storage on PG&E do we?  I think that is park and lend.  What do 
+you think?  I have put together the schedules for Spindletop and Bammel.
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by David Baumbach/HOU/ECT on 03/12/2001 
+01:55 PM ---------------------------
+   
+	
+	
+	From:  Jim Pond @ ENRON                           03/12/2001 12:47 PM
+	
+
+To: Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, John Valdes/HOU/ECT@ECT, Kimat 
+Singla/HOU/ECT@ECT
+cc: Greg Whiting/Corp/Enron@ENRON 
+Subject: Re: Physical Storage  
+
+Please provide the information requested below as soon as possible.  
+Improvement in this process will help minimize flash-to-actual variances. 
+
+
+
+To: Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: John Valdes/HOU/ECT@ECT, Kimat Singla/HOU/ECT@ECT 
+Subject: Re: Physical Storage  
+
+Has any progress been made on this?  So far, I have only received information 
+on Cove Point.
+
+We show that there is physical storage on the following pipelines:
+
+CENTRAL -  Mid Continent, Moss Bluff, NGPL, and Reliant.
+TEXAS - Bammel, Centana, and PG&E Texas Pipeline.
+WEST - Colorado, PG&E (one contract), PG&E Gas Transmission Northwest, 
+Questar, and Williston
+EAST - Cove Point, Dominion, Columbia Gas, Gulf South (Koch), National Fuel, 
+Sonat, Tennessee, Transco, Egan, and Napoleonville.
+SITHE - Union
+
+Please provide the requested information below.
+
+Thanks for your help in this matter.
+
+
+
+
+To: Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: John Valdes
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/228
+Date: 2001-03-12T17:05:00-08:00 | From: david.baumbach@enron.com | To: daren.farmer@enron.com
+Subject: Re: Physical Storage
+--- own text ---
+We don't have storage on PG&E do we?  I think that is park and lend.  What do you think?  I have put together the schedules for Spindletop and Bammel.
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by David Baumbach/HOU/ECT on 03/12/2001 01:55 PM ---------------------------
+   
+	  From:  Jim Pond @ ENRON                           03/12/2001 12:47 PM	
+		
+
+
+To:	Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, John Valdes/HOU/ECT@ECT, Kimat Singla/HOU/ECT@ECT
+cc:	Greg Whiting/Corp/Enron@ENRON 
+Subject:	Re: Physical Storage   
+
+Please provide the information requested below as soon as possible.  Improvement in this process will help minimize flash-to-actual variances. 
+
+
+
+To:	Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc:	John Valdes/HOU/ECT@ECT, Kimat Singla/HOU/ECT@ECT 
+Subject:	Re: Physical Storage   
+
+Has any progress been made on this?  So far, I have only received information on Cove Point.
+
+We show that there is physical storage on the following pipelines:
+
+CENTRAL -  Mid Continent, Moss Bluff, NGPL, and Reliant.
+TEXAS - Bammel, Centana, and PG&E Texas Pipeline.
+WEST - Colorado, PG&E (one contract), PG&E Gas Transmission Northwest, Questar, and Williston
+EAST - Cove Point, Dominion, Columbia Gas, Gulf South (Koch), National Fuel, Sonat, Tennessee, Transco, Egan, and Napoleonville.
+SITHE - Union
+
+Please provide the requested information below.
+
+Thanks for your help in this matter.
+
+
+
+
+To:	Darron C Giron/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc:	John Valdes/HOU/E
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/227
+Date: 2001-03-14T12:09:00-08:00 | From: carlos.rodriguez@enron.com | To: jackie.young@enron.com, tom.acton@enron.com, aimee.lannou@enron.com, carlos.rodriguez@enron.com, mark.mccoy@enron.com (+11 more)
+Subject: OTO
+--- own text ---
+I will be out of the office from 3/15 thru 3/25 on vacation. If you have any questions Mike Olsen ext - 35796 will be the point person. My desk will be handle by:
+
+Bob C. 3-6101		BMAR
+			Create and send noms
+			Bridge Back - HPL / HPL & ENA
+
+Mike 3-5796		Carhtage Hub
+			Devon
+			BMAR (Back up)
+			HPL POOLS
+			BP - AMOCO
+			CENTANA (storage & HPL meter 7001)
+
+Tom A  3-6224		TUFCO
+			Path HPL / ENA
+=== MESSAGE id=farmer-d/logistics/225
+Date: 2001-03-15T17:42:00-08:00 | From: elsa.villarreal@enron.com | To: amelia.alland@enron.com, cheryl.dudley@enron.com, daren.farmer@enron.com
+Subject: Exxon Company, USA Global # 96035668/Sitara # 212225
+--- own text ---
+Please prepare and send a termination letter by tomorrow March 16, 2001 on the above referenced deal.  Houston Pipe Line Company has not renegotiated a price and have no interest in buying the gas on an evergreen basis.  It is my understanding that we need to notify them within 10 days of the end of the delivery period
+
+.  If you need any additional information or have any questions, please contact me at 35656.  Thanks.  EMV
+=== MESSAGE id=farmer-d/logistics/2121
+Date: 2001-03-16T01:15:00-08:00 | From: kimberlee.bennick@enron.com | To: cheryl.dudley@enron.com, elsa.villarreal@enron.com, amelia.alland@enron.com, daren.farmer@enron.com
+Subject: Re: Exxon Company, USA Global # 96035668/Sitara # 212225
+--- own text ---
+In response to Cheryl's note, in looking at a copy of a Confirmation Letter 
+confirming the proposed agreement reached on March 1, 2000 to be effective 
+April 1, 2000 through March 31, 2001, there is evergreen language.  
+A termination letter is being prepared to be faxed to Exxon with an original 
+to follow for their records. 
+
+Cheryl, this GTC is different from the ones we usually see in that HPL 
+required signatures from both parties executed by Exxon on 3/30/00 and HPL on 
+8/21/00.
+
+If you have any questions, please call me at x35231.
+
+Thanks, Kim
+  
+
+
+
+Cheryl Dudley
+
+03/16/2001 08:58 AM
+To: Elsa Villarreal/HOU/ECT@ECT
+cc: Amelia Alland/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Kimberlee A 
+Bennick/HOU/ECT@ECT 
+Subject: Re: Exxon Company, USA Global # 96035668/Sitara # 212225  
+
+I have re-checked Sitara & verified that the above deal was a Term, Firm 
+deal.  This resulted in a GTC Purchase Firm contract being set-up in the 
+Global Contracts System.  The term of the GTC was set as the term of the deal 
+(4/1/00 thru 3/31/01) with no evergreen, meaning that the contract will 
+expire at the end of this month.
+
+To the best of my knowledge, all GTC Purchase Firms have the same language & 
+they do not have evergreen.  They expire at the end of the primary term.
+
+So, unless Exxon negotiated a deal with different, special language to allow 
+for evergreen & included something about a "10 day notification" to 
+terminate, there isn't any reason to "terminate" this contract.
+
+If this is the case, please advise.  Otherwise, I don't think we need to do 
+anything.  The contract will expire at the end of this month on its own.
+
+
+
+
+
+Elsa Villarreal
+03/15/2001 02:42 PM
+To: Amelia Alland/HOU/ECT@ECT, Cheryl Dudley/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT 
+Subject: Exxon Company, USA Global # 96035668/Sitara # 212225
+
+Please prepare and send a termination letter by tomorrow March 16, 2001 on 
+the above referenced deal.  Houston Pipe Line Company has not renegotiated a 
+price and have no interest in buying the gas on an evergreen basis.  It is my 
+understanding that we need to notify them within 10 days of the end of the 
+delivery period
+
+.  If you need any additional information or have any questions, please 
+contact me at 35656.  Thanks.  EMV
+=== MESSAGE id=farmer-d/logistics/224
+Date: 2001-03-16T11:58:00-08:00 | From: cheryl.dudley@enron.com | To: elsa.villarreal@enron.com, amelia.alland@enron.com, daren.farmer@enron.com, kimberlee.bennick@enron.com
+Subject: Re: Exxon Company, USA Global # 96035668/Sitara # 212225
+--- own text ---
+I have re-checked Sitara & verified that the above deal was a Term, Firm deal.  This resulted in a GTC Purchase Firm contract being set-up in the Global Contracts System.  The term of the GTC was set as the term of the deal (4/1/00 thru 3/31/01) with no evergreen, meaning that the contract will expire at the end of this month.
+
+To the best of my knowledge, all GTC Purchase Firms have the same language & they do not have evergreen.  They expire at the end of the primary term.
+
+So, unless Exxon negotiated a deal with different, special language to allow for evergreen & included something about a "10 day notification" to terminate, there isn't any reason to "terminate" this contract.
+
+If this is the case, please advise.  Otherwise, I don't think we need to do anything.  The contract will expire at the end of this month on its own.
+
+
+
+
+
+
+Elsa Villarreal
+03/15/2001 02:42 PM
+To:	Amelia Alland/HOU/ECT@ECT, Cheryl Dudley/HOU/ECT@ECT
+cc:	Daren J Farmer/HOU/ECT@ECT 
+Subject:	Exxon Company, USA Global # 96035668/Sitara # 212225
+
+Please prepare and send a termination letter by tomorrow March 16, 2001 on the above referenced deal.  Houston Pipe Line Company has not renegotiated a price and have no interest in buying the gas on an evergreen basis.  It is my understanding that we need to notify them within 10 days of the end of the delivery period
+
+.  If you need any additional information or have any questions, please contact me at 35656.  Thanks.  EMV
+=== MESSAGE id=farmer-d/logistics/223
+Date: 2001-03-16T12:15:00-08:00 | From: kimberlee.bennick@enron.com | To: cheryl.dudley@enron.com, elsa.villarreal@enron.com, amelia.alland@enron.com, daren.farmer@enron.com
+Subject: Re: Exxon Company, USA Global # 96035668/Sitara # 212225
+--- own text ---
+In response to Cheryl's note, in looking at a copy of a Confirmation Letter confirming the proposed agreement reached on March 1, 2000 to be effective April 1, 2000 through March 31, 2001, there is evergreen language.  
+A termination letter is being prepared to be faxed to Exxon with an original to follow for their records. 
+
+Cheryl, this GTC is different from the ones we usually see in that HPL required signatures from both parties executed by Exxon on 3/30/00 and HPL on 8/21/00.
+
+If you have any questions, please call me at x35231.
+
+Thanks, Kim
+  
+
+
+
+Cheryl Dudley
+
+03/16/2001 08:58 AM
+To:	Elsa Villarreal/HOU/ECT@ECT
+cc:	Amelia Alland/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT, Kimberlee A Bennick/HOU/ECT@ECT 
+Subject:	Re: Exxon Company, USA Global # 96035668/Sitara # 212225   
+
+I have re-checked Sitara & verified that the above deal was a Term, Firm deal.  This resulted in a GTC Purchase Firm contract being set-up in the Global Contracts System.  The term of the GTC was set as the term of the deal (4/1/00 thru 3/31/01) with no evergreen, meaning that the contract will expire at the end of this month.
+
+To the best of my knowledge, all GTC Purchase Firms have the same language & they do not have evergreen.  They expire at the end of the primary term.
+
+So, unless Exxon negotiated a deal with different, special language to allow for evergreen & included something about a "10 day notification" to terminate, there isn't any reason to "terminate" this contract.
+
+If this is the case, please advise.  Otherwise, I don't think we need to do anything.  The contract will expire at the end of this month on its own.
+
+
+
+
+
+Elsa Villarreal
+03/15/2001 02:42 PM
+To:	Amelia Alland/HOU/ECT@ECT, Cheryl Dudley/HOU/ECT@ECT
+cc:	Daren J Farmer/HOU/ECT@ECT 
+Subject:	Exxon Company, USA Global # 96035668/Sitara # 212225
+
+Please prepare and send a termination letter by tomorrow March 16, 2001 on the above referenced deal.  Houston Pipe Line Company has not renegotiated a price and have no interest in buying the gas on an evergreen basis.  It is my understanding that we need to notify them within 10 days of the end of the delivery period
+
+.  If you need any additional information or have any questions, please contact me at 35656.  Thanks.  EMV
+
+
+
+
+
+
+
+<Embedded StdOleLink>
+=== MESSAGE id=giron-d/sent/154
+Date: 2001-03-19T00:37:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report 3/12/01
+--- own text ---
+I don't know if you got any of these while I was out.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/19/2001 
+08:36 AM ---------------------------
+From: Russell Diamond/ENRON@enronXgate on 03/12/2001 09:03 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron, Veronica Espinoza/ENRON@enronXgate
+cc:  
+Subject: Credit Report 3/12/01
+
+
+
+Counterparty     TAGG#  
+Action                                                            
+CMS Energy Corporation   qW3331.1 Rebook to CMS Marketing, Services and 
+Trading
+Consolidated Edison Company of New York q
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/153
+Date: 2001-03-19T00:41:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report for 3/13/2001
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/19/2001 
+08:40 AM ---------------------------
+From: Jason R Williams/ENRON@enronXgate on 03/13/2001 11:13 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron, Veronica Espinoza/ENRON@enronXgate
+cc:  
+Subject: Credit Report for 3/13/2001
+
+
+
+Counterparty     TAGG#  
+Action                                                            
+Amoco Oil Company    qW3725.1 Rebook to BP Amoco Corporation
+      qW4703.1 Rebook to BP Amoco Corporation
+      qW
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/152
+Date: 2001-03-19T00:48:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--3/14/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/19/2001 
+08:48 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 03/14/2001 09:53 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--3/14/01
+=== MESSAGE id=giron-d/sent/151
+Date: 2001-03-19T01:12:00-08:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report 3/15/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 03/19/2001 
+09:11 AM ---------------------------
+From: Russell Diamond/ENRON@enronXgate on 03/15/2001 09:10 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Debbie R 
+Brackett/HOU/ECT@ECT, William S Bradford/ENRON@enronXgate, Lesli 
+Campbell/ENRON@enronXgate, Celeste Cisneros/NA/Enron@Enron, Sharon 
+Crawford/CAL/ECT@ECT, Richard Deming/NA/Enron@Enron, Russell 
+Diamond/ENRON@enronXgate, Cindy Feldman/CAL/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Veronica Gonzalez/ENRON@enronXgate, Jeffrey C 
+Gossett/HOU/ECT@ECT, Walter Guidroz/ENRON@enronXgate, Larry Joe 
+Hunter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Kevin 
+Meredith/Corp/Enron@ENRON, Tom Moran/ENRON@enronXgate, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron, Veronica Espinoza/ENRON@enronXgate
+cc:  
+Subject: Credit Report 3/15/01
+
+
+
+
+Counterparty    TAGG#  Action                                      
+ADM Investor Services, Inc.  qX0865.1 Pending Brant Reves
+
+AGL Energy Services   qX0728.2 Pending Veronica Espinoza
+     qX0730.1
+     qX0747.1
+ 
+[... quoted text truncated by ingest at 1500 characters ...]

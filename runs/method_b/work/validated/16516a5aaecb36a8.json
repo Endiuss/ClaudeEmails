@@ -1,0 +1,444 @@
+{
+  "batch_id": "16516a5aaecb36a8",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "capacity point setup",
+      "label_key": "capacity point setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please set up the following points and combinations.",
+      "message_id": "lokay-m/inbox/52",
+      "seen_in_message_id": "lokay-m/inbox/52",
+      "section": "own"
+    },
+    {
+      "label": "contract amendment request",
+      "label_key": "contract amendment request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Per our conversation, PPL EnergyPlus requests that Transwestern assign 20,000 mmbtu of primary receipts out of the West Texas Pool for the period beginning June 1, 2002 through September 30, 2002.",
+      "message_id": "lokay-m/inbox/69",
+      "seen_in_message_id": "lokay-m/inbox/69",
+      "section": "own"
+    },
+    {
+      "label": "contract amendment request",
+      "label_key": "contract amendment request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "This request had been preapproved by Facility Planning.",
+      "message_id": "lokay-m/sent_items/164",
+      "seen_in_message_id": "lokay-m/sent_items/164",
+      "section": "own"
+    },
+    {
+      "label": "capacity contract adjustment",
+      "label_key": "capacity contract adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please increase the Total Quantity from 10000 to 23115 for TODAY.",
+      "message_id": "lokay-m/sent_items/2",
+      "seen_in_message_id": "lokay-m/sent_items/2",
+      "section": "own"
+    },
+    {
+      "label": "capacity contract adjustment",
+      "label_key": "capacity contract adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "The agreed to rate for the incremental transportation quantity of 23,000 MMBtu/day is $.055 per MMBtu plus fuel.",
+      "message_id": "lokay-m/sent_items/14",
+      "seen_in_message_id": "lokay-m/sent_items/14",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity contract adjustment",
+      "label_key": "capacity contract adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "The contract number will remain the same, #27785.",
+      "message_id": "lokay-m/sent_items/73",
+      "seen_in_message_id": "lokay-m/sent_items/73",
+      "section": "own"
+    },
+    {
+      "label": "capacity request approval",
+      "label_key": "capacity request approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "Approved. Additional 15,000 on top of the 10,000 that is there all month.",
+      "message_id": "lokay-m/sent_items/4",
+      "seen_in_message_id": "lokay-m/sent_items/4",
+      "section": "own"
+    },
+    {
+      "label": "credit approval request",
+      "label_key": "credit approval request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Contract Submitted to CAS for Capacity Approval",
+      "message_id": "lokay-m/inbox/71",
+      "seen_in_message_id": "lokay-m/inbox/71",
+      "section": "own"
+    },
+    {
+      "label": "credit approval request",
+      "label_key": "credit approval request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Request submitted to CAS for Capacity approval",
+      "message_id": "lokay-m/sent_items/19",
+      "seen_in_message_id": "lokay-m/sent_items/19",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Total East deliveries averaged 270 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/18",
+      "seen_in_message_id": "lokay-m/sent_items/18",
+      "section": "own"
+    },
+    {
+      "label": "deal correction request",
+      "label_key": "deal correction request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Will you let me know when this change has been made?",
+      "message_id": "farmer-d/logistics/16",
+      "seen_in_message_id": "farmer-d/logistics/16",
+      "section": "quoted"
+    },
+    {
+      "label": "payment settlement chase",
+      "label_key": "payment settlement chase",
+      "signal": "stall",
+      "note": "",
+      "quote": "I need to get some payments finaled by 3pm tomorrow.",
+      "message_id": "farmer-d/logistics/16",
+      "seen_in_message_id": "farmer-d/logistics/16",
+      "section": "quoted"
+    },
+    {
+      "label": "deal correction request",
+      "label_key": "deal correction request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Can you change the counterparty name on deal 93836 to Black Marlin Pipeline Company Inc.?",
+      "message_id": "farmer-d/logistics/15",
+      "seen_in_message_id": "farmer-d/logistics/15",
+      "section": "quoted"
+    },
+    {
+      "label": "deal correction request",
+      "label_key": "deal correction request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "This should be handled by your group.",
+      "message_id": "farmer-d/logistics/15",
+      "seen_in_message_id": "farmer-d/logistics/15",
+      "section": "own"
+    },
+    {
+      "label": "deal entry and pathing",
+      "label_key": "deal entry and pathing",
+      "signal": "stall",
+      "note": "",
+      "quote": "Have the two of you been able to get the deal in for the sale of the Centana storage to AEP?",
+      "message_id": "farmer-d/logistics/12",
+      "seen_in_message_id": "farmer-d/logistics/12",
+      "section": "own"
+    },
+    {
+      "label": "deal entry and pathing",
+      "label_key": "deal entry and pathing",
+      "signal": "handoff",
+      "note": "",
+      "quote": "As soon as someone from global counterparties gets here I am going to have them activate the old contracts so that Mike can finish pathing.",
+      "message_id": "farmer-d/logistics/11",
+      "seen_in_message_id": "farmer-d/logistics/11",
+      "section": "own"
+    },
+    {
+      "label": "deal entry and pathing",
+      "label_key": "deal entry and pathing",
+      "signal": "instance",
+      "note": "",
+      "quote": "The deals have been pathed and I have just actualized and balanced them.",
+      "message_id": "farmer-d/logistics/9",
+      "seen_in_message_id": "farmer-d/logistics/9",
+      "section": "own"
+    },
+    {
+      "label": "deal zero out request",
+      "label_key": "deal zero out request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "If a deal is killed it poses a problem for us in Unify if there are any paths associated with the deal; therefore, we request the deals be zeroed out.",
+      "message_id": "farmer-d/logistics/5",
+      "seen_in_message_id": "farmer-d/logistics/5",
+      "section": "own"
+    },
+    {
+      "label": "deal zero out request",
+      "label_key": "deal zero out request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Even though it is better to zero out deals we(VM) wouldn't want to go in and zero out 2000 deals.",
+      "message_id": "farmer-d/logistics/4",
+      "seen_in_message_id": "farmer-d/logistics/4",
+      "section": "own"
+    },
+    {
+      "label": "deal zero out request",
+      "label_key": "deal zero out request",
+      "signal": "instance",
+      "note": "",
+      "quote": "There were also many financial deals that were killed, but I hope that does not matter to Unify.",
+      "message_id": "farmer-d/logistics/1",
+      "seen_in_message_id": "farmer-d/logistics/1",
+      "section": "own"
+    },
+    {
+      "label": "deal book move",
+      "label_key": "deal book move",
+      "signal": "handoff",
+      "note": "",
+      "quote": "More deals that will be moved to the Bankruptcy book in TAGG and zeroed out 12/01 forward in Sitara.",
+      "message_id": "farmer-d/logistics/3",
+      "seen_in_message_id": "farmer-d/logistics/3",
+      "section": "own"
+    },
+    {
+      "label": "deal book move",
+      "label_key": "deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here are some more deals to move into the bankruptcy books.",
+      "message_id": "farmer-d/logistics/2",
+      "seen_in_message_id": "farmer-d/logistics/2",
+      "section": "quoted"
+    },
+    {
+      "label": "payment receipt confirmation",
+      "label_key": "payment receipt confirmation",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have an executed document signed by Williams and Danny McCarty.",
+      "message_id": "lokay-m/sent_items/9",
+      "seen_in_message_id": "lokay-m/sent_items/9",
+      "section": "own"
+    },
+    {
+      "label": "payment receipt confirmation",
+      "label_key": "payment receipt confirmation",
+      "signal": "stall",
+      "note": "",
+      "quote": "They have another level of approval left.",
+      "message_id": "lokay-m/sent_items/6",
+      "seen_in_message_id": "lokay-m/sent_items/6",
+      "section": "own"
+    },
+    {
+      "label": "payment receipt confirmation",
+      "label_key": "payment receipt confirmation",
+      "signal": "stall",
+      "note": "",
+      "quote": "This is the wire transfer that I have been looking for since last week.",
+      "message_id": "lokay-m/sent_items/68",
+      "seen_in_message_id": "lokay-m/sent_items/68",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "To review this expense report, click on the following link for Concur Expense.",
+      "message_id": "lokay-m/inbox/50",
+      "seen_in_message_id": "lokay-m/inbox/50",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please either process and approve, or reject these outstanding business expenses in your inboxes by 2:00 p.m. Monday, December 3, 2001.",
+      "message_id": "giron-d/inbox/283",
+      "seen_in_message_id": "giron-d/inbox/283",
+      "section": "own"
+    },
+    {
+      "label": "system access approval",
+      "label_key": "system access approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Mike, I am not the approver for these rights.",
+      "message_id": "williams-w3/sent_items/70",
+      "seen_in_message_id": "williams-w3/sent_items/70",
+      "section": "quoted"
+    },
+    {
+      "label": "system access approval",
+      "label_key": "system access approval",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have also not been able to approve these.",
+      "message_id": "williams-w3/sent_items/70",
+      "seen_in_message_id": "williams-w3/sent_items/70",
+      "section": "own"
+    },
+    {
+      "label": "cut deal handling",
+      "label_key": "cut deal handling",
+      "signal": "instance",
+      "note": "",
+      "quote": "We need to zero out all cut deals in Enpower, we then need to calculate the value of the deals and make an annuity.",
+      "message_id": "williams-w3/sent_items/66",
+      "seen_in_message_id": "williams-w3/sent_items/66",
+      "section": "own"
+    },
+    {
+      "label": "cut deal handling",
+      "label_key": "cut deal handling",
+      "signal": "instance",
+      "note": "",
+      "quote": "If we cannot resupply the schedules we need to tell the state that we are underscheduling our load by 100 mws.",
+      "message_id": "williams-w3/sent_items/62",
+      "seen_in_message_id": "williams-w3/sent_items/62",
+      "section": "own"
+    },
+    {
+      "label": "cut deal handling",
+      "label_key": "cut deal handling",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are having a nightmare taking care of weekend cuts, particularly imports into California.",
+      "message_id": "williams-w3/sent_items/61",
+      "seen_in_message_id": "williams-w3/sent_items/61",
+      "section": "own"
+    },
+    {
+      "label": "cut deal handling",
+      "label_key": "cut deal handling",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I attempted to enter this in the cuts database but got several errors and do not have confidence that this occurred.",
+      "message_id": "williams-w3/sent_items/69",
+      "seen_in_message_id": "williams-w3/sent_items/69",
+      "section": "own"
+    },
+    {
+      "label": "cut deal handling",
+      "label_key": "cut deal handling",
+      "signal": "instance",
+      "note": "",
+      "quote": "For HE 19 I was forced to cut one of a 25mw purchase from PNM @ $32.00 to a 13mw because our imports were over capacity.",
+      "message_id": "williams-w3/inbox/133",
+      "seen_in_message_id": "williams-w3/inbox/133",
+      "section": "own"
+    },
+    {
+      "label": "real time schedule update",
+      "label_key": "real time schedule update",
+      "signal": "instance",
+      "note": "",
+      "quote": "there is a new schedule for December.",
+      "message_id": "williams-w3/inbox/134",
+      "seen_in_message_id": "williams-w3/inbox/134",
+      "section": "own"
+    },
+    {
+      "label": "power purchase tagging",
+      "label_key": "power purchase tagging",
+      "signal": "instance",
+      "note": "",
+      "quote": "The tag is much shorter but should be an easy modification from the one we usually use when we buy from TEP.",
+      "message_id": "williams-w3/inbox/132",
+      "seen_in_message_id": "williams-w3/inbox/132",
+      "section": "own"
+    },
+    {
+      "label": "scheduling desk instruction",
+      "label_key": "scheduling desk instruction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Also, please use PNM not AEP for any sleeving for EPE.",
+      "message_id": "williams-w3/sent_items/65",
+      "seen_in_message_id": "williams-w3/sent_items/65",
+      "section": "own"
+    },
+    {
+      "label": "contract termination procedure",
+      "label_key": "contract termination procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "A counterparty that wants to terminate a contract needs to send a letter of termination via fax to (713) 646-3227",
+      "message_id": "williams-w3/sent_items/63",
+      "seen_in_message_id": "williams-w3/sent_items/63",
+      "section": "quoted"
+    },
+    {
+      "label": "schedule dispute resolution",
+      "label_key": "schedule dispute resolution",
+      "signal": "stall",
+      "note": "",
+      "quote": "I tried to get him to take out the schedule and he would not, so I suggested that we pull the tapes.",
+      "message_id": "williams-w3/sent_items/73",
+      "seen_in_message_id": "williams-w3/sent_items/73",
+      "section": "quoted"
+    },
+    {
+      "label": "deal confirmation chase",
+      "label_key": "deal confirmation chase",
+      "signal": "stall",
+      "note": "",
+      "quote": "As we discussed, I never received a confirmation of the May, June and July forward gas purchase (1,000 per day at Ventura at $2.895/mmBtu).",
+      "message_id": "giron-d/inbox/276",
+      "seen_in_message_id": "giron-d/inbox/276",
+      "section": "own"
+    },
+    {
+      "label": "data pull rework",
+      "label_key": "data pull rework",
+      "signal": "rework",
+      "note": "",
+      "quote": "I just tested the schedule pull again and found one more deal type we need to exclude - ANNUITIES.",
+      "message_id": "williams-w3/inbox/137",
+      "seen_in_message_id": "williams-w3/inbox/137",
+      "section": "own"
+    },
+    {
+      "label": "data pull rework",
+      "label_key": "data pull rework",
+      "signal": "rework",
+      "note": "",
+      "quote": "It was averaging per deal rather than per MW.",
+      "message_id": "williams-w3/inbox/137",
+      "seen_in_message_id": "williams-w3/inbox/137",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 14,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "deal entry and pathing",
+        "message_id": "farmer-d/logistics/14",
+        "quote": "I need a deal entered into Sitara and pathed for the sale of the Centana Storage to AEP.",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 43,
+  "failure_rate": 0.0233,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "8c1033a9244fbff86c81cc8db2343e8934cfba72dbe582736c4266fc42d777b9",
+  "attempts": 1
+}

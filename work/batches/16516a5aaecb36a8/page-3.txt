@@ -1,0 +1,280 @@
+=== MESSAGE id=williams-w3/inbox/131
+Date: 2001-12-16T22:29:26-08:00 | From: mark.guzman@enron.com | To: bill.williams@enron.com
+Subject: LADWP
+--- own text ---
+Bill, 
+I had quite a bad conversation with Kirk at LADWP yesterday.  Geir supposedly purchased only spinning reserves from LA however, when I called to verify this Kirk at LA said that Geir bought power from him at $50 on top of the reserves.  When I called Geir he said he didnt.  Therefore I called back Kirk at LA and told him that Geir said he didnt purchase power from him and that we would just pull the tapes in the morning to solve the dispute.  Kirk then proceeded to go on a three minute tirade about how he "isnt even supposed to deal with Enron" and was doing us a big favor because he doesnt want to deal with us anyway.  He completely erupted on me and was absoulutely unprofessional  and  cursed at me several times during the entire conversation.    I kept trying to calm him down however, he just continued to rant.   Anyway we will probably need to pull tapes for Giers conversations with LA. I would imagine from about 16:00 thru my conversation with Kirk at 18:05.  Please let the guys know that when dealing with LADWP to be absoulutely clear, to state exactly what they are purchasing, be specific when stating time zones etc, as it appears that any dispute these guys will just proceed to completely melt down on us which in the end just causes problems for EPE.  Thanks.
+=== MESSAGE id=williams-w3/inbox/130
+Date: 2001-12-16T23:04:23-08:00 | From: mark.guzman@enron.com | To: bill.williams@enron.com
+Subject: LADWP Cont.
+--- own text ---
+Bill, 
+Kirk from LADWP called back just after I talked to you. In that conversation he appoligized twice for the previous conversation.  Thus I dont think we need to pull the tapes for the conversation he and I had unless it is for your own amusement.  Being that he realized he was wrong and appologized I wouldnt want to jeopardize any future realationship with LADWP over one instance with him as he has been okay in the past.  However you will need to still pull the tapes for Geirs conversation which occured somewhere between 16:00 and 17:30.  Thanks.
+=== MESSAGE id=giron-d/inbox/172
+Date: 2001-12-17T06:33:59-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_worldwide1@enron.com
+Subject: FROM RAYMOND BOWEN, JR., Exec. V.P., FINANCE & TREASURER
+--- own text ---
+To:		All Enron Employees
+
+From:	Raymond Bowen, Jr.
+		EVP, Finance & Treasurer
+
+Subject:	Update on Employee Expense Reimbursement
+
+
+Post-Petition Expenses
+
+Effective immediately, the processing of expense reimbursement for business expenses incurred by employees after Enron Corp.'s Chapter 11 filing (after December 2nd) has returned to normal.  Expenses will be reimbursed promptly upon submission.  Employees should conduct business travel in the ordinary course of business as approved by direct supervisors.  New travel and entertainment guidelines regarding business travel and other employee expenses will be forthcoming.  In the meantime, please use discretion as you incur expenses.  All expenditures should be made with consideration given to Enron's current financial situation.
+
+Pre-Petition Expenses
+
+We will immediately begin to reimburse pre-petition expenses for current and former employees (incurred prior to the December 2nd Chapter 11 filing) up to a maximum of $5,000.  We understand that a number of employees have pre-petition expenses in excess of $5,000.  However, under the first day orders of the bankruptcy court, there is a $15,000 allowance per employee for unpaid pre-petition compensation, benefits, and related employee expenses.  This $15,000 cap was imposed without input from Enron management and counsel.  We have sought clarification from the bankruptcy court to assure that this $15,000 cap does NOT include the reimbursement of medical, dental, or vision related expenses.
+
+We have commenced a manual review of every individual with pending pre-petition expenses in excess of $5,000.  Even prior to clarification from the court regarding the medical/dental/vision expense issue, we will begin to reimburse pre-petition expenses in excess of $5,000 and up to $15,000 as soon as we can verify that the aggregate reimbursements to an individual employee have not exceeded the $15,000 cap.  Unfortunately, since this will be a manual process, it will take some time to work through.  Employees with pre-petition business expenses in excess of $5,000 can assist us with this manual review process by providing a brief email summary of their situation, including the total amount of pending pre-petition medical/dental/vision claims, to expensereport@enron.com.
+
+Thank you for your patience.
+=== MESSAGE id=lokay-m/sent_items/73
+Date: 2001-12-17T07:27:27-08:00 | From: michelle.lokay@enron.com | To: tdickers@westerngas.com, dennis.lee@enron.com
+Subject: RE: Transportation
+--- own text ---
+Approved.  The contract number will remain the same, #27785.  
+
+Dennis,
+Per conversation, same contract, volume, and rate for 1 additional day.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Terri Dickerson [mailto:TDICKERS@westerngas.com]
+Sent: Monday, December 17, 2001 9:24 AM
+To: Lokay, Michelle
+Subject: Transportation
+
+
+Michelle:  This is a request to extend our transportation agreement for one more day through December 18 at the agreed upon $.08/MMBtu demand fee.  
+
+Could you let me know whether we can keep the same contract number or not.
+
+Thanks, Terri Dickerson
+=== MESSAGE id=lokay-m/sent_items/72
+Date: 2001-12-17T08:52:04-08:00 | From: michelle.lokay@enron.com | To: 'hitschel@enron.com, bhitschel@tesoropetroleum.com, jimboman@bigfoot.com
+Subject: Disney trip
+--- own text ---
+What do you think of this itinerary?  You guys would leave San Antonio and pick us up at Hobby for the same flight to Orlando.  On the return trip, we leave 1 1/2 hours before you, but you guys have a direct flight.  The trip is Friday through Saturday, for 8 nights.  The flights are getting more limited and have increased again!  Let's talk soon.
+
+http://www.iflyswa.com/cgi-bin/showOrPrice
+
+
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=giron-d/inbox/171
+Date: 2001-12-17T14:04:38-08:00 | From: no.address@enron.com | To: UNKNOWN
+Subject: ATTENTION: Changes in Remote Access
+--- own text ---
+Please be aware that remote connectivity into the  Enron network has changed, IPASS is no longer available. Remote Connectivity into Enron may be obtained by using the eConnect solution.  Authorization to use eConnect may be requested via the eRequest system (you will find a link to eRequest on http://itcentral.enron.com).
+
+Email is accessible from any computer with internet connectivity by logging into Outlook Web Access http:\\mail.enron.com with your NT login ID and password. Accessing OWA does not require an eConnect connection.
+
+Please direct all questions or concerns to the Resolution Center at 713-853-1411
+ETS customers should direct inquiries to the ETS Solution Center at 713-345-4745
+
+We appreciate your cooperation in advance
+=== MESSAGE id=williams-w3/sent_items/45
+Date: 2001-12-20T10:15:26-08:00 | From: bill.williams@enron.com | To: wjwilliams3@hotmail.com
+Subject: FW: ATTENTION: Changes in Remote Access
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	General Announcement/Corp/Enron@ENRON   On Behalf Of Enron General Announcements@ENRON
+Sent:	Monday, December 17, 2001 2:05 PM
+To:	All Enron Worldwide@ENRON
+Subject:	ATTENTION: Changes in Remote Access
+
+
+Please be aware that remote connectivity into the  Enron network has changed, IPASS is no longer available. Remote Connectivity into Enron may be obtained by using the eConnect solution.  Authorization to use eConnect may be requested via the eRequest system (you will find a link to eRequest on http://itcentral.enron.com).
+
+Email is accessible from any computer with internet connectivity by logging into Outlook Web Access http:\\mail.enron.com with your NT login ID and password. Accessing OWA does not require an eConnect connection.
+
+Please direct all questions or concerns to the Resolution Center at 713-853-1411
+ETS customers should direct inquiries to the ETS Solution Center at 713-345-4745
+
+We appreciate your cooperation in advance
+=== MESSAGE id=giron-d/inbox/169
+Date: 2001-12-19T10:47:23-08:00 | From: carole.frank@enron.com | To: jay.reitmeyer@enron.com, frank.ermis@enron.com, mark.smith@enron.com, p..south@enron.com, barry.tycholiz@enron.com (+20 more)
+Subject: FW: Wishing you well
+--- own text ---
+As some of you might already know, I resigned today.  I feel fortunate and blessed to have had this experience here at Enron.  Not only have I learned a tremendous amount, but I also have met some very talented and unique people.  I am not 100% sure what I will do at this point, but I will probably be heading up to NYC in January.  I feel sad to end this chapter, yet excited as I begin a new one in my life.  
+
+As always, it has been a pleasure working with you!  Keep in touch.  I will be interested to see what happens.
+
+Carole C. Frank
+Enron Net Works
+
+713.345.3960 work
+713.446.9307 cell
+713.467.3860 home
+carole_frank@excite.com
+=== MESSAGE id=giron-d/inbox/304
+Date: 2001-12-19T14:47:11-08:00 | From: brent4king@hotmail.com | To: doug@cont-casing.com, jconlee@tradecast.com, popekent@sbcglobal.net, melia.haynes@wwireless.com, mikedickey@snpump.com (+3 more)
+Subject: Humor
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+>
+>Osama bin Laden walks into the cave where his wife is.  She slaps the shit
+>out of him.  She then berates him as being stupid.  "How could you attack
+>the Americans?" she says.  "We now live in a cave and are bombed
+>continuously.  You are the world's stupidest person."
+>
+>Dejected, he decides to go for a walk to help him think.  As he passes one
+>of his bodyguards, the bodyguard slaps him in the back of the head.  "You
+>are the world's dumbest person.  You attack the strongest country on earth
+>and then expect them to not retaliate.  What an idiot."  This gets Osama
+>down.  From his wife he has come to expect this sort of obuse, but from one
+>of his on men, he begins to doubt himself.
+>
+>He goes into his private cave to consult with the Magic Mirror.  This
+>mirror has solved a lot of problems for him in the past, and he is sure
+>that it will help him clear up any doubts.  "Oh, Magic Mirror, hear me, and
+>answer my question.  Am I the stupidest man on earth?"
+>
+>Later, Osama is seen by one of his advisors with a broad smile on his face.
+>He asks Osama, "Master, why are you so happy?"
+>
+>Osama replies, "I am not the stupidest man on earth.  The Magic Mirror has
+>told me.  But I do have a question.  Who is Mack Brown?"
+>
+
+
+_________________________________________________________________
+Join the world's largest e-mail service with MSN Hotmail.
+http://www.hotmail.com
+=== MESSAGE id=lokay-m/sent_items/70
+Date: 2001-12-20T05:38:33-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: FROM CINDY OLSON, COMMUNITY RELATIONS: Discount Tickets to The Nutcracker
+--- own text ---
+Do you want to go?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Enron General Announcements  
+Sent:	Wednesday, December 19, 2001 5:03 PM
+To:	DL-GA-all_enron_houston_employees
+Subject:	FROM CINDY OLSON, COMMUNITY RELATIONS:  Discount Tickets to The Nutcracker
+
+
+Dear Enron Employee:
+
+Houston Ballet is presenting The Nutcracker through Sunday, December 30.  The production has been hailed by the Houston chronicle as "the crown jewel of holiday entertainment," and is a perfect introduction to the world of ballet for families and audiences of all ages.  Enron has been a long-time supporter of the Ballet, and we would like to thank you with a special invitation from Houston Ballet and TicketMaster for discount tickets to The Nutcracker.
+
+Click on the following links below to receive a 25% discount on tickets to any of the selected performances of The Nutcracker.
+
+To place your order, click on the link below to choose your day and time.  When requesting your tickets, you may choose from best available seats or a specific section, however, all ticket prices may not be available.  Ticketmaster service and handling charges will apply to your order.
+
+Your company code is: NUT1.
+
+Happy Holidays and enjoy Houston Ballet.
+
+Performance Dates and Times:
+
+Wednesday, December 26 at 7:30pm
+https://ticketing.ticketmaster.com/cgi/purchasePage.asp?event_id=C003345C3DE86FB&event_code=EHL1226
+
+Thursday, December 27 at 7:30pm
+https://ticketing.ticketmaster.com/cgi/purchasePage.asp?event_id=C003345D10FB243&event_code=EHL1227
+
+Satur
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/44
+Date: 2001-12-20T10:30:50-08:00 | From: bill.williams@enron.com | To: sjoymccann@hotmail.com
+Subject: Still here.
+--- own text ---
+Steph,
+
+Good morning! How are you doing? It seems like I haven't seen you or Scott forever. Things are going well here in Portland. The bankruptcy of Enron has been a bit rough, but I am optimistic that the auction on January 11th will see the trading portion of our business bought out by a credit-worthy entity. If we are bought out, we should be back up and running by early spring. Right now, I am just working on systems upgrades and trying to learn as much as I can so we are ready to rip when we have credit again. Portland has been fun the past couple weeks, there are a few new clubs and living downtown continues to be a blast. I enjoy being able to walk everywhere and being downtown has really aided the Christmas shopping. I haven't been up to Seattle in a long time but I need to get up there. I am thinking about coming up for New Year's... any good ideas?
+ 
+Anyway, hope you are doing well and are all ready for the holidays.
+Take care,
+
+Bill
+=== MESSAGE id=lokay-m/sent_items/69
+Date: 2001-12-20T11:13:04-08:00 | From: michelle.lokay@enron.com | To: laura.giambrone@enron.com
+Subject: RE: cash in
+--- own text ---
+Yes.  Kim Richards with Williams confirmed this morning.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giambrone, Laura  
+Sent:	Thursday, December 20, 2001 1:01 PM
+To:	Lokay, Michelle
+Subject:	FW: cash in
+
+Michelle,
+This is the imbalance you were talking about...right?
+
+ -----Original Message-----
+From: 	Hanagriff, Richard  
+Sent:	Thursday, December 20, 2001 12:59 PM
+To:	Kleb, Steve; Moseley, Debbie; Fancler, Dan
+Cc:	Dietz, Rick; Giambrone, Laura
+Subject:	cash in
+
+We will be receiving $267,701 from Williams Field Services on 12/24/01 for payment of their cummulative imbalance volume at 11/30/01 -   contract 21823.
+=== MESSAGE id=lokay-m/sent_items/68
+Date: 2001-12-21T08:47:50-08:00 | From: michelle.lokay@enron.com | To: tracy.geaccone@enron.com, paul.cherry@enron.com, steve.kleb@enron.com
+Subject: FW: cash in
+--- own text ---
+This is the wire transfer that I have been looking for since last week.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hanagriff, Richard  
+Sent:	Thursday, December 20, 2001 12:59 PM
+To:	Kleb, Steve; Moseley, Debbie; Fancler, Dan
+Cc:	Dietz, Rick; Giambrone, Laura
+Subject:	cash in
+
+We will be receiving $267,701 from Williams Field Services on 12/24/01 for payment of their cummulative imbalance volume at 11/30/01 -   contract 21823.
+=== MESSAGE id=williams-w3/sent_items/43
+Date: 2001-12-20T11:55:38-08:00 | From: bill.williams@enron.com | To: stewart.rosman@enron.com, paul.choi@enron.com
+Subject: Montana Power Corp and other Real-Time customers.
+--- own text ---
+Stewart and Paul,
+
+I have heard that MPC has contracted with Avista to do their load balancing. Has anyone contacted MPC to discuss continuing or renewing our relationship with them in the future. MPC is likely month-to-month with Avista as they were with us. Has there been any progress with EPE? What are your expectations for retaining them? Of all our service customers these would be the only two I am truly concerned about getting back. I think we have seen significant revenue from both, more because of the information they provide then because of the fee structures. Please let me know if you have any questions, or if there is anything I can do to assist.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/168
+Date: 2001-12-20T13:52:18-08:00 | From: chairman.enron@enron.com | To: dl-ga-all_enron_worldwide1@enron.com
+Subject: Bankruptcy Management Committee
+--- own text ---
+In an effort to better organize the activities and minimize the expenses related to the Chapter 11 filing, we have formed the Bankruptcy Management Committee.  There are many outside firms representing multiple parties that will be requesting, among other things, certain tasks to be performed, filings with the bankruptcy court, financial analysis and general business information.  To ensure these activities are coordinated, the Bankruptcy Management Committee will now be responsible for overseeing this process.  The following is a list of some of the parties that may contact you directly.  If anyone from these firms, or other firms, contacts you related to the bankruptcy, please notify a member of the committee to ensure the efforts are coordinated.  All outside firms will be requested to notify a member of the committee prior to contacting other Enron personnel or outside parties, including the court and Creditors' Committee.
+
+	Firm						Relationship
+
+	Bankruptcy court (i.e. motions, etc.)		
+	Creditors' Committee
+	U.S. Trustee
+	Ernst & Young					Accountants for the Creditor's Committee
+	Houlihan, Lokey, Howard & Zukin		Financial advisors for the Creditors' Committee
+Blackstone					Financial advisors for Enron
+Batchelder and Partners				Financial advisors for Enron
+Weil, Gotshal and Manges			Bankruptcy attorneys for Enron
+Milbank Tweed					Attorneys for the Creditors' Committee
+Andrews and Kurth				Attorneys for Enron Corp
+
+
+
+The following are the members of the Bankruptcy Management Committee:
+
+Ray Bowen - Chairman
+Bob Butts
+Jim Fallon
+Dave Glassford
+Dave Gorte
+Mark Muller
+Julia Murray
+Lou Stoler
+
+Initially, this committee will meet on a daily basis to organize all the bankruptcy related activities as well as to prioritize requests going to the Creditors' Committee and the court.  It is extremely important that the company provides accurate and timely information to the court, the Creditors' Committee and their advisors.  Accordingly, we request the assistance of all employees and outside firms in coordinating the bankruptcy efforts with this newly formed committee.

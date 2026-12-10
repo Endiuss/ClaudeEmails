@@ -1,0 +1,964 @@
+=== MESSAGE id=farmer-d/logistics/1457
+Date: 2000-10-17T08:56:00-07:00 | From: julie.meyers@enron.com | To: daren.farmer@enron.com
+Subject: Re: meter 5892 South Katy Gas Unit 2- Allocation
+--- own text ---
+no, it was a GTC Firm.  You will need to create a new deal.
+
+Julie
+
+
+
+
+
+Daren J Farmer
+10/17/2000 02:32 PM
+To: Julie Meyers/HOU/ECT@ECT
+cc:  
+Subject: meter 5892 South Katy Gas Unit 2- Allocation
+
+JM, 
+
+Is the contract for this deal still valid?  I want to roll the deal for Sep 
+and Oct.
+
+D
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 10/17/2000 
+02:29 PM ---------------------------
+
+
+Mark McCoy@ENRON
+10/17/2000 01:34 PM
+To: Daren J Farmer/HOU/ECT@ECT
+cc:  
+Subject: meter 5892 South Katy Gas Unit 2- Allocation
+
+Daren---
+
+I need some help with meter 5892 for September 00 due to a feedback error.  
+Deal 133196 (purchase from Duke on gathering contract) is erroring out due to 
+it's expiration date of 8/31/00......however it still showed up in POPS (w/o 
+a nom) on 9/1.  Volume management allocated volume to it according to the 
+allocation statement.  Should this deal be extended?  I noticed it is not out 
+there for October either.  I have the feedback error sheet & allocation if 
+you want to see them.
+
+Let me know,
+
+Mark
+x33396
+
+
+p.s. Fred Boas said you used to handle this and you were very wise in the art 
+of allocation......so I am expecting big results Grasshopper!
+=== MESSAGE id=giron-d/sent/790
+Date: 2000-10-17T07:25:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Re: PRC
+--- own text ---
+Jeff,
+If we give these reviews in late Jan or Feb of next year, I think I could 
+review Chris, Jason, Anne, and Jennifer.  I don't think I should review Dawn, 
+Greg, or Kim.  Although, if I were in their shoes, I would want you involved 
+in some capacity.  What do you think?
+
+DG    3-9573
+
+
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/17/2000 01:57 PM
+	
+
+To: William Kelly/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc:  
+Subject: PRC
+
+Don't forget to send me the names of the people that you intend on reviewing.
+
+Thanks
+=== MESSAGE id=giron-d/sent/580
+Date: 2000-10-17T08:20:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Postid file modification
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/17/2000 
+03:20 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Kam Keiser                           10/17/2000 03:06 PM
+	
+
+To: David Baumbach/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, William 
+Kelly/HOU/ECT@ECT
+cc:  
+Subject: Postid file modification
+
+This is a modification of the old file.  If you had the same book and 
+portfolio code for more than one book (ex. GG) it will pull in all GG 
+post-id's.  
+This one requires a comment in all post-id's to pull in only those. 
+
+
+
+---------------------- Forwarded by Kam Keiser/HOU/ECT on 10/17/2000 03:02 PM 
+---------------------------
+
+
+Greg Couch
+10/17/2000 02:41 PM
+To: Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: Postid file modification
+
+Kam,
+
+See if this works like you want.  If so, pass it along if you think others 
+can benefit.
+
+Let me know if you have questions.
+
+Greg
+=== MESSAGE id=farmer-d/logistics/1458
+Date: 2000-10-18T01:37:00-07:00 | From: mark.mccoy@enron.com | To: danny.conner@enron.com, daren.farmer@enron.com
+Subject: Feedback error for Meter 985892
+--- own text ---
+Danny--
+
+It looks like deal 133196 (purchase from Duke) at meter 5892 South Katy Gas 
+Unit#2 needs to be renegotiated.  The deal expired 8/31/00, and they are 
+allocating the gas to us for September.  Let me know as soon as you can so we 
+can make sure the gas is allocated correctly for September, and so it can set 
+it up for October if need be.
+
+Thanks,
+Mark
+x33396
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Mark McCoy/Corp/Enron on 10/18/2000 08:29 
+AM ---------------------------
+
+
+Mark McCoy
+10/18/2000 08:30 AM
+To: Sherlyn Schumack/HOU/ECT@ECT, Fred Boas/HOU/ECT@ECT, Karen 
+Lindley/Corp/Enron@ENRON
+cc: Pat Clynes/Corp/Enron@ENRON, Rita Wynne/HOU/ECT@ECT 
+
+Subject: Feedback error for Meter 985892
+
+I spoke with Daren Farmer re: deal 133196 that expired 8/31/00 at meter 
+985892, and he said the deal needs to be renegotiated in order for us to 
+agree to buy that gas that is being allocated to us (volume of 4,098 MMBtu 
+for Sept on gathering contract).  Unfortunately, Danny Conner handles this 
+deal and he is out this week.  Daren said to wait until he gets back next 
+week before we do anything with it.  
+
+Thanks,
+Mark
+x33396
+
+---------------------- Forwarded by Mark McCoy/Corp/Enron on 10/18/2000 08:16 
+AM ---------------------------
+   
+	
+	
+	From:  Sherlyn Schumack @ ECT                           10/17/2000 08:18 AM
+	
+
+To: Rita Wynne/HOU/ECT@ECT, Fred Boas/HOU/ECT@ECT, Katherine 
+Benedict/HOU/ECT@ECT, Anita Luong/HOU/ECT@ECT, Tom Acton/Corp/Enron@ENRON, 
+Pat Clynes/Corp/Enron@ENRON, Bob M Hall/NA/Enron@Enron, Karen 
+Lindley/Corp/Enron@ENRON, Aimee Lannou/HOU/ECT@ECT, Carlos J 
+Rodriguez/HOU/ECT@ECT, Robert Cotten/HOU/ECT@ECT, Mary 
+Poorman/NA/Enron@Enron, Susan Hadix/NA/Enron@Enron, Mark 
+McCoy/Corp/Enron@Enron, Eddie Janzen/NA/Enron@Enron, Jackie Young/HOU/ECT@ECT
+cc:  
+
+Subject: Feedback errors
+
+
+These are deals that were on the monitor as of 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/578
+Date: 2000-10-18T01:54:00-07:00 | From: darron.giron@enron.com | To: william.kasemervisz@enron.com
+Subject: Re: TDS Security
+--- own text ---
+Put me down as primary with no secondary contact.  Thanks.]
+
+DG    3-9573
+
+
+
+
+William E Kasemervisz
+10/17/2000 06:46 PM
+To: Kam Keiser/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc:  
+Subject: TDS Security
+
+As you know I am moving to Global Products Risk Management soon.  As part of 
+my delegation of duties I will be passing the TDS security on to the Enron 
+Security group and your groups.
+
+Currently I get all SRRS requests to approve     - This is what I need 
+someone from your group to do.
+Then I setup the user in TDS with the correct Book access  - This is what 
+security will do.
+
+I would like a primary & secondary individual to be set up for approving SRRS 
+request from each desk.  If you do not provide me with 2 names - you will be 
+listed as the primary.
+ 
+My initial meeting with Security is tomorrow morning. 
+
+Bill
+x5-7579
+=== MESSAGE id=giron-d/sent/579
+Date: 2000-10-18T01:54:00-07:00 | From: darron.giron@enron.com | To: cgiron@mindspring.com, smmayers@earthlink.net, dawn.kenne@enron.com, phillip.love@enron.com, b.palmer@enron.com (+2 more)
+Subject: Fw: Firestone
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/18/2000 
+08:49 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 10/18/2000 08:16:00 AM
+To: "Stan & Katie Wright" <stanchas@aol.com>, "Stacy Warren" 
+<swarre02@coair.com>, "Sheri Thomas" <Sheri.Thomas@enron.com>, "Rochelle 
+Smith" <rochelle@waterengineers.com>, "Rick Couvillon" 
+<julierickcouv@hotmail.com>, "Raymond Paterson" <ray_paterson@hotmail.com>, 
+"Randy Howes" <rhowes@manistee-isd.k12.mi.us>, "Mom&Dad\(Lake\) \(E-mail\)" 
+<rjones@mcia.com>, "Nicol, Gary" <nicolg@bp.com>, "Lori Horrocks" 
+<loroks@yahoo.com>, "Len" <bigusdickus70@hotmail.com>, "KRISTI GIRON" 
+<KRISTI.GIRON@cfisd.net>, "John Schmitz" <jschm@telxon.com>, "Jim Miller" 
+<jraggie1@pdq.net>, "Jim Henness \(E-mail\)" <jhennes@c2i2.com>, "Diego 
+Gotthelf" <dygotthelf@hotmail.com>, "Debbie Hall" <gmind@icsi.net>, "Darron C 
+Giron" <Darron.C.Giron@enron.com>
+cc:  
+Subject: Fw: Firestone
+
+
+
+----- Original Message -----
+From: "Gregor, Lynn C" <GregorLC@bp.com>
+To: "AlB (E-mail)" <abelanger@PSP.com>; "'AndrewWilliamson@aec. ca'
+(E-mail)" <AndrewWilliamson@aec.ca>; "Haverkamp, David S" <HaverkDS@bp.com>;
+"'Holly' (E-mail)" <hollyw@email.msn.com>; "OLIVER, JOHN J"
+<john_j_oliver@amoco.com>; "'Pinko' (E-mail)" <belliott@texas.net>; "Pedro.
+Elio@transredes. com (E-mail)" <Pedro.Elio@transredes.com>; "raymond.
+paterson@dfait-maeci. gc. ca (E-mail)" <raymond.paterson@dfait-maeci.gc.ca>;
+"TJ (E-mail)" <jens_thomassen@hotmail.com>
+Sent: Wedne
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/1459
+Date: 2000-10-18T02:15:00-07:00 | From: heather.choate@enron.com | To: heather.choate@enron.com, diane.cook@enron.com, alex.saldana@enron.com, robert.superty@enron.com, brandee.jackson@enron.com (+64 more)
+Subject: Assistant - Realignment of duties
+--- own text ---
+Effective immediately, I am pleased to announce a realignment of 
+Administrative support for the Gas Logistics, Unify and Electronic
+   Commerce Groups.  We have officially hired Brandee Jackson as a new member 
+of our Admin Team, enabling us to provide 
+   more hands on support across all of our groups.  
+
+   That being said, our administrative support responsibilities are as 
+follows:  
+
+   Heather Choate  Alex Saldana      Brandee Jackson
+   Bob Hall   Central Gas Logistics - George Smith   West Gas Logistics - 
+Randy Gay
+   Bob Superty   NorthEast Gas Logistics  - Victor LaMadrid  Texas Gas 
+Logistics - Pat Clynes/Daren Farmer
+   Kathryn Bussell  SouthEast Gas Logisitcs - Ed Terry   Electronic Commerce 
+- Donna Greif
+        Diane Cook      Unify - Donna Greif 
+           
+  This realignment will enable the assistants to provide more comprehensive 
+and responsive support for both the day to day 
+  business needs and special projects.  Please remember that your assistant 
+is your primary support person!  Please utilize 
+  her for all of your administrative needs.  This is critical to the overall 
+desire to provide the most effective service and cost
+  efficient support for the entire team.
+            
+  Alex and Brandee will back each other up in their absences and will back me 
+up in my absence.  I will provide Alex and Brandee 
+  support on an as needed basis.  
+ 
+  Please call me if you have any questions about this new alignment.  
+
+  Thank you, 
+  Heather Choate, x33278
+=== MESSAGE id=farmer-d/logistics/1461
+Date: 2000-10-18T03:54:00-07:00 | From: david.baumbach@enron.com | To: daren.farmer@enron.com, kenny.soignet@enron.com, jim.schwieger@enron.com, troy.klussmann@enron.com, greg.whiting@enron.com
+Subject: WACOG for Sale to Cannon Winter 2000-01
+--- own text ---
+According to the contract the pricing of the gas we are selling back to 
+Cannon is a WACOG of what we bought it for this summer.  Here is the 
+calculation of the WACOG.  Let me know if there are any questions/comments.
+
+Dave
+=== MESSAGE id=giron-d/sent/576
+Date: 2000-10-18T04:18:00-07:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net, hollyw@email.msn.com, dawn.kenne@enron.com, smmayers@earthlink.net, mrichter@us.ibm.com (+2 more)
+Subject: FW: [Fwd: Fw: This says it all!!!]
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/18/2000 
+11:15 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  B Scott Palmer                           10/18/2000 11:06 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: FW: [Fwd: Fw: This says it all!!!]
+
+
+---------------------- Forwarded by B Scott Palmer/HOU/ECT on 10/18/2000 
+09:43 AM ---------------------------
+
+
+"Palmer, John T" <PalmeJT@ch.etn.com> on 10/17/2000 08:45:45 AM
+To: "'B Scott Palmer'" <B.Scott.Palmer@enron.com>
+cc:  
+Subject: FW: [Fwd: Fw: This says it all!!!]
+
+
+
+
+John T. Palmer
+IT Manager - Milwaukee
+Eaton Corporation - Navy Controls Division
+Office (414) 449-7227
+Adnet 434-7227
+Cell Phone 414-759-5918 (new)
+johntpalmer@eaton.com
+
+
+-----Original Message-----
+From: ROY CAPPS [mailto:BUS3.CAPPS@MEMO.VOLVO.COM]
+Sent: Tuesday, October 17, 2000 8:40 AM
+To: BARBLPHILLIPS@HOTMAIL.COM; BUFFYB1@prodigy.net;
+HEYLUCI54@HOTMAIL.COM; Craig_Dean@URSCorp.com;
+eric.bourque@defense.bombardier.com; JohnTPalmer@eaton.com;
+JUDITH_TANSEY@EXCHANGE.BMC.COM; matt40@prodigy.net
+Subject: [Fwd: Fw: This says it all!!!]
+
+
+--- Received from BUS3.CAPPS ROY CAPPS                      00-10-17 09:40
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------
+
+
+Subject: [Fwd: Fw: This says it all!!!]
+
+---- 00-10-17 09:40 ---- Sent to
+--------------------------------------------
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/575
+Date: 2000-10-18T06:00:00-07:00 | From: darron.giron@enron.com | To: jeremy.wong@enron.com
+Subject: Index Book Move
+--- own text ---
+Jeremy,
+
+Currently, all of our index deals are in the FT-WEST book.  I would like to 
+move them all to the GD-NEW book.  I don't want to change any price or basis 
+portions of a deal currently in the FT-WEST book, only index.  Please let me 
+know if you can do this.  If you have any further questions, please call.  
+Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/574
+Date: 2000-10-19T01:24:00-07:00 | From: darron.giron@enron.com | To: sharon.smith@enron.com
+Subject: 08/00 West P&L
+--- own text ---
+Sharon,
+I have the support you requested.  I am at EB3262B.
+DG    3-9573
+=== MESSAGE id=giron-d/sent/573
+Date: 2000-10-19T01:42:00-07:00 | From: darron.giron@enron.com | To: jeremy.wong@enron.com
+Subject: New Curves
+--- own text ---
+Jeremy,
+I have added two curves in Publ Names:  WY/WELLHEAD and WY/MKTZONE.  They are 
+in curveview.  Please add them to Tagg.  Call me if you have any questions.  
+Thanks.
+DG    3-9573
+=== MESSAGE id=giron-d/sent/569
+Date: 2000-10-20T03:54:00-07:00 | From: darron.giron@enron.com | To: chris.walker@enron.com
+Subject: Re: New Curves
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/20/2000 
+10:54 AM ---------------------------
+From: Jeremy Wong on 10/19/2000 11:07 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: New Curves  
+
+
+Darron:
+
+Done.
+
+Jeremy
+x3-0573
+
+
+
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           10/19/2000 08:42 AM
+	
+
+To: Jeremy Wong/HOU/ECT@ECT
+cc:  
+Subject: New Curves
+
+Jeremy,
+I have added two curves in Publ Names:  WY/WELLHEAD and WY/MKTZONE.  They are 
+in curveview.  Please add them to Tagg.  Call me if you have any questions.  
+Thanks.
+DG    3-9573
+=== MESSAGE id=giron-d/sent/572
+Date: 2000-10-19T02:22:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com, kristi.giron@cfisd.net, hollyw@email.msn.com, sheri.thomas@enron.com
+Subject: (no subject) (fwd)
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/19/2000 
+09:21 AM ---------------------------
+
+
+Jackson Logan
+10/19/2000 09:17 AM
+To: Darron C Giron/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT
+cc:  
+Subject: (no subject) (fwd)
+
+
+---------------------- Forwarded by Jackson Logan/HOU/ECT on 10/19/2000 09:16 
+AM ---------------------------
+
+
+LtColby.H@att.net on 10/18/2000 07:04:29 PM
+To: ndpicou@yahoo.com (Dominique Picou)
+cc: cshi@dynegy.com (chad and kristin Shimaitis), lt_rody@hotmail.com (Dan 
+Rodenhaver), rightwingconsp@hotmail.com (monte fontenot), 
+erin_amini@yahoo.com (erin amini), bk4056@aol.com (stick), 
+soleckibj@earthlink.com (solecki), andy@shagory.com (shags), 
+ryaf@softchoice.com (ryano), eyestreet@aol.com (monkeylove), 
+jlogan3@enron.com (logan), jennjanes@excite.com (Jenn&Elias), 
+clanforbes@aol.com (forbes), jknight@knightrealestate.com (bunghole), 
+michaelbourquin@msn.com (bourquin), mark.l.aubin@arthurandersen.com (aubin) 
+Subject: (no subject) (fwd)
+
+
+
+----------------------  Forwarded Message:  ---------------------
+From:    Nativador@aol.com
+To:      comstars@texas.net, SOCOMOCO@aol.com, ltcolby.h@att.net, 
+CLANFORBES@aol.com, reggieball@cox-internet.com
+Subject: (no subject)
+Date:    Tue, 17 Oct 2000 21:11:06 EDT
+
+
+ > A middle-aged guy is out to dinner with his wife to celebrate her 40th
+> birthday. He says, "So what would you like, Sherry? A Jaguar?A sable
+> coat?
+> A diamond necklace?"
+>
+> She says, "I want a divorce."
+>
+> He says, "I wasn
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/571
+Date: 2000-10-19T02:37:00-07:00 | From: darron.giron@enron.com | To: doug.nelson@enron.com, lisa.valderrama@enron.com
+Subject: Re: OA Analysis
+--- own text ---
+Doug,
+The Sitara numbers for both of these deals are in the comments section of 
+each deal in Tagg.  Do you have access to Tagg Deal Capture?  The Sitara 
+numbers are 344737 (NS3520) and 344952&343785 (NS4159).  If you don't know 
+where to look for these, let me know.  They were both available in the 
+systems.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+Doug Nelson@ENRON
+10/19/2000 09:20 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc: Lisa Valderrama/HOU/ECT@ECT 
+Subject: OA Analysis
+
+Darron,
+
+I have two TAGG #'s for which I need the associated SITARA #'s.
+This relates to Duke Energy Trading & Marketing, LLC., 8/00 sales.
+
+ 1.  NS3520.1
+ 2.  NS4159.1
+
+Thanks for your help.
+Doug
+3-0560
+=== MESSAGE id=farmer-d/logistics/1463
+Date: 2000-10-19T06:42:00-07:00 | From: ami.chokshi@enron.com | To: hector.mcloughlin@enron.com, janet.paz@enron.com, david.baumbach@enron.com, daren.farmer@enron.com
+Subject: Re: Ami Chokshi Resigns
+--- own text ---
+I have an exit interview scheduled for 2pm on Fri. Is there any way we can 
+make the interview a little later in the afternoon, so I can have most of the 
+afternoon to train my replacement.
+
+Thanks,
+Ami
+
+
+   
+	
+	
+	From:  Hector McLoughlin                           10/17/2000 04:54 PM
+	
+
+To: David Baumbach/HOU/ECT@ECT, Ami Chokshi/Corp/Enron@ENRON
+cc: Janet De La Paz/HR/Corp/Enron@ENRON, Francisco deJesus/NA/Enron@ENRON, 
+AnneMarie Allex/NA/Enron@Enron 
+
+Subject: Re: Ami Chokshi Resigns  
+
+Ami and David, 
+Either Frank or AnneMarie will conduct your exit interview on Friday.    
+Janet De La Paz will set up the exit interview time and place.    
+Sorry to hear that you are leaving.   Stop by before you go.  
+hgm
+
+
+   
+	Enron Capital Management
+	
+	From:  David Baumbach @ ECT                           10/17/2000 02:16 PM
+	
+
+To: Hector McLoughlin/Corp/Enron@Enron
+cc: Sally Beck/HOU/ECT@ECT, Thomas A Martin/HOU/ECT@ECT 
+
+Subject: Ami Chokshi Resigns
+
+Ami has decided to resign from her present position.  Her reason is that she 
+wants a change in atmosphere/scenery.  She has decided to pick up and move to 
+San Francisco.  She does not a job lined up and Tom Martin has agreed to let 
+her stay until Friday, October 20.
+
+Hector, let me and Ami know more about the time/location of the exit 
+interviews.  Also, if there is something else you need from me in this 
+process, please let me know.
+
+David Baumbach
+=== MESSAGE id=farmer-d/logistics/1464
+Date: 2000-10-19T07:53:00-07:00 | From: romeo.d'souza@enron.com | To: pat.clynes@enron.com, anita.patton@enron.com, clem.cernosek@enron.com, michael.eiben@enron.com, dave.nommensen@enron.com (+4 more)
+Subject: POPS Production downtime request
+--- own text ---
+The POPS Production database server will be down over the weekend for a 3 
+hour period
+for memory upgrade. Please let me know if there is a preferred 3hr window, if 
+there is
+no problem with y'all,  can we will request the maintenance  between 12-3pm 
+Saturday 10/21/00.
+
+I'll inform y'all of the actual timeframe once its finalized, since there are 
+other systems
+running on that server.
+
+thanks
+Romeo
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Romeo D'Souza/HOU/ECT on 10/19/2000 02:47 
+PM ---------------------------
+From: Neil Leininger@ENRON on 10/19/2000 02:01 PM
+To: Christine Pham/HOU/ECT@ECT, Romeo D'Souza/HOU/ECT@ECT
+cc:  
+Subject: downtime request
+
+FYI
+---------------------- Forwarded by Neil Leininger/NA/Enron on 10/19/2000 
+02:02 PM ---------------------------
+
+
+Malcolm.Wells@enron.com on 10/19/2000 01:54:49 PM
+To: dba@enron.com
+cc:  
+
+Subject: downtime request
+
+
+The UNIX Infrastructure team  would like to request downtime on system
+'aurora' this weekend.  The system has 2 faulty memory simms that we need
+to replace BEFORE they cause a problem.  We are requesting 3 hours to
+perform the memory replacement.  The following databases would be effected:
+
+eqtprod
+dcfprod
+popprod
+trdprod
+semprod
+sitprod2
+infprd53
+
+Please let me know if/when we can have time for this maintenance.
+=== MESSAGE id=farmer-d/logistics/1465
+Date: 2000-10-19T09:18:00-07:00 | From: hector.mcloughlin@enron.com | To: bob.hall@enron.com, mary.solmonson@enron.com, brenda.herod@enron.com, james.scribner@enron.com, eugenio.perez@enron.com (+57 more)
+Subject: Additional Recruiting
+--- own text ---
+I'm happy to introduce Molly Magee as the newest addition to the EOPS 
+Recruiting Team.      Toni and Molly have divided their recruiting duties 
+along separate job functions.     Please review the information below and 
+direct your staffing requests to either Toni or Molly depending on your job 
+needs. 
+
+Toni Graham - Accounting, Risk and Confirmation/Settlements positions (or 
+openings requiring a similar skill set of this candidate pool)
+ 
+Molly Magee - Logistics, Global Data Management, Research, Legal, Competitive 
+Analysis, Contract Administration and Other positions (or openings requiring 
+a similar skill set of this candidate pool)
+
+Thanks for your assistance, 
+hgm
+=== MESSAGE id=giron-d/sent/570
+Date: 2000-10-20T02:30:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com
+Subject: official post id
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/20/2000 
+09:30 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Victor Guggenheim                           10/20/2000 08:58 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: official post id
+=== MESSAGE id=farmer-d/logistics/1467
+Date: 2000-10-20T05:15:00-07:00 | From: elsa.villarreal@enron.com | To: daren.farmer@enron.com
+Subject: REVISION - Forest Oil's NOVEMBER 2000 Gas Volumes
+--- own text ---
+FYI
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Elsa Villarreal/HOU/ECT on 10/20/2000 
+12:15 PM ---------------------------
+From: Joan Quick on 10/19/2000 04:45 PM
+To: Mary Poorman/NA/Enron@Enron, Jackie Young/HOU/ECT@ECT
+cc: Elsa Villarreal/HOU/ECT@ECT 
+Subject: REVISION - Forest Oil's NOVEMBER 2000 Gas Volumes
+
+
+There has been a change for the Katy Plant.  First of the month nom is now 
+expected to be 5,479 MMBtu/d.  per linda, 10/19 am.
+
+
+---------------------- Forwarded by Joan Quick/HOU/ECT on 10/19/2000 04:43 PM 
+---------------------------
+From: Joan M Quick on 10/18/2000 10:47 AM
+Sent by: Joan Quick
+To: Mary Poorman/NA/Enron@Enron, Jackie Young/HOU/ECT@ECT
+cc: Elsa Villarreal/HOU/ECT@ECT 
+Subject: Forest Oil's NOVEMBER 2000 Gas Volumes
+
+
+
+Below are Forest's first of the month noms:
+
+
+DELIVERY POINT     MMBTU/D
+MCALLEN RANCH      4,495
+KATY PLANT         6,574 [termed up for Nov - Mar]
+
+PER JOHN KJELMYR, 10/18 am.
+=== MESSAGE id=giron-d/sent/568
+Date: 2000-10-20T06:03:00-07:00 | From: darron.giron@enron.com | To: jeremy.wong@enron.com
+Subject: MiniBook Access
+--- own text ---
+Jeremy,
+I need to have access to calc all books on a minibook level.  Please let me 
+know if you need any further information.  Also, how my proposed index book 
+move coming along?  Thanks.
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/20/2000 
+01:01 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/20/2000 11:25 AM
+	
+
+To: William Kelly/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Dutch 
+Quigley/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: Changing Deals
+
+Effective immediately,  if anyone changes any deal for any reason,  they need 
+to provide a minibook with a before and after of exactly what they did.  This 
+used to be a common courtesy,  but it looks like we need a stated policy in 
+place.  You guys will therefore have to get minibook access to calc all books 
+on a mini-book level from Jeremy.  Please let me know the timing Jeremy gives 
+for getting the appropriate people mini-book access as soon as possible.  It 
+is critical that we get this done right away.  I know that this is not a 
+one-sided issue.  No group is better or more important than any other group.  
+It is therefore important that we do a better job of communicating across 
+groups.
+
+Thanks,
+
+Jeff
+=== MESSAGE id=giron-d/sent/567
+Date: 2000-10-20T06:08:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Changing Deals
+--- own text ---
+We have some new procedures for changing deals that affect other books.  
+Please read and let me know if you have any further questions.  You don't 
+need to request minibook access individually.  I have, so if needed we can 
+run them on my machine.  Thanks.
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/20/2000 
+01:06 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/20/2000 11:25 AM
+	
+
+To: William Kelly/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Dutch 
+Quigley/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT
+cc:  
+Subject: Changing Deals
+
+Effective immediately,  if anyone changes any deal for any reason,  they need 
+to provide a minibook with a before and after of exactly what they did.  This 
+used to be a common courtesy,  but it looks like we need a stated policy in 
+place.  You guys will therefore have to get minibook access to calc all books 
+on a mini-book level from Jeremy.  Please let me know the timing Jeremy gives 
+for getting the appropriate people mini-book access as soon as possible.  It 
+is critical that we get this done right away.  I know that this is not a 
+one-sided issue.  No group is better or more important than any other group.  
+It is therefore important that we do a better job of communicating across 
+groups.
+
+Thanks,
+
+Jeff
+=== MESSAGE id=giron-d/sent/566
+Date: 2000-10-23T10:40:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Email
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/23/2000 
+05:40 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Kyle Etter                           10/23/2000 04:46 PM
+	
+
+To: Christopher Coffman/Corp/Enron@Enron, Nick Hiemstra/HOU/ECT@ECT, Reagan 
+Mathews/Enron Communications@Enron Communications, Jeff Coates/HOU/EES@EES, 
+Jay Reitmeyer/HOU/ECT@ECT, Eric Moon/HOU/ECT@ECT, James Simpson/HOU/ECT@ECT, 
+Erin A Rice/LON/ECT@ECT, Mark Friedman/HOU/ECT@ECT, Greg Couch/HOU/ECT@ECT, 
+Jeffrey C Gossett/HOU/ECT@ECT, Greg Martin/HOU/ECT@ECT, Chad 
+Landry/HOU/ECT@ECT, Stephen Plauche/Corp/Enron@Enron, Brent A 
+Price/HOU/ECT@ECT, David Oliver/LON/ECT@ECT, William Kelly/HOU/ECT@ECT, 
+Victor Guggenheim/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Scott L 
+PALMER/ENRON@enronxgate, David Baumbach/HOU/ECT@ECT, Susan M 
+Scott/HOU/ECT@ECT, Crystal Hyde/HOU/ECT@ECT, Kyle R Lilly/HOU/ECT@ECT, Dawn C 
+Kenne/HOU/ECT@ECT, Errol McLaughlin/Corp/Enron@ENRON, Kori Loibl/HOU/ECT@ECT, 
+John Griffith/Corp/Enron@Enron, Jackson Logan/HOU/ECT@ECT
+cc:  
+Subject: Email
+
+Here is my email address.  Email me if any of you will be in San Antonio.
+
+kyle_etter@hotmail.com
+
+Kyle
+=== MESSAGE id=giron-d/sent/426
+Date: 2000-12-04T04:29:00-08:00 | From: darron.giron@enron.com | To: bwallace@zahrsecurities.com
+Subject: Email
+--- own text ---
+I saw that about Mackovic - He's a good fit in the Pac10.  Who do you take in 
+the Orange Bowl?  FSU is -11.  That sure seems like alot of points.
+
+DG
+=== MESSAGE id=farmer-d/logistics/1468
+Date: 2000-10-24T02:04:00-07:00 | From: fred.boas@enron.com | To: aimee.lannou@enron.com, daren.farmer@enron.com, pat.clynes@enron.com, rita.wynne@enron.com, clem.cernosek@enron.com
+Subject: Write Off of Meter 74 Volumes
+--- own text ---
+Aimee:
+
+The volumes that we determined to be written off at this meter need to go 
+into MOPS.  Please get a copy of a formal letter that Clem has prepared for 
+other write-off's and send to Daren Farmer for approval .  Get Daren to put 
+the proper deal tickets in MOPS and then let me know how to path this gas.  I 
+will then set up accounting arrangements and get these volumes in the 
+System.  the months in question are November and December of 1999, February 
+2000, and June 2000.
+
+Do you think that we can get this accomplished by October 31, 2000?  If not, 
+please let me know a date when you think that we can get this resolved.
+
+Thanks,
+
+Fred
+=== MESSAGE id=giron-d/sent/565
+Date: 2000-10-24T03:15:00-07:00 | From: darron.giron@enron.com | To: jason.wolfe@enron.com, anne.bike@enron.com, chris.walker@enron.com, carole.frank@enron.com, jennifer.bagwell@enron.com
+Subject: Top Levels
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/24/2000 
+10:15 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jeffrey C Gossett                           10/24/2000 07:30 AM
+	
+
+To: Dutch Quigley/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT
+cc: Sally Beck/HOU/ECT@ECT, Bob M Hall/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, John J Lavorato/Corp/Enron@Enron 
+Subject: Top Levels
+
+If you are asked to top level any dollar amount for any reason by anyone,  
+John Lavorato needs to approve that top level before it can go into the 
+books.  Absolutely no exceptions.  Please forward this to all people in your 
+groups.
+
+Jeff
+=== MESSAGE id=farmer-d/logistics/1470
+Date: 2000-10-24T04:14:00-07:00 | From: pat.clynes@enron.com | To: sabrae.zajac@enron.com, daren.farmer@enron.com, gary.hanks@enron.com, lauri.allen@enron.com, edward.gottlob@enron.com (+1 more)
+Subject: El Paso imbalance
+--- own text ---
+El Paso is planning on giving the 238,000mmbtus back to HPL at Moss Bluff.
+This is scheduled to start on Thursday Oct. 26th.  El Paso still has not 
+indicated
+the daily volume yet.  More details will follow.   Thanks,  Pat
+=== MESSAGE id=giron-d/sent/564
+Date: 2000-10-24T05:35:00-07:00 | From: darron.giron@enron.com | To: burton.mcintyre@enron.com
+Subject: Chicago Books
+--- own text ---
+Burton,
+
+INTRA-EMWNSS1
+INTRA-EMWNSS2
+FT-IM-ENOV
+INTRA-ENOV
+TP-EMWNSS
+
+Call if you have any further questions.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/563
+Date: 2000-10-25T01:59:00-07:00 | From: darron.giron@enron.com | To: phillip.love@enron.com
+Subject: Re: It could happen!!!
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/25/2000 
+08:59 AM ---------------------------
+
+
+Dawn C Kenne
+10/24/2000 10:31 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: It could happen!!!
+
+Thought you would appreciate the "discussions" going on between Bass and 
+Landry.
+
+ENJOY!!!
+---------------------- Forwarded by Dawn C Kenne/HOU/ECT on 10/24/2000 10:33 
+AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Eric Bass                           10/24/2000 10:20 AM
+	
+
+To: Chad Landry/HOU/ECT@ECT
+cc: Matthew Lenhart/HOU/ECT@ECT, Christopher Coffman/Corp/Enron@Enron, 
+William Kelly/HOU/ECT@ECT, Kyle Etter/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, 
+Jay Reitmeyer/HOU/ECT@ECT, Jeff Coates/HOU/ECT@ECT, William 
+Keeney/HOU/ECT@ECT, Jeffrey C Gossett/HOU/ECT@ECT, John King/HOU/ECT@ECT, 
+Luis Mena/NA/Enron@Enron, Lisa Gillette/HOU/ECT@ECT, Susan M 
+Scott/HOU/ECT@ECT, Dawn C Kenne/HOU/ECT@ECT, Nick Hiemstra/HOU/ECT@ECT, 
+Benjamin Thomason/HOU/ECT@ECT, David Marks/HOU/ECT@ECT, Timothy 
+Blanchard/HOU/EES@EES 
+
+Subject: Re: It could happen!!!  
+
+I guess you just summed up the difference between our two programs - at Texas 
+we play for National Championships  at LSU you play to make the Sharpie 
+Independence bowl.  Yes we were rated in the top 10 at the beginning of the 
+year and yes we are rated #20 now.  You forget that we are only half way 
+through the season - we will be in the top 10 again before the year is out.  
+Where will LSU be?  Besides we 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/562
+Date: 2000-10-25T02:13:00-07:00 | From: darron.giron@enron.com | To: phillip.love@enron.com, kristi.giron@cfisd.net, greg.couch@enron.com, mark.ebert@broadwing.com, hollyw@email.msn.com
+Subject: Algore
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 10/25/2000 
+09:11 AM ---------------------------
+
+
+Dawn C Kenne
+10/25/2000 09:02 AM
+To: Jennifer Baer <jbaer1@maine.rr.com>, "Amanda Barnard" 
+<ajbarnard@houston.rr.com>, Pam B Boxx/HOU/ECT@ECT, PMDESMAR@earthlink.net, 
+maxnbev@wesnet.com (Max Fledderjohann), "garynkay" 
+<GARYWGARRETT@email.msn.com>, Darron C Giron/HOU/ECT@ECT, "B. Kenne" 
+<yona_edoda@yahoo.com> @ ENRON, plmichaud <plmichaud@pdq.net>, Eric 
+Wardle/HOU/ECT@ECT, Ed Zajicek <e.zajicek@pentasafe.com>, Sheri 
+Thomas/HOU/ECT@ECT, Jennifer Bagwell/NA/Enron@ENRON, Jason 
+Wolfe/NA/Enron@ENRON, Jeffrey C Gossett/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT
+cc:  
+Subject: Algore
+
+
+---------------------- Forwarded by Dawn C Kenne/HOU/ECT on 10/25/2000 09:00 
+AM ---------------------------
+
+
+"Bythewood, Richard" <rbythewood@txi.com> on 10/25/2000 08:51:32 AM
+To: "'Brad Baker'" <bbaker@mesh.net>, "'Brad Levy'" <brad_levy@compusa.com>, 
+"'Brendan O'Brien'" <brendano@crossmk.com>, "Michael, Chris" 
+<cmichael@txi.com>, "'Darrell Brown'" <dkbrown2@flash.net>, "'Dawn Wilson'" 
+<Dawn.C.Kenne@enron.com>, "'Fred Silva'" <silvauh60@aol.com>, "'Garrett 
+Goeters'" <garrett.goeters@compaq.com>, "'Gary Wilson'" 
+<R.Wilson@oracle.com>, "Spindler, Jenny" <jspindler@txi.com>, "'John 
+Belcher'" <johnbe@microsoft.com>, "'John Everett'" 
+<john_b_everett@email.mobil.com>, "'John Stefek'" <stefek@onramp.net>, 
+"'Karen Hendrix'" <karen.hendrix@biin.com>, "'Kevin Kalis'" 
+<kkalistx@hotmai
+[... quoted text truncated by ingest at 1500 characters ...]

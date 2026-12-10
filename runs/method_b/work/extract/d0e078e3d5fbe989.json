@@ -1,0 +1,18 @@
+{"batch_id": "d0e078e3d5fbe989",
+ "observations": [
+   {"label": "manual invoice adjustment", "message_id": "lokay-m/sent_items/45", "quote": "FYI - When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.", "signal": "manual_step"},
+   {"label": "manual invoice adjustment", "message_id": "lokay-m/sent_items/20", "quote": "ENA demand invoice will be adjusted for a capacity release credit of $56,700", "signal": "instance"},
+   {"label": "counterparty deal book move", "message_id": "giron-d/inbox/115", "quote": "Based on that list, here are some deals that need to be moved into the bankruptcy books.", "signal": "instance"},
+   {"label": "counterparty deal book move", "message_id": "giron-d/inbox/84", "quote": "Please move the following six counterparties from NG-Price to Bankruptcy. Please move only financial deals.", "signal": "handoff"},
+   {"label": "counterparty deal book move", "message_id": "giron-d/inbox/58", "quote": "The deals have been moved to ENA-FT-WT-SOCAL and retranslated successfully.", "signal": "instance"},
+   {"label": "deal list reconciliation", "message_id": "giron-d/inbox/95", "quote": "I am still waiting on a final list to cross reference with our calcs.", "signal": "stall"},
+   {"label": "system access request", "message_id": "giron-d/inbox/112", "quote": "Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics.", "signal": "instance"},
+   {"label": "system access request", "message_id": "giron-d/inbox/114", "quote": "I still need a list of people who need Netco Sitara access for the East and Central Regions.", "signal": "stall"},
+   {"label": "weekly capacity report", "message_id": "lokay-m/sent_items/40", "quote": "Transwestern's average deliveries to California were 854 MMBtu/d (78%), with San Juan lateral throughput at 844 MMBtu/d.", "signal": "instance"},
+   {"label": "data scrape outage", "message_id": "williams-w3/inbox/102", "quote": "I was not able to download HA finals from the ISO and finals were not created.", "signal": "stall"},
+   {"label": "data scrape outage", "message_id": "williams-w3/inbox/93", "quote": "When importing DA finals I received a \"Can't find Netscape Navigator\" error.", "signal": "stall"},
+   {"label": "shift schedule swap", "message_id": "williams-w3/inbox/95", "quote": "Traded 1/29 day shift for 2/1 night shift.", "signal": "instance"},
+   {"label": "deal entry booking", "message_id": "williams-w3/sent_items/16", "quote": "If you are still entering deals into Enpower for Jan 24 going forward, please use EPMI-WEST-PERFORMANCE for the trading desk.", "signal": "instance"},
+   {"label": "capacity posting bids", "message_id": "lokay-m/sent_items/39", "quote": "Can you guys review this posting prior to Tuesday morning?", "signal": "handoff"},
+   {"label": "misdirected payment correction", "message_id": "williams-w3/sent_items/12", "quote": "Apparently we cut them a check for $19,937.35 (or thereabouts).", "signal": "rework"}
+ ]}

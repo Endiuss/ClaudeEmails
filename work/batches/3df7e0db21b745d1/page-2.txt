@@ -1,0 +1,1480 @@
+=== MESSAGE id=farmer-d/logistics/934
+Date: 2000-03-21T06:50:00-08:00 | From: george.grant@enron.com | To: daren.farmer@enron.com, aimee.lannou@enron.com, kenny.soignet@enron.com
+Subject: Re: CILCO STORAGE
+--- own text ---
+Yes, they are taken care of. But in the future we need to devise some sort of 
+communication from Lisa Kinsey so if there
+is a change with Cilco, it is communicated to either you or me or Aimee or 
+Kenny or someone and it is reflected on our 
+withdrawal report. 
+
+GG
+
+
+
+
+
+Daren J Farmer
+03/21/2000 11:57 AM
+To: George Grant/HOU/ECT@ECT
+cc:  
+Subject: CILCO STORAGE
+
+George, 
+
+Are you looking into these variances?
+
+D
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 03/21/2000 
+11:56 AM ---------------------------
+KENNY J 
+SOIGNET        
+03/21/2000 08:58 AM
+
+To: Daren J Farmer/HOU/ECT@ECT, Aimee Lannou/HOU/ECT@ECT, George 
+Grant/HOU/ECT@ECT, Fred Boas/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT 
+Subject: CILCO STORAGE
+
+The Cilco volumes are different than the confirmed volumes to Cilco.  Please 
+review the attached the spreadsheets from Lisa Kinsey, the central desk 
+scheduler responsible for the Cilco account.  The biggest variance is in 
+January 2000.  Cilco withdrew 200,000 mmbtu's more than we booked @ bammel.  
+Please let me know the best way to correct the problem.  I suspect the 
+variance is showing up as a transport imbalance.  Also, the nomination for 
+the current month is 7,327 mmbtu instead of 7,000 mmbtu per day.  7,000 is 
+the volume delivered to Cilco after transport fuel.
+ 
+---------------------
+
+
+Lisa Kinsey
+03/21/2000 08:12 AM
+To: Kenny J Soignet/HOU/ECT@ECT
+cc:  
+Subject: CILCO STORAGE
+
+Kenny,
+Attached is the worksheet that I have been using to verify Cilco's storage 
+balance with Vonda Seckler from Cilco.  Let me know if you need anything 
+else.  
+
+
+
+Lisa Kinsey
+ext 37628
+=== MESSAGE id=farmer-d/logistics/925
+Date: 2000-03-21T01:04:00-08:00 | From: lauri.allen@enron.com | To: robert.lloyd@enron.com, tom.acton@enron.com, charlotte.hawkins@enron.com, daren.farmer@enron.com, pat.clynes@enron.com (+2 more)
+Subject: PG&E Texoma Volumes
+--- own text ---
+In reviewing some of the imbalance numbers, I discovered that Valero Texoma 
+(#71) BAV volumes have not fed into POPS since 3/14 causing an out of balance 
+at the meter in excess of 500,000mm month to date.  The more critical part of 
+this problem, however, is that POPS has fed 0 volumes back to Sitara on some 
+of the HPLC deals.  This means that these purchase volumes (expenses) have 
+not been picked up in Tom's P&L and are, instead, sitting in UA4.  To the 
+extent that the purchase prices vary from the UA4 value, the P&L may take a 
+hit when these actual volumes flow through.
+
+I realize that Kim is out and that you guys are stretched thin, however, a 
+problem of this magnitude needs to be addressed as soon as it's discovered.  
+Someone needs to be overriding the 0 volumes so that Sitara is receiving 
+correct information and the P&L is kept as accurate as possible.
+
+Please give me a call if you have any questions.
+=== MESSAGE id=farmer-d/logistics/928
+Date: 2000-03-21T01:32:00-08:00 | From: charlotte.hawkins@enron.com | To: lauri.allen@enron.com, robert.lloyd@enron.com, tom.acton@enron.com, daren.farmer@enron.com, pat.clynes@enron.com (+2 more)
+Subject: Re: PG&E Texoma Volumes
+--- own text ---
+Daren and Lauri:
+
+We do have a problem with some of our mirrored meters.  When MIPS receives an 
+"incomplete" from the parent meter it sends a -0- to POPS.  Yes, this is a 
+big problem.  Our POPS team (Romeo D'Souza) has identified this problem and 
+notified MIPS.  However, he was told this was not a priority item.   In the 
+mean time we are overriding the volumes in POPS with the estimated volumes.
+
+This particular meter was correct last night, the 14th rolled last night from 
+MIPS and overrode the BAV with a -0- from day 14 forward.
+
+This was corrected this morning and the meter re-allocated.
+
+Thanks,
+
+Charlotte
+
+
+
+
+
+Lauri A Allen
+03/21/2000 09:04 AM
+To: Robert E Lloyd/HOU/ECT@ECT, Tom Acton/Corp/Enron@ENRON, Charlotte 
+Hawkins/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Bryan 
+Hull/HOU/ECT@ECT, Gary A Hanks/HOU/ECT@ECT 
+Subject: PG&E Texoma Volumes
+
+In reviewing some of the imbalance numbers, I discovered that Valero Texoma 
+(#71) BAV volumes have not fed into POPS since 3/14 causing an out of balance 
+at the meter in excess of 500,000mm month to date.  The more critical part of 
+this problem, however, is that POPS has fed 0 volumes back to Sitara on some 
+of the HPLC deals.  This means that these purchase volumes (expenses) have 
+not been picked up in Tom's P&L and are, instead, sitting in UA4.  To the 
+extent that the purchase prices vary from the UA4 value, the P&L may take a 
+hit when these actual volumes flow through.
+
+I realize that Kim is out and that you guys are stretched thin, however, a 
+problem of this magnitude needs to be addressed as soon as it's discovered.  
+Someone needs to be overriding the 0 volumes so that Sitara is receiving 
+correct information and the P&L is kept as accurate as possible.
+
+Please give me a call if you have any questions.
+=== MESSAGE id=farmer-d/logistics/936
+Date: 2000-03-21T08:19:00-08:00 | From: michael.eiben@enron.com | To: tom.acton@enron.com, daren.farmer@enron.com, rita.wynne@enron.com
+Subject: Re: PG&E Texoma Volumes
+--- own text ---
+fyi
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Michael Eiben/HOU/ECT on 03/21/2000 04:18 
+PM ---------------------------
+
+
+Gary Anderson@ENRON on 03/21/2000 02:25:52 PM
+To: Michael Eiben/HOU/ECT@ECT
+cc: Jeff May/GPGFIN/Enron@ENRON, Charlotte Hawkins/HOU/ECT@ECT, Robert E 
+Lloyd/HOU/ECT@ECT, Gary A Hanks/HOU/ECT@ECT, Lauri A Allen/HOU/ECT@ECT, 
+George Grant/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Steve 
+Venturatos/HOU/ECT@ECT, Brenda F Herod/HOU/ECT@ECT 
+Subject: Re: PG&E Texoma Volumes  
+
+This is an outside measured volume that we don't receive volumes on until 
+month's end so systematically, no information equals zero. SPI, the software 
+vendor for MIPS is investigating all of the rules currently in place for file 
+transfers, particularly  0 volumes. The only possible solution is to tag all 
+zero volumes sent in the nightly file process as (i) incomplete. I will let 
+you know the outcome of this investigation and the monies required to 
+complete. We may require a work order to complete based on the outcome of the 
+investigation. 
+
+
+
+Michael Eiben@ECT
+03/21/2000 10:50 AM
+To: Jeff May/GPGFIN/Enron@ENRON, Gary Anderson/GPGFIN/Enron@ENRON
+cc: Charlotte Hawkins/HOU/ECT@ECT, Robert E Lloyd/HOU/ECT@ECT, Gary A 
+Hanks/HOU/ECT@ECT, Lauri A Allen/HOU/ECT@ECT, George Grant/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON, Steve Venturatos/HOU/ECT@ECT, Brenda F 
+Herod/HOU/ECT@ECT 
+
+Subject: PG&E Texoma Volumes
+
+Jeff/Gary,
+ Where is measurement in the process of sending Pipeline Operations more 
+complet
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/937
+Date: 2000-03-22T00:59:00-08:00 | From: lauri.allen@enron.com | To: bryan.hull@enron.com, daren.farmer@enron.com
+Subject: Re: PG&E Texoma Volumes
+--- own text ---
+This particular meter looks okay today, so should not be impacting UA4.  Will 
+keep you posted if I find any other problems.
+
+
+
+
+Bryan Hull
+03/21/2000 05:18 PM
+To: Lauri A Allen/HOU/ECT@ECT
+cc:  
+Subject: Re: PG&E Texoma Volumes  
+
+I looked at our p&l tonite and our UA4 volumes actually increased by about 
+90,000 MMBtu's for a grand total of 550,000 MMBtu's for the month. I don't 
+know if they fixed this problem or not. If you have any information please 
+let me know.
+Thanks.
+Bryan
+
+
+
+Lauri A Allen
+03/21/2000 09:51 AM
+To: Bryan Hull/HOU/ECT@ECT
+cc:  
+Subject: Re: PG&E Texoma Volumes  
+
+Scheduling says that they have corrected, but no telling what may happen 
+overnight.  If you run your P&L this evening, you should be okay.
+=== MESSAGE id=farmer-d/logistics/927
+Date: 2000-03-21T01:25:00-08:00 | From: fred.boas@enron.com | To: aimee.lannou@enron.com, daren.farmer@enron.com, robert.lloyd@enron.com, howard.camp@enron.com
+Subject: Desk to Desk Deal Needed at Meter 378 for February 2000
+--- own text ---
+Aimee:
+
+I need a desk to desk deal set up at meter 378 for February 2000.  It is an 
+ENA sale (delivery) on the 202 contract and an HPL buy (receipt) on the HPL 
+216 contract.  This is a very high priority because the bridge will close 
+today.  If possible would you have this completed by Noon today?
+
+Thanks,
+
+Fred
+=== MESSAGE id=farmer-d/logistics/929
+Date: 2000-03-21T03:19:00-08:00 | From: lauri.allen@enron.com | To: carlos.rodriguez@enron.com, jackie.young@enron.com, daren.farmer@enron.com, pat.clynes@enron.com, tom.acton@enron.com
+Subject: Tejas Deliveries at Oasis Katy
+--- own text ---
+On Tuesday, March 7th, Tejas took gas from us at Oasis Katy and gave it back 
+to us at Tejas Laporte to help us out during an outage for $.02/mmbtu.  This 
+transaction has not been scheduled correctly.  There are two deal tickets in 
+Sitara to cover the Oasis portion of the deal:  #213145 covers ENA selling 
+the gas to HPLC for HPLC to transport on Tejas.  Deal #213370 covers the 
+transport usage on Tejas from Oasis Katy to Laporte.  I have edited this 
+ticket to add the $.02/mm charge.  There needs to be a Tejas expense contract 
+at Laporte, #665, to cover the approx. 25,000mm received there on the 7th.  
+These volumes are currently sitting on the Laporte OBA.
+
+Jackie-  if you would work with Carlos he should be able to walk you through 
+getting this scheduled correctly in all systems.
+
+Thanks.
+=== MESSAGE id=farmer-d/logistics/977
+Date: 2000-03-28T03:15:00-08:00 | From: jackie.young@enron.com | To: lauri.allen@enron.com, daren.farmer@enron.com, pat.clynes@enron.com, tom.acton@enron.com, carlos.rodriguez@enron.com
+Subject: Re: Tejas Deliveries at Oasis Katy
+--- own text ---
+Lauri, 
+
+I've just completed this process (thanks to 
+Carlos).............................sorry it took soooooooooooooo long but 
+the next time should be a doozie.
+
+Thanks Carlos
+
+-Jackie-
+
+
+
+
+Lauri A Allen
+03/21/2000 11:19 AM
+To: Carlos J Rodriguez/HOU/ECT@ECT, Jackie Young/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Tom 
+Acton/Corp/Enron@ENRON 
+Subject: Tejas Deliveries at Oasis Katy
+
+On Tuesday, March 7th, Tejas took gas from us at Oasis Katy and gave it back 
+to us at Tejas Laporte to help us out during an outage for $.02/mmbtu.  This 
+transaction has not been scheduled correctly.  There are two deal tickets in 
+Sitara to cover the Oasis portion of the deal:  #213145 covers ENA selling 
+the gas to HPLC for HPLC to transport on Tejas.  Deal #213370 covers the 
+transport usage on Tejas from Oasis Katy to Laporte.  I have edited this 
+ticket to add the $.02/mm charge.  There needs to be a Tejas expense contract 
+at Laporte, #665, to cover the approx. 25,000mm received there on the 7th.  
+These volumes are currently sitting on the Laporte OBA.
+
+Jackie-  if you would work with Carlos he should be able to walk you through 
+getting this scheduled correctly in all systems.
+
+Thanks.
+=== MESSAGE id=farmer-d/logistics/930
+Date: 2000-03-21T04:21:00-08:00 | From: stacey.neuweiler@enron.com | To: daren.farmer@enron.com
+Subject: Transport contracts
+--- own text ---
+D-
+
+The Oasis contract #s are:  028 27099 201
+        028 27099 202
+        028 27099 203
+        028 27099 204
+
+PG&E contract #s are: 5095-037
+   5098-695
+   9121
+   5203-010
+  
+PG&E parking and lending contracts awaiting approval: PLE00004
+       PLA00004
+=== MESSAGE id=farmer-d/logistics/931
+Date: 2000-03-21T05:32:00-08:00 | From: yvette.connevey@enron.com | To: brian.heinrich@enron.com, daren.farmer@enron.com
+Subject: Help!
+--- own text ---
+Brian, 
+
+Who do I talk to about getting Daren Farmer a Labor Distribution report. He 
+needs to see what employees are hitting his RC.  I know that we have 
+discussed this prior and soem Managers are receiving a monthly report but he 
+is not.  Who can help us???
+
+Thank you!
+Yvette
+x3.5953
+=== MESSAGE id=farmer-d/logistics/932
+Date: 2000-03-21T06:01:00-08:00 | From: yvette.connevey@enron.com | To: daren.farmer@enron.com
+Subject: Re: Help!
+--- own text ---
+I'll get with Brenda on February and Brian will be getting me March.  Ken 
+Seaman should have be correct because I personally made him inactive on Feb 
+15th (the final day of his last pay period . .. we couldn't do it his real 
+last day because we had to allow that pay period to finish out so it would 
+kick out a timesheet for him.)  The Specialist may actually be Ami because 
+her title was incorrect for awhile (but we'll look at it to make sure).  
+
+I'll keep you posted. 
+
+Y
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Yvette G Connevey/Corp/Enron on 
+03/21/2000 01:58 PM ---------------------------
+
+
+Brian Heinrich@ECT
+03/21/2000 01:55 PM
+To: Yvette G Connevey/Corp/Enron@ENRON
+cc:  
+
+Subject: Re: Help!  
+
+Yvette, 
+Starting with March, all Labor Distribution reports will come through me, and 
+I will distribute them.  Brenda should have received all of the Labor Reports 
+for the RC's that report to her for February.  I say "should have" because 
+they were supposed to be sent out by someone  else.  I will try get you a 
+copy of the February reports and send them to you.
+Hopefully in the future with me controlling the distribution, we will not 
+have this problem.
+Thanks,
+Brian
+
+
+To: Brian Heinrich/HOU/ECT@ect
+cc: Daren J Farmer/HOU/ECT@ECT 
+Subject: Help!
+
+Brian, 
+
+Who do I talk to about getting Daren Farmer a Labor Distribution report. He 
+needs to see what employees are hitting his RC.  I know that we have 
+discussed this prior and soem Managers are receiving a monthly report but he 
+is not.  Who can help us???
+
+Thank you!
+Yvette
+x3.5953
+=== MESSAGE id=farmer-d/logistics/933
+Date: 2000-03-21T06:48:00-08:00 | From: karie.hastings@enron.com | To: julie.meyers@enron.com, daren.farmer@enron.com, scott.mills@enron.com
+Subject: Storage Deal 47472 and 60747
+--- own text ---
+Julie:
+
+There are two Storage deals that are using the same contract number. Can you 
+look at the two deals and determine which one is the correct deal? Do we need 
+to kill or cut off the other deal? Let me know when you get back in the 
+office and look at it.
+
+Karie (36759)
+
+Deal  Contract
+47472  96016959
+60747  96046959
+=== MESSAGE id=farmer-d/logistics/965
+Date: 2000-03-27T01:28:00-08:00 | From: karie.hastings@enron.com | To: julie.meyers@enron.com, daren.farmer@enron.com
+Subject: Re: Storage Deal 47472 and 60747
+--- own text ---
+Julie:
+
+Can you cut off deal 47472 going forward? I am forwarding the message from 
+Tommy Yanowski. Let me know if this is a problem.
+
+Thanks, Karie (36759)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Karie Hastings/HOU/ECT on 03/27/2000 
+09:25 AM ---------------------------
+   
+                        	
+	Enron Technology
+	
+	From:  Tommy J Yanowski                           03/27/2000 08:45 AM
+	
+
+To: Karie Hastings/HOU/ECT@ECT
+cc: Julie Meyers/HOU/ECT@ECT 
+Subject: Re: Storage Deal 47472 and 60747  
+
+Karie:  Deal number 60747 should be the good deal.  Deal number 60747 is an 
+interruptible storage deal and contract 96016959 is an interruptible 
+contract.  Storage deal 47472 is a firm storage deal.  Since it doesn't agree 
+with the firmness of the contract, I would probably cut off that deal going 
+forward.  -  Tommy
+
+
+
+KARIE HASTINGS
+03/23/2000 05:35 PM
+To: Tommy J Yanowski/HOU/ECT@ECT, Julie Meyers/HOU/ECT@ECT
+cc:  
+Subject: Storage Deal 47472 and 60747
+
+
+Tommy:
+
+There are two Storage deals that are using the same contract number. Julie 
+Meyers believes that deal 47472 is the correct deal, but wants to check with 
+you first since you put in deal 60747. Let me know when you look at them if 
+we need to cut off or kill deal 60747.
+
+Thanks,
+Karie (36759)
+
+Deal  Contract
+47472  96016959
+60747  96046959
+=== MESSAGE id=farmer-d/logistics/935
+Date: 2000-03-21T07:50:00-08:00 | From: tom.acton@enron.com | To: brenda.herod@enron.com, michael.eiben@enron.com, daren.farmer@enron.com, george.grant@enron.com, pat.clynes@enron.com (+1 more)
+Subject: Mips
+--- own text ---
+Cheryl Jones has just left me a message letting me know that their 
+programmers are working on a fix to the problem as we speak.  Cheryl is 
+postponing our meeting for tomorrow till she has more information from the 
+programmers.  Mike,  Cheryl  said her boss (Gary Anderson) has sent you a 
+response to your concerns about this same problem could you let us all know 
+what his response is.  In the mean time,  George could you give us a list of 
+the known meters that were having  this problem with so I can give it to 
+Cheryl,  and I'll try to get some kind of time frame from Cheryl as to when 
+we can expect to hear something back from them.  Thanks to all.
+=== MESSAGE id=farmer-d/logistics/940
+Date: 2000-03-22T01:45:00-08:00 | From: robert.lloyd@enron.com | To: pat.clynes@enron.com, jackie.young@enron.com, susan.trevino@enron.com, stacey.neuweiler@enron.com, daren.farmer@enron.com (+5 more)
+Subject: Vacation Scheduled
+--- own text ---
+I will be on vacation Friday, March 24th,27th,28th and maybe 29th. In my 
+absence please call Jackie Young @ 3-9497.
+ Susan {@ 3-5796} will back up Jackie during my absence for Industrial 
+activity.
+=== MESSAGE id=farmer-d/logistics/941
+Date: 2000-03-22T02:13:00-08:00 | From: robert.lloyd@enron.com | To: pat.clynes@enron.com, jackie.young@enron.com, susan.trevino@enron.com, stacey.neuweiler@enron.com, daren.farmer@enron.com (+5 more)
+Subject: Vacation Scheduled
+--- own text ---
+I will be on vacation Friday, March 24th,27th,28th and maybe 29th. In my 
+absence please call Jackie Young @ 3-9497.
+ Susan {@ 3-5796} will back up Jackie starting Tuesday, March 28th during my 
+absence for Industrial activity.
+=== MESSAGE id=farmer-d/logistics/942
+Date: 2000-03-22T02:33:00-08:00 | From: sherlyn.schumack@enron.com | To: stephanie.gomes@enron.com, daren.farmer@enron.com, howard.camp@enron.com
+Subject: Meter # 0989814 - GMT, Inc. - 1/00 production
+--- own text ---
+Stephanie,
+
+The problem with the January payment is that the deal is set up incorrectly 
+in sitara.   For January production deal 153864 shows HPLC purchasing gas 
+from GMT Company Inc, not GMT Inc.  Someone needs to either correct the deal 
+for 1/00 or put in a new deal, then I can do an accounting arrangement to 
+make the necessary correction.    It is correct for 2/00 on deal 156292.  I 
+emailed Daren on this because I see his name in sitara as the contact, but I 
+am not sure who actually takes care of it.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Sherlyn Schumack/HOU/ECT on 03/22/2000 
+10:27 AM ---------------------------
+   
+	
+	
+	From:  Thu Nguyen                           03/20/2000 03:07 PM
+	
+
+To: Sherlyn Schumack/HOU/ECT@ECT
+cc: Stephanie Gomes/HOU/ECT@ECT 
+Subject: Meter # 0989814 - GMT, Inc. - 1/00 production
+
+Sherlyn,
+
+ I believe this is your meter........
+---------------------- Forwarded by Thu Nguyen/HOU/ECT on 03/20/2000 03:05 PM 
+---------------------------
+   
+	
+	
+	From:  Stephanie Gomes                           03/18/2000 09:21 AM
+	
+
+To: Thu Nguyen/HOU/ECT@ECT
+cc:  
+Subject: Meter # 0989814 - GMT, Inc. - 1/00 production
+
+Thu,
+I'm not sure if this is your meter or not.  If it is not, could you please 
+pass this email on to the correct person.
+For meter # 9814, Jan. 2000 production, the volume was allocated to the wrong 
+company.  The gas was allocated to GMT Company Inc., but it should have been
+allocated to GMT, Inc.  For Feb. 2000 it is done correctly.
+I need to recoup the money from GMT Company, so could you please let me know 
+when the change has been made in the system.
+Thanks for your help.
+
+Stephanie ( 3-6004 )
+
+
+---------------------- Forwarded by Stephanie Gomes/HOU/ECT on 03/18/2000 
+09:09 AM ---------------------------
+
+
+Nick Moshou@ENRON
+03/15/2000 03:25 PM
+To: Stephanie Gomes/HOU/ECT@ECT
+cc:  
+Subject: Re: GMT, Inc. Tillison #1
+
+Here you go let me know if you need anything else.
+---------------------- Forwarded by Nick Moshou/Corp/Enron on 03/15/2000 
+03:22
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/943
+Date: 2000-03-22T05:06:00-08:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, steven.elliott@enron.com, daren.farmer@enron.com (+10 more)
+Subject: METHANOL PLANT UPSET
+--- own text ---
+The Methanol Plant went down about 5 a.m. today.  It is expected to be down 
+until late Friday, March 24.
+=== MESSAGE id=farmer-d/logistics/944
+Date: 2000-03-22T05:24:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com, brenda.herod@enron.com, thu.nguyen@enron.com, robert.lloyd@enron.com, cynthia.hakemack@enron.com (+1 more)
+Subject: Meter 8740 Dec 99
+--- own text ---
+Daren - can you set up a delivery deal for meter 8740 for Jan 00 and Dec. 
+99?   I checked OSS and there is an 089 operational contract that took the 
+swing in case the meter flows more or less than the nom.   Third party 
+contracts are supposed to stay whole.  Days 12-14 did not flow enough to 
+cover the noms for Western.  We have the same problem on Jan. 25.  Please let 
+me know, Brenda Herod would like this resolved today, as would I.
+
+- Aimee
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Aimee Lannou/HOU/ECT on 03/22/2000 01:10 
+PM ---------------------------
+   Aimee Lannou                03/06/2000 04:36 PM
+
+To: Stacey Neuweiler/HOU/ECT@ECT
+cc: Thu Nguyen/HOU/ECT@ECT 
+Subject: Meter 8740 Dec 99
+
+Stacy- Can you please set up a new deal for meter 8740 for Dec. 99.  The 
+problem with this meter is,  all third party transports should stay whole and 
+HPL takes the swing.  Several days the meter did not flow enough and the 
+third parties did not receive all of their gas.  I need a delivery set up so 
+the 3rd parties will stay whole.  If you have any questions, please let me 
+know.
+
+Thanks.
+
+- Aimee
+---------------------- Forwarded by Aimee Lannou/HOU/ECT on 03/06/2000 04:30 
+PM ---------------------------
+   
+	
+	
+	From:  Thu Nguyen                           03/06/2000 04:14 PM
+	
+
+To: Aimee Lannou/HOU/ECT@ECT
+cc: George Grant/HOU/ECT@ECT 
+Subject: Meter 8740 Dec 99
+
+Aimee,
+
+ We are still having problem with this meter.  From what I understand of our 
+conversation a week or two ago, HPL needs to take the swing to keep the other 
+contracts whole.  In the case where we have excess flow the HPL (R) contract 
+takes the swing.  So in the case where we are short, shouldn't we have a HPL 
+(D) contract to take the swing?  Please let me know if this will work.  I 
+need to get back with Settlement today.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/946
+Date: 2000-03-22T07:04:00-08:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com, brenda.herod@enron.com, thu.nguyen@enron.com, robert.lloyd@enron.com, cynthia.hakemack@enron.com (+1 more)
+Subject: Re: Meter 8740 Dec 99
+--- own text ---
+Robert and I put our heads together and decided to enter the partnership 
+agreement on the days in question to keep the third parties whole.  
+
+Thu - it will be reallocated in about five minutes.  
+
+If you have any questions, please let me know. 
+
+- Aimee
+
+
+
+
+
+Daren J Farmer
+03/22/2000 01:47 PM
+To: Aimee Lannou/HOU/ECT@ECT
+cc: Brenda F Herod/HOU/ECT@ECT, Thu Nguyen/HOU/ECT@ECT, Robert E 
+Lloyd/HOU/ECT@ECT, Cynthia Hakemack/HOU/ECT@ECT, Megan 
+Parker/Corp/Enron@ENRON 
+Subject: Re: Meter 8740 Dec 99  
+
+We do not have deal to enter for this.  You need to look at the entire Midtex 
+line for each of the days that are out of balance.  If we are short at Katy, 
+I would think that we would be long at Dewville.  (Many times, our receipts 
+from the Midtex line at Katy are offset by our deliveries to Tufco at the 
+Tap.)  This should help you fix the January problem.  Also, for December, you 
+may need to ask PG&E where they show the delivery for Western.  Is it at HPL 
+Katy, as our records show, or is it at PGE's another point on the Midtex 
+line?  In any case, we don't have deliveries to make.  The only other remedy 
+is to book the variance on the partnership imbalance.
+
+D
+
+
+   Aimee Lannou                03/22/2000 01:24 PM
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Brenda F Herod/HOU/ECT@ECT, Thu Nguyen/HOU/ECT@ECT, Robert E 
+Lloyd/HOU/ECT@ECT, Cynthia Hakemack/HOU/ECT@ECT, Megan 
+Parker/Corp/Enron@ENRON 
+Subject: Meter 8740 Dec 99
+
+Daren - can you set up a delivery deal for meter 8740 for Jan 00 and Dec. 
+99?   I checked OSS and there is an 089 operational contract that took the 
+swing in case the meter flows more or less than the nom.   Third party 
+contracts are supposed to stay whole.  Days 12-14 did not flow enough to 
+cover the noms for Western.  We have the same problem on Jan. 25.  Please let 
+me know, Brenda Herod would like this resolved today, as would I.
+
+- Aimee
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Aimee Lannou/HOU/ECT on 03/22/2000 01:10 
+PM ---------------------------
+   Aimee Lannou                03/06/2000 04:36 PM
+
+To: Stacey Neuweiler/HOU/ECT@ECT
+cc: Thu Nguyen/HOU/ECT@ECT 
+Subject: Meter 8740 Dec 99
+
+Stacy- Can you please set up a new deal for meter 8740 for Dec. 99.  The 
+problem with this meter is,  all third party transports should stay whole and 
+HPL takes the swing.  Several days the meter did not flow enough and the 
+third parties did not receive all of their gas.  I need a delivery set up so 
+the 3rd parties will stay whole.  If you have any questions, please let me 
+know.
+
+Thanks.
+
+- Aimee
+---------------------- Forwarded by Aimee Lannou/HOU/ECT on 03/06/2000 04:30 
+PM ---------------------------
+   
+	
+	
+	From:  Thu Nguyen                           03/06/2000 04:14 PM
+	
+
+To: Aimee Lannou/HOU/ECT@ECT
+cc: George Grant/HOU/ECT@ECT 
+Subject: Meter 8740 Dec 99
+
+Aimee,
+
+ We are still having problem with this meter.  From what I understand of our 
+conversation a week or two ago, HPL needs to take the swing to keep the other 
+contracts whole.  In the case where we have excess flow the HPL (R) contract 
+takes the swing.  So in the case where we are short, shouldn't we have a HPL 
+(D) contract to take the swing?  Please let me know if this will work.  I 
+need to get back with Settlement today.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/945
+Date: 2000-03-22T06:12:00-08:00 | From: robert.lloyd@enron.com | To: daren.farmer@enron.com, stacey.neuweiler@enron.com
+Subject: CLMP Outage
+--- own text ---
+FYI
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Robert E Lloyd/HOU/ECT on 03/22/2000 
+02:11 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Gary W Lamphier                           03/22/2000 02:10 PM
+	
+
+To: Robert E Lloyd/HOU/ECT@ECT
+cc:  
+Subject: CLMP Outage
+
+
+---------------------- Forwarded by Gary W Lamphier/HOU/ECT on 03/22/2000 
+02:09 PM ---------------------------
+
+
+groetzingerp@valero.com on 03/22/2000 11:11:52 AM
+To: gary.w.lamphier@enron.com
+cc: oliverd@valero.com 
+Subject: CLMP Outage
+
+
+Gary - latest update on Clear Lake Methanol plant outage.
+
+----- Forwarded by Pete Groetzinger/PEUSA on 03/22/2000 11:10 AM -----
+
+                    Danny Oliver
+                                         To:     Pete Groetzinger/PEUSA@PEUSA
+                    03/22/2000           cc:
+                    11:07 AM             Subject:     CLMP Outage
+
+
+
+
+
+As you are aware, we broke a shaft in the MUG compressor on the methanol
+unit at Clear Lake on Saturday March 11th.  We originally anticipated a two
+week outage for repairs.  Unfortunately, due to delays in the delivery of a
+coupling needed to finish repairs, we have extended the downtime for
+another week.  We hope to be up April 2nd or 3rd if all goes well.
+=== MESSAGE id=farmer-d/logistics/947
+Date: 2000-03-22T11:33:00-08:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com, howard.camp@enron.com
+Subject: Deal 156071 Feb 00
+--- own text ---
+Daren,
+
+
+This is one of the deals which you told me to zero out.  Unfortunately, I do 
+not allocate PGEV.  Also,  Sherlyn has actualized PGEV and she has the 
+support from the pipeline for the 1746918 volume.  Please let me know if I 
+had missed something in our conversation.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/949
+Date: 2000-03-23T05:37:00-08:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com, sherlyn.schumack@enron.com
+Subject: Re: Deal 156071 Feb 00
+--- own text ---
+Daren,
+
+ There are only two deals on PGEV pipeline: Deal #156071- valid 02/01/00 - 
+02/29/00, and Deal # 208083 - valid for 02/01/00 - 02/06/00.  Should there be 
+another deal for days 7-29??  Thanks
+
+Thu
+
+
+
+
+
+
+Daren J Farmer
+03/23/2000 11:19 AM
+To: Thu Nguyen/HOU/ECT@ECT
+cc:  
+Subject: Re: Deal 156071 Feb 00  
+
+The actuals should be allocated to the new ticket which has been nom'd, 
+tracked. and balanced.
+
+D
+
+
+   
+	
+	
+	From:  Thu Nguyen                           03/22/2000 07:33 PM
+	
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT 
+Subject: Deal 156071 Feb 00
+
+Daren,
+
+
+This is one of the deals which you told me to zero out.  Unfortunately, I do 
+not allocate PGEV.  Also,  Sherlyn has actualized PGEV and she has the 
+support from the pipeline for the 1746918 volume.  Please let me know if I 
+had missed something in our conversation.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/950
+Date: 2000-03-23T06:58:00-08:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com
+Subject: Re: Deal 156071 Feb 00
+--- own text ---
+Daren,  I will still have interconnect variance at this deal.  It will be 
+1191626 instead of 1746918.
+
+ 
+
+
+
+
+Daren J Farmer
+03/23/2000 02:53 PM
+To: Thu Nguyen/HOU/ECT@ECT
+cc: Sherlyn Schumack/HOU/ECT@ECT 
+Subject: Re: Deal 156071 Feb 00  
+
+No, deal 156071 is good for days 7-29.
+
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Sherlyn Schumack/HOU/ECT@ECT 
+Subject: Re: Deal 156071 Feb 00  
+
+Daren,
+
+ There are only two deals on PGEV pipeline: Deal #156071- valid 02/01/00 - 
+02/29/00, and Deal # 208083 - valid for 02/01/00 - 02/06/00.  Should there be 
+another deal for days 7-29??  Thanks
+
+Thu
+
+
+
+
+
+Daren J Farmer
+03/23/2000 11:19 AM
+To: Thu Nguyen/HOU/ECT@ECT
+cc:  
+Subject: Re: Deal 156071 Feb 00  
+
+The actuals should be allocated to the new ticket which has been nom'd, 
+tracked. and balanced.
+
+D
+
+
+   
+	
+	
+	From:  Thu Nguyen                           03/22/2000 07:33 PM
+	
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT 
+Subject: Deal 156071 Feb 00
+
+Daren,
+
+
+This is one of the deals which you told me to zero out.  Unfortunately, I do 
+not allocate PGEV.  Also,  Sherlyn has actualized PGEV and she has the 
+support from the pipeline for the 1746918 volume.  Please let me know if I 
+had missed something in our conversation.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/951
+Date: 2000-03-23T07:28:00-08:00 | From: thu.nguyen@enron.com | To: daren.farmer@enron.com
+Subject: Re: Deal 156071 Feb 00
+--- own text ---
+Daren,
+
+ I must be missing something.  Can I meet with you today and show you what I 
+have?
+
+Thu
+
+
+
+
+Daren J Farmer
+03/23/2000 02:53 PM
+To: Thu Nguyen/HOU/ECT@ECT
+cc: Sherlyn Schumack/HOU/ECT@ECT 
+Subject: Re: Deal 156071 Feb 00  
+
+No, deal 156071 is good for days 7-29.
+
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Sherlyn Schumack/HOU/ECT@ECT 
+Subject: Re: Deal 156071 Feb 00  
+
+Daren,
+
+ There are only two deals on PGEV pipeline: Deal #156071- valid 02/01/00 - 
+02/29/00, and Deal # 208083 - valid for 02/01/00 - 02/06/00.  Should there be 
+another deal for days 7-29??  Thanks
+
+Thu
+
+
+
+
+
+Daren J Farmer
+03/23/2000 11:19 AM
+To: Thu Nguyen/HOU/ECT@ECT
+cc:  
+Subject: Re: Deal 156071 Feb 00  
+
+The actuals should be allocated to the new ticket which has been nom'd, 
+tracked. and balanced.
+
+D
+
+
+   
+	
+	
+	From:  Thu Nguyen                           03/22/2000 07:33 PM
+	
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT 
+Subject: Deal 156071 Feb 00
+
+Daren,
+
+
+This is one of the deals which you told me to zero out.  Unfortunately, I do 
+not allocate PGEV.  Also,  Sherlyn has actualized PGEV and she has the 
+support from the pipeline for the 1746918 volume.  Please let me know if I 
+had missed something in our conversation.  Thanks
+
+Thu
+=== MESSAGE id=farmer-d/logistics/948
+Date: 2000-03-23T02:09:00-08:00 | From: bryan.hull@enron.com | To: daren.farmer@enron.com, david.baumbach@enron.com, o'neal.winfree@enron.com, brenda.herod@enron.com, joanie.ngo@enron.com
+Subject: Southern Union
+--- own text ---
+I combined the tickets for the Southern Union plants at Port Arthur and 
+Galveston for April forward to accurately reflect the contract.  The new 
+Sitara number is 224490, and the old numbers are: 17832 and109216. This 
+change will allow for a more accurate estimate in our P&L as well as more 
+accurate invoicing. I believe that this change will reduce our monthly 
+variances due to these deals.   If you have any questions or concerns please 
+feel free to give me a call
+
+Bryan
+
+3-9195
+=== MESSAGE id=farmer-d/logistics/952
+Date: 2000-03-23T08:50:00-08:00 | From: stacey.neuweiler@enron.com | To: daren.farmer@enron.com
+Subject: LOOK AT THIS--IT'S IMPORTANT!!!!!
+--- own text ---
+OK,
+
+Hopefully this got your attention.  I just wanted to confirm my vacation days 
+with you.  I have April 13, 14 and 17 , May 5 and August 10.  Please let me 
+know if these are the same as on your calendar.  Thanks.
+=== MESSAGE id=farmer-d/logistics/953
+Date: 2000-03-23T10:12:00-08:00 | From: charlotte.hawkins@enron.com | To: daren.farmer@enron.com, stacey.neuweiler@enron.com, megan.parker@enron.com, kimberly.vaughn@enron.com
+Subject: February, Meter 9822 Sanchez Worthen Central Pt.
+--- own text ---
+Hi guys, trying to clean up Feb outstanding issues.  Looks like we should 
+have a deal with Sanchez at the above referenced meter.  Currently, strangers 
+gas is getting the flow.  
+
+Could you let me know if this is valid or not?  Settlements needs to know 
+ASAP.  Seems an invoice for the gas has been received.
+
+Thanks!!
+
+Charlotte Hawkins
+=== MESSAGE id=farmer-d/logistics/954
+Date: 2000-03-24T01:13:00-08:00 | From: yvette.connevey@enron.com | To: lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com (+6 more)
+Subject: April Vacation
+--- own text ---
+Please submit your scheduled April Vacation to me by the end of Monday 
+afternoon.
+
+Thank you!
+Yvette
+=== MESSAGE id=farmer-d/logistics/955
+Date: 2000-03-24T02:52:00-08:00 | From: ami.chokshi@enron.com | To: daren.farmer@enron.com, george.grant@enron.com, kyle.lilly@enron.com, carlos.rodriguez@enron.com, thu.nguyen@enron.com (+1 more)
+Subject: nom change for champions
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Ami Chokshi/Corp/Enron on 03/24/2000 
+10:53 AM ---------------------------
+
+
+Royal_B_Edmondson@reliantenergy.com on 03/24/2000 10:48:30 AM
+To: ami_Chokshi@enron.com, ggrant@enron.com
+cc:  
+
+Subject: nom change for champions
+
+
+(See attached file: egmnom-Mar.xls)
+ - egmnom-Mar.xls
+=== MESSAGE id=farmer-d/logistics/956
+Date: 2000-03-24T02:54:00-08:00 | From: yvette.connevey@enron.com | To: daren.farmer@enron.com, pat.clynes@enron.com, steve.venturatos@enron.com, rita.wynne@enron.com, lisa.csikos@enron.com (+2 more)
+Subject: February O&M Reports
+--- own text ---
+Final February budget numbers attached.
+
+Y
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Yvette G Connevey/Corp/Enron on 
+03/24/2000 10:52 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Jennifer Blay @ ECT                           03/21/2000 04:15 PM
+	
+
+To: Brenda F Herod/HOU/ECT@ECT
+cc: Yvette G Connevey/Corp/Enron@ENRON 
+
+Subject: February O&M Reports
+
+Attached are your Final February O&M Reports.
+Please call me with any questions.
+
+Thank You
+Jennifer
+=== MESSAGE id=farmer-d/logistics/957
+Date: 2000-03-24T03:12:00-08:00 | From: megan.parker@enron.com | To: daren.farmer@enron.com
+Subject: Williams Energy Marketing
+--- own text ---
+I have a request from the ENA settlements group.  Williams Energy is billing 
+the HPL purchase deals on the ENA invoice.  The accountant at Williams says, 
+that by the request of the HPL trader, the deals are to be billed to ENA.  We 
+would like to have the Texas deals billed directly to HPL.  If you do not 
+have a problem with this, can you ask your counterpart at Williams to split 
+the deals between HPL and ENA?  It would make the payment process much easier.
+
+Thanks,
+Megan
+x5-7480
+=== MESSAGE id=farmer-d/logistics/958
+Date: 2000-03-24T03:39:00-08:00 | From: stacey.neuweiler@enron.com | To: daren.farmer@enron.com
+Subject: Change name on pipeline, Contract No. Teco9121, Global Contract No. 96016601
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Stacey Neuweiler/HOU/ECT on 03/24/2000 
+11:37 AM ---------------------------
+
+
+Marlene Hilliard
+03/24/2000 11:04 AM
+To: Stacey Neuweiler/HOU/ECT@ECT, Rita Wynne/HOU/ECT@ECT, Sylvia A 
+Campos/HOU/ECT@ECT, Julie Meyers/HOU/ECT@ECT
+cc:  
+Subject: Change name on pipeline, Contract No. Teco9121, Global Contract No. 
+96016601
+
+Please be advised that Contract No. Teco9121 shows in the Global Contract 
+system as PG&E Texas Pipeline, L.P., however, the pipeline name should be 
+PG&E Gas Transmission Teco, Inc..  Apparently, the pipeline name was entered 
+into the global system incorrectly. I have confirmed this with Charles Berner 
+in the Contracts Administration section and Kim Watson, both with PG&E Gas 
+Transmission Teco, Inc..  The contract name should be PG&E Gas Transmission 
+Teco, Inc.
+
+
+I would like to change the pipeline to reflect the correct pipeline name 
+effective April 1, 2000.  Thus it will not affect the previous noms for this 
+contract.
+
+
+All please respond to let me know if this will cause problems with 
+replication or anything else with the system.
+
+
+Julie and Stacey,  Deal No. 47434 is attached to this contract you may need 
+to change this in your system.
+
+
+Marlene Hilliard
+=== MESSAGE id=farmer-d/logistics/959
+Date: 2000-03-24T07:15:00-08:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, daren.farmer@enron.com, paul.fox@enron.com (+12 more)
+Subject: MTBE UPSET
+--- own text ---
+The MTBE plant had an upset early today and a steam boiler is being taken out 
+of service.  Production will be cut back to approximately 8 MBD to 9 MBD for 
+four to five days.
+=== MESSAGE id=farmer-d/logistics/960
+Date: 2000-03-24T07:17:00-08:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, steven.elliott@enron.com, daren.farmer@enron.com (+11 more)
+Subject: MEOH UPSET
+--- own text ---
+The earliest time production of MeOH may begin is now Sunday evening.
+=== MESSAGE id=farmer-d/logistics/1261
+Date: 2000-07-05T04:37:00-07:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, steven.elliott@enron.com, daren.farmer@enron.com (+11 more)
+Subject: MeOH UPSET
+--- own text ---
+The MeOH plant  began having problems on June 30. On July 3, a flange fire on 
+piping occurred.  The piping could not be depressured and the plant was shut 
+down.  No eta for plant startup is available at this time.  Additional 
+information will be forwarded when available.
+=== MESSAGE id=farmer-d/logistics/961
+Date: 2000-03-26T10:41:00-08:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, daren.farmer@enron.com, paul.fox@enron.com (+12 more)
+Subject: MTBE PLANT UPSET
+--- own text ---
+The MTBE plant will continue operating at lower production rates of 
+approximately 8 MBD to 9 MBD until April 6 or 7 at the earliest.  It will 
+possibly be mid-April before full production can be resumed.  This is the 
+result of the steam boiler problem experienced on Friday, March 24.  When 
+more information is available, this will be updated.
+=== MESSAGE id=farmer-d/logistics/962
+Date: 2000-03-27T00:14:00-08:00 | From: kyle.lilly@enron.com | To: daren.farmer@enron.com, lisa.csikos@enron.com
+Subject: FYI
+--- own text ---
+Daren,
+
+ Hey,  sorry about not calling you last Thur & Fri - I was out sick.  I think 
+that were going to have to play this assistance thing on a day to day basis.  
+I know I will be catching up for missing those days & I need to get some 
+things in order this week for the new guy that starts next week.  So I'll 
+just have to call you when I can spare the time.  Sorry for any inconvenience 
+this may have caused you!
+
+Thanks,
+Kyle
+=== MESSAGE id=farmer-d/logistics/1462
+Date: 2000-10-19T03:46:00-07:00 | From: brandee.jackson@enron.com | To: donna.greif@enron.com, richard.pinion@enron.com, gary.payne@enron.com, mark.mcclure@enron.com, pat.clynes@enron.com (+26 more)
+Subject: FYI
+--- own text ---
+FYI -  Just wanted to let everyone know my extension.  
+(54013)
+                                Also, if you really need something and I am 
+not at my 
+                                desk or at lunch, you can page me. 
+(713-707-5609).
+                                My mobile number is (281-799-5593).  If you 
+need anything
+                                just give me a call.
+
+                               Thanks,
+                               Brandee
+=== MESSAGE id=williams-w3/sent_items/522
+Date: 2001-07-11T13:36:54-07:00 | From: bill.williams@enron.com | To: virginia.thompson@enron.com
+Subject: RE: FYI
+--- own text ---
+Thanks,
+I just left her another.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Thompson, Virginia  
+Sent:	Wednesday, July 11, 2001 10:37 AM
+To:	Williams III, Bill
+Subject:	FYI
+
+I left Kathy a message at (970) 240-6206 on Monday July 9, 2001.
+=== MESSAGE id=farmer-d/logistics/963
+Date: 2000-03-27T00:52:00-08:00 | From: tina.valadez@enron.com | To: daren.farmer@enron.com
+Subject: Jan & Feb Midcon Invoices
+--- own text ---
+Pat Dresner (accountant) at Midcon Texas says she does not show these deals 
+in her system and she can not pay on them.  You created the deals in Sitara 
+and I don't have another trader's name.  Could you please talk to your KN 
+trader regarding this situation?  If Midcon really got this gas, then someone 
+at KN should tell their accountant about the deal.
+
+Prod Mo. Entity     Point  Volume  Total Amount  Sitara #
+1/2000  Midcon Texas Gas Services Corp. 0984132 20000  $51,600.00 157006
+2/2000  Midcon Texas Gas Services  0984132 36000  $90,900.00 166523
+2/2000  Midcon Texas Pipeline Corp.  0984132 80,000  $206,800.00 170133
+
+
+Please let me know as soon as possible what you find out.  The 2/2000 
+production invoices are due to be paid 3/27.
+
+Thank You,
+Tina Valadez
+3-7548
+=== MESSAGE id=farmer-d/logistics/989
+Date: 2000-03-29T01:28:00-08:00 | From: kristen.hanson@enron.com | To: daren.farmer@enron.com, lisa.csikos@enron.com
+Subject: Re: Jan & Feb Midcon Invoices
+--- own text ---
+Daren,
+Do you have any information on these deals?  We cannot collect the cash from 
+Midcon if we can't prove to them the
+deals are valid. 
+
+Thanks,
+Kris
+
+
+
+
+
+Tina Valadez
+03/29/2000 09:19 AM
+To: Kristen J Hanson/HOU/ECT@ECT
+cc:  
+Subject: Jan & Feb Midcon Invoices
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Tina Valadez/HOU/ECT on 03/29/2000 09:17 
+AM ---------------------------
+
+
+Tina Valadez
+03/27/2000 08:52 AM
+To: Daren J Farmer/HOU/ECT@ECT
+cc:  
+Subject: Jan & Feb Midcon Invoices
+
+Pat Dresner (accountant) at Midcon Texas says she does not show these deals 
+in her system and she can not pay on them.  You created the deals in Sitara 
+and I don't have another trader's name.  Could you please talk to your KN 
+trader regarding this situation?  If Midcon really got this gas, then someone 
+at KN should tell their accountant about the deal.
+
+Prod Mo. Entity     Point  Volume  Total Amount  Sitara #
+1/2000  Midcon Texas Gas Services Corp. 0984132 20000  $51,600.00 157006
+2/2000  Midcon Texas Gas Services  0984132 36000  $90,900.00 166523
+2/2000  Midcon Texas Pipeline Corp.  0984132 80,000  $206,800.00 170133
+
+
+Please let me know as soon as possible what you find out.  The 2/2000 
+production invoices are due to be paid 3/27.
+
+Thank You,
+Tina Valadez
+3-7548
+=== MESSAGE id=farmer-d/logistics/992
+Date: 2000-03-29T05:51:00-08:00 | From: susan.trevino@enron.com | To: daren.farmer@enron.com, kristen.hanson@enron.com, lisa.csikos@enron.com
+Subject: Re: Jan & Feb Midcon Invoices
+--- own text ---
+These deals were confirmed with Evelyn Monroe at Midcon and they were all on 
+Midcon 92168(pipe) and scheduled on the HPL contract 012-41500-02-015.  
+Midcon's HPL contract is 36-001452-3.  Please let me know if there are any 
+other questions regarding these deals.  Thanks, Susan.
+
+
+
+
+
+Daren J Farmer
+03/29/2000 12:23 PM
+To: Susan D Trevino/HOU/ECT@ECT
+cc: Kristen J Hanson/HOU/ECT@ECT, Lisa Csikos/HOU/ECT@ECT 
+Subject: Re: Jan & Feb Midcon Invoices
+
+Were these deals confirmed?  What are the pipes and contracts?
+
+D
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 03/29/2000 
+12:21 PM ---------------------------
+
+
+Kristen J Hanson
+03/29/2000 09:28 AM
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Lisa Csikos/HOU/ECT@ECT 
+Subject: Re: Jan & Feb Midcon Invoices  
+
+Daren,
+Do you have any information on these deals?  We cannot collect the cash from 
+Midcon if we can't prove to them the
+deals are valid. 
+
+Thanks,
+Kris
+
+
+
+
+Tina Valadez
+03/29/2000 09:19 AM
+To: Kristen J Hanson/HOU/ECT@ECT
+cc:  
+Subject: Jan & Feb Midcon Invoices
+
+
+---------------------- Forwarded by Tina Valadez/HOU/ECT on 03/29/2000 09:17 
+AM ---------------------------
+
+
+Tina Valadez
+03/27/2000 08:52 AM
+To: Daren J Farmer/HOU/ECT@ECT
+cc:  
+Subject: Jan & Feb Midcon Invoices
+
+Pat Dresner (accountant) at Midcon Texas says she does not show these deals 
+in her system and she can not pay on them.  You created the deals in Sitara 
+and I don't have another trader's name.  Could you please talk to your KN 
+trader regarding this situation?  If Midcon really got this gas, then someone 
+at KN should tell their accountant about the deal.
+
+Prod Mo. Entity     Point  Volume  Total Amount  Sitara #
+1/2000  Midcon Texas Gas Services Corp. 0984132 20000  $51,600.00 157006
+2/2000  Midcon Texas Gas Services  0984132 36000  $90,900.00 166523
+2/2000  Midcon Texas Pipeline Corp.  0984132 80,000  $206,800.00 170133
+
+
+Please let me know as soon as possible what you find out.  The 2/2000 
+production invoices are due to be paid 3/27.
+
+Thank You,
+Tin
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/966
+Date: 2000-03-27T01:45:00-08:00 | From: brenda.herod@enron.com | To: lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com (+1 more)
+Subject: Analyst Hiring Needs
+--- own text ---
+Please read the attached and provide Shelley the requested information if you 
+have needs for a new analyst or summer intern!!  I am requesting a new intern 
+for Risk.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Brenda F Herod/HOU/ECT on 03/27/2000 
+09:43 AM ---------------------------
+
+
+Shelly Jones
+03/10/2000 10:18 AM
+To: Scott Affelt/HOU/ECT@ECT, Kristin Albrecht/HOU/ECT@ECT, Brad 
+Alford/ECP/HOU/ECT@ECT, Stephen Barth/Enron Communications@Enron 
+Communications, Edward D Baughman/HOU/ECT@ECT, Angeles Beltri/HOU/ECT@ECT, 
+Dennis Benevides/HOU/EES@EES, Patricia Bloom/HOU/ECT@ECT, David 
+Bowers/HOU/AZURIX@AZURIX, Boris Brevnov/Enron Communications@Enron 
+Communications, Suzanne Brown/HOU/ECT@ECT, Rick L Carson/HOU/ECT@ECT, Brad 
+Coleman/HOU/ECT@ECT, Mark Confer/HOU/ECT@ECT, Lisa B Cousino/HOU/ECT@ECT, 
+David Cox/Enron Communications@Enron Communications, Matt Culver/HOU/EES@EES, 
+Gregg Curran/CA/Enron@Enron, Paul Devries/TOR/ECT@ECT, Janet R 
+Dietrich/HOU/ECT@ECT, Richard DiMichele/Enron Communications@Enron 
+Communications, Jon Doyle/Enron Communications@Enron Communications, Scott 
+Earnest/HOU/ECT@ECT, Brent Edwards/HOU/EES@EES, Mark Evans/LON/ECT@ECT, James 
+B Fallon/HOU/ECT@ECT, Mark Friedman/HOU/ECT@ECT, Kevin Garland/Enron 
+Communications@Enron Communications, Jeffrey R Golden/HOU/ECT@ECT, Amita 
+Gosalia/LON/ECT@ECT, Jeffrey C Gossett/HOU/ECT@ECT, D Todd Hall/HOU/ECT@ECT, 
+Patrick Haye/HOU/EES@EES, Christopher A Helfrich/HOU/ECT@ECT, Todd 
+Henne/Enron Communications@Enron Communications, Brenda F Herod/HOU/ECT@ECT, 
+Joseph P Hirl/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Stephen R 
+Horn/HOU/ECT@ECT, L'Sheryl Hudson/HOU/ECT@ECT, Gene Humphrey/HOU/E
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/967
+Date: 2000-03-27T02:58:00-08:00 | From: lee.papayoti@enron.com | To: daren.farmer@enron.com, gary.lamphier@enron.com
+Subject: ExxonMobil Beaumont Refinery Fuel Needs
+--- own text ---
+fyi - you will need to enter this into Sitara - remember, first 10,000/d is 
+EOG transport.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Lee L Papayoti/HOU/ECT on 03/27/2000 
+10:56 AM ---------------------------
+
+
+"Brian E Nichols" <brian_e_nichols@email.mobil.com> on 03/24/2000 02:20:27 PM
+To: lpapayo@ect.enron.com
+cc:  (bcc: Lee L Papayoti/HOU/ECT)
+Subject: ExxonMobil Beaumont Refinery Fuel Needs
+
+
+
+
+
+Lee,
+
+I did my fuel gas estimate and think that we will need 120-125 BBTU/Day of 
+fuel
+gas for the month of April.  On a side note, we will bring down our gas 
+turbine
+generator on Sunday morning.  This will bring our high pressure gas 
+requirements
+down to essentially zero (it will be zero if our Hydrogen Plant stays down) 
+and
+the demand will transfer to our low pressure gas.  We will be in this
+arrangement for approximately 20 days.
+
+Brian
+=== MESSAGE id=farmer-d/logistics/968
+Date: 2000-03-27T05:28:00-08:00 | From: katherine.herrera@enron.com | To: daren.farmer@enron.com, megan.parker@enron.com
+Subject: New Pan Energy Exchange Deal Meeting
+--- own text ---
+Daren,
+Please let me know when you have time to meet with Megan and I on this new 
+exchange deal.
+Prior to settling Feb. 2000 production, there are a few issue that we need to 
+have clarified on both the sales and supply side, 
+
+Thanks,
+Katherine
+5-8643
+=== MESSAGE id=farmer-d/logistics/969
+Date: 2000-03-27T08:00:00-08:00 | From: gary.hanks@enron.com | To: lee.papayoti@enron.com, gary.lamphier@enron.com, michael.morris@enron.com, daren.farmer@enron.com, earl.tisdale@enron.com
+Subject: Re: Deer Park Railroad Crossing 18" 3026 Line
+--- own text ---
+The following meters are in the affected section for the outage planned in 
+April:
+
+980713 Georgia Gulf
+981052  Phillips Pasadena
+981188 Albemarle
+981418 Air Products Pasadena
+988014 Crown Refinery
+981061 Shell West Station
+982034  Crown St. City Gate
+
+The only meters we are flowing at for March are the two listed in the memo 
+below (1188 Albemarle, 1418 Air Products Pasadena).  We will not be able to 
+feed these from HPL during the outage.
+
+I will update you as things change.
+
+Thanks
+Gary
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 03/27/2000 03:27 
+PM ---------------------------
+
+
+William D Cosby@ENRON
+03/24/2000 02:39 PM
+Sent by: William D Cosby@ENRON
+To: Gary A Hanks/HOU/ECT@ECT
+cc:  
+Subject: Re: Deer Park Railroad Crossing 18" 3026 Line  
+
+Gary,  Mainline valves to be closed on the 18" 3026 Line are as follows:   
+U-5 at Crown Street  and U-6 at the end of the line where Ship Channel Loop 
+3026 Line  ties into the Shell West 4792 Line.  
+
+It is my understanding that the following customers within this outage 
+section currently take gas:
+
+Air Products  meter 1418
+Albemarle  meter 1188
+
+The current schedule would call for an outage to start on 4/13/00 and be back 
+in service on 4/16/00. 
+
+
+   
+	
+	
+	From:  Gary A Hanks @ ECT                           03/20/2000 10:36 AM
+	
+
+To: William D Cosby/GCO/Enron@Enron
+cc:  
+
+Subject: Deer Park Railroad Crossing 18" 3026 Line
+
+Which mainline valves will be closed during the work and can you send me a 
+list of the meters in the affected section?  I need to get with the Texas 
+desk prior to their pre-bid meeting which is this Friday, March 24.
+
+Based on the changes, it still appears to me the work is planned for the last 
+week in April.  As a date becomes firm please let me know.
+
+Thanks
+Gary
+---------------------- Forwarded by Gary A Hanks/HOU/ECT on 03/20/2000 10:30 
+AM ---------------------------
+
+
+William D Cosby@ENRON
+03/16/2000 10:28 AM
+Sent by: William D Cosby@ENRON
+To: Gary A Hanks/HOU/ECT@ECT
+cc:
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/970
+Date: 2000-03-27T08:14:00-08:00 | From: michael.mitcham@enron.com | To: david.bush@enron.com, mark.diedrich@enron.com, paul.fox@enron.com, david.johnson@enron.com, robert.lee@enron.com (+11 more)
+Subject: NATURAL GAS NOMINATION FOR 04/00
+--- own text ---
+Enron Methanol nominates the following natural gas requirements for the 
+Methanol Plant for April 2000:
+
+34,000 mmbtu per day
+
+EGPFC nominates the following natural gas requirements for the MTBE Plant at 
+Morgan's Point for April 2000:
+
+9,000 mmbtu per day
+=== MESSAGE id=farmer-d/logistics/971
+Date: 2000-03-27T11:08:00-08:00 | From: maritta.mullet@enron.com | To: david.bush@enron.com, paul.clayton@enron.com, mark.diedrich@enron.com, steven.elliott@enron.com, daren.farmer@enron.com (+11 more)
+Subject: MeOH Upsets
+--- own text ---
+The Methanol Plant is up and making spec product.  Rates will be increased to 
+full rates on Thursday, March 30, if oxygen is available.

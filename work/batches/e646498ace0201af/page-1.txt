@@ -1,0 +1,1123 @@
+=== MESSAGE id=giron-d/inbox/19
+Date: 2002-02-04T15:05:31-08:00 | From: laura.luce@enron.com | To: c..giron@enron.com
+Subject: RE: Peoples
+--- own text ---
+Do you have quantities at price or is it all calculations?
+
+Thanx,
+Laura
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Monday, February 04, 2002 4:06 PM
+To:	Luce, Laura
+Subject:	Peoples
+
+This is the last file I sent Dierdre.  It has four tabs.  One summarizes the monthly cash flow into two columns (Peoples Deal and PERC Deal).  The monthly values are PV'd.  The PERC tab is the Lagrasta deals.  The Peoples Deal is broken into two tabs (Baseload Sale and Transport).  The baseload sale includes all of the price fixing deals as well as the index -$.03 deal.  Transport is just that.  I hope this helps.
+
+DG
+
+
+ << File: PeoplesSummary.xls >>
+=== MESSAGE id=giron-d/inbox/18
+Date: 2002-02-04T16:56:02-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_worldwide3@enron.com, energy.dl-ga-all_ubsw@enron.com
+Subject: Ken Lay Resigns from Board
+--- own text ---
+Ken Lay announced today that he has resigned from Enron's Board of Directors.  His resignation is effective immediately.  
+
+In a press release, Ken said, "I want to see Enron survive and successfully emerge from reorganization.  Due to the multiple inquiries and investigations, some of which are focused on me personally, I believe that my involvement has become a distraction to achieving this goal."
+
+He added, "My concern is for current and former Enron employees and other stakeholders, and I feel that it is in their best interest for me to step down from the Board."
+=== MESSAGE id=williams-w3/inbox/47
+Date: 2002-02-04T17:05:05-08:00 | From: neil.davies@enron.com | To: a..allen@enron.com, john.anderson@enron.com, debra.bailey@enron.com, genady.batrak@enron.com, don.baughman@enron.com (+165 more)
+Subject: UBSW Orientation - Thursday. For those that did not attend the Houstonian Sessions
+--- own text ---
+Date: Thursday, February 7th , 2002
+
+Location:  
+
+Orientation will be split into two sessions and divided by alpha-order. Sessions will run 10am-12 pm and 2pm- 4 pm.
+
+We encourage all of you to attend your designated session as valuable information will be presented, and you will have the opportunity to get answers to your questions.
+
+You can speed things up tomorrow by filing in the attached forms - alternatively you can complete them there
+
+10am Session   Letters A- K
+
+2pm Session Letters L-Z
+
+
+
+    
+Please reply to this e-mail if you will be attending.
+
+Regards,
+Neil Davies
+=== MESSAGE id=williams-w3/inbox/46
+Date: 2002-02-04T17:23:01-08:00 | From: crcommunications@caiso.com | To: scsettlecontacts@caiso.com, tswg@caiso.com
+Subject: CAISO Notification - Finalized ISO Charge Matrix and Statement Files Specification (version 14.0)
+--- own text ---
+Attached for your review are the finalized versions of the ISO Statement
+Files Specification (v14.0), ISO Charge Matrix (v14.0 ) and overview
+documents describing the key changes.  Draft versions of the same documents
+were distributed in January for your review and comments.  Version 14.0 is
+created due to changes in two settlement areas:
+*	The existing Market Operations Charge (CT 523) will be replaced by
+the new Ancillary Services and Real Time Energy Operations Charge (CT 524).
+*	To facilitate automatic processing of Manual Line Item entries by
+the SCs, ISO will impose more rigorous validations upon these entries when
+they are created in the ISO Settlement System.
+
+The above changes are scheduled to take effect on trade date 1/1/2002.  The
+additional changes in the finalized versions are mostly minor corrections
+and clarifications.
+
+ISO has also added two new Manual Charge Types (CTs 691 and 692) in the
+Charge Matrix:
+CT 691 - Emissions Cost Payment; and
+CT 692 - Start-Up Cost Payment.
+
+These Charge Types were created as a result of the FERC's Order (dated
+6/19/01) to reimburse generators for their Emissions and Start-Up related
+costs incurred as a result of ISO dispatch.
+ 
+Please send your questions and comments to Mr. C. P. Ng via email
+(cng@caiso.com).  Thank you.
+
+ <<Charge Matrix - Version 14.0 - 020102 - Final.xls>>  <<Statement File
+Spec - Version 14.0 - 020402 - Final.doc>>  <<Overview - MLI
+Validation.doc>>  <<Overview - 2002 GMC.doc>> 
+
+
+Client Relations Communications.0621
+CRCommunications@caiso.com <mailto:CRCommunications@caiso.com>
+=== MESSAGE id=giron-d/inbox/17
+Date: 2002-02-04T18:51:07-08:00 | From: infrastructure.ubsw@enron.com | To: energy.dl-ga-all_ubsw@enron.com
+Subject: DRAFT: INFORMATION, Please Read: UBSWE Migration postponed
+--- own text ---
+Due to a variety of circumstances we did not migrate employees to the UBSWE environment tonight (Monday, February 4, 2002). We will communicate further details of the migration plan on Tuesday, February 5, 2002.
+
+Thank you for your cooperation in advance, please contact the Resolution Center at x 3-1411 should you have any questions.
+
+UBSW Energy Global Infrastructure
+=== MESSAGE id=williams-w3/inbox/44
+Date: 2002-02-04T19:09:39-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice - Operating Procedure Update - G-203A and G-213D, both titled ISO/Owner Generator Availability Notice and Outage Request
+--- own text ---
+Market Participants:
+
+Please assure that this Notification is forwarded to your respective
+Operating Departments ---
+
+Notification of Operating Procedure Update
+
+*	The following new or revised ISO Operating Procedures have been
+implemented and are posted for reference on the ISO Website.
+
+ISO Operating Procedure posted:  G-203A  and G-213D, both titled ISO/Owner
+Generator Availability Notice and Outage Request
+Version: 3.2 and 1.2
+Effective Date: 2/4/02
+Procedure Purpose: Form utilized to generate new or existing outage
+requests.
+Summary of changes: Formatted G-203A and G-213-D forms for better clarity.
+
+*	Please find them at
+http://www1.caiso.com/thegrid/operations/opsdoc/index.html under the
+appropriate Operating Procedure section heading.
+
+Please e-mail any comments or questions to the 'Procedure Control Desk'
+mailbox [mailto:procctrldesk@caiso.com] and we will respond as soon as
+possible.
+
+Thank you!
+
+California ISO Procedure Control Desk
+
+
+
+
+Client Relations Communications.0921
+CRCommunications@caiso.com
+=== MESSAGE id=williams-w3/inbox/43
+Date: 2002-02-04T19:40:55-08:00 | From: tim.belden@enron.com | To: center.dl-portland@enron.com
+Subject: Assistant Trader Position Open
+--- own text ---
+We have two positions open for Trading Assistants with UBSW Energy.  One will work for Jeff Richter and Chris Mallory on the Cash Trading desk and one will work for me and Mike Swerzbin on the Term Trading desk.
+
+In short, the Trading Assistant helps the traders run EOL markets, provides analytical support, prepares daily market summaries, reviews trade press for pertinent information, performs checkouts with brokers and counterparties, assists in pricing new deals.
+
+Please send an e-mail to Amy Fitzpatrick by noon on Tuesday expressing your interest.  This position is open to both Enron and UBSW employees.
+
+Tim Belden
+=== MESSAGE id=williams-w3/sent_items/2
+Date: 2002-02-04T20:45:29-08:00 | From: bill.williams@enron.com | To: amy.fitzpatrick@enron.com
+Subject: FW: Assistant Trader Position Open
+--- own text ---
+Amy,
+
+I am interested in either position...as I imagine each person in the real-time group will be.
+Let me know if I can be of help with anything.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Belden, Tim  
+Sent:	Monday, February 04, 2002 3:41 PM
+To:	DL-Portland World Trade Center
+Subject:	Assistant Trader Position Open
+
+We have two positions open for Trading Assistants with UBSW Energy.  One will work for Jeff Richter and Chris Mallory on the Cash Trading desk and one will work for me and Mike Swerzbin on the Term Trading desk.
+
+In short, the Trading Assistant helps the traders run EOL markets, provides analytical support, prepares daily market summaries, reviews trade press for pertinent information, performs checkouts with brokers and counterparties, assists in pricing new deals.
+
+Please send an e-mail to Amy Fitzpatrick by noon on Tuesday expressing your interest.  This position is open to both Enron and UBSW employees.
+
+Tim Belden
+=== MESSAGE id=williams-w3/inbox/39
+Date: 2002-02-04T20:46:45-08:00 | From: amy.fitzpatrick@enron.com | To: bill.williams@enron.com
+Subject: RE: Assistant Trader Position Open
+--- own text ---
+Thanks Bill - I will put your name in the hat (so to speak)!
+
+Amy
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Monday, February 04, 2002 6:45 PM
+To:	Fitzpatrick, Amy
+Subject:	FW: Assistant Trader Position Open
+
+Amy,
+
+I am interested in either position...as I imagine each person in the real-time group will be.
+Let me know if I can be of help with anything.
+
+Thanks,
+Bill
+
+
+ -----Original Message-----
+From: 	Belden, Tim  
+Sent:	Monday, February 04, 2002 3:41 PM
+To:	DL-Portland World Trade Center
+Subject:	Assistant Trader Position Open
+
+We have two positions open for Trading Assistants with UBSW Energy.  One will work for Jeff Richter and Chris Mallory on the Cash Trading desk and one will work for me and Mike Swerzbin on the Term Trading desk.
+
+In short, the Trading Assistant helps the traders run EOL markets, provides analytical support, prepares daily market summaries, reviews trade press for pertinent information, performs checkouts with brokers and counterparties, assists in pricing new deals.
+
+Please send an e-mail to Amy Fitzpatrick by noon on Tuesday expressing your interest.  This position is open to both Enron and UBSW employees.
+
+Tim Belden
+=== MESSAGE id=williams-w3/inbox/42
+Date: 2002-02-04T19:44:29-08:00 | From: julie.kearney@enron.com | To: bill.williams@enron.com
+Subject: UBS Application
+--- own text ---
+Bill,
+
+Some information is missing on your UBS application.  Please swing by to complete.  (4th Floor, next to Karen Jones's office)
+
+__________________________
+Julie Kearney
+ENA HR Manager
+503) 475-1407 (Mobile)
+503) 464-7404 (Work)
+julie.kearney@enron.com
+=== MESSAGE id=williams-w3/inbox/41
+Date: 2002-02-04T19:55:54-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: Aggregated Distributed Generation Pilot Project (ADGPP) Announcement
+--- own text ---
+MARKET NOTICE
+February 4, 2002
+
+The California Independent System Operator (ISO) is announcing the
+Aggregated Distributed Generation Pilot Project (ADGPP).  The participation
+of Generating Units in the ISO's markets is currently limited to units with
+a rated capacity of 1 MW or greater.  The ADGPP is intended to demonstrate
+the feasibility of allowing physically separated small units (less than 1
+MW) to be aggregated as a means of reducing barriers to entry into the ISO
+markets.  ADGPP is currently intended to operate as follows: 
+
+*	Generation units with a rated capacity of less than 1 MW may
+participate
+*	Generators will be aggregated through an Aggregated Distributed Unit
+(ADU), which will have an aggregated or total rated capacity greater than or
+equal to 1 MW but no more than 10 MW
+*	The total capacity for all units participating in this Pilot Project
+is limited to 50 MWs
+*	ADUs must contain generators that are in the same Demand Zone which
+are not on opposite sides of constrained transmission elements
+*	Each ADU must be scheduled in the ISO Energy or Supplemental Energy
+Market
+*	Near real-time operational data will be required from ADU
+*	Prospective participants can propose unique methods and processes
+for delivering the near real time operational data
+*	Generators will be considered SC Metered Entities, therefore they
+must have Local Regulatory Authority approved interval metering
+*	Settlement will occur through submitting aggregated Settlement
+Quality Meter Data (SQMD) by the SC representing the ADU
+
+As noted above, units participating in the ADGPP will be allowed to
+participate in the ISO Energy and Supplemental Energy Markets only and will
+not be allowed to participate in the ISO's Ancillary Services markets.  The
+increased participation in the ISO Energy and Supplemental Energy markets
+will provide greater market depth and will increase competition by expanding
+the pool of generation available within the ISO Control Area.  The ADGPP is
+intended only to accommodate units less than 1 MW and is not intended to
+facilitate "portfolio bidding" from Generating Units 1 MW or larger.
+
+The ADGPP is also intended to improve the ISO's visibility of generating
+resources within the ISO Control Area by demonstrating the functionality of
+various basic-level operational data reporting processes which may be
+proposed by the prospective participants.  These operational data reporting
+processes should demonstrate the capability of delivering operational data
+for the ADU to the ISO near real time and be economical from the small
+Generator perspective.  The uniqueness of the operational data reporting
+processes proposed will be one factor in selection of participants in the
+program.  Thus, the project will also ensure that the participation of these
+resources in the ISO's markets will occur without compromising system
+reliability.
+
+The ISO will be hosting a Workshop on Friday, March 8th to discuss the Pilot
+Project details.  Please contact Sue Happ (916) 608-7059 for reservations.
+Participation in the workshop will only be allowed if reservations are made
+in advance. 
+
+Workshop Objectives:  
+
+Members of the ISO staff from Metering, EMS, IT Security, Operations and
+Market Services will be available to provide a general description of the
+Pilot Program and to answer any questions from prospective participants.  An
+agenda and directions to the workshop will be provided on March 1st.   
+
+Workshop Target Audience:  
+
+Aggregators, Scheduling Coordinators and Prospective Generators.  
+
+The ISO will allocate two hours on the agenda to interested Aggregators or
+Scheduling Coordinators.  If you are interested in providing a presentation,
+please Contact Ali Miremadi at (916) 608-7061 by February 22nd
+.    
+Client Relations Communications.0407
+CRCommunications@caiso.com <mailto:CRCommunications@caiso.com>
+=== MESSAGE id=williams-w3/inbox/40
+Date: 2002-02-04T20:17:26-08:00 | From: alan.comnes@enron.com | To: susan.amador@enron.com, john.anderson@enron.com, tim.belden@enron.com, victor.bulbes@enron.com, f..calger@enron.com (+48 more)
+Subject: Clearing Up and California Energy Markets
+--- own text ---
+We got a complimentary copy of the 2/1/02 issues and I will print out a couple of copies and put them up near the receptionist.
+
+Alan Comnes
+=== MESSAGE id=giron-d/inbox/16
+Date: 2002-02-05T08:56:01-08:00 | From: cgiron@mindspring.com | To: c..giron@enron.com
+Subject: Interesting item on eBay web site item#1330177970: JL Expedition Stealth Enclosure
+--- own text ---
+I saw this item for sale at eBay!!Still pretty cheap.
+
+Title of item:	JL Expedition Stealth Enclosure
+Seller:	yourfurnitureseller
+Starts:	Feb-02-02 16:04:01 PST
+Ends:	Feb-05-02 16:04:01 PST
+Price:	Currently $140.00
+To bid on the item, go to:	http://cgi.ebay.com/aw-cgi/eBayISAPI.dll?ViewItem&item=1330177970
+
+
+Item Description:
+	I purchased this sub for $499.00 retail and used it for about 6 months. Great sub, no reserve, it's all there!
+
+One 10W6 in a sealed enclosure.
+300 Watt power handling.
+Wired for 3 ohm mono.
+Installs inside passenger side cargo area trim panel.
+
+
+
+
+
+
+
+BUYER PREPAYS AND PAYS $15 INSURED SHIPPING WE ACCEPT MONEY ORDERS, ALL MAJOR CREDIT CARDS, OR PERSONAL CHECKS (W/ A 7 DAY WAITING PERIOD).
+
+On Feb-03-02 at 07:37:43 PST, seller added the following information:
+
+
+
+
+
+
+After purchasing, pay instantly with your credit card through PayPal!
+
+
+
+
+function dw(nu){document.write(s1+"ppsl"+nu+".gif"+s2+sA[nu]);}
+f1="document.links";s1="\","\"Winning bidder, click here to pay instantly by credit card!\"\","\"Winning bidder, click here to pay instantly by credit card!\"\");
+c1=c2=c3=c4=0;
+for(i=0;i=0){c1++;}else if((eval(f1+"["+i+"].search")).indexOf("BetterSeller")=0){c2++;}else if((eval(f1+"["+i+"].search")).indexOf("ListItemForSaleShow")=0){c3++;}else if((eval(f1+"["+i+"].hash")).indexOf("ListItemForSaleAutosShow")=0){c4++;}}}
+if((c1=2)||(c20)||(c30)||(c40)){dw(3);}else{dw(2);}
+f11="xclick-auction";f13="iid=";f14="";
+for(i=0;i0){s11=document.links[i].search;j=s11.indexOf(f13);if(j0){s11=s11.slice((j+(f13.length)));for(k=0;k=0){var p=new Array();p[0]=document.links[i].protocol;p[1]=document.links[i].hostname;p[2]=document.links[i].pathname;for(j=0;j
+
+
+
+
+
+
+
+
+
+	Visit eBay, The World's Online Marketplace TM at http://www.ebay.com
+=== MESSAGE id=giron-d/inbox/15
+Date: 2002-02-05T09:06:41-08:00 | From: georgeanne.hodges@enron.com | To: energy.dl-ga-all_ubsw@enron.com
+Subject: Expense Reports
+--- own text ---
+In anticipation of the imminent closing of the UBSW Energy transaction, please have all outstanding employee expenses in your possession filed through Enron's XMS system as soon as possible.   Note to approvers - please approve these expense reports quickly.   Enron will process and pay all pre-closing expenses.   After transaction closing,  payments  for expenses submitted before closing (and put into Enron's XMS system) will be sent to your last known address or direct deposited into your account.
+
+Enron has committed to processing and paying any expenses incurred prior to transaction closing.   If not completed this week, pre-closing expenses should be submitted on a  hard copy expense report form which will be available at  www.enron.com. 
+		
+There will be a series of e-mails coming out over the next few days highlighting the Travel & Entertainment policies of UBSW Energy and the procedures for processing and payment.   
+
+If you have any questions, please contact Hope Vargas (3-5280) or Georganne Hodges (3-0430).
+=== MESSAGE id=giron-d/inbox/13
+Date: 2002-02-05T11:27:05-08:00 | From: dgiron1@houston.rr.com | To: c..giron@enron.com
+Subject: FW: An offer is in!
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: customercare@lendingtree.com [mailto:customercare@lendingtree.com]
+
+Sent: Tuesday, February 05, 2002 2:50 PM
+To: Darron Giron
+Subject: An offer is in!
+
+Dear Darron Giron,
+
+Congratulations on having 4 lenders competing for your business. Your
+decision to make a loan request through LendingTree has really paid off
+and now you are in a great position to choose the offer that's best for
+you.
+
+iwayloan.com Inc. has responded to your loan request. You can see all
+the details of your offer by visiting
+http://www.lendingtree.com/new/statuslogin.asp Simply enter your email
+address and password to retrieve your loan offer.
+
+If one of your responses is good, but not good enough, feel free to
+contact the lender directly--you have the power to get the best deal
+through LendingTree.
+
+
+As your personal customer care advocate, I am dedicated to helping you
+find the best loan for your needs. If either myself or one of my
+customer care teammates can help you at any time during the process,
+please reply to this email or call us 1-888-272-1355 Monday through
+Friday 8:30am-9pm EST and Saturday 8:30am-8pm EST.
+
+Thank you for using LendingTree...When Banks Compete, You Win.
+
+Bobbi Green
+Director of Customer Care
+LendingTree, Inc.
+customercare@lendingtree.com
+=== MESSAGE id=williams-w3/inbox/36
+Date: 2002-02-05T11:42:12-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice: Market Notice of Attorney General Subpoena
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+> MARKET NOTICE
+> February 4, 2002
+> 
+> Market Participants and Scheduling Coordinators:
+> Subpoena Issued to the ISO by the Attorney General for the State of
+> California 
+> The California ISO has received the attached subpoena from the Attorney
+> General for the State of California ("AG") in its investigation of
+> possible unlawful, unfair, or anti-competitive behavior affecting
+> electricity prices in California.  To the extent the subpoena seeks
+> information that is confidential under ISO Tariff Section 20.3.2., the ISO
+> will seek confidential treatment for such information and the AG agrees to
+> treat such materials and information received in response to the subpoena
+> as confidential and non-public consistent with its letter of October 25,
+> 2000, which is also attached.
+> The due date for responding to the subpoena is February 22, 2002.  Unless
+> the ISO receives by 4:00 p.m. on Friday, February 22, 2002 a court or
+> other appropriate order that prohibits disclosure, the ISO will at that
+> time produce the requested information to the AG.  
+> 
+> If you have any questions or comments, please contact ISO Litigation
+> Counsel, Beth Ann Burns, at 916-608-7146 or bburns@caiso.com, or Special
+> Deputy Attorney General, Pamela Merchant, at 415-703-1404 or
+> Pamela.Merchant@doj.ca.gov.
+> 
+>  <<10-25caisoconfidential1025.doc>>  <<Subpeona 2-1-02 AG.pdf>> 
+> 
+> Client Relations Communications.1104
+> CRCommunications@caiso.com <mailto:CRCommunications@caiso.com>
+>
+=== MESSAGE id=williams-w3/inbox/35
+Date: 2002-02-05T12:57:10-08:00 | From: jill.chatterton@enron.com | To: tom.alonso@enron.com, robert.badeer@enron.com, tim.belden@enron.com, sean.crandall@enron.com, m..driscoll@enron.com (+7 more)
+Subject: FW: Energy Market Report - 02/04/02
+--- own text ---
+Subject: Energy Market Report - 02/04/02
+
+
+Energy Market Report
+Monday, February 4, 2002
+
+*See attached pdf file.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+February 4, 2002 for February 5, 2002
+
+Peak(Heavy)
+                   Low       Change     High      Change
+NW/N. Rockies     19.00      -0.75     20.25      -0.50
+Mid-Columbia      19.00      -0.75     20.25      -0.50
+COB               21.75      -1.25     22.75      -0.75
+N. California     24.00       0.00     24.75      -2.25
+Midway/Sylmar       NA         NA        NA         NA
+S. California     24.00       0.00     26.00      -1.25
+Mead              23.50      -1.50     25.25      -0.75
+Palo Verde        23.00      -0.75     24.25      -1.25
+Inland SW         23.00      -0.75     26.00      -1.25
+4-Corners         23.25      -0.25     24.00      -2.00
+Central Rockies   19.00      -2.75     23.00      -1.25
+________________________________________________________
+Off-Peak(Light)
+                   Low       Change     High     Change
+NW/N. Rockies     17.25      -1.50     20.00      0.25
+Mid-Columbia      17.25      -1.50     20.00      0.25
+COB               18.00      -2.00     19.50     -1.75
+N. California     19.75      -1.75     21.00     -2.75
+Midway/Sylmar       NA         NA        NA         NA
+S. California     18.50      -1.75     21.25     -2.75
+Mead              18.00      -3.00     20.00     -3.00
+Palo Verde        15.00      -2.00     17.50     -2.50
+Inland SW         15.00      -2.00     20.00     -3.00
+4-Corners         16.00      -2.00     18.50     -2.50
+Central Rockies   14.50      -1.25     17.25     -1.00
+________________________________________________________
+Ken's Not Coming
+
+Peak power prices for Tuesday delivery were slightly lower across the
+Western U.S. on Monday, unquestionably the result of less weather-related
+demand.  "Temperatures are forecast to be normal to slightly above-normal
+through the week in most regions, so we're feeling pretty bearish right
+ now," commented one marketer.  A late-session rally for off peak power was
+reported at the Mid-Columbia, but most players believed that one or two
+parties must have been caught a little bit short given the mild weather and
+abundant supplies.  Heating demand in the WSCC was only expected to average
+94 percent of normal through February 11, and the latest six-to-ten-day
+forecast was calling for mostly normal temperatures from February 10 through
+14.  In other industry news, former Enron CEO Ken Lay told Congress on
+Sunday that he would refuse to testify before two committees preparing to
+hear his testimony.  As a result, the Senate Commerce Committee cancelled
+Monday's hearing at which Mr. Lay was to have been the sole witness.  The
+Senate Commerce Committee said it would meet Tuesday morning to subpoena Mr.
+Lay.  Senator Byron Dorgan, the North Dakota Democrat who heads the
+committee's consumer affairs subcommittee, said, "We decided that we really
+had no choice but to issue a subpoena to require his attendance."  Mr.
+Dorgan said he had been assured by some Republicans on the Commerce
+Committee that they would vote in favor of a subpoena.
+
+Tuesday's heavy load energy costs in the Northwest fell slightly from levels
+seen for Monday as regional temperatures had begun to moderate.  A late-day
+rally occurred in the light load arena when some shorts reportedly entered
+the market.  "There wasn't a whole lot of activity for the off peak when the
+session began, but later on it just shot up," said one Oregon-based utility
+trader.  Heating demand in the region was forecast to pick up over the
+coming weekend, rising to an average of 121 percent of normal next Sunday
+and Monday.  Flow forecasts for Chief Joseph were revised upward on Monday,
+coming in at 110 kcfs through Thursday, 105 kcfs Friday, 75 kcfs Saturday,
+60 kcfs Sunday, and 115 kcfs next Monday.  There were a few goings on in the
+generation landscape Monday.  Bridger #1 (520 MW) was back in service, but
+Bridger #3 and #4 (520 MW each) were brought down so engineers could perform
+some "boiler unplugging."  The Wyoming-based units were both expected to
+return to service sometime on Thursday.
+
+Amid stagnant gas values and slightly below-normal temperatures, power
+prices settled lower in the Golden State on Monday.  "I think prices will
+trend down this week, with the warmer weather," commented one California
+player.  Heavy load goods at NP15 changed hands between 24 and 24.75$/MWh,
+with unconfirmed trades heard as high as 26$/MWh.  Light load pieces were
+bought and sold from 19.75 to 21$/MWh.  NP15 Balance-of-February was heard
+near 23.25$/MWh.  Of hydroelectric interest, the California DWR listed
+snow-water equivalents in the northern section of the state at 111% of
+normal.  Spot gas values at the Socal border remained flat to Friday levels,
+between 2.13 and 2.18/$mmBtu.  In unit news, gas-fired Alamitos #4 (480 MW)
+returned to the grid on Monday, and Pittsburg #7 (682 MW) went down for
+planned maintenance on Saturday.  On the weather front, Tuesday forecasts
+called for highs to reach 70 degrees in L.A. and 58 to 61 degrees at
+mid-state load centers.  Overnight lows were anticipated in the mid-30s to
+mid-40s.  The five-day outlook predicted little change through Friday.  The
+most current six-to-ten predicted normal temperatures from February 10 to
+14.
+
+With Phoenix forecast to see daytime highs in the 70s and overnight lows in
+the 50s through the week, day-ahead electricity prices headed lower in the
+Southwest on Monday.  Peak power at Palo Verde ranged from 23 to 24.25$/MWh
+an average decline of 1$/MWh from levels reported for Monday.  Mead
+commanded a premium to PV, with several players stating that the
+higher-priced electricity was bound for the California market.  In unit
+news, Coronado #1 (395 MW) was operating at 260 megawatts on Monday, but was
+still having trouble ramping all the way to full power.  Meanwhile, Coronado
+#2 (385 MW) was scheduled to come down early Tuesday for some planned
+maintenance slated to last until February 10.  The latest six-to-ten from
+the NWS was calling for above-normal temperatures in eastern New Mexico and
+normal temperatures everywhere else from February 10 through 14.
+
+
+
+
+Patrick O'Neill and Jessie Norris
+_________________________________________________________
+
+Western Generating Unit Outages
+
+Current                            Begins          Ends          Reason
+CAISO units <250/6810 total          NA             NA
+planned/unplanned*
+Alamitos #3/320/gas               26-Jan-02         ?            planned
+Alamitos #5/480/gas               01-Feb-02         ?            planned
+Alamitos #6/480/gas               20-Jan-02         ?            planned
+Bridger #3/520/gas                04-Feb-02     07-Feb-02        repairs*
+Bridger #4/520/gas                04-Feb-02     07-Feb-02        repairs*
+Colstrip #3/700/coal              11-Jan-02     10-Feb-02        repairs
+Corondado #1/395/coal             25-Jan-02     02-Feb-02  @260 MW, tube
+leak*
+Coronado #2/385/coal              05-Feb-02     10-Feb-02
+maintenance*
+Encina #4/303/gas                 12-Jan-02         ?            unplanned
+Etiwanda #4/320/gas               21-Jan-02         ?            planned
+Four Corners #5                   09-Jan-02     14-Mar-02        maintenance
+Grand Coulee #19/600/hydro        10-Dec-01       March          repairs
+Haynes #6/341/gas                 07-Jan-02         ?            planned
+Helms PGP #2/407/hydro            01-Oct-01         ?            planned
+Huntington #2/455/coal            03-Feb-02     05-Feb-02        tube leak*
+Hyatt/Thermalito/933/hydro        02-Oct-01         ?      @665 MW,
+unplanned
+Moss Landing #7/739/gas           29-Dec-01         ?            planned
+Navajo #2/750/coal                02-Feb-02     25-Feb-02        maintenance
+Ormond Beach #1/725/gas           28-Dec-01         ?            planned
+Ormond Beach #2/750/gas           05-Oct-01         ?      @350 MW,
+unplanned
+Pittsburg #6/317/gas              22-Nov-01         ?            planned
+Pittsburg #7/682/gas              02-Feb-02         ?            planned*
+Scattergood #3/445/gas            22-Jan-02         ?            maintenance
+
+Future
+Palo Verde #2/1270/nuclear        16-Mar-02     20-Apr-02        maintenance
+
+For unit owners refer to pdf version.
+*Indicates a change from previous EMR.
+______________________________________________________________________
+
+Eastern Markets Pre-Scheduled Firm Power Prices ($/MWh)
+
+February 4, 2002 for February 5, 2002
+
+Peak (Heavy) in $/MWh
+                 Low     Change   High      Change
+Into Cinergy    20.00     2.00    24.00      3.50
+Western PJM     24.90     0.65    25.30      0.40
+Into Entergy    20.25     1.25    22.00      1.50
+Into TVA        21.00     2.50    24.00      3.50
+ERCOT           18.50    -0.50    19.35     -0.40
+___________________________________________________________
+As the expected colder temperatures materialized across the Eastern
+Interconnect, peak power prices appreciated on Monday.  With the exception
+of Texas, which tanked on low gas values, heavy load goods changed hands
+firmly in the 20s everywhere.  Maintenance outages also contributed to the
+bullish tenor of the day.  NYMEX Henry Hub natural gas futures slipped on
+Monday, with March falling 2.1 cents to close at 2.117$/mmBtu.  April also
+edged down a comparatively mild 1.4 cents to end at 2.184$/mmBtu.
+
+Amid much stronger load forecasts and colder temperatures expected for
+Tuesday, heavy load energy costs rose in the Mid-Atlantic on Monday.
+Western PJM pieces were bought and sold in a narrow range from 24.9 to
+25.3$/MWh.  LMPs bounced up and down three times in the late morning and
+early afternoon on Monday, and averaged 22.38$/MWh through 15:00 EST.  On
+the generation front, sources gave Keystone #2 (850 MW) a revised expected
+off-line date of February 8.  The unit was reportedly slated to undergo 20
+days of maintenance.  High temperatures were expected in the upper-30s on
+Tuesday, and predicted in the low-40s by the end of the workweek.  The most
+current six-to-ten called for above-normal temperatures from February 10 to
+14.
+
+Traders in the Midwest characterized the dailies as a "wild ride" on Monday,
+with heavy load electricity prices strengthening considerably on the
+aggregate.  "Cinergy opened near 20, climbed to 22.5, came off, and leapt up
+all the way to 24$/MWh at the end," said one Cinergy commentator on the day
+after the Super Bowl.  While the dailies changed hands from 20 to 24$/MWh on
+Monday, market players said the bulk of deals were seen around 21.5$/MWh.
+Balance-of-February trades were heard between 20.25 and 20.5$/MWh.  In unit
+news, Quad Cities #2 (789 MW) was off the grid for refueling and pump
+repairs on Monday, with a tentative ETR of March 11.  Sister unit #1 (821
+MW) was in start-up.  Fellow nuke LaSalle (1,144 MW) was also in start-up at
+25% late Monday, and expected at full by mid-week.   Temperatures were
+slightly colder than anticipated by Friday forecasts, with highs across ECAR
+in the mid-30s and lows in the low-20s.  The outlook called for slight
+warming, into the low-40s by Thursday, and the latest six-to-ten called for
+above-normal temperatures from February 10 to 14.
+
+The Southeast saw some strength on Monday as daily power prices responded to
+the colder forecasts.  Into TVA day-ahead peak power prices were heard from
+21 to 24$/MWh, with the low end reached late and the bulk of deals done in
+the 22 to 22.25$/MWh range, according to traders.  Balance contracts into
+TVA were heard trading between 20 and 20.15$/MWh.  Texas electricity prices
+weakened on gas, with transactions heard between 18.5 and 19.35$/MWh.  ERCOT
+balance-of-the-month saw action mostly from 18 to 18.6$/MWh.  Tuesday
+forecasts called for temperatures well below normal across both regions,
+with highs expected in the mid-40s.  SERC lows were forecast to drop into
+the low
+[... own text truncated by ingest at 12000 characters ...]
+=== MESSAGE id=williams-w3/inbox/34
+Date: 2002-02-05T12:59:12-08:00 | From: marketopshourahead@caiso.com | To: mktstathourahead@caiso.com
+Subject: HA market HE's 0700-1100 GMM's and TMM's re-published
+--- own text ---
+HA market HE's 0700-1100 GMM's and TMM's have been re-published.  You may
+now view the GMM's and TMM's for the HA market,  2/5/02, HE's 0700-1100.
+Sent by Market Operations, inquiries please call the Hour Ahead Desk.
+=== MESSAGE id=lokay-m/sent_items/81
+Date: 2002-02-05T13:20:38-08:00 | From: michelle.lokay@enron.com | To: audrey.robertson@enron.com
+Subject: RE: Toner - Replaced
+--- own text ---
+Thanks!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Robertson, Audrey  
+Sent:	Tuesday, February 05, 2002 3:20 PM
+To:	Lokay, Michelle
+Cc:	Armstrong, Julie
+Subject:	Toner - Replaced
+
+
+Please note, the toner has been replaced in the printer in front of Julie's Desk.
+
+adr
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
+=== MESSAGE id=williams-w3/inbox/32
+Date: 2002-02-05T14:29:09-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice - MD02 Documents Posted
+--- own text ---
+MARKET NOTICE
+February 5, 2000
+MD02 Documents Posted
+ISO Market Participants:
+The ISO has posted on its web site four documents related to the discussion
+of the Market Design 2002 (MD02) project at Thursday's ISO Governing Board
+meeting:
+*	The Draft Comprehensive Design Proposal;
+*	Market Design 2002 Project Comparison Tables;
+*	A memorandum on the Market Design 2002 Project; and
+*	A memorandum summarizing Stakeholder comments on the MD02 Proposal. 
+You can access these documents at
+http://www.caiso.com/docs/2002/02/01/200202011618138281.html
+<http://www.caiso.com/docs/2002/02/01/200202011618138281.html> . 
+If you have questions or would like additional information, please contact
+Byron Woertz at bwoertz@caiso.com or (916) 608-7066.
+Client Relations Communications.0715
+CRCommunications@caiso.com <mailto:CRCommunications@caiso.com>
+=== MESSAGE id=giron-d/inbox/14
+Date: 2002-02-05T16:40:23-08:00 | From: infrastructure.ubsw@enron.com | To: canada.dl-ubsw@enron.com, houston.dl-ubsw@enron.com, portland.dl-ubsw@enron.com
+Subject: Quick Tips for the UBSWE migration
+--- own text ---
+As of start of business, Wednesday, February 6th, you will have been migrated to the UBSW Energy environment.
+Here are a couple of quick tips and reminders to get you going:
+
+? You will log in with your Enron NT ID, this will not change
+
+?	You will be asked to change your password, follow the standard Enron rules
+
+?	Your desktop will look the same
+
+?	Email will not be affected until Day 1, on which you will have your new UBSWE email address
+
+?	All compliant data and email should be copied to the UBSWE environment no later than Midnight (CST), Thursday, February 7, 2002 (see Data Migration Protocol email for compliancy direction)
+
+?	No data or emails are to be deleted from the system
+
+
+If you have any questions or concerns, please contact the Resolution Center at x 3-1411
+=== MESSAGE id=williams-w3/inbox/28
+Date: 2002-02-05T17:42:58-08:00 | From: enron_update@concureworkplace.com | To: bwillia5@enron.com
+Subject: <<Concur Expense Document>> - Mier, Michael 2/5/02
+--- own text ---
+The following expense report is ready for approval:
+
+Employee Name: Michael G. Mier
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Mier, Michael  2/5/02
+Report Total: $30.00
+Amount Due Employee: $30.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com
+=== MESSAGE id=williams-w3/inbox/31
+Date: 2002-02-05T18:17:44-08:00 | From: tim.belden@enron.com | To: sean.crandall@enron.com, jeff.richter@enron.com, chris.mallory@enron.com, diana.scholtes@enron.com, tim.belden@enron.com (+2 more)
+Subject: Trading Assistant Interviews
+--- own text ---
+Thanks for your interest in the Assistant Trader positions.  We have had sixteen people express interest in this role.  Based on the criteria listed below, you have been selected to be interviewed for this role.
+
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
+
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
+
+Regards,
+Tim
+=== MESSAGE id=williams-w3/sent_items/1
+Date: 2002-02-05T18:24:01-08:00 | From: bill.williams@enron.com | To: tim.belden@enron.com
+Subject: RE: Trading Assistant Interviews
+--- own text ---
+Tim,
+
+I will be available all week.
+Thank you for the opportunity,
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Belden, Tim  
+Sent:	Tuesday, February 05, 2002 2:18 PM
+Cc:	Crandall, Sean; Richter, Jeff; Mallory, Chris; Scholtes, Diana; Belden, Tim; Swerzbin, Mike; Fitzpatrick, Amy
+Subject:	Trading Assistant Interviews
+
+Thanks for your interest in the Assistant Trader positions.  We have had sixteen people express interest in this role.  Based on the criteria listed below, you have been selected to be interviewed for this role.
+
+Been in a trading or scheduling position for at least one year.
+Consistently received high performance ratings through the PRC process.
+Has consistently pursued a trading role as a career objective.
+
+We are hoping to hold interviews during the next two days and make our decision by the end of the week.  The interviews will be conducted by members of the trading team.  Please send me an e-mail to let me know when you WON'T be available during the next few days.  You will be going through three separate half hour interviews with Crandall/Scholtes, Richter/Mallory, and Belden/Swerzbin.  Thanks.
+
+Regards,
+Tim
+=== MESSAGE id=williams-w3/inbox/30
+Date: 2002-02-05T19:13:50-08:00 | From: amy.fitzpatrick@enron.com | To: craig.dean@enron.com, bill.williams@enron.com
+Subject: Drug Test for UBS
+--- own text ---
+Craig -
+
+Our records indicate that you have not taken your pre-employment drug test for UBS.  Can you please do so ASAP, or if you have already completed, can you please let me know the date that you went so that we can update our records.
+
+Thanks!
+Amy
+=== MESSAGE id=williams-w3/inbox/29
+Date: 2002-02-05T19:14:48-08:00 | From: amy.fitzpatrick@enron.com | To: geir.solberg@enron.com, bill.williams@enron.com
+Subject: Drug Test for UBS
+--- own text ---
+Geir -
+
+Our records indicate that you have not taken your pre-employment drug test for UBS.  Can you please do so ASAP, or if you have already completed, can you please let me know the date that you went so that we can update our records.
+
+Thanks!
+Amy
+=== MESSAGE id=williams-w3/inbox/27
+Date: 2002-02-05T20:00:51-08:00 | From: amy.fitzpatrick@enron.com | To: john.anderson@enron.com, sean.crandall@enron.com, craig.dean@enron.com, h..foster@enron.com, legal <.hall@enron.com> (+14 more)
+Subject: UBSW Orientation - Friday, 2/8/02
+--- own text ---
+Gabrielle Hagele, UBS Warburg, will be in Portland on Friday, February 8, 2002 to present information on UBS benefits for those who missed the previous information sessions. 
+ 
+Date: 		Friday, February 8th, 2002
+Location:	Mt Hood
+Time:		10:00 am to 12:00 pm 
+
+Please try to attend this additional session as valuable information will be presented, and you will have the opportunity to get answers to your questions.  
+
+Attached are the forms that you will need to complete and hand in, if you have not done so already.  
+
+Please let me know if you will not be able to attend this session.
+
+Kind regards -
+Amy
+=== MESSAGE id=williams-w3/inbox/140
+Date: 2002-02-05T20:13:32-08:00 | From: announcements.ubsw@enron.com | To: canada.dl-ubsw@enron.com, portland.dl-ubsw@enron.com
+Subject: Data Migration Protocol
+--- own text ---
+To:		All Enron Employees Transferring to UBS Warburg Energy (or its affiliates)
+
+Under the terms of the various agreements among certain Enron entities and UBS AG, certain Enron data and documents may be provided to UBS.  To ensure compliance with those agreements, Enron's document retention policy, as well as directives of various investigative agencies, the attached protocol regarding the process for migration of any information or data to UBS has been developed.
+
+Please review the protocol carefully.  Then, complete the attached Certification and return it, with attachments, to Linda Guinn at EB 3829a no later than February 11, 2002.
+
+Questions about this matter may be directed to Michelle Cash at (713) 853-6401 or Francisco Pinto-Leite at (713) 345-7942 .
+
+Protocol Document and Data Copy Instructions
+
+ 
+
+Certification Document
+
+ 
+
+Thank you for your assistance in making the transition to UBS a success.
+=== MESSAGE id=williams-w3/inbox/26
+Date: 2002-02-05T20:41:12-08:00 | From: bob.shults@enron.com | To: traders.dl-netco@enron.com, traders.dl-netco@enron.com, david.forster@enron.com, rahil.jafry@enron.com, corp <.carter@enron.com> (+3 more)
+Subject: Online Trading Simulation Feb 7th
+--- own text ---
+Preparations are continuing for our simulation on Thursday, Feb. 7 from 9-11 am.
+
+During the simulation, you will be able to use your normal, "live" Stack Manager User ID and password, which will be emailed to you separately.
+
+The attached word document below provides a basic review on Accessing the Stack Manager.  You should manage the same products as you normally would, even if those products are not expected to be going live on our initial launch day. If you have products that need to be created, please contact Kevin Meredith (3-9555) or Chris Walker (3-7533) with UBSWenergy.com immediately.
+
+Trading Goals - for all traders participating in the simulation.
+Log into the stack manager on Wednesday afternoon and ensure that your products are ready to be activated on Thursday morning. We will send you a reminder on Wednesday to advise you of the time when the application will be available.
+Start and end with a flat position
+Make markets in your respective products
+Maintain tight spreads in the products you manage
+
+NON-UBS PERSONNEL WILL NOT BE ABLE TO SEE OR TRANSACT ON PRODUCTS DURING THE SIMULATION.
+
+Internal Originators will be playing the roles of customers and will be hitting your stacks throughout the simulation.  You will also be able to trade book to book via the website with your website User ID and password which will also be emailed separately.
+
+Market "News" events may be emailed to you at certain points throughout the simulation (e.g. "storm in the gulf").
+
+Immediately after the simulation, the website will be inactivated, so that the operations group can test the mid/back-office systems, while the IT groups clean-up the transaction data from the simulation. 
+
+The system will be made available again for live, internal trading (book to book) between traders on Friday, February 8, 2002. FRIDAY'S TRADES ARE FOR REAL.
+
+If you can't log into any application on the day or are having trouble with your systems, please contact the UBSWenergy.com Help Desk immediately at 713.584.4444
+
+Regards,
+UBSWenergy.com
+=== MESSAGE id=williams-w3/inbox/25
+Date: 2002-02-05T22:00:58-08:00 | From: bwilliamsjr4@attbi.com | To: bill.williams@enron.com
+Subject: FW: Shower tile
+--- own text ---
+Forwarded FYI. I followed his instruction for applying and it turned out
+very professional.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Ken Sherman [mailto:ken@thisoldgrout.com] 
+Sent: Monday, February 04, 2002 7:53 PM
+To: bwilliamsjr4@attbi.com
+Subject: Re: Shower tile
+
+Hi Bill,
+First let me explain that the sealer that was applied to your grout
+simply
+provides stain resistance.  That's it.  It does nothing to the strength
+of
+the grout and does not in any way prevent cracks in the grout.  The
+cracks
+are probably caused by settling.  If the cracks are in the wall seams
+(where
+the walls meet each other) this joint should be caulked with an
+appropriate
+caulking.  If your shower grout is a non-sanded type, a non sanded
+silicone
+should be used.  If your grout is a sanded type, a sanded siliconized
+acrylic caulking that matches your grout color should be used.
+Resealing
+the shower grout can be done according to the directions of the sealer
+manufacturer.  Some silicone based sealer will last 3 to 6 months in a
+shower environment.  Expensive solvent based sealers may last up to 10
+years.
+If the cracks are between the tiles in the walls and not just in the
+wall
+seams then the grout should be repaired.  Don't caulk these joints or
+any
+joints on or near the floor.  If these areas stay damp, mildew will
+usually
+be a problem without good ventilation.  It would be difficult for me to
+describe how to do the repair without actually seeing it (digital
+camera?)
+so I'll suggest you take a class at The Home Depot on how to grout tile.
+Hope that helps Bill.
+
+Regards,
+Ken Sherman
+President
+This Ol
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/82
+Date: 2002-02-06T05:34:27-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: interesting
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: a friend [mailto:route@monster.com]
+Sent: Tuesday, February 05, 2002 9:14 PM
+To: Lokay, Michelle
+Subject: interesting
+Importance: High
+
+
+Look what I found at jobsearch.monster.com. I thought this might help you with your job searching. 
+
+<http://jobsearch.monster.com/getjob.asp?JobID=13942393&AVSDM=2002%2D02%2D05+14%3A08%3A00%2E000&CCD=my%2Emonster%2Ecom&JSD=jobsearch%2Emonster%2Ecom&HD=company%2Emonster%2Ecom&Logo=1>
+
+Comments:
+I thought you might be interested in this.
+----------------------------------------------------------------------
+=== MESSAGE id=giron-d/inbox/12
+Date: 2002-02-06T06:52:51-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com, errol.mclaughlin@enron.com
+Subject: curve files
+--- own text ---
+There is a new directory for the curve files.  I am trying to request access to this for the traders so they can't see the rest of our files.
+
+This should be done soon.
+
+Can you move your files to this drive today?
+=== MESSAGE id=giron-d/inbox/11
+Date: 2002-02-06T07:14:02-08:00 | From: russ.severson@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, scott.palmer@enron.com, d..winfree@enron.com
+Subject: Important - GDI 'Y' Curve Manager Issue
+--- own text ---
+Make sure on the TDS Curve Manager not to hit the    button on the publish sheet.  This button normally
+brings in the latest version of code, however the latest version does not include information for the 'Y' curve.
+This will be fixed after the code freeze that is now in place is released.
+
+Any questions or problems, give me a call.
+
+Russ
+
+
+<Embedded Picture (Metafile)>
+=== MESSAGE id=giron-d/inbox/10
+Date: 2002-02-06T07:40:55-08:00 | From: russ.severson@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, d..winfree@enron.com, scott.palmer@enron.com
+Subject: New Access to TDS
+--- own text ---
+I am attaching the application that you can use to grant access to the books in your regions.
+I currently granted access to each of you for access to everything.
+This application should be saved to your own drive.  It is also currently under O:/dropbox/TDS
+
+
+ 
+
+Any questions or problems, give me a call.
+
+Russ
+=== MESSAGE id=giron-d/inbox/9
+Date: 2002-02-06T07:55:43-08:00 | From: russ.severson@enron.com | To: kam.keiser@enron.com, m..love@enron.com, d..winfree@enron.com, c..giron@enron.com, scott.palmer@enron.com
+Subject: Sitara Reports New URL
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lattupally, Krishna  
+Sent:	Wednesday, February 06, 2002 9:47 AM
+To:	Elledge, Susan; Theriot, Kim S.; Anderson, Bridgette; Campos, Sylvia A.
+Cc:	Krishnaswamy, Jayant; Severson, Russ
+Subject:	RE: Sitara access and Sitara Reports
+
+all,
+Please use new URL for NETCO Sitara Reporting Production system.
+ http://sitrpt.netco.enron.com
+
+Russ -- Can you please let all the NETCO users know the new URL.
+
+Thanks
+Krishna
+
+
+
+
+
+ -----Original Message-----
+From: 	Krishnaswamy, Jayant  
+Sent:	Wednesday, February 06, 2002 8:55 AM
+To:	Lattupally, Krishna
+Subject:	FW: Sitara access and Sitara Reports
+
+What does this mean?
+
+ -----Original Message-----
+From: 	Elledge, Susan  
+Sent:	Wednesday, February 06, 2002 8:55 AM
+To:	Krishnaswamy, Jayant; Theriot, Kim S.
+Cc:	Anderson, Bridgette; Campos, Sylvia A.
+Subject:	RE: Sitara access and Sitara Reports
+
+Jay,
+
+I just checked my Sitara Reports access, and I was able to login and run a report, however there are still only Enron business units there, so nothing came up on the report.  I don't think the systems are synchronized yet.
+
+Let me know if there's some other way to log in to access the UBSW testing contract/deals.
+
+Thanks,
+Susan
+5-9989
+=== MESSAGE id=giron-d/inbox/8
+Date: 2002-02-06T09:03:54-08:00 | From: d..winfree@enron.com | To: c..giron@enron.com, melissa.videtto@enron.com, bruce.mills@enron.com, brad.jones@enron.com, matthew.olney@enron.com (+3 more)
+Subject: FW:
+--- own text ---
+this is code for RunM... Save, and I'll come by... O
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Winfree, O'Neal D.  
+Sent:	Wednesday, February  6, 2002 10:40 AM
+To:	Cheung, Cecilia
+Cc:	Winfree, O'Neal D.; Keiser, Kam
+Subject:	
+
+/usr/openwin/bin/xterm -ls -sb -display @d -n $host -T $host -r -sl 3000
+=== MESSAGE id=giron-d/inbox/7
+Date: 2002-02-06T09:18:26-08:00 | From: julie.clyatt@enron.com | To: darren.adamik@enron.com, p..adams@enron.com, habib.ahsan@enron.com, d.alexander@enron.com, diana.allen@enron.com (+164 more)
+Subject: YOU HAVE 48 HOURS - Message from Louise Kitchen
+--- own text ---
+It appears that the following email may not have been clear.  You have to copy all documents yourself.
+
+This is my cheat sheet if it helps:  
+
+H Drives:
+1.  Each person will have to move any data over personally from the old H drive (which is now Z:) drive to their new H drive.  
+2. The Z: drive (old H:) will be removed from UBS employees on Thursday night.
+
+O Drives:
+1. For the old O or M drives go to O:\ESTATE\ O (or M ? pending location of data) and copy to the new common O.  The Estate O and M will be removed from UBS employees on Thursday night.
+
+Do not delete anything and only copy information which is complies with the policy.  Please make sure that those people who are not in the office are contacted and comply.  
+
+
+Louise
+
+  
+
+To:		All Enron Employees Transferring to UBS Warburg Energy (or its affiliates)
+
+Under the terms of the various agreements among certain Enron entities and UBS AG, certain Enron data and documents may be provided to UBS.  To ensure compliance with those agreements, Enron's document retention policy, as well as directives of various investigative agencies, the attached protocol regarding the process for migration of any information or data to UBS has been developed.
+
+Please review the protocol carefully.  Then, complete the attached Certification and return it, with attachments, to Linda Guinn at EB 3829a no later than February 11, 2002.
+
+Questions about this matter may be directed to Michelle Cash at (713) 853-6401 or Francisco Pinto-Leite at (713) 345-7942 .
+
+Protocol Document and Data Copy Instructions
+   
+
+Certification Document
+=== MESSAGE id=williams-w3/inbox/24
+Date: 2002-02-06T10:36:49-08:00 | From: geir.solberg@enron.com | To: bill.williams@enron.com
+Subject: Migration
+--- own text ---
+Bill,
+
+Everything went smooth last night and this morning with El Paso and the ramps.  Due to the migration I am unable to send the EPE model to Kathy (file for Feb. did not pull into the M: drive).   I was also unable to get into CAPS (Trading cluster is not reconfigured).  I saved the model through my shift and now that I have logged off I am unable to log back on under my name.  I updated Geir's login last night (upon his request) and have limited access through his login.  Holden is aware of these problems.
+
+Craig Dean
+=== MESSAGE id=williams-w3/inbox/22
+Date: 2002-02-06T12:13:38-08:00 | From: jblatchford@caiso.com | To: tswg@caiso.com
+Subject: CAISO Notification - TSWG Conference call
+--- own text ---
+Please call in @ 1330 Pacific Call In Number (877) 670-4111  Passcode
+246870#.
+
+Open Forum
+
+
+Jim Blatchford
+Client Relations
+Cal ISO
+916.608.7051

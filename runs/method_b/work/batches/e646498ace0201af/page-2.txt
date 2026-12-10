@@ -1,0 +1,1225 @@
+=== MESSAGE id=williams-w3/inbox/23
+Date: 2002-02-06T12:22:14-08:00 | From: jill.chatterton@enron.com | To: tom.alonso@enron.com, robert.badeer@enron.com, tim.belden@enron.com, sean.crandall@enron.com, m..driscoll@enron.com (+7 more)
+Subject: FW: Energy Market Report - 02/05/02
+--- own text ---
+Subject: Energy Market Report - 02/05/02
+
+
+Energy Market Report
+Tuesday, February 5, 2002
+
+*See attached pdf file.
+__________________________________________________________
+Western Pre-Scheduled Firm Electricity Prices($/MWh)
+February 5, 2002 for February 6, 2002
+
+Peak(Heavy)
+                   Low       Change     High      Change
+NW/N. Rockies     19.75        0.75     20.75      0.50
+Mid-Columbia      19.75        0.75     20.75      0.50
+COB               22.00        0.25     23.50      0.75
+N. California     24.25        0.25     26.25      1.50
+Midway/Sylmar       NA          NA        NA        NA
+S. California     24.00        0.00     25.50     -0.50
+Mead              24.00        0.50     24.75     -0.50
+Palo Verde        22.50       -0.50     23.50     -0.75
+Inland SW         22.50       -0.50     26.75      0.75
+4-Corners         23.00       -0.25     23.25     -0.75
+Central Rockies   19.00        0.00     22.50     -0.50
+_______________________________________________________
+Off-Peak(Light)
+                   Low       Change     High     Change
+NW/N. Rockies     19.25      2.00       20.25      0.25
+Mid-Columbia      19.25      2.00       20.25      0.25
+COB               20.00      2.00       21.00      1.50
+N. California     20.25      0.50       21.50      0.50
+Midway/Sylmar       NA        NA          NA        NA
+S. California     20.00      1.50       22.95      1.70
+Mead              19.50      1.50       21.00      1.00
+Palo Verde        16.00      1.00       17.25     -0.25
+Inland SW         16.00      1.00       21.00      1.00
+4-Corners         17.00      1.00       19.00      0.50
+Central Rockies   14.00     -0.50       17.00     -0.25
+________________________________________________________
+Take the Money and Run
+
+Peak power prices for Wednesday delivery were mostly steady across the West
+on Tuesday, largely due to a stagnant spot gas market and near-normal
+temperatures.  "Prices were trading in very narrow ranges at most of the
+hubs today, and that made for a lackluster session," complained one
+marketer.  NYMEX Henry Hub contracts for the front months closed lower on
+Tuesday despite cold Northeast temperatures, likely due to more moderate
+forecasts for next week, and on some technical selling.  March slipped 4.3
+cents to close at 2.074$/mmBtu, while April shed 3.2 cents to end at
+2.152$/mmBtu.  Most 2003 and 2004 contracts finished up slightly.  The EIA
+recently said that it expects U.S. natural gas inventories to end the first
+quarter at a record 1.46 tcf.  The low point for U.S. gas stocks at the end
+of the winter heating season has averaged about 920 bcf over the past eight
+years.  Weekly draws of 144 bcf would be needed over the nine remaining
+weeks of withdrawl season to lower inventories to a more normal 1.0 tcf.
+Not a likely scenario since draws for the nine-week period have averaged 63
+bcf over the past five years.  In other industry news, lawyers for Ken Lay
+have refused to accept a subpoena from a congressional committee requiring
+his appearance at public hearings.  Mr. Lay's lawyers said they did not know
+their client's whereabouts and could not accept any subpoenas on his behalf.
+Peggy Peterson, a spokesperson for the House financial services committee
+said, "He [Lay's lawyer] tells us he does not know of Lay's whereabouts,
+which we find quite puzzling to say the least.  Even if Lay is forced to
+appear by a subpoena, many parties believe he would likely plead the Fifth
+and not testify.
+
+Heavy load energy costs in the Northwest were steady to slightly higher than
+levels reported a day ago.  Amid continuing cold overnight temperatures,
+light load goods traded slightly higher, and in a narrower range.  Flow
+forecasts for Chief Joseph were little changed, coming in at 110 kcfs
+Wednesday and Thursday, 105 kcfs Friday, 75 kcfs Saturday, 60 kcfs Sunday,
+115 kcfs Monday, and 110 kcfs next Tuesday.  No news was good news on the
+unit front Tuesday, with no new significant outages reported.  According to
+Weather Derivatives, heating demand in the region was forecast to average
+115 percent of normal through February 12, with the greatest demand expected
+during the latter part of that period.
+
+With little news, close-to-normal temperatures, and steady spot gas prices
+at the SoCal border, day-ahead electricity prices edged up slightly in the
+Golden State on Tuesday.  Heavy load transactions at NP15 went through from
+24.25 up to 26.25$/MWh, with the bulk of deals done in the 24.25 to
+24.75$/MWh range and the high end reached late.  Light load goods maintained
+their recent strength, trading from 20.25 to 21.5$/MWh.  NP15
+balance-of-February saw action around 22.75 to 23.25$/MWh.  "I think some
+traders had the March jitters, light and heavy firmed up some there today,"
+commented one California player.  SP15 off-peak saw the most strength on
+Tuesday, with deals going through as high as 22.95$/MWh for Wednesday
+delivery.  There was little change in the generation landscape on Tuesday.
+Pittsburg #7 (682 MW) returned to service from a maintenance outage that
+began February 2.  Alamitos #3 (320 MW) ramped up to 240 MW, on its way back
+from an outage that began January 26.  Forecasts for Wednesday called for
+highs at southern load centers to reach the mid-60s, down slightly from
+Tuesday's levels, with overnight lows in the upper-40s.  The state capital
+anticipated a high of 58 degrees and a low of 36 degrees.  The most current
+six-to-ten from the NWS predicted normal temperatures from February 11 to
+15.
+
+In the Southwest, peak power prices for Tuesday delivery were flat to
+slightly lower to a day ago as weather conditions in cities such as Phoenix
+were described as "beautiful, sunny, and in the 70s."  Heavy load energy at
+Palo Verde ranged from 22.5 to 23.5$/MWh, with unconfirmed trades heard as
+high as 24$/MW.  Mead commanded a premium to PV, but most of that energy was
+reportedly bound for the Golden State.  In unit news, Coronado #1 (395 MW)
+returned to full power Tuesday, following tube leak repairs that began back
+on January 25.  Meanwhile, Coronado #2 (385 MW) slipped into a planned
+maintenance outage slated to last until February 10.  Weather Derivatives
+forecast heating demand in the desert region to average a mere 85 percent of
+normal through February 10, and the latest six-to-ten from the NWS was
+calling for mostly normal temperatures from February 11 through 15.
+
+
+
+Patrick O'Neill and Jessie Norris
+_________________________________________________________
+
+Western Generating Unit Outages
+
+Current                            Begins          Ends          Reason
+CAISO units <250/6715 total          NA             NA
+planned/unplanned*
+Alamitos #5/480/gas               01-Feb-02         ?            planned
+Alamitos #6/480/gas               20-Jan-02         ?            planned
+Bridger #3/520/gas                04-Feb-02     07-Feb-02        repairs
+Bridger #4/520/gas                04-Feb-02     07-Feb-02        maintenance
+Colstrip #3/700/coal              11-Jan-02     10-Feb-02        repairs
+Coronado #2/385/coal              05-Feb-02     10-Feb-02        maintenance
+Encina #4/303/gas                 12-Jan-02         ?            unplanned
+Etiwanda #4/320/gas               21-Jan-02         ?            planned
+Four Corners #5                   09-Jan-02     14-Mar-02        maintenance
+Grand Coulee #19/600/hydro        10-Dec-01       March          repairs
+Haynes #6/341/gas                 07-Jan-02         ?            planned
+Helms PGP #2/407/hydro            01-Oct-01         ?            planned
+Hyatt/Thermalito/933/hydro        02-Oct-01         ?      @665 MW,
+unplanned
+Moss Landing #7/739/gas           29-Dec-01         ?            planned
+Navajo #2/750/coal                02-Feb-02     25-Feb-02        maintenance
+Ormond Beach #1/725/gas           28-Dec-01         ?            planned
+Ormond Beach #2/750/gas           05-Oct-01         ?      @350 MW,
+unplanned
+Pittsburg #6/317/gas              22-Nov-01         ?            planned
+Scattergood #3/445/gas            22-Jan-02         ?            maintenance
+
+Future
+Palo Verde #2/1270/nuclear        16-Mar-02     20-Apr-02        maintenance
+
+For unit owners refer to pdf version.
+*Indicates a change from previous EMR.
+______________________________________________________________________
+
+Eastern Markets Pre-Scheduled Firm Power Prices ($/MWh)
+
+February 5, 2002 for February 6, 2002
+
+Peak (Heavy) in $/MWh
+                 Low     Change   High      Change
+Into Cinergy    22.75     2.75    26.00      2.00
+Western PJM     24.75    -0.15    25.75      0.45
+Into Entergy    21.00     0.75    23.00      1.00
+Into TVA        23.00     2.00    25.00      1.00
+ERCOT           19.25     0.75    20.25      0.90
+___________________________________________________________
+Amid cold temperature forecasts, particularly in SERC, peak power prices
+rose across the Eastern Interconnect on Tuesday.  "It was good to see some
+strength in the dailies, however short-lived it may be," said one Cinergy
+player.  Firmer prices were seen in Balance-of-February and the March/April
+contracts as well, despite another lackluster day in gas.  NYMEX Henry Hub
+futures edged down again on Tuesday.  March fell 4.3 cents to close at
+2.074$/mmBtu, while April lost 3.2 cents to end at 2.152$/mmBtu.
+
+Amid much higher real-time prices, peak electricity prices edged up just
+slightly in the Mid-Atlantic on Tuesday.  Western PJM goods for Wednesday
+delivery were bought and sold between 24.75 and 25.75$/MWh.  Traders mostly
+expected prices to drop off with warmer forecasts for the end of the week.
+LMPs reached a lofty high of 115$/MWh early Tuesday morning, but averaged
+35.09$/MWh through 15:00 EST.  High temperatures were expected to warm into
+the mid-40s on Wednesday and continue there through Saturday.  The latest
+six-to-ten called for above-normal temperatures from February 11 to 15.
+
+With unit outages and winter weather, heavy load energy costs made robust
+gains in the Midwest on Tuesday, to the delight of sellers.  "People have
+really found their faith today.  Balance-of-Feb was up over a buck and
+March/April surged a bit as well," crowed one trader.  Into Cinergy edged up
+all day, trading between 22.75 and 26$/MWh, while Balance was heard from
+21.1 to 21.35$/MWh and March/April saw action up to 21.25$/MWh.  Power
+sellers were concerned with the higher transmission rates they were seeing
+from the newly operating MidwestISO on Tuesday.  "I'm seeing a base rate of
+4$/MWh, and if you add in ancillary costs of 50 cents and recovery of old
+costs at 2.5$/MWh, transmission is costing nearly 7$/MWh, compared to about
+4$/MWh before.  That's going to hamper movement in and out of Cinergy, and
+increase volatility in the market," predicted one in-the-know seller.  In
+unit news, sources said Beaver Valley #2 (833 MW) has been off-line since
+February 4.  Traders also said Cook #2 could be back as early as February
+16, while the Rockport unit (1,300 MW) was expected to remain down into
+mid-March.  High temperatures were predicted to warm slightly into the
+upper-30s for Wednesday, and the most current six-to-ten continued to
+forecast above-normal temperatures from February 11 to 15.
+
+Bullish weather conditions sent day-ahead electricity prices higher in the
+Southeast and Texas on Tuesday.  "I saw some buyers today that have been out
+of the market for a while," commented one SERC player.  Into TVA on-peak
+pieces traded from 23 to 25$/MWh, with off-peak pieces equally strong from
+16 to 19$/MWh.  Unlike northern hubs, Entergy dealers reported a weaker
+balance-of-the-month market on Tuesday.  Wednesday forecasts called for well
+below-normal temperatures across SERC and Texas, with highs mostly in the
+mid-30s to mid-40s.  The mercury was expected to climb into normal territory
+by Saturday and the up-to-date six-to-ten predicted above-normal
+temperatures from February 11 to 15.
+___________________________________________________________
+
+[... own text truncated by ingest at 12000 characters ...]
+=== MESSAGE id=giron-d/inbox/6
+Date: 2002-02-06T12:30:58-08:00 | From: claudia.clark@enron.com | To: c..giron@enron.com
+Subject: Access to UBSWenergy Production Environment
+--- own text ---
+Your PRODUCTION User ID and Password has been set up on UBSWenergy.  Please follow the steps below to access the new environment:
+
+From Internet Explorer connect to the UBSWenergy Production Cluster through the following link:
+http://remoteservices.netco.enron.com/ica/ubswenergy.ica  (use your UBSWenergy/Enron NT Log In & Password)
+
+From the second Start menu,  select appropriate application:
+
+User ID:  dgiron
+Password:   dgiron (Please Change)
+
+
+Should you have any questions or issues, please contact me at x3-9281 or the Call Center at 713-584-4444
+
+
+Thank you,
+
+Claudia Clark
+713-853-9281
+=== MESSAGE id=williams-w3/inbox/14
+Date: 2002-02-06T14:49:57-08:00 | From: stephanie.sever@enron.com | To: bill.williams@enron.com
+Subject: Access to UBSWenergy Production Environment
+--- own text ---
+IMPORTANT - THE IDS BELOW WILL BE YOUR PERMANENT ACCESS TO PRODUCTION
+
+Your PRODUCTION User ID and Password has been set up on UBSWenergy.  Please follow the steps below to access the new environment:
+
+From Internet Explorer connect to the UBSWenergy Production Cluster through the following link:
+http://remoteservices.netco.enron.com/ica/ubswenergy.ica  (use your UBSWenergy/Enron NT Log In & Password)
+
+From the second Start menu,  select appropriate application:
+
+STACK MANAGER
+User ID: bwillia5
+Password: q#9M#npX	(Please Change)
+
+Below is a special internal use only link for the simulation purposes only to get to the trading area of the website.
+DO NOT PROVIDE THIS LINK TO ANYONE NOT PART OF THE SIMULATION. 
+(customers should be directed to go to the direct link www.ubsenergy.com).
+
+http://www.ubswenergy.com/site_index.html  (FOR SIMULATION ONLY)
+
+WEBSITE - Book (NETCO-ST-WBOM)
+User ID: MUS06698
+Password: WELCOME!
+
+WEBSITE - Book (NETCO-W-HOURLY)
+User ID: MUS20188
+Password: WELCOME!
+
+Should you have any questions or issues, please contact me at x33465 or the Call Center at 713-584-4444
+
+
+Thank you,
+
+Stephanie Sever
+713-853-3465
+=== MESSAGE id=giron-d/inbox/5
+Date: 2002-02-06T12:37:18-08:00 | From: c..kenne@enron.com | To: brian.gillis@enron.com, c..giron@enron.com, kevin.meredith@enron.com
+Subject: Canada products
+--- own text ---
+Darron and Brian	
+
+I pushed a few test deals for Canadian products through and need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.  Please let me know if you see any problems (indexes, books, pricing, etc.)  Don't worry about the deal highlighted in pink..I am working on getting this to bridge.
+
+Please reply by e-mail!!!
+
+Dawn
+=== MESSAGE id=williams-w3/inbox/21
+Date: 2002-02-06T13:07:38-08:00 | From: david.steiner@enron.com | To: p..o'neil@enron.com, bill.williams@enron.com, tim.belden@enron.com
+Subject: FW: Disabling EST Accounts
+--- own text ---
+This means that ANY ESTATE BUSINESS BEING DONE MY UBS PEOPLE, (Real Time, Sched, Cash etc..) will not be possible after Sunday.
+
+I need to know now who will need an exception to this. ASAP.
+
+Phil
+Diana S
+Sean
+Chris M
+Jeff R
+Cara S
+Donald 
+Diana C
+Bill W III
+
+
+Thanks.
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Dietrich, Dan  
+Sent:	Wednesday, February 06, 2002 8:38 AM
+To:	DL-IT Calgary; DL-Portland IT
+Cc:	Deleon, Roberto; Burgess, Simon; Cheng, John; Smith, Bruce
+Subject:	Disabling EST Accounts
+
+All,
+
+
+Legal has said that all EST accounts will be disabled this Sunday (sometime before Day 1). If any users require their EST account on Monday or beyond, they need to they would need to be cut off except for very critical cases. You likely have some of those cases. 
+
+Here's what is needed required by each user requesting this:
+
+1.	Send an email to Roberto DeLeon requesting an "EST_" account extension
+
+2.	Please copy your local IT Support on the email (i.e. DL-IT Calgary or DL-Portland IT)
+
+3.	In the email please state:
+	Business reason for needing access
+	Length of time needed.
+
+Roberto, please advise if any points have been missed.
+
+
+Thanks,
+
+Dan
+=== MESSAGE id=williams-w3/inbox/20
+Date: 2002-02-06T13:22:31-08:00 | From: p..o'neil@enron.com | To: david.steiner@enron.com, bill.williams@enron.com, tim.belden@enron.com
+Subject: Re: FW: Disabling EST Accounts
+--- own text ---
+Dave,
+
+We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate.  However, I do not feel that the accounts for the resources should be disabled.  There are possible situations where we will need to call on them for coverage and assistance in this transition.  I have not heard from anyone yet as to the expected transition time frame.  We are trying to get all issues resolved as quickly as possible.
+
+Please respond is anyone has a different view.
+
+Thanks - MO
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+=== MESSAGE id=williams-w3/inbox/19
+Date: 2002-02-06T14:04:01-08:00 | From: tim.belden@enron.com | To: p..o'neil@enron.com, david.steiner@enron.com, bill.williams@enron.com
+Subject: RE: FW: Disabling EST Accounts
+--- own text ---
+It is in the best interest of the Estate to keep these accounts active until the Estate has a solid alternative plan established!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: O'Neil, Murray P. 
+Sent: Wednesday, February 06, 2002 9:23 AM
+To: Steiner, David; Williams III, Bill; Belden, Tim
+Subject: Re: FW: Disabling EST Accounts
+
+
+Dave,
+
+We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate.  However, I do not feel that the accounts for the resources should be disabled.  There are possible situations where we will need to call on them for coverage and assistance in this transition.  I have not heard from anyone yet as to the expected transition time frame.  We are trying to get all issues resolved as quickly as possible.
+
+Please respond is anyone has a different view.
+
+Thanks - MO
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+=== MESSAGE id=williams-w3/inbox/18
+Date: 2002-02-06T14:05:03-08:00 | From: david.steiner@enron.com | To: tim.belden@enron.com, p..o'neil@enron.com, bill.williams@enron.com, dan.dietrich@enron.com
+Subject: RE: FW: Disabling EST Accounts
+--- own text ---
+Dan,
+	What do we need to do to make sure these accounts stay active past Sunday?
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Belden, Tim 
+Sent: Wednesday, February 06, 2002 10:04 AM
+To: O'Neil, Murray P.; Steiner, David; Williams III, Bill
+Subject: RE: FW: Disabling EST Accounts
+
+
+It is in the best interest of the Estate to keep these accounts active until the Estate has a solid alternative plan established!
+
+-----Original Message-----
+From: O'Neil, Murray P. 
+Sent: Wednesday, February 06, 2002 9:23 AM
+To: Steiner, David; Williams III, Bill; Belden, Tim
+Subject: Re: FW: Disabling EST Accounts
+
+
+Dave,
+
+We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate.  However, I do not feel that the accounts for the resources should be disabled.  There are possible situations where we will need to call on them for coverage and assistance in this transition.  I have not heard from anyone yet as to the expected transition time frame.  We are trying to get all issues resolved as quickly as possible.
+
+Please respond is anyone has a different view.
+
+Thanks - MO
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+=== MESSAGE id=williams-w3/inbox/17
+Date: 2002-02-06T14:10:54-08:00 | From: david.steiner@enron.com | To: david.steiner@enron.com, tim.belden@enron.com, p..o'neil@enron.com, bill.williams@enron.com, dan.dietrich@enron.com
+Subject: RE: FW: Disabling EST Accounts
+--- own text ---
+Dan has layed out a process for this to happen that I will follow.  
+
+I will follow up when it is done.
+
+Dave
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Steiner, David 
+Sent: Wednesday, February 06, 2002 10:05 AM
+To: Belden, Tim; O'Neil, Murray P.; Williams III, Bill
+Cc: Dietrich, Dan
+Subject: RE: FW: Disabling EST Accounts
+
+
+Dan,
+	What do we need to do to make sure these accounts stay active past Sunday?
+
+Dave
+
+-----Original Message-----
+From: Belden, Tim 
+Sent: Wednesday, February 06, 2002 10:04 AM
+To: O'Neil, Murray P.; Steiner, David; Williams III, Bill
+Subject: RE: FW: Disabling EST Accounts
+
+
+It is in the best interest of the Estate to keep these accounts active until the Estate has a solid alternative plan established!
+
+-----Original Message-----
+From: O'Neil, Murray P. 
+Sent: Wednesday, February 06, 2002 9:23 AM
+To: Steiner, David; Williams III, Bill; Belden, Tim
+Subject: Re: FW: Disabling EST Accounts
+
+
+Dave,
+
+We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate.  However, I do not feel that the accounts for the resources should be disabled.  There are possible situations where we will need to call on them for coverage and assistance in this transition.  I have not heard from anyone yet as to the expected transition time frame.  We are trying to get all issues resolved as quickly as possible.
+
+Please respond is anyone has a different view.
+
+Thanks - MO
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+=== MESSAGE id=giron-d/inbox/3
+Date: 2002-02-06T13:50:50-08:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com, m..love@enron.com
+Subject: Fwd: wow...
+--- own text ---
+Enjoy!!
+X-Apparently-To: ronniegiron@yahoo.com via web10108; 26 Jan 2002 13:00:17 -0800 (PST)
+X-Track: 1: 40
+Received: from 63.175.134.130  (EHLO communicator.miamiair.com) (63.175.134.130)  by mta456.mail.yahoo.com with SMTP; 26 Jan 2002 13:00:00 -0800 (PST)
+From: Edward Parson <EParson@miamiair.com>
+To: "Jimmy Tovar (E-mail)" <jtovar@powerfm.hn>
+Cc: "Jimmy Parson (E-mail)" <jparson539@cs.com>, "Luis Aviles (E-mail)"	 <oporto00@hotmail.com>, =?iso-8859-1?Q?Ronnie_Gir=F3n_=28E-mail=29?=	 <ronniegiron@yahoo.com>
+Subject: wow...
+Date: Sat, 26 Jan 2002 15:57:33 -0500
+Content-Length: 485596
+Mime-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_E6BBB676.26472D7F"
+--- quoted/forwarded text (earlier messages) ---
+>  -----Original Message-----
+> From: 	Alric Brown
+> Sent:	Saturday, January 26, 2002 3:56 PM
+> To:	Edward Parson
+> Subject:	FW:
+>
+>
+>
+>
+>  <<1-1.jpg>>  <<1-2.jpg>>  <<2-1.jpg>>  <<2-2.jpg>>  <<3-1.jpg>>
+> <<3-2.jpg>>  <<4-1.jpg>>  <<4-2.jpg>>  <<4-3.jpg>>  <<5.jpg>>  <<6-1.jpg>>
+>  <<6-2.jpg>>
+
+ - Part.001 
+ - 1-1.jpg 
+ - 1-2.jpg 
+ - 2-1.jpg 
+ - 2-2.jpg 
+ - 3-1.jpg 
+ - 3-2.jpg 
+ - 4-1.jpg 
+ - 4-2.jpg 
+ - 4-3.jpg 
+ - 5.jpg 
+ - 6-1.jpg 
+ - 6-2.jpg
+=== MESSAGE id=giron-d/inbox/4
+Date: 2002-02-06T13:51:02-08:00 | From: stephanie.hopkins@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, greg.couch@enron.com
+Subject: (none)
+--- own text ---
+Could you please let me know if there are any procedures that any UBS people are still running that should be run by the estate team?  If there are, please send me a list of them so we can have someone take them over.  
+
+Thanks,
+
+Stephanie  
+
+Stephanie Hopkins
+Enron Net Works
+Risk Management
+(713) 853-5211
+=== MESSAGE id=giron-d/inbox/2
+Date: 2002-02-06T14:08:33-08:00 | From: neil.davies@enron.com | To: darren.adamik@enron.com, p..adams@enron.com, habib.ahsan@enron.com, d.alexander@enron.com, diana.allen@enron.com (+164 more)
+Subject: REMINDER: UBSW Orientation - Thursday. For those that did not attend the Houstonian Sessions
+--- own text ---
+Date: Thursday, February 7th , 2002
+
+Location: ECS 06980
+
+Orientation will be split into two sessions and divided by alpha-order. Sessions will run 10am-12 pm and 2pm- 4 pm.
+
+We encourage all of you to attend your designated session as valuable information will be presented, and you will have the opportunity to get answers to your questions.
+
+You can speed things up tomorrow by filing in the attached forms - alternatively you can complete them there
+
+10am Session   Letters A- K
+
+2pm Session Letters L-Z
+
+
+
+    
+PLEASE RSVP (BY REPLYING TO THIS E-MAIL) - IF YOU HAVEN'T DONE SO ALREADY
+=== MESSAGE id=williams-w3/inbox/16
+Date: 2002-02-06T14:29:45-08:00 | From: john.oh@enron.com | To: center.dl-portland@enron.com
+Subject: >>>>READ! UBS EMAIL MIGRATION<<<<
+--- own text ---
+This message is only relevant for those going to UBS.
+
+When exporting your EMAIL messages listed in the instructions or via the Outlook Export utility, attachments WILL NOT BE SAVED!
+There will be a better solution to exporting your Email messages and all your attachments emailed later today.
+
+Thank you,
+John Oh
+=== MESSAGE id=williams-w3/inbox/15
+Date: 2002-02-06T14:33:18-08:00 | From: cara.semperger@enron.com | To: center.dl-portland@enron.com
+Subject: <<GIVE YOUR COMPLIANCE FORMS TO ME BY THE 8TH>>
+--- own text ---
+**For New UBS employees***
+
+I am going to send all of our File Migration compliance forms in one batch, so give them to me when you have signed the Document Migration Certificate. I will be sending this the evening of the 8th.
+
+If you don't know who I am or what this is about, ask Dave Steiner or any of the Admins.
+
+Thanks,
+
+Cara Freeland
+=== MESSAGE id=giron-d/inbox/1
+Date: 2002-02-06T15:14:02-08:00 | From: david.oxley@enron.com | To: darren.adamik@enron.com, p..adams@enron.com, habib.ahsan@enron.com, d.alexander@enron.com, diana.allen@enron.com (+164 more)
+Subject: Access Card Information
+--- own text ---
+Dear Colleagues,
+
+We know you have many questions about your new benefits plan, payroll issues and other changes that will occur over the next few weeks. Human Resources and Communications are preparing a thorough Q&A, which we will send to you tomorrow and will regularly update as more information is available. 
+
+Meanwhile, please read the announcement below from Security about how you can obtain a new UBS Warburg access card that will allow you to enter our new office space after Friday.
+
+I am confident that you share my enthusiasm about our new opportunity.  We look forward to working along side each of you in the coming days.
+
+David Oxley
+Head, Human Resources
+____________________________________________________________________
+
+Access Cards
+
+There will be a two-day transition for the new UBS Warburg access cards. Beginning Monday, February 11, access to the 5th and 6th floors of Enron Center South will require these new cards. UBS Warburg access cards can be picked up from 7 a.m. to 7 p.m. at the reception area on the 5th floor of Enron Center South on Thursday, February 7th ; Friday, February 8th ; and Monday, February 11. Enron Security will produce new access cards with existing photographs, then simultaneously issue the new and collect the old cards. Employees without UBS Warburg cards will be allowed into the Enron Center South building on Monday but will have to collect their new cards as soon as possible to gain access to the 5th and 6th floors.
+
+Employees who fail to collect their new cards by 7 p.m. Monday will be required to contact Enron Security's general information number at 713-853-5360 to arrange to pick them up.
+
+There will be security staff available at the pick up point on ECS 5 to help with any problems you might have.
+
+It is suggested employees wear their access cards at all times while on the premise.
+
+Accessible Areas - The new cards will allow UBS-W employees to enter:
+5th & 6th floors and Plaza area of Enron Center South , 
+The Sky Ring 
+Body Shop, Enron Center North Plaza and therefore access the Credit Union and Cafeteria from either building.
+
+Restricted Areas - Employees must submit to Enron Security a Restricted Access Request form (available by calling 713 8535360 ) and signed by Bob McAuliffe (713-853-7468) to enter:
+Enron Center South, 8th and 9th floors
+Enron Center North, 22nd and 34th floor 
+Ardmore Data Center.
+
+Employees staying with the Enron estate while visa and other issues are completed - Employees in this group who are on assignment arrangements to UBS-W will be issued a regular access card - available in the same way as other new UBS-W employees.
+
+Estate employees who are working with UBS-W on transition issues  - If they will be based in UBS-W office space they should talk to their UBS-W counterpart for approval and then UBSW HR for the issue of a UBS-W contractor card (in addition to their regular Enron badge).
+=== MESSAGE id=williams-w3/inbox/13
+Date: 2002-02-06T17:18:12-08:00 | From: debra.davidson@enron.com | To: bill.williams@enron.com
+Subject: Confirmation of Interview on Friday with Tim Belden
+--- own text ---
+As we discussed, your interview with Tim Belden will be held at 10:30 a.m. in Mt. St. Helens.
+=== MESSAGE id=williams-w3/inbox/12
+Date: 2002-02-06T17:21:52-08:00 | From: lfeusi@caiso.com | To: 20participants@caiso.com, tswg@caiso.com, brenda.lopez@enron.com, caroline.emmert@enron.com, charles.byrom@enron.com (+25 more)
+Subject: Important Market Information regarding the OMAR-Online Market Simulation
+--- own text ---
+Greetings,
+
+Attached please find the OMAR-Online Market Simulation Plan and updated
+automation specifications.  A revision history is included at the beginning
+of each automation specification, including a description of the changes.
+
+The Market Simulation will be conducted from February 11 through 15, 2002.  
+
+The OMAR-Online application enhances features currently provided through the
+MDAS-Online application.
+
+You may contact me at (916) 351-2330 or at lfeusi@caiso.com should you have
+any questions.
+
+ <<OMAR Online Mkt Sim Mkt Part Instructions.doc>>  
+<<OMAROnlineSubmitAutomationSpecificationv1_1.pdf>>  
+<<OMAROnlineStatusAutomationSpecificationv1_2.pdf>>  
+<<OMAROnlineDownloadAutomationSpecificationv1_1.pdf>> 
+
+Thank you,
+
+Leslie Feusi
+Information Services, Field Data Acquisition
+=== MESSAGE id=williams-w3/inbox/10
+Date: 2002-02-06T17:52:12-08:00 | From: lfeusi@caiso.com | To: 20participants@caiso.com, tswg@caiso.com, brenda.lopez@enron.com, caroline.emmert@enron.com, charles.byrom@enron.com (+25 more)
+Subject: RE: Important Market Information regarding the OMAR-Online Market Simulation
+--- own text ---
+Greetings,
+
+There appears to be an issue with the pdf versions of the automation
+specifications.  I have attached the word formats.
+
+ <<OMAROnline_Status_Automation_Specification_v1_2.doc>>  
+<<OMAROnline_Download_Automation_Specification_v1_1.doc>>  
+<<OMAROnline_Submit_Automation_Specification_v1_1.doc>> 
+
+Sorry for any inconvenience.
+
+Leslie Feusi
+Information Services, Field Data Acquisition
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+		From:	Feusi, Leslie 
+		Sent:	Wednesday, February 06, 2002 01:22 PM
+		To:	ISO Market Participants; TSWG
+		Cc:	'aada@dynegy.com'; 'abizar.shahpurwala@aesmail.com';
+'adavis@reliant.com'; 'Ami.Black@Williams.com'; 'amwi@dynegy.com';
+'beugedj@sce.com'; Grillo, Barb; Lopez, Brenda; 'BowdenJ@EPEnergy.com';
+Wilson, Betty; Emmert, Caroline; Byrom, Charles; 'CEP6@PGE.COM'; Guss,
+Charles; Jylkka, Chris; 'clark_steinberger@reliantenergy.com'; Lawrence,
+Chris; 'cmonroe@nes1.com'; Epling, Craig; 'd.brett.hunsucker@enron.com';
+'darren.cavanau@enron.com'; 'David.Webb@elpaso.com';
+'debbie.suchoff@dynegy.com'; 'decastro@maderapower.com'; Desarno , Sam;
+'dgarcia@vernon.ca.us'; Thompson, Diryon; Sutphin, Don (DOE);
+'donald.sutphin@calpol.com'; Sheidun, Donna; 'Doug.Behnke@elpaso.com';
+'dprince@duke-energy.com'; 'ehkim@sdge.com'; 'ekiehne@reliantenergy.com';
+'ependergraft@aesc.com'; Erbrick, Bob; Winkelman, Emily; Bowen, Graham;
+'gdehart@anaheim.net'; Nolff, Gary; Pham, Hanh; 'hesfahani@mwdH20.com';
+'hharris@coral-power.com'; Leung, Herman; 'hmoore@anaheim.net';
+'hsuay@sce.com'; Burks, Hubert (Dwayne); 'jacky_wong@mwdH20.com'; Fong,
+Jain; Hansen, James; 'Janel.Myre@Williams.com'; 'jdanielsen@mwdH20.com';
+'Jeff.Davis@Williams.com'; 'jem@cchinckley.com'; Garrett, Janis;
+'jhebert@intergen.com'; Reyes, Jim; 'Jim.Tidrick@Williams.com'; Kuo, Jimmy;
+Barett, Julia; 'JoAnn.VanBuren@elpaso.com'; Sawicky, John;
+'jpetersen@anaheim.net'; Peterson, Jeff; 'jredmond@aesc.com';
+'julie
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/inbox/11
+Date: 2002-02-06T17:42:06-08:00 | From: john.oh@enron.com | To: center.dl-portland@enron.com
+Subject: >>>E-mail backup instructions FOR ALL UBSW<<<
+--- own text ---
+Please read the document at:
+
+http://172.17.172.62/inf/default.html
+=== MESSAGE id=williams-w3/inbox/8
+Date: 2002-02-06T18:30:38-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, craig.dean@enron.com, albert.meyers@enron.com, michael.mier@enron.com, holden.salisbury@enron.com (+3 more)
+Subject: New Paths for New Stuff
+--- own text ---
+Group,
+
+There are two new paths for EPE information.
+
+The first is for EPE schedules:
+This path is P:/Trading/Real Time/El Paso Schedules/Admin/El Paso Schedules/2002/Feb02/EPE_FEB_02
+
+The second is for the EPE models:
+M:/Electric/EPE/EPE 2002/Models/February02/...
+
+The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday. 
+
+Please work closely with John and Dave to get all problems resolved as quickly as possible.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/inbox/7
+Date: 2002-02-06T18:48:57-08:00 | From: legal <.hall@enron.com> | To: susan.amador@enron.com, john.anderson@enron.com, victor.bulbes@enron.com, fran.chang@enron.com, jill.chatterton@enron.com (+45 more)
+Subject: Can UBS Tame Enron's Wild Traders?
+--- own text ---
+Wednesday February 6, 1:41 pm Eastern Time 
+BusinessWeek Online
+DAILY BRIEFING -- Can UBS Tame Enron's Wild Traders?
+Daily Briefing: NEWS ANALYSIS 
+By Emily Thornton in New York, David Fairlamb in Zurich, and Stephanie Anderson Forest in Dallas 
+Back in November, Dynegy (NYSE:DYN <http://finance.yahoo.com/q?s=dyn&d=t> - news <http://biz.yahoo.com/n/d/dyn.html>) had what sounded like a great idea: Buy Enron's flagship trading business in natural gas and electricity, and immediately become the dominant force in those markets. Dynegy fled when Enron started to collapse under an avalanche of scandal. Now, Zurich [Switzerland]-based UBS Warburg (NYSE:UBS <http://finance.yahoo.com/q?s=ubs&d=t> - news <http://biz.yahoo.com/n/u/ubs.html>) is making the same bet, albeit for a lot less money. 
+The question now: Will the conservative bank be able to impose Swiss order on the rogue Texas company's traders? On one level, the deal doesn't seem completely farfetched. Enron's gas and electricity trading actually seems to have made money. Other bankers who checked it out estimate the trading operations racked up $3 billion in pretax profits over the past two years [see BW, 2/11/02, ``Enron: How Good an Energy Trader?'']. 
+Still, UBS had good reason to go for a deal that gave it 67% of future pretax profits for a pledge only to pay the salaries of 625 Enron employees. Obviously, the Enron name is mud, and getting people to trade with the company will be difficult enough. But managing Enron's swaggering traders -- its core asset -- could turn out to be even harder. 
+CULTURE CLASH. Enron may be on its last legs, but its masters-of-the-universe culture lives on, say insiders. ``Even after going down in flames, a lot of these people have undiminished confidence in their ability,'' says a former Enron trader who asked not to be named. Competitors doubt that people who earned as much as $1 million a year in the freewheeling, high-risk Enron culture will be grateful to become a small piece of UBS's massive fixed-income business. 
+Although many have signed contracts with UBS that prevent them from leaving Enron for an undisclosed period, ``they're all exploring their options,'' says one banker privately. Indeed, some traders are talking about trying to buy the trading unit back from UBS after it gets going again. UBS says it's not worried about rogue traders. ``We're confident in the people we have hired,'' says Michael Hutchins, global co-head of credit fixed income at UBS Warburg. 
+For the scheme to work, however, UBS must persuade Enron's traders to accept its risk-management practices. And that will be tough: One reason Enron's traders made so much is that they took big risks. Analysts estimate that Enron was willing to put as much as $66 million at risk on a trade, vs. $12.2 million at Dynegy or $16 million at Duke Energy. UBS Warburg is willing to put up to $131 million at risk in all of its deals with a single trading partner, but insiders says its energy traders won't be allowed to risk ``anything like that'' on a single trade. UBS'ers abide by tighter controls than at Enron. 
+``SMOOTHING ELEMENT.'' UBS officials insist that they have no rosy delusions about the investment. That's partly because they had been researching the energy-trading business for more than a year as a way of diversifying the bank's trading income. ``Earnings in the energy-trading business do not depend on developments in the capital markets, so they could work as a smoothing element,'' says UBS President Peter A. Wuffli. 
+That's in fact what motivated UBS to send a small team down to Houston when Enron put the business up for sale after the bankruptcy filing. Even after federal antitrust authorities give the final go-ahead, the Swiss bank says it plans to take things slowly. ``We don't know how quickly this is going to start up,'' says UBS CEO John Costas. ``We'd be happy in the first year if this business is half as big as it had been historically.'' 
+Still, anything associated with Enron is arguably fraught with risk at any price. ``It's not clear how successful UBS is going to be,'' says Jeff Dietert, an analyst at investment bank Simmons & Co. in Houston. ``And I think UBS knows that. That's why it wasn't willing to pay anything up front.'' 
+Some industry insiders doubt that Enron's traders will prove to be exceptional under the new rules. But UBS isn't about to change its own way of doing business. ``Entering into energy trading does not mean extending our appetite for risk,'' says Wuffli. Swiss family Enron? Don't bet the chalet on it. 
+Go to www.businessweek.com <http://rd.yahoo.com/finance/editorial/bizwk/*http://www.businessweek.com> to see all of our latest stories.
+=== MESSAGE id=williams-w3/inbox/5
+Date: 2002-02-06T19:48:26-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice - Operating Procedure Update - E-508 Electrical Emergency Plan
+--- own text ---
+Market Participants:
+
+Please assure that this Notification is forwarded to your respective
+Operating Departments ---
+
+Notification of Operating Procedure Update
+
+*	The following new or revised ISO Operating Procedures have been
+implemented and are posted for reference on the ISO Website.
+
+ISO Operating Procedure posted:  E-508 Electrical Emergency Plan 
+	(With attachments A & C, NOTE: Attachment B is NOT Posted for
+Security Reasons)
+Version: 3.0
+Effective Date: 2-6-02
+Procedure Purpose: Describes the process utilized by the Shift Manager to
+address an imbalance between available system resources and system Demand
+during periods when an Operating Reserve shortage is imminent or already
+exists, and includes all aspects of the notification process.   
+Changes / Reasons: See attached
+ <<E-508 Procedure Change Description V3.0.doc>> 
+
+*	Please find them at
+http://www1.caiso.com/thegrid/operations/opsdoc/index.html under the
+appropriate Operating Procedure section heading.
+
+Please e-mail any comments or questions to the 'Procedure Control Desk'
+mailbox [mailto:procctrldesk@caiso.com] and we will respond as soon as
+possible.
+
+Thank you!
+
+California ISO Procedure Control Desk
+
+
+
+
+Client Relations Communications.0921
+CRCommunications@caiso.com
+=== MESSAGE id=williams-w3/inbox/4
+Date: 2002-02-06T20:38:02-08:00 | From: serena.bishop@enron.com | To: bill.williams@enron.com
+Subject: thanks
+--- own text ---
+Bill - thanks for your help with the tagging question - and the tagging resource book - I really appreciate it!
+Serena
+=== MESSAGE id=lokay-m/sent_items/133
+Date: 2002-03-08T08:23:04-08:00 | From: michelle.lokay@enron.com | To: rjuenke@br-inc.com
+Subject: RE: THANKS
+--- own text ---
+You are definitely welcome.  Are you coming in for systems training next week (or it that Spring Break)?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Juenke Ronnie [mailto:RJuenke@br-inc.com]
+Sent: Friday, March 08, 2002 9:55 AM
+To: Lokay, Michelle
+Subject: THANKS
+
+
+Just wanted to thank you and Teb for taking time out to join us for lunch on Wednesday.  If there is anything I can ever do for you, please
+do not hesitate to give me a call.  Though I can never fill Julie's shoes, I look forward to working with you both in the months to come.
+Have a great weekend.
+
+All the Best....Ronnie
+=== MESSAGE id=williams-w3/inbox/3
+Date: 2002-02-06T21:03:56-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: FW: CAISO NOTICE - CERS January Settlement
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+> ISO Market Participants:
+> 
+> The attached document contains the CERS January Settlement figures:
+> 
+>  <<Closing 013102 mkt sum final CERS Jan.xls>> 
+> 
+> 
+> Client Relations Communications.0921
+> CRCommunications@caiso.com
+>
+=== MESSAGE id=williams-w3/inbox/2
+Date: 2002-02-06T22:39:10-08:00 | From: f..calger@enron.com | To: susan.amador@enron.com, john.anderson@enron.com, tim.belden@enron.com, victor.bulbes@enron.com, f..calger@enron.com (+44 more)
+Subject: UBSW ENERGY KICK-OFF CELEBRATION
+--- own text ---
+Welcome to UBS Warburg Energy, LLC
+
+All UBS Warburg Energy, LLC employees are invited to join us for breakfast and happy hour on 
+Friday, February 8, 2002.
+
+Breakfast, 8:15 a.m., here on the 3rd floor.
+
+Happy Hour, 3:00 p.m., appetizers and drinks (2),
+Fernando's Hideaway, 824 SW First Avenue (upstairs)
+
+
+We hope you will join us!
+Chris and Tim
+=== MESSAGE id=williams-w3/inbox/1
+Date: 2002-02-07T03:05:04-08:00 | From: marketopshourahead@caiso.com | To: mktstathourahead@caiso.com
+Subject: Derate of PDCI for 2/6/02 HE23 &24 and 2-7-02 HE01-08
+--- own text ---
+PDCI
+Market Notification: After the Day-Ahead Market closed, PDCI (S-N) TTC has
+been changed from 1407 MW to 1380 MW and PDCI (N-S) TTC has been changed
+from 1816 MW to 1720 MW starting HE23 for operating day 2/6/02. This is due
+to a Celilo Valve Group #3 forced out of service. No ETR. The first
+applicable hour to submit adjusted schedules in the Hour-Ahead Market is HE4
+for operating day 2/7/02. Inquiries please call (916) 351-4409.  Please
+address real-time operational inquiries to the Real-Time scheduling desk at
+(916) 351-2493, or (916) 351-4409.
+
+The system conditions described in this communication are dynamic and
+subject to change.  While the ISO has attempted to reflect the most current,
+accurate information available in preparing this notice, system conditions
+may change suddenly with little or no notice.
+=== MESSAGE id=lokay-m/sent_items/83
+Date: 2002-02-07T08:28:54-08:00 | From: michelle.lokay@enron.com | To: perry.frazier@enron.com
+Subject: Error message TW Unsubscribed Capacity
+--- own text ---
+error '80004005' 
+Unspecified error 
+/infopostings/tw/asp/et_unsub_capacity_form.asp, line 2
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Frazier, Perry  
+Sent:	Thursday, February 07, 2002 9:46 AM
+To:	Lokay, Michelle
+Subject:	FW: TW Unsubscribed Capacity
+
+
+Call me, for a discussion.
+
+PT 3-0667
+
+ -----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Wednesday, February 06, 2002 4:07 PM
+To:	Frazier, Perry
+Cc:	Stacy, Don
+Subject:	TW Unsubscribed Capacity
+
+Please go to http://twdev.ets.enron.com our testing site to view the modified TW Unsubscribed Capacity web page and see if this is what you guys want. I removed the borders because the table header and  records page are in the different frames, it is very hard to adjust them exactly straight into the same columns.
+
+Thanks!
+
+Jeff
+=== MESSAGE id=lokay-m/sent_items/84
+Date: 2002-02-07T08:40:25-08:00 | From: michelle.lokay@enron.com | To: bert.hernandez@enron.com
+Subject: Western Gas Sales Confirmation
+--- own text ---
+Copy of confirmation of gas sales.
+=== MESSAGE id=lokay-m/sent_items/85
+Date: 2002-02-07T11:49:11-08:00 | From: michelle.lokay@enron.com | To: darrell.schoolcraft@enron.com, ron.matthews@enron.com
+Subject: Burlington and Window Rock
+--- own text ---
+Burlington is scheduling a conference call with TW and EL Paso for next Thursday, 02/14/02, at 3:00.  We will discuss pressure scenarios, pressure ranges, and potential facility modifications...
+
+Please put this on your calendars...I, of course, would like to get together prior to the call!
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=lokay-m/sent_items/86
+Date: 2002-02-08T07:26:16-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 02/04-02/08
+--- own text ---
+Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.  Total East deliveries averaged 337 MMBtu/d.  
+
+El Paso's average deliveries to California were 2065 MMBtu/d (71%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 542 MMBtu/d (48%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 1035 MMBtu/d (83%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 488 MMBtu/d (90%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.16 (-.02)
+	PG&E, large pkgs	  2.15 (-.03)
+	TW San Juan		  2.01   
+	TW Permian		  2.03 (-.04)
+=== MESSAGE id=lokay-m/sent_items/87
+Date: 2002-02-08T11:41:09-08:00 | From: michelle.lokay@enron.com | To: jeff.huo@enron.com, perry.frazier@enron.com, patty.hermanek@enron.com, toby.kuehl@enron.com, lorraine.lindberg@enron.com
+Subject: RE: TW Unsubscribed Capacity
+--- own text ---
+This looks good from the Commercial side.  I am assuming that when a customer uses the "View Printable Page," that printout header cannot be frozen.  Otherwise, this is what we are looking for as far as viewing this spreadsheet on line.  When the formatting issues are resolved, I recommend we move this to production.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Friday, February 08, 2002 8:39 AM
+To:	Kuehl, Toby; Frazier, Perry; Lokay, Michelle
+Cc:	Hermanek, Patty
+Subject:	RE: TW Unsubscribed Capacity
+
+I added an extra "Printable Page" button on the page so that the entire page can be printed out.
+Michelle, please let me know if you still have problems to get to the TW Unsubscribed Capacity page. Sorry about the delay.
+
+Thanks.
+
+Jeff
+x39290
+
+ -----Original Message-----
+From: 	Kuehl, Toby  
+Sent:	Thursday, February 07, 2002 10:09 AM
+To:	Frazier, Perry; Huo, Jeff
+Subject:	RE: TW Unsubscribed Capacity
+Importance:	High
+
+I have an issue with this format.  When you print it the header nor disclaimer no longer shows up.  We have run into this issue before, and that is why we have not put it in frames.  We may need to look at another format to cover the on-line users and the customers that print this report.  This has been an on going issue on-line when you scroll down you lose the header.  The printing customers won't think to highly of this format.  My suggestion is lets try look at another format that will cover both sides (printing and viewing).  Jeff /  Perry, we may have to get together and discuss this issue.  
+
+Toby
+
+ -----Original Message-----
+From: 	Frazier, Perry  
+Sent:	Thursday, February 07, 2002 9:56 AM
+To:	Kuehl, Toby
+Subject:	FW: TW Unsubscribed Capacity
+
+
+Call me to discuss.
+
+Perry  3-0667
+
+ -----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Wednesday, February 06, 2002 4:0
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/88
+Date: 2002-02-08T13:48:28-08:00 | From: michelle.lokay@enron.com | To: bhitschel@tesoropetroleum.com
+Subject: Walt Disney World - Reservations & Tickets - Tickets and Passes
+--- own text ---
+http://disneyworld.disney.go.com/waltdisneyworld/reservations/tickets/ticketrootindex?id=RITicketRoot#
+=== MESSAGE id=lokay-m/sent_items/89
+Date: 2002-02-11T12:03:37-08:00 | From: michelle.lokay@enron.com | To: 'mayher@enron.com, susan.mayher@elpaso.com
+Subject: RE: Mojave Imbalance with Transwestern
+--- own text ---
+Great!  Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.  Please call me, 713-345-7932.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Mayher, Susan [mailto:Susan.Mayher@ElPaso.com]
+Sent: Monday, February 11, 2002 1:05 PM
+To: Lokay, Michelle
+Subject: Mojave Imbalance with Transwestern
+
+
+Hi Michelle - here are the months that there are scheduling discrepencies
+from January 1998 forward and the scheduled volume that I have. I can fax
+you the daily volume for each of these months so we can narrow down the
+research.
+
+01/00  Mojave 842,128 TW 842,127   Difference = 1
+03/00  Mojave 912,977 TW 912,917   Difference = 60
+06/00  Mojave 606,535 TW 606,534   Difference = 1
+09/00  Mojave 1,674,721 TW 1,662,566  Difference = 12,155
+11/00  Mojave 857,540 TW 854,874   Difference = 2,666
+
+12/01  Mojave 616,730 TW 616,524   Difference = 206
+
+Let me know your fax number if you need the daily volumes.
+
+Sue Mayher
+Senior Capacity Analyst
+(719) 520-4649
+fax (719) 520-4810
+susan.mayher@elpaso.com
+
+
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso 
+Corporation are confidential and intended solely for the 
+use of the individual or entity to whom they are addressed. 
+If you have received this email in error please notify the 
+sender.
+******************************************************************
+=== MESSAGE id=lokay-m/sent_items/90
+Date: 2002-02-11T12:21:47-08:00 | From: michelle.lokay@enron.com | To: michelle.lokay@enron.com
+Subject: RE: Mojave Imbalance with Transwestern
+--- own text ---
+I would like to receive your daily volume statements...my fax is 713-646-4095.  Thanks again.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Lokay, Michelle 
+Sent: Monday, February 11, 2002 2:04 PM
+To: 'Mayher, Susan'
+Subject: RE: Mojave Imbalance with Transwestern
+
+
+Great!  Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.  Please call me, 713-345-7932.
+
+-----Original Message-----
+From: Mayher, Susan [mailto:Susan.Mayher@ElPaso.com]
+Sent: Monday, February 11, 2002 1:05 PM
+To: Lokay, Michelle
+Subject: Mojave Imbalance with Transwestern
+
+
+Hi Michelle - here are the months that there are scheduling discrepencies
+from January 1998 forward and the scheduled volume that I have. I can fax
+you the daily volume for each of these months so we can narrow down the
+research.
+
+01/00  Mojave 842,128 TW 842,127   Difference = 1
+03/00  Mojave 912,977 TW 912,917   Difference = 60
+06/00  Mojave 606,535 TW 606,534   Difference = 1
+09/00  Mojave 1,674,721 TW 1,662,566  Difference = 12,155
+11/00  Mojave 857,540 TW 854,874   Difference = 2,666
+
+12/01  Mojave 616,730 TW 616,524   Difference = 206
+
+Let me know your fax number if you need the daily volumes.
+
+Sue Mayher
+Senior Capacity Analyst
+(719) 520-4649
+fax (719) 520-4810
+susan.mayher@elpaso.com
+
+
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso 
+Corporation are confidential and intended solely for the 
+use of the individual or entity to whom they are addressed. 
+If you have received this email in error please notify the 
+sender.
+****
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/91
+Date: 2002-02-11T12:23:18-08:00 | From: michelle.lokay@enron.com | To: susan.mayher@elpaso.com
+Subject: FW: Mojave Imbalance with Transwestern
+--- own text ---
+I would also like to receive your daily volume statements for 09/00 and 11/00...my fax is 713-646-4095.  Thanks again.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Lokay, Michelle 
+Sent: Monday, February 11, 2002 2:04 PM
+To: 'Mayher, Susan'
+Subject: RE: Mojave Imbalance with Transwestern
+
+
+Great!  Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.  Please call me, 713-345-7932.
+
+-----Original Message-----
+From: Mayher, Susan [mailto:Susan.Mayher@ElPaso.com]
+Sent: Monday, February 11, 2002 1:05 PM
+To: Lokay, Michelle
+Subject: Mojave Imbalance with Transwestern
+
+
+Hi Michelle - here are the months that there are scheduling discrepencies
+from January 1998 forward and the scheduled volume that I have. I can fax
+you the daily volume for each of these months so we can narrow down the
+research.
+
+01/00  Mojave 842,128 TW 842,127   Difference = 1
+03/00  Mojave 912,977 TW 912,917   Difference = 60
+06/00  Mojave 606,535 TW 606,534   Difference = 1
+09/00  Mojave 1,674,721 TW 1,662,566  Difference = 12,155
+11/00  Mojave 857,540 TW 854,874   Difference = 2,666
+
+12/01  Mojave 616,730 TW 616,524   Difference = 206
+
+Let me know your fax number if you need the daily volumes.
+
+Sue Mayher
+Senior Capacity Analyst
+(719) 520-4649
+fax (719) 520-4810
+susan.mayher@elpaso.com
+
+
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso 
+Corporation are confidential and intended solely for the 
+use of the individual or entity to whom they are addressed. 
+If you have received this email in error please notify the 
+sender.
+****
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/103
+Date: 2002-02-19T13:54:10-08:00 | From: michelle.lokay@enron.com | To: richard.hanagriff@enron.com
+Subject: FW: Mojave Imbalance with Transwestern
+--- own text ---
+Richard, you had printed Location Quantity Summary Lists for me.  Those are really helping me with the reconciliation.  Can I have one for each of the following months for Mojave #56696 to confirm Scheduled volumes?  Thanks.
+
+
+
+01/00  Mojave 842,128 TW 842,127   Difference = 1
+03/00  Mojave 912,977 TW 912,917   Difference = 60
+06/00  Mojave 606,535 TW 606,534   Difference = 1
+09/00  Mojave 1,674,721 TW 1,662,566  Difference = 12,155
+11/00  Mojave 857,540 TW 854,874   Difference = 2,666
+12/01  Mojave 616,730 TW 616,524   Difference = 206
+=== MESSAGE id=lokay-m/sent_items/123
+Date: 2002-03-04T08:32:00-08:00 | From: michelle.lokay@enron.com | To: richard.hanagriff@enron.com
+Subject: FW: Mojave Imbalance with Transwestern
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Lokay, Michelle 
+Sent: Monday, March 04, 2002 10:32 AM
+To: 'Mayher, Susan'
+Cc: Hernandez, Bert
+Subject: RE: Mojave Imbalance with Transwestern
+
+
+Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:
+
+
+
+01/00  Mojave 842,128 TW 842,127   Difference = 1...waived, due to rounding
+03/00  Mojave 912,977 TW 912,917   Difference = 60...corrected to agree with Mojave's volume
+06/00  Mojave 606,535 TW 606,534   Difference = 1...waived, due to rounding
+09/00  Mojave 1,674,721 TW 1,662,566  Difference = 12,155...occurred 09/28
+11/00  Mojave 857,540 TW 854,874   Difference = 2,666...occurred 11/24
+12/01  Mojave 616,730 TW 616,524   Difference = 206...occurred 12/16
+=== MESSAGE id=lokay-m/inbox/23
+Date: 2002-02-12T07:58:13-08:00 | From: ron.matthews@enron.com | To: michelle.lokay@enron.com, james.centilli@enron.com, ben.asante@enron.com, dennis.alters@enron.com
+Subject: Bakersfield Power Plants Project
+--- own text ---
+Attached is an Excel spreadsheet showing the costs to build a 20-mile 20" pipeline from PG&E to Bakersfield.  Thereis a sheet for the pipeline and one for the measurement.  The left side is Bakersfield and the remainder are benchmarks of recent projects in California.  The cost estimates are + 30%
+
+Ron M.
+=== MESSAGE id=lokay-m/inbox/24
+Date: 2002-02-12T08:47:57-08:00 | From: ron.matthews@enron.com | To: michelle.lokay@enron.com, darrell.schoolcraft@enron.com
+Subject: Window Rock Project
+--- own text ---
+Attached is the latest cost estimate and pressure ranges.
+
+Ron M.
+=== MESSAGE id=lokay-m/sent_items/92
+Date: 2002-02-14T05:36:18-08:00 | From: michelle.lokay@enron.com | To: audrey.robertson@enron.com
+Subject: RE: Time Reports Due Thursday
+--- own text ---
+I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Robertson, Audrey  
+Sent:	Wednesday, February 13, 2002 2:34 PM
+To:	Donoho, Lindy; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Mark McConnell (E-mail); Watson, Kimberly; Y'barbo, Paul
+Subject:	Time Reports Due Thursday
+
+
+Don't forget to submit your time reports by Thursday morning.
+
+Thanks in advance,
+
+adr
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
+=== MESSAGE id=lokay-m/sent_items/99
+Date: 2002-02-14T07:02:10-08:00 | From: michelle.lokay@enron.com | To: audrey.robertson@enron.com
+Subject: RE: Time Reports Due Thursday
+--- own text ---
+Thank you!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Robertson, Audrey  
+Sent:	Thursday, February 14, 2002 9:02 AM
+To:	Lokay, Michelle
+Subject:	RE: Time Reports Due Thursday
+
+Michelle, you were here yesterday, okay....
+
+adr
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax
+
+ -----Original Message-----
+From: 	Lokay, Michelle  
+Sent:	Thursday, February 14, 2002 7:36 AM
+To:	Robertson, Audrey
+Subject:	RE: Time Reports Due Thursday
+
+I was out sick yesterday afternoon, 02/13, and will be taking vacation tomorrow, 02/15.  Thanks.
+
+ -----Original Message-----
+From: 	Robertson, Audrey  
+Sent:	Wednesday, February 13, 2002 2:34 PM
+To:	Donoho, Lindy; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Mark McConnell (E-mail); Watson, Kimberly; Y'barbo, Paul
+Subject:	Time Reports Due Thursday
+
+
+Don't forget to submit your time reports by Thursday morning.
+
+Thanks in advance,
+
+adr
+
+Audrey D. Robertson
+Transwestern Pipeline Company 
+email address:  audrey.robertson@enron.com
+(713) 853-5849
+(713) 646-2551 Fax

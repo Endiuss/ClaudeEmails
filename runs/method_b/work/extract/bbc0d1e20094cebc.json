@@ -1,0 +1,23 @@
+{"batch_id": "bbc0d1e20094cebc",
+ "observations": [
+   {"label": "deal volume nomination", "message_id": "farmer-d/logistics/1969", "quote": "Credit is having a cow because they are showing exposure still under Cannon.  Is there a way that we can get this done tomorrow?", "signal": "stall"},
+   {"label": "unaccounted gas writeoff request", "message_id": "farmer-d/logistics/1974", "quote": "There were no deals at this meter during November 1999 or December 1999.  Logistics needs approval to writeoff these volumes to Unaccounted for Gas.", "signal": "instance"},
+   {"label": "unaccounted gas writeoff request", "message_id": "farmer-d/logistics/2014", "quote": "Logistics needs approval to write-off this volume to Unaccounted for Gas.", "signal": "instance"},
+   {"label": "unaccounted gas writeoff request", "message_id": "farmer-d/logistics/2045", "quote": "The total volume of 1,517 mmbtu that flowed during the period of 12/1/99 through 3/31/00 has been moved from the Strangers Gas Contract to 012-41500-02-004 for write-off purposes.", "signal": "instance"},
+   {"label": "meter allocation correction", "message_id": "farmer-d/logistics/1977", "quote": "You did not allocate this according to Ray's schedule.", "signal": "rework"},
+   {"label": "deal extension request", "message_id": "farmer-d/logistics/1982", "quote": "Can you extend deal #465490 to cover a flow volume of 141 dec. for 11/21/2000?", "signal": "instance"},
+   {"label": "deal extension request", "message_id": "farmer-d/logistics/1999", "quote": "I know that this is a busy part of the day for you.", "signal": "stall"},
+   {"label": "missing deal for meter flow", "message_id": "farmer-d/logistics/1973", "quote": "Volume Mgmt had previously requested a deal to cover these volumes from someone, but never received one.", "signal": "stall"},
+   {"label": "missing deal for meter flow", "message_id": "farmer-d/logistics/2030", "quote": "It also flowed in November with no nom, it is currently on stranger's gas.", "signal": "stall"},
+   {"label": "missing deal for meter flow", "message_id": "farmer-d/logistics/2038", "quote": "Could you please extend this deal for these 3 days or create a new one?", "signal": "instance"},
+   {"label": "meter volume verification request", "message_id": "farmer-d/logistics/2004", "quote": "Can someone in your dept. please reverify and determine if these volumes are correct for June and August 2000.", "signal": "instance"},
+   {"label": "recoverable volume investigation", "message_id": "farmer-d/logistics/2019", "quote": "I am not sure what happened to this volume.", "signal": "stall"},
+   {"label": "recoverable item review", "message_id": "farmer-d/logistics/2035", "quote": "I'm trying to determine if this is a valid recoverable item.", "signal": "stall"},
+   {"label": "deal validation request", "message_id": "farmer-d/logistics/1998", "quote": "Can you please validate if this is his gas or if this deal ticket should have been linked to some type of financial deal.", "signal": "instance"},
+   {"label": "deal validation request", "message_id": "farmer-d/logistics/2041", "quote": "Please let me know if this is a vaild Demand Charge.", "signal": "instance"},
+   {"label": "billing owner question", "message_id": "farmer-d/logistics/2008", "quote": "Please let me know who should be billing MGI Supply for HGPL volume.", "signal": "stall"},
+   {"label": "holiday desk coverage staffing", "message_id": "farmer-d/logistics/1997", "quote": "If you think we need more or less people, please let me know and I will keep the group informed.", "signal": "handoff"},
+   {"label": "cost center request approval", "message_id": "farmer-d/logistics/1992", "quote": "Or were we going to wait for Tom to okay it first??", "signal": "stall"},
+   {"label": "deal bridge link missing", "message_id": "giron-d/sent/383", "quote": "The deals look good in both Tagg and Sitara, but the link field in Tagg has not been populated with the Sitara number.", "signal": "stall"},
+   {"label": "unlinked hedge escalation", "message_id": "giron-d/sent/347", "quote": "Once you find this, please do not create or kill the hedge until the sitara team has a chance to look at the deals.", "signal": "handoff"}
+ ]}

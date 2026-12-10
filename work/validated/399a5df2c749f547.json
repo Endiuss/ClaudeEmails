@@ -1,0 +1,463 @@
+{
+  "batch_id": "399a5df2c749f547",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "outage notification to iso",
+      "label_key": "outage notification to iso",
+      "signal": "instance",
+      "note": "",
+      "quote": "We will continue to call the CAISO for every outage (including when Black Hills goes down 200 kWh).",
+      "message_id": "williams-w3/sent_items/408",
+      "seen_in_message_id": "williams-w3/sent_items/408",
+      "section": "own"
+    },
+    {
+      "label": "outage notification to iso",
+      "label_key": "outage notification to iso",
+      "signal": "instance",
+      "note": "",
+      "quote": "We will continue our practice of notifying the CAISO as soon as possible regarding outages.",
+      "message_id": "williams-w3/sent_items/409",
+      "seen_in_message_id": "williams-w3/sent_items/409",
+      "section": "own"
+    },
+    {
+      "label": "real-time short position coverage",
+      "label_key": "real-time short position coverage",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 50 mws in ST-WBOM at $42.88 for HE 7-22 Friday and Saturday in SP-15.",
+      "message_id": "williams-w3/sent_items/405",
+      "seen_in_message_id": "williams-w3/sent_items/405",
+      "section": "own"
+    },
+    {
+      "label": "real-time short position coverage",
+      "label_key": "real-time short position coverage",
+      "signal": "instance",
+      "note": "",
+      "quote": "STWBOM is short tomorrow (07/31/01) on Peak in SP-15.",
+      "message_id": "williams-w3/sent_items/345",
+      "seen_in_message_id": "williams-w3/sent_items/345",
+      "section": "own"
+    },
+    {
+      "label": "real-time deal entry",
+      "label_key": "real-time deal entry",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I have made the purchase from APX and the sale to the imbalance in Enpower (#685980,685981).",
+      "message_id": "williams-w3/sent_items/392",
+      "seen_in_message_id": "williams-w3/sent_items/392",
+      "section": "own"
+    },
+    {
+      "label": "settlement reconciliation",
+      "label_key": "settlement reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have run the SAR for Friday's West-BOM piece.",
+      "message_id": "williams-w3/sent_items/391",
+      "seen_in_message_id": "williams-w3/sent_items/391",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you also look into getting him set up with his access to our systems.",
+      "message_id": "williams-w3/sent_items/391",
+      "seen_in_message_id": "williams-w3/sent_items/391",
+      "section": "own"
+    },
+    {
+      "label": "deal correction",
+      "label_key": "deal correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "We are missing an ID-S from ST-WBOM to ST-CALI for Saturday.",
+      "message_id": "williams-w3/sent_items/390",
+      "seen_in_message_id": "williams-w3/sent_items/390",
+      "section": "own"
+    },
+    {
+      "label": "deal price correction",
+      "label_key": "deal price correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "On the new deal summary for 07/23/01, I changed the El Paso Electric deal #697528 price from $4 to $68.",
+      "message_id": "williams-w3/sent_items/366",
+      "seen_in_message_id": "williams-w3/sent_items/366",
+      "section": "own"
+    },
+    {
+      "label": "deal entry correction",
+      "label_key": "deal entry correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I think we need to enter the buy from EPE flat to our day ahead sale to STSW.",
+      "message_id": "williams-w3/sent_items/367",
+      "seen_in_message_id": "williams-w3/sent_items/367",
+      "section": "own"
+    },
+    {
+      "label": "position manager variance fix",
+      "label_key": "position manager variance fix",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 14 mws at the Portland General System in position manager for Friday, July 20th.",
+      "message_id": "williams-w3/sent_items/373",
+      "seen_in_message_id": "williams-w3/sent_items/373",
+      "section": "own"
+    },
+    {
+      "label": "position manager variance fix",
+      "label_key": "position manager variance fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "I fixed it, no idea where those megawiggles went",
+      "message_id": "williams-w3/sent_items/372",
+      "seen_in_message_id": "williams-w3/sent_items/372",
+      "section": "quoted"
+    },
+    {
+      "label": "position manager variance fix",
+      "label_key": "position manager variance fix",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are off in position manager at Mid Columbia because of Enron Canada.",
+      "message_id": "williams-w3/sent_items/291",
+      "seen_in_message_id": "williams-w3/sent_items/291",
+      "section": "own"
+    },
+    {
+      "label": "energy lending schedule setup",
+      "label_key": "energy lending schedule setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please buy energy to cover this 15 mw short on Monday under the ST-WBOM book and sell to EPE at $0 under the ST-WBOM book.",
+      "message_id": "williams-w3/sent_items/380",
+      "seen_in_message_id": "williams-w3/sent_items/380",
+      "section": "own"
+    },
+    {
+      "label": "energy lending schedule setup",
+      "label_key": "energy lending schedule setup",
+      "signal": "rework",
+      "note": "",
+      "quote": "We'll have to work with the preschedulers to get it squared away.",
+      "message_id": "williams-w3/sent_items/375",
+      "seen_in_message_id": "williams-w3/sent_items/375",
+      "section": "own"
+    },
+    {
+      "label": "energy lending schedule setup",
+      "label_key": "energy lending schedule setup",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "You will know you've done this correctly when the CARP report EXACTLY matches the El Paso model.",
+      "message_id": "williams-w3/sent_items/340",
+      "seen_in_message_id": "williams-w3/sent_items/340",
+      "section": "quoted"
+    },
+    {
+      "label": "energy lending schedule setup",
+      "label_key": "energy lending schedule setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "We have entered into another lending agreement with El Paso for Tuesday, 7/24.",
+      "message_id": "williams-w3/sent_items/370",
+      "seen_in_message_id": "williams-w3/sent_items/370",
+      "section": "quoted"
+    },
+    {
+      "label": "energy lending schedule setup",
+      "label_key": "energy lending schedule setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 50 mws for tomorrow at PV through lending with EPE.",
+      "message_id": "williams-w3/sent_items/365",
+      "seen_in_message_id": "williams-w3/sent_items/365",
+      "section": "own"
+    },
+    {
+      "label": "annuity deal revision",
+      "label_key": "annuity deal revision",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please revise the annuity as appropriate.",
+      "message_id": "williams-w3/sent_items/388",
+      "seen_in_message_id": "williams-w3/sent_items/388",
+      "section": "own"
+    },
+    {
+      "label": "cuts handling procedure",
+      "label_key": "cuts handling procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "I know you're busy today, but I don't want to forget to start compiling a reference manual for handling cuts.",
+      "message_id": "williams-w3/sent_items/384",
+      "seen_in_message_id": "williams-w3/sent_items/384",
+      "section": "quoted"
+    },
+    {
+      "label": "generator cut procedure",
+      "label_key": "generator cut procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "When Colstrip goes down we will be short at Montana system and long at PGE System.",
+      "message_id": "williams-w3/sent_items/338",
+      "seen_in_message_id": "williams-w3/sent_items/338",
+      "section": "own"
+    },
+    {
+      "label": "generator cut procedure",
+      "label_key": "generator cut procedure",
+      "signal": "rework",
+      "note": "",
+      "quote": "After yesterdays cuts there have been some changes in the Colstrip Cut Procedures.",
+      "message_id": "williams-w3/sent_items/336",
+      "seen_in_message_id": "williams-w3/sent_items/336",
+      "section": "own"
+    },
+    {
+      "label": "hourly generator reporting to bpa",
+      "label_key": "hourly generator reporting to bpa",
+      "signal": "instance",
+      "note": "",
+      "quote": "We must call Grays Harbor and Frontier at the top of EVERY hour.",
+      "message_id": "williams-w3/sent_items/357",
+      "seen_in_message_id": "williams-w3/sent_items/357",
+      "section": "own"
+    },
+    {
+      "label": "hourly generator reporting to bpa",
+      "label_key": "hourly generator reporting to bpa",
+      "signal": "instance",
+      "note": "",
+      "quote": "The only change is that Enron needs to report the total generator output which as indicated on the prescheduled sheet is 6Mw.",
+      "message_id": "williams-w3/sent_items/335",
+      "seen_in_message_id": "williams-w3/sent_items/335",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Unfortunately, I received a message from Todd Bland over the weekend saying he is still unable to save deals using his own name.",
+      "message_id": "williams-w3/sent_items/350",
+      "seen_in_message_id": "williams-w3/sent_items/350",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "stall",
+      "note": "",
+      "quote": "it's going to take a couple weeks (I think) until I receive access to the timekeeping system.",
+      "message_id": "williams-w3/sent_items/368",
+      "seen_in_message_id": "williams-w3/sent_items/368",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "You have received this email because you are listed as a data approver.",
+      "message_id": "farmer-d/logistics/87",
+      "seen_in_message_id": "farmer-d/logistics/87",
+      "section": "own"
+    },
+    {
+      "label": "meter allocation to deal",
+      "label_key": "meter allocation to deal",
+      "signal": "instance",
+      "note": "",
+      "quote": "We need to add TGPL meter 52-1087 to deal 895951.",
+      "message_id": "farmer-d/logistics/94",
+      "seen_in_message_id": "farmer-d/logistics/94",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have not heard back from Mike Olsen on this.",
+      "message_id": "farmer-d/logistics/95",
+      "seen_in_message_id": "farmer-d/logistics/95",
+      "section": "own"
+    },
+    {
+      "label": "gas price discrepancy resolution",
+      "label_key": "gas price discrepancy resolution",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have a price issue with MGI Supply for January 2001.",
+      "message_id": "farmer-d/logistics/91",
+      "seen_in_message_id": "farmer-d/logistics/91",
+      "section": "own"
+    },
+    {
+      "label": "gas price discrepancy resolution",
+      "label_key": "gas price discrepancy resolution",
+      "signal": "stall",
+      "note": "",
+      "quote": "The Houston Exploration shows that we owe them an additional $222k due to this price difference.",
+      "message_id": "farmer-d/logistics/96",
+      "seen_in_message_id": "farmer-d/logistics/96",
+      "section": "own"
+    },
+    {
+      "label": "missing sales deal in system",
+      "label_key": "missing sales deal in system",
+      "signal": "stall",
+      "note": "",
+      "quote": "I received a fax from D&H for 06/01 deliveries (HPLC sales to D&H), however there is no sales draft in Unify for this sale.",
+      "message_id": "farmer-d/logistics/98",
+      "seen_in_message_id": "farmer-d/logistics/98",
+      "section": "own"
+    },
+    {
+      "label": "volume pathing in unify",
+      "label_key": "volume pathing in unify",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I have pathed the volumes in Unify.",
+      "message_id": "farmer-d/logistics/86",
+      "seen_in_message_id": "farmer-d/logistics/86",
+      "section": "quoted"
+    },
+    {
+      "label": "settlement handoff for deals",
+      "label_key": "settlement handoff for deals",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Can you please inform the appropriate person in settlements to handle those deals?",
+      "message_id": "farmer-d/logistics/86",
+      "seen_in_message_id": "farmer-d/logistics/86",
+      "section": "quoted"
+    },
+    {
+      "label": "payment inquiry",
+      "label_key": "payment inquiry",
+      "signal": "stall",
+      "note": "",
+      "quote": "I sent an email to Bob Cotten because Killam Oil called when they did not receive their payment for May 2001.",
+      "message_id": "farmer-d/logistics/85",
+      "seen_in_message_id": "farmer-d/logistics/85",
+      "section": "own"
+    },
+    {
+      "label": "plant dispatch log",
+      "label_key": "plant dispatch log",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please record this information in the dispatch log.",
+      "message_id": "williams-w3/sent_items/386",
+      "seen_in_message_id": "williams-w3/sent_items/386",
+      "section": "own"
+    },
+    {
+      "label": "ancillary service tracking",
+      "label_key": "ancillary service tracking",
+      "signal": "instance",
+      "note": "",
+      "quote": "We need to keep track of the amount exercised.",
+      "message_id": "williams-w3/sent_items/330",
+      "seen_in_message_id": "williams-w3/sent_items/330",
+      "section": "own"
+    },
+    {
+      "label": "import export deal setup",
+      "label_key": "import export deal setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "When doing imports and exports at tie points for other desks, be sure to put the other desk as the Customer in CAPS.",
+      "message_id": "williams-w3/sent_items/334",
+      "seen_in_message_id": "williams-w3/sent_items/334",
+      "section": "own"
+    },
+    {
+      "label": "transmission derate notice",
+      "label_key": "transmission derate notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "The first applicable Hour Ahead market to run with these values is HE 0700.",
+      "message_id": "williams-w3/sent_items/363",
+      "seen_in_message_id": "williams-w3/sent_items/363",
+      "section": "quoted"
+    },
+    {
+      "label": "congestion revenue reporting",
+      "label_key": "congestion revenue reporting",
+      "signal": "instance",
+      "note": "",
+      "quote": "This should equal $54059.64 in congestion revenue to ECTRT.",
+      "message_id": "williams-w3/sent_items/383",
+      "seen_in_message_id": "williams-w3/sent_items/383",
+      "section": "own"
+    },
+    {
+      "label": "deal change correction",
+      "label_key": "deal change correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I think we're all aware of the changes made to account for the Wheelabrator outage on 6/17 and 6/18, but here's a recap just in case:",
+      "message_id": "williams-w3/sent_items/406",
+      "seen_in_message_id": "williams-w3/sent_items/406",
+      "section": "quoted"
+    },
+    {
+      "label": "transmission reservation correction",
+      "label_key": "transmission reservation correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "We have recently paid PACE $57,000 for transmission in May that we reserved but did not flow.",
+      "message_id": "williams-w3/sent_items/395",
+      "seen_in_message_id": "williams-w3/sent_items/395",
+      "section": "own"
+    },
+    {
+      "label": "transmission reservation correction",
+      "label_key": "transmission reservation correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Submit our transactions correctly the first time.",
+      "message_id": "williams-w3/sent_items/395",
+      "seen_in_message_id": "williams-w3/sent_items/395",
+      "section": "own"
+    },
+    {
+      "label": "transmission data report change",
+      "label_key": "transmission data report change",
+      "signal": "instance",
+      "note": "",
+      "quote": "the evening email providing Total Transfer Capabilities will no longer be sent.",
+      "message_id": "williams-w3/sent_items/397",
+      "seen_in_message_id": "williams-w3/sent_items/397",
+      "section": "quoted"
+    },
+    {
+      "label": "customer billing reconciliation",
+      "label_key": "customer billing reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "The attached spreadsheet indicates proper billing for Citizens for June for the Griffith deal.",
+      "message_id": "giron-d/inbox/182",
+      "seen_in_message_id": "giron-d/inbox/182",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 45,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "4453b9d2a617fda8d59649013495622add01807aa6ab6f6a7f8f22bd54ef8234",
+  "attempts": 1
+}
