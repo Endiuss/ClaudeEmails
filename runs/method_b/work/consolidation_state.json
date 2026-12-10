@@ -1,12 +1,41 @@
 {
-  "inventory_sha": "df8a720c629479d93ee2eb8e0fe06f4c49c713da8768e09362c3f2e54c3b4e48",
-  "attempts": 1,
-  "errors": [],
-  "ok": true,
-  "checked_sha": "7ba013857909ec92e087723e40a2e47a1d59b00063b371431739da728f18cfa3",
-  "stats": {
-    "coverage": 0.9975,
-    "processes": 18,
-    "ignored_labels": 2
+  "inventory_sha": "0268f466b120d2d7b20e560886c89088b45e0990671e0f6da4a9faeccc01ad11",
+  "runs": {
+    "1": {
+      "attempts": 1,
+      "ok": true,
+      "errors": [],
+      "checked_sha": "7c1d08554300e66c8194c570a804edfce9c615d953b4c59cb79bd089361b1698",
+      "stale_sha": null,
+      "stats": {
+        "coverage": 0.9976,
+        "processes": 17,
+        "ignored_labels": 0
+      }
+    },
+    "2": {
+      "attempts": 2,
+      "ok": true,
+      "errors": [],
+      "checked_sha": "e949b47974d791abaac5923aff3d5a2aabd2bf331e5317f0f7a541a1c1718ea7",
+      "stale_sha": null,
+      "stats": {
+        "coverage": 1.0,
+        "processes": 18,
+        "ignored_labels": 16
+      }
+    },
+    "3": {
+      "attempts": 1,
+      "ok": true,
+      "errors": [],
+      "checked_sha": "3bc646821bc5687bd58fef7bdc6b1a6e65efa17aa20bb252711b85e18de47fc0",
+      "stale_sha": null,
+      "stats": {
+        "coverage": 1.0,
+        "processes": 16,
+        "ignored_labels": 10
+      }
+    }
   }
 }

@@ -1,0 +1,713 @@
+{
+  "batch_id": "f79dd53e69da8001",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "transport rate correction",
+      "label_key": "transport rate correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "Right now we have not entered in or corrected rates in their transport usage tickets.",
+      "message_id": "farmer-d/logistics/867",
+      "seen_in_message_id": "farmer-d/logistics/867",
+      "section": "own"
+    },
+    {
+      "label": "transport rate tie-out",
+      "label_key": "transport rate tie-out",
+      "signal": "instance",
+      "note": "",
+      "quote": "I am going through the transport usage tickets for February right now (as part of the market meter study) and I see some rates I don't tie back to Lauri's matrix.",
+      "message_id": "farmer-d/logistics/867",
+      "seen_in_message_id": "farmer-d/logistics/867",
+      "section": "own"
+    },
+    {
+      "label": "intercompany volume variance",
+      "label_key": "intercompany volume variance",
+      "signal": "instance",
+      "note": "",
+      "quote": "Below is a list of Sitara deals that had volume variances or where one side (purchase/sale) did not get accrued for the FEB 2000 accrual.",
+      "message_id": "farmer-d/logistics/868",
+      "seen_in_message_id": "farmer-d/logistics/868",
+      "section": "own"
+    },
+    {
+      "label": "ticket correction after review",
+      "label_key": "ticket correction after review",
+      "signal": "rework",
+      "note": "",
+      "quote": "I have identified the additional HPLC wellhead purchases and have made corrections to the interconnect tickets accordingly.",
+      "message_id": "farmer-d/logistics/869",
+      "seen_in_message_id": "farmer-d/logistics/869",
+      "section": "own"
+    },
+    {
+      "label": "missing wellhead purchase",
+      "label_key": "missing wellhead purchase",
+      "signal": "stall",
+      "note": "",
+      "quote": "We feel there are at least 6 meters flowing a total of appox. 7000 a day that are not showing up on a HPLC purchase or a HPLR transport.",
+      "message_id": "farmer-d/logistics/869",
+      "seen_in_message_id": "farmer-d/logistics/869",
+      "section": "own"
+    },
+    {
+      "label": "recorded line access request",
+      "label_key": "recorded line access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please give her access to a recorded line.",
+      "message_id": "farmer-d/logistics/870",
+      "seen_in_message_id": "farmer-d/logistics/870",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please extend sitara deal #156657 for 3/1/00, if the deal will allow?",
+      "message_id": "farmer-d/logistics/872",
+      "seen_in_message_id": "farmer-d/logistics/872",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Daren, can these deals be extended or are there new deals to replace the ones indicated below?",
+      "message_id": "farmer-d/logistics/873",
+      "seen_in_message_id": "farmer-d/logistics/873",
+      "section": "own"
+    },
+    {
+      "label": "pma rate clearing",
+      "label_key": "pma rate clearing",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have a lot of PMA's for 1999 related to rates missing or incorrect.",
+      "message_id": "farmer-d/logistics/874",
+      "seen_in_message_id": "farmer-d/logistics/874",
+      "section": "own"
+    },
+    {
+      "label": "deal volume reconciliation",
+      "label_key": "deal volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Do I cut deal 157279 by 10000 to make up to Lower Colorado?",
+      "message_id": "farmer-d/logistics/876",
+      "seen_in_message_id": "farmer-d/logistics/876",
+      "section": "own"
+    },
+    {
+      "label": "intercompany variance clearing",
+      "label_key": "intercompany variance clearing",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are required to clear intercompany variances by the end of the month, so it would help if you could research this as soon as possible.",
+      "message_id": "farmer-d/logistics/877",
+      "seen_in_message_id": "farmer-d/logistics/877",
+      "section": "own"
+    },
+    {
+      "label": "deal volume correction",
+      "label_key": "deal volume correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "The new deal, 158220, is missing 10,000 for day 1.",
+      "message_id": "farmer-d/logistics/878",
+      "seen_in_message_id": "farmer-d/logistics/878",
+      "section": "own"
+    },
+    {
+      "label": "allocation cleanup",
+      "label_key": "allocation cleanup",
+      "signal": "instance",
+      "note": "",
+      "quote": "I'm attempting to clean up my allocations, due to this being allocation close week for Volume Management.",
+      "message_id": "farmer-d/logistics/879",
+      "seen_in_message_id": "farmer-d/logistics/879",
+      "section": "own"
+    },
+    {
+      "label": "evergreen flag missing",
+      "label_key": "evergreen flag missing",
+      "signal": "stall",
+      "note": "",
+      "quote": "I don't see a new Sitara deal number being referenced nor do I see the evergreen flag applied here.",
+      "message_id": "farmer-d/logistics/879",
+      "seen_in_message_id": "farmer-d/logistics/879",
+      "section": "own"
+    },
+    {
+      "label": "feedback error correction",
+      "label_key": "feedback error correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "POPS and MOPS systems match, however in checking in Sitara, the deal number attached expired 12/31/99.",
+      "message_id": "farmer-d/logistics/881",
+      "seen_in_message_id": "farmer-d/logistics/881",
+      "section": "quoted"
+    },
+    {
+      "label": "curve mapping request",
+      "label_key": "curve mapping request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Would you have an objection to mapping the East Texas Gas System to the Carthage curve as opposed to the Texoma curve?",
+      "message_id": "farmer-d/logistics/883",
+      "seen_in_message_id": "farmer-d/logistics/883",
+      "section": "own"
+    },
+    {
+      "label": "meter addition for nominations",
+      "label_key": "meter addition for nominations",
+      "signal": "instance",
+      "note": "",
+      "quote": "I phoned Jackie Morgan to request that the aforementioned meter be added for nomination purposes.",
+      "message_id": "farmer-d/logistics/885",
+      "seen_in_message_id": "farmer-d/logistics/885",
+      "section": "own"
+    },
+    {
+      "label": "daily p&l adjustment",
+      "label_key": "daily p&l adjustment",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We released $270,000 out of March prudency to keep you flat for the day.",
+      "message_id": "farmer-d/logistics/888",
+      "seen_in_message_id": "farmer-d/logistics/888",
+      "section": "own"
+    },
+    {
+      "label": "zero volume ticket placeholder",
+      "label_key": "zero volume ticket placeholder",
+      "signal": "instance",
+      "note": "",
+      "quote": "we have tickets out there with zero volumes on them that get updated after the month is over once volume management knows where the gas needs to be allocated.",
+      "message_id": "farmer-d/logistics/888",
+      "seen_in_message_id": "farmer-d/logistics/888",
+      "section": "own"
+    },
+    {
+      "label": "wellhead volume change request",
+      "label_key": "wellhead volume change request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Costilla has sent in a new request , take a look and let me know.",
+      "message_id": "farmer-d/logistics/895",
+      "seen_in_message_id": "farmer-d/logistics/895",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please check into whether or not the below deals for the above meters can be rolled and extended?",
+      "message_id": "farmer-d/logistics/896",
+      "seen_in_message_id": "farmer-d/logistics/896",
+      "section": "own"
+    },
+    {
+      "label": "contract verification response",
+      "label_key": "contract verification response",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Yes, it is a GTC Spot",
+      "message_id": "farmer-d/logistics/897",
+      "seen_in_message_id": "farmer-d/logistics/897",
+      "section": "own"
+    },
+    {
+      "label": "wellhead deal routing",
+      "label_key": "wellhead deal routing",
+      "signal": "handoff",
+      "note": "",
+      "quote": "In the future, please run all wellhead deals through Tom Acton first.",
+      "message_id": "farmer-d/logistics/899",
+      "seen_in_message_id": "farmer-d/logistics/899",
+      "section": "quoted"
+    },
+    {
+      "label": "buyback arrangement decision",
+      "label_key": "buyback arrangement decision",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Do you want to arrange a buyback for this activity.",
+      "message_id": "farmer-d/logistics/902",
+      "seen_in_message_id": "farmer-d/logistics/902",
+      "section": "own"
+    },
+    {
+      "label": "deal verification with counterparty",
+      "label_key": "deal verification with counterparty",
+      "signal": "stall",
+      "note": "",
+      "quote": "Can you tell me the trader's name at Amoco that the deal was done with?",
+      "message_id": "farmer-d/logistics/904",
+      "seen_in_message_id": "farmer-d/logistics/904",
+      "section": "quoted"
+    },
+    {
+      "label": "volume zeroing instruction",
+      "label_key": "volume zeroing instruction",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please zero out the volumes until further notice.",
+      "message_id": "farmer-d/logistics/905",
+      "seen_in_message_id": "farmer-d/logistics/905",
+      "section": "own"
+    },
+    {
+      "label": "unaccounted for volume reconciliation",
+      "label_key": "unaccounted for volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "The expectations are that this group will work to identify any volume discrepancies, adjustments, etc. and be able to either correct or quantify those volumetric adjustments by no later than Mar. 24, 2000.",
+      "message_id": "farmer-d/logistics/910",
+      "seen_in_message_id": "farmer-d/logistics/910",
+      "section": "own"
+    },
+    {
+      "label": "revised pipeline nomination",
+      "label_key": "revised pipeline nomination",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here's REVISED March 2000 (effective 3/18/00 ) setup for Josey: (using 1.075 Btu/Mcf)",
+      "message_id": "farmer-d/logistics/913",
+      "seen_in_message_id": "farmer-d/logistics/913",
+      "section": "quoted"
+    },
+    {
+      "label": "labor distribution check",
+      "label_key": "labor distribution check",
+      "signal": "instance",
+      "note": "",
+      "quote": "If he was not here for this time period please verify that you are not being charged any payroll dollars for him.",
+      "message_id": "farmer-d/logistics/914",
+      "seen_in_message_id": "farmer-d/logistics/914",
+      "section": "own"
+    },
+    {
+      "label": "contract setup request",
+      "label_key": "contract setup request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need a service list contract set up for ENA for the MidTex line for Feb. 00 and March forward for meter 9735, deal # 203469 (XPRTUNG).",
+      "message_id": "farmer-d/logistics/919",
+      "seen_in_message_id": "farmer-d/logistics/919",
+      "section": "own"
+    },
+    {
+      "label": "pipeline volume discrepancy check",
+      "label_key": "pipeline volume discrepancy check",
+      "signal": "instance",
+      "note": "",
+      "quote": "After comparing HPL's numbers with PG&E's numbers I have found a few discrepancies with the Tufco volumes.",
+      "message_id": "farmer-d/logistics/1141",
+      "seen_in_message_id": "farmer-d/logistics/1141",
+      "section": "own"
+    },
+    {
+      "label": "volume correction in system",
+      "label_key": "volume correction in system",
+      "signal": "rework",
+      "note": "",
+      "quote": "I have gone back into MOPS and corrected these volumes.",
+      "message_id": "farmer-d/logistics/1141",
+      "seen_in_message_id": "farmer-d/logistics/1141",
+      "section": "own"
+    },
+    {
+      "label": "revised pipeline nomination",
+      "label_key": "revised pipeline nomination",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here's REVISED March 2000 (effective 3/21/00 9:00am cycle) setup for Josey:",
+      "message_id": "farmer-d/logistics/921",
+      "seen_in_message_id": "farmer-d/logistics/921",
+      "section": "quoted"
+    },
+    {
+      "label": "price discrepancy with counterparty",
+      "label_key": "price discrepancy with counterparty",
+      "signal": "instance",
+      "note": "",
+      "quote": "We have a price difference with Mitchell Gas Services for 2/00 production, deal 156658.",
+      "message_id": "farmer-d/logistics/922",
+      "seen_in_message_id": "farmer-d/logistics/922",
+      "section": "quoted"
+    },
+    {
+      "label": "activity survey submission",
+      "label_key": "activity survey submission",
+      "signal": "stall",
+      "note": "",
+      "quote": "If there is a specialist in your team, we have not received a survey from this person.",
+      "message_id": "farmer-d/logistics/923",
+      "seen_in_message_id": "farmer-d/logistics/923",
+      "section": "own"
+    },
+    {
+      "label": "storage volume variance",
+      "label_key": "storage volume variance",
+      "signal": "instance",
+      "note": "",
+      "quote": "The Cilco volumes are different than the confirmed volumes to Cilco.",
+      "message_id": "farmer-d/logistics/924",
+      "seen_in_message_id": "farmer-d/logistics/924",
+      "section": "own"
+    },
+    {
+      "label": "storage change communication",
+      "label_key": "storage change communication",
+      "signal": "handoff",
+      "note": "",
+      "quote": "But in the future we need to devise some sort of communication from Lisa Kinsey so if there is a change with Cilco, it is communicated to either you or me or Aimee or Kenny or someone and it is reflected on our withdrawal report.",
+      "message_id": "farmer-d/logistics/934",
+      "seen_in_message_id": "farmer-d/logistics/934",
+      "section": "own"
+    },
+    {
+      "label": "desk to desk deal setup",
+      "label_key": "desk to desk deal setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need a desk to desk deal set up at meter 378 for February 2000.",
+      "message_id": "farmer-d/logistics/927",
+      "seen_in_message_id": "farmer-d/logistics/927",
+      "section": "own"
+    },
+    {
+      "label": "scheduling correction handoff",
+      "label_key": "scheduling correction handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "he should be able to walk you through getting this scheduled correctly in all systems.",
+      "message_id": "farmer-d/logistics/929",
+      "seen_in_message_id": "farmer-d/logistics/929",
+      "section": "own"
+    },
+    {
+      "label": "contract approval pending",
+      "label_key": "contract approval pending",
+      "signal": "stall",
+      "note": "",
+      "quote": "PG&E parking and lending contracts awaiting approval: PLE00004",
+      "message_id": "farmer-d/logistics/930",
+      "seen_in_message_id": "farmer-d/logistics/930",
+      "section": "own"
+    },
+    {
+      "label": "labor distribution report access",
+      "label_key": "labor distribution report access",
+      "signal": "stall",
+      "note": "",
+      "quote": "Who do I talk to about getting Daren Farmer a Labor Distribution report.",
+      "message_id": "farmer-d/logistics/931",
+      "seen_in_message_id": "farmer-d/logistics/931",
+      "section": "own"
+    },
+    {
+      "label": "labor distribution report access",
+      "label_key": "labor distribution report access",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Starting with March, all Labor Distribution reports will come through me, and I will distribute them.",
+      "message_id": "farmer-d/logistics/932",
+      "seen_in_message_id": "farmer-d/logistics/932",
+      "section": "quoted"
+    },
+    {
+      "label": "duplicate deal contract conflict",
+      "label_key": "duplicate deal contract conflict",
+      "signal": "instance",
+      "note": "",
+      "quote": "There are two Storage deals that are using the same contract number.",
+      "message_id": "farmer-d/logistics/933",
+      "seen_in_message_id": "farmer-d/logistics/933",
+      "section": "own"
+    },
+    {
+      "label": "deal cutoff request",
+      "label_key": "deal cutoff request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Can you cut off deal 47472 going forward?",
+      "message_id": "farmer-d/logistics/965",
+      "seen_in_message_id": "farmer-d/logistics/965",
+      "section": "own"
+    },
+    {
+      "label": "system fix wait",
+      "label_key": "system fix wait",
+      "signal": "stall",
+      "note": "",
+      "quote": "Cheryl is postponing our meeting for tomorrow till she has more information from the programmers.",
+      "message_id": "farmer-d/logistics/935",
+      "seen_in_message_id": "farmer-d/logistics/935",
+      "section": "own"
+    },
+    {
+      "label": "deal setup error",
+      "label_key": "deal setup error",
+      "signal": "rework",
+      "note": "",
+      "quote": "The problem with the January payment is that the deal is set up incorrectly in sitara.",
+      "message_id": "farmer-d/logistics/942",
+      "seen_in_message_id": "farmer-d/logistics/942",
+      "section": "own"
+    },
+    {
+      "label": "third party balancing fix",
+      "label_key": "third party balancing fix",
+      "signal": "instance",
+      "note": "",
+      "quote": "Daren - can you set up a delivery deal for meter 8740 for Jan 00 and Dec. 99?",
+      "message_id": "farmer-d/logistics/944",
+      "seen_in_message_id": "farmer-d/logistics/944",
+      "section": "own"
+    },
+    {
+      "label": "third party balancing fix",
+      "label_key": "third party balancing fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "Robert and I put our heads together and decided to enter the partnership agreement on the days in question to keep the third parties whole.",
+      "message_id": "farmer-d/logistics/946",
+      "seen_in_message_id": "farmer-d/logistics/946",
+      "section": "own"
+    },
+    {
+      "label": "interconnect variance",
+      "label_key": "interconnect variance",
+      "signal": "stall",
+      "note": "",
+      "quote": "I will still have interconnect variance at this deal.",
+      "message_id": "farmer-d/logistics/950",
+      "seen_in_message_id": "farmer-d/logistics/950",
+      "section": "own"
+    },
+    {
+      "label": "ticket consolidation",
+      "label_key": "ticket consolidation",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I combined the tickets for the Southern Union plants at Port Arthur and Galveston for April forward to accurately reflect the contract.",
+      "message_id": "farmer-d/logistics/948",
+      "seen_in_message_id": "farmer-d/logistics/948",
+      "section": "own"
+    },
+    {
+      "label": "missing deal at meter",
+      "label_key": "missing deal at meter",
+      "signal": "stall",
+      "note": "",
+      "quote": "Looks like we should have a deal with Sanchez at the above referenced meter.",
+      "message_id": "farmer-d/logistics/953",
+      "seen_in_message_id": "farmer-d/logistics/953",
+      "section": "own"
+    },
+    {
+      "label": "invoice billing split",
+      "label_key": "invoice billing split",
+      "signal": "instance",
+      "note": "",
+      "quote": "We would like to have the Texas deals billed directly to HPL.",
+      "message_id": "farmer-d/logistics/957",
+      "seen_in_message_id": "farmer-d/logistics/957",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment blocked",
+      "label_key": "invoice payment blocked",
+      "signal": "stall",
+      "note": "",
+      "quote": "Pat Dresner (accountant) at Midcon Texas says she does not show these deals in her system and she can not pay on them.",
+      "message_id": "farmer-d/logistics/963",
+      "seen_in_message_id": "farmer-d/logistics/963",
+      "section": "own"
+    },
+    {
+      "label": "deal confirmation check",
+      "label_key": "deal confirmation check",
+      "signal": "handoff",
+      "note": "",
+      "quote": "These deals were confirmed with Evelyn Monroe at Midcon and they were all on Midcon 92168(pipe) and scheduled on the HPL contract 012-41500-02-015.",
+      "message_id": "farmer-d/logistics/992",
+      "seen_in_message_id": "farmer-d/logistics/992",
+      "section": "own"
+    },
+    {
+      "label": "activity hours survey",
+      "label_key": "activity hours survey",
+      "signal": "instance",
+      "note": "",
+      "quote": "For the month of March, please provide a completed \"Hours\" survey for each position within your group.",
+      "message_id": "farmer-d/logistics/997",
+      "seen_in_message_id": "farmer-d/logistics/997",
+      "section": "own"
+    },
+    {
+      "label": "activity driver survey",
+      "label_key": "activity driver survey",
+      "signal": "instance",
+      "note": "",
+      "quote": "As you are aware, we are starting to collect data for our March price model.",
+      "message_id": "farmer-d/logistics/998",
+      "seen_in_message_id": "farmer-d/logistics/998",
+      "section": "own"
+    },
+    {
+      "label": "fuel sitara entry",
+      "label_key": "fuel sitara entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "fyi - you will need to enter this into Sitara - remember, first 10,000/d is EOG transport.",
+      "message_id": "farmer-d/logistics/967",
+      "seen_in_message_id": "farmer-d/logistics/967",
+      "section": "own"
+    },
+    {
+      "label": "outage meter impact",
+      "label_key": "outage meter impact",
+      "signal": "stall",
+      "note": "",
+      "quote": "We will not be able to feed these from HPL during the outage.",
+      "message_id": "farmer-d/logistics/969",
+      "seen_in_message_id": "farmer-d/logistics/969",
+      "section": "own"
+    },
+    {
+      "label": "contract variance follow-up",
+      "label_key": "contract variance follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "At this time I still do not have an answer, but will let you know as soon as I do.",
+      "message_id": "farmer-d/logistics/972",
+      "seen_in_message_id": "farmer-d/logistics/972",
+      "section": "own"
+    },
+    {
+      "label": "spot wellhead ticket setup",
+      "label_key": "spot wellhead ticket setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "deal tickets should be created and entered into sitara based on the following information:",
+      "message_id": "farmer-d/logistics/980",
+      "seen_in_message_id": "farmer-d/logistics/980",
+      "section": "quoted"
+    },
+    {
+      "label": "exchange deal ticket split",
+      "label_key": "exchange deal ticket split",
+      "signal": "rework",
+      "note": "",
+      "quote": "Because of a timing issue with Client Services, I have fixed deal 157288, separating the Carthage meter to a new ticket.",
+      "message_id": "farmer-d/logistics/985",
+      "seen_in_message_id": "farmer-d/logistics/985",
+      "section": "own"
+    },
+    {
+      "label": "volume path request",
+      "label_key": "volume path request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I will need Feb pathed ASAP so Volume Mgmt can get the volumes moved.",
+      "message_id": "farmer-d/logistics/985",
+      "seen_in_message_id": "farmer-d/logistics/985",
+      "section": "own"
+    },
+    {
+      "label": "manual entry of multi-period trades",
+      "label_key": "manual entry of multi-period trades",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "These trades will error out and will have to be entered manually.",
+      "message_id": "farmer-d/logistics/987",
+      "seen_in_message_id": "farmer-d/logistics/987",
+      "section": "own"
+    },
+    {
+      "label": "expected volume request",
+      "label_key": "expected volume request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please e-mail me your expected volumes for the above referenced subject for April's Gas Production?",
+      "message_id": "farmer-d/logistics/990",
+      "seen_in_message_id": "farmer-d/logistics/990",
+      "section": "own"
+    },
+    {
+      "label": "deal activation request",
+      "label_key": "deal activation request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you see if it is feasible to activate these two days in Sitara so that I can clear my exceptions for Volume Management?",
+      "message_id": "farmer-d/logistics/995",
+      "seen_in_message_id": "farmer-d/logistics/995",
+      "section": "own"
+    },
+    {
+      "label": "pipeline OBA follow-up",
+      "label_key": "pipeline oba follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Ray Calles (TETCO) told me today that he will put the OBA in the mail either tonight or first thing Monday.",
+      "message_id": "farmer-d/logistics/1000",
+      "seen_in_message_id": "farmer-d/logistics/1000",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please see if you can roll deal 156657 for day 1 for April?",
+      "message_id": "farmer-d/logistics/1005",
+      "seen_in_message_id": "farmer-d/logistics/1005",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "I recently received this nomination and the total package of gas for the aforementioned changed as follows:",
+      "message_id": "farmer-d/logistics/1001",
+      "seen_in_message_id": "farmer-d/logistics/1001",
+      "section": "quoted"
+    },
+    {
+      "label": "spreadsheet nomination update",
+      "label_key": "spreadsheet nomination update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I've made the change in my spreadsheet.",
+      "message_id": "farmer-d/logistics/1001",
+      "seen_in_message_id": "farmer-d/logistics/1001",
+      "section": "quoted"
+    },
+    {
+      "label": "meter contract reassignment",
+      "label_key": "meter contract reassignment",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Feb and March this meter needs to go to the 012-41500-02-015 contract.",
+      "message_id": "farmer-d/logistics/1007",
+      "seen_in_message_id": "farmer-d/logistics/1007",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 70,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "7431f93da82b6b4566a6662735d4c28e1c092e7b19d4493f472c46c8e60f7f22",
+  "attempts": 1
+}

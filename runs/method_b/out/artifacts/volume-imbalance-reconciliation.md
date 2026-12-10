@@ -1,65 +1,59 @@
-# Checklist: Reconciling volume discrepancies and imbalances
+# Checklist: Volume and imbalance reconciliation
 
-Use this checklist when volumes differ between pipelines, meters and internal systems. The email archive shows 90 observed threads from 1999-12 to 2002-03, with an observed opportunity of 0.6 hours/month, or $51/month. Breaks can run a long time or stall on missing replies [S9] [S2].
+Use this checklist to compare volumes across pipeline statements, internal systems and counterparties, then chase and close variances. In the email archive, this work showed 54 threads (1.96 per month), with an observed opportunity of 0.5 hours/month, or $43/month. These are observed figures only. Variances can affect several contracts and cause payment issues [S3], and intercompany variances have a month-end clearing deadline [S13].
 
-## 1. Detect and log the break
+## 1. Gather the inputs
+- [ ] Collect the pipeline statements, internal system volumes and counterparty volumes for each meter and day under review.
+- [ ] List every meter you expect and mark any that are missing [S11]. **Check:** no meter on your list is blank before you compare.
+- [ ] Confirm that any operational balancing agreement (OBA) you need has actually arrived. A promise to mail it [S1] is not receipt [S5]. **Check:** the document is in hand, or an open follow-up has a named owner.
+- [ ] Request any Hub information that is late, including Park and Lend Agreement data [S6]. **Check:** record the date requested and the date received.
+- [ ] Get the daily volume from the pipeline where it has not been given [S7]. **Check:** each day has a stated volume, or is listed as outstanding.
 
-- [ ] Compare pipeline, meter and system volumes each business day. **Stall check:** look for variances that have continued for months without action [S9].
-- [ ] Compare flash volumes to actuals and note any OA variance, with contract, pipeline and months affected [S10].
-- [ ] List every meter with missing data. **Stall check:** no meter on the expected list is left blank [S14].
-- [ ] Open one log entry per break: gas days, meter, pipeline, contract, deal number, nominated volume, other volumes, difference, owner and next follow-up date.
-- [ ] Assumption: the team sets a threshold for which breaks need a log entry. The facts do not give one.
+## 2. Compare volumes
+- [ ] Compare nominated, actual and system volumes by meter and day.
+- [ ] Look for variances that persist in the same direction, such as volume running over nomination for months [S8]. **Check:** review past months for the same meter, not only the current day.
+- [ ] Check whether the pipeline will confirm the volume you have. If it will not confirm a volume that high, record both figures and escalate [S4]. **Check:** no volume is marked confirmed without the pipeline's agreement.
+- [ ] Identify deals that will still show interconnect variance after your corrections [S14]. **Check:** each remaining variance is on the open list.
 
-## 2. Check internal records
+## 3. Log each variance
+- [ ] Record the meter, dates, volumes compared and size of the difference.
+- [ ] Record the affected contracts, deals, reports and payments [S3].
+- [ ] Assign one owner and the date opened. Assumption: the team keeps a shared variance list where owner and age can be tracked.
+- [ ] Flag intercompany variances with the month-end deadline [S13]. **Check:** every intercompany item has been reviewed before month end.
 
-- [ ] Search for a deal covering the meter in OSS and CPR. **Stall check:** if neither shows one, record that and ask for the deal [S15].
-- [ ] Confirm that the record number in question exists in MIPS. **Stall check:** if it does not, send it for correction before going further [S8].
-- [ ] If the deal number is unknown, ask the deal owner for a deal number or another way to resolve the break [S5].
-- [ ] If a volume cannot be traced, write down what was checked and what is still unknown [S12].
+## 4. Chase the answer
+- [ ] Find the right contact before sending. If you do not know the process or the counterparty personnel, ask your lead to name someone [S10]. **Check:** every open item has a named contact.
+- [ ] Send a specific request that gives the meter, dates, volumes, what you need and the date you need it by. Do not send only "please look into this" [S2].
+- [ ] State why it matters and the deadline [S9][S13].
+- [ ] If you resend, include the original message and its date [S12].
+- [ ] If you have no answer yet, send a status update saying so [S15]. **Check:** no open item is left without a latest status.
+- [ ] Follow up on items with no reply. Assumption: follow up after two business days; adjust to team practice.
 
-## 3. Get outside information
+## 5. Escalate stalls
+- [ ] Escalate any issue that is still unresolved and is affecting contracts or payments, and list each impact [S3].
+- [ ] Escalate volumes the pipeline will not confirm [S4] or has still not provided [S7].
+- [ ] Escalate late agreements or Hub information that block reconciliation [S5][S6].
+- [ ] Escalate intercompany variances at risk of missing month end [S13]. Assumption: escalation goes to your team lead.
 
-- [ ] Request the daily volumes from the pipeline. **Stall check:** keep the item open until every daily volume has arrived [S7].
-- [ ] Request any outstanding hub or agreement statements, such as for Park and Lend Agreements [S4].
-- [ ] Track any promised document, such as an OBA sent by mail, with the sender and expected date. **Stall check:** confirm it actually arrived [S1].
-
-## 4. Follow up and escalate
-
-- [ ] In each request, state the meter, gas days, volume difference, the action needed and a reply date. A bare "any information?" leaves these out [S3].
-- [ ] Say what the break is affecting, such as an OA variance [S11].
-- [ ] Check open items on their follow-up date. **Stall check:** follow up on any request with no reply after 48 hours. The observed threads had 22 reply gaps over 48 h.
-- [ ] If repeated emails, faxes and voice messages get no update, escalate with the dates of each attempt [S2].
-- [ ] Assumption: escalation goes to the item owner's supervisor. The facts do not name an escalation contact.
-
-## 5. Resolve the break
-
-- [ ] Choose one outcome and record why: correct the records, pay back the imbalance, or write it off [S6].
-- [ ] **Correction:** update the affected system, then compare the volumes again.
-- [ ] **Payback:** agree the volume and timing with the other party, and record the agreement in the log.
-- [ ] **Recovery:** confirm the item is validly recoverable before pursuing it [S13].
-- [ ] **Write-off:** send an approval request with meter, gas days, volume, cause (or "unknown"), steps already taken and reason for write-off. Do not write off until approval is received in writing.
-- [ ] Assumption: the approver and any approval limits need to be confirmed. The facts do not give them.
-
-## 6. Close
-
-- [ ] Confirm that pipeline, meter and system volumes agree, or that the remaining difference is covered by a payback agreement or approved write-off.
-- [ ] Confirm that any OA variance raised on the item has been rechecked [S11].
-- [ ] Tell the person who raised the break what was done.
-- [ ] Record the outcome and closing date in the log.
+## 6. Close out
+- [ ] Confirm the corrected volume agrees across the pipeline statement, internal system and counterparty.
+- [ ] Re-check the interconnect report for remaining variance [S3][S14].
+- [ ] Record the cause and the fix on the variance list.
+- [ ] Carry unresolved items forward with owner, age and latest status [S15]. **Check:** every item is either closed or carried forward with an owner.
 
 ## Sources
 - [S1] farmer-d/logistics/1000 "Ray Calles (TETCO) told me today that he will put the OBA in the mail either tonight or first thing Monday."
-- [S2] farmer-d/logistics/1126 "I have sent several emails, faxed the daily's and left voice messages, but have not received any updates to this issue."
-- [S3] farmer-d/logistics/1241 "Do you have any information on this?"
-- [S4] farmer-d/logistics/140 "We are not receiving timely information from the Hub regarding our Park and Lend Agreement."
-- [S5] farmer-d/logistics/1413 "Please respond with a deal number, or further suggestions for resolution so that I can clear this up as soon as possible."
-- [S6] farmer-d/logistics/1433 "We need to resolve this imbalance."
+- [S2] farmer-d/logistics/1105 "Could you please look into this for me? Thanks."
+- [S3] farmer-d/logistics/1126 "This issue still has not been resolved, and it is effecting the PG&E contract 5095-037, HPLC transport contract TA99-027, several deals on the interconnect report, and causing payment issues"
+- [S4] farmer-d/logistics/1163 "Charlotte Hawkins is having trouble confirming the volume of 5,733 with El Paso. El Paso will not confirm the volume that high."
+- [S5] farmer-d/logistics/1270 "We've not yet received the OBA from TETCO yet."
+- [S6] farmer-d/logistics/140 "We are not receiving timely information from the Hub regarding our Park and Lend Agreement."
 - [S7] farmer-d/logistics/1470 "El Paso still has not indicated the daily volume yet."
-- [S8] farmer-d/logistics/1487 "980070 DOES NOT EXISTS IN MIPS."
-- [S9] farmer-d/logistics/160 "The volume has been anywhere from 6,000 to 10,000/Day over the nomination for at least the past six months."
-- [S10] farmer-d/logistics/161 "As in my email below to Daren, we are seeing some OA variances between flash to actual on the PLE contracts on PGEV for 10/00-12/00."
-- [S11] farmer-d/logistics/163 "Let me know because it is causing an OA variance for us."
-- [S12] farmer-d/logistics/2019 "I am not sure what happened to this volume."
-- [S13] farmer-d/logistics/2035 "I'm trying to determine if this is a valid recoverable item."
-- [S14] farmer-d/logistics/43 "I am missing the following meters:"
-- [S15] farmer-d/logistics/595 "There wasn't any deal in OSS for the above reference meter, nor could I find anything in CPR."
+- [S8] farmer-d/logistics/160 "The volume has been anywhere from 6,000 to 10,000/Day over the nomination for at least the past six months."
+- [S9] farmer-d/logistics/2116 "Please provide the information requested below as soon as possible. Improvement in this process will help minimize flash-to-actual variances."
+- [S10] farmer-d/logistics/39 "As I am unfamiliar with this process and the Global Counterparty personnel, I do not have a contact for you."
+- [S11] farmer-d/logistics/43 "I am missing the following meters:"
+- [S12] farmer-d/logistics/62 "This is the e-mail that we sent to you on the 27th of August."
+- [S13] farmer-d/logistics/877 "We are required to clear intercompany variances by the end of the month, so it would help if you could research this as soon as possible."
+- [S14] farmer-d/logistics/950 "I will still have interconnect variance at this deal."
+- [S15] farmer-d/logistics/972 "At this time I still do not have an answer, but will let you know as soon as I do."

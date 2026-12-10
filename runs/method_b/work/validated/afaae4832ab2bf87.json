@@ -1,0 +1,64 @@
+{
+  "batch_id": "afaae4832ab2bf87",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "rework",
+      "note": "",
+      "quote": "As Sitara currently stands, 500 of the 10,000 for EGP Fuels will be at Gas Daily.",
+      "message_id": "farmer-d/logistics/721",
+      "seen_in_message_id": "farmer-d/logistics/721",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket extension request",
+      "label_key": "deal ticket extension request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Can you please extend sitara deal ticket 16888 to the 15th? 14 dec. flowed on this day.",
+      "message_id": "farmer-d/logistics/806",
+      "seen_in_message_id": "farmer-d/logistics/806",
+      "section": "own"
+    },
+    {
+      "label": "bridgeback error fix",
+      "label_key": "bridgeback error fix",
+      "signal": "stall",
+      "note": "",
+      "quote": "There is a bridgeback error at the above referenced meter and month.",
+      "message_id": "farmer-d/logistics/749",
+      "seen_in_message_id": "farmer-d/logistics/749",
+      "section": "quoted"
+    },
+    {
+      "label": "accounting arrangement request",
+      "label_key": "accounting arrangement request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Anita - I need some accounting arrangements created for two meters.",
+      "message_id": "farmer-d/logistics/898",
+      "seen_in_message_id": "farmer-d/logistics/898",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 1,
+      "reason": "quote_has_elision",
+      "item": {
+        "label": "deal ticket correction",
+        "message_id": "farmer-d/logistics/762",
+        "quote": "For Feb 6 to 29 on ticket 93199, I entered 18,500/d .... and it should have been 18,000/d",
+        "signal": "rework"
+      }
+    }
+  ],
+  "total": 5,
+  "failure_rate": 0.2,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "10aee01d8146db9025666573d515e9034896c9b03275eea0b29bc55a6ad19fa1",
+  "attempts": 1
+}

@@ -3,68 +3,8 @@
   "schema_errors": [],
   "accepted": [
     {
-      "label": "intertie schedule change",
-      "label_key": "intertie schedule change",
-      "signal": "instance",
-      "note": "",
-      "quote": "I called the CAISO to notify them my export EPMI_CISO_SALSA would be going to CERS at PV devers and not SRP.",
-      "message_id": "williams-w3/sent_items/182",
-      "seen_in_message_id": "williams-w3/sent_items/182",
-      "section": "own"
-    },
-    {
-      "label": "schedule discrepancy correction",
-      "label_key": "schedule discrepancy correction",
-      "signal": "rework",
-      "note": "",
-      "quote": "I told SRP transmission that the 75 mw schedule was no longer flowing to him.",
-      "message_id": "williams-w3/sent_items/182",
-      "seen_in_message_id": "williams-w3/sent_items/182",
-      "section": "own"
-    },
-    {
-      "label": "congestion settlement discrepancy",
-      "label_key": "congestion settlement discrepancy",
-      "signal": "stall",
-      "note": "",
-      "quote": "I would like to figure this out as soon as possible so that we can fix any problems that might exist on our end.",
-      "message_id": "williams-w3/sent_items/169",
-      "seen_in_message_id": "williams-w3/sent_items/169",
-      "section": "own"
-    },
-    {
-      "label": "congestion settlement discrepancy",
-      "label_key": "congestion settlement discrepancy",
-      "signal": "stall",
-      "note": "",
-      "quote": "The CISO is again having difficulties reading our bids. They have been working on this for a week.",
-      "message_id": "williams-w3/sent_items/159",
-      "seen_in_message_id": "williams-w3/sent_items/159",
-      "section": "own"
-    },
-    {
-      "label": "position shortfall fill request",
-      "label_key": "position shortfall fill request",
-      "signal": "instance",
-      "note": "",
-      "quote": "We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index.",
-      "message_id": "williams-w3/sent_items/171",
-      "seen_in_message_id": "williams-w3/sent_items/171",
-      "section": "own"
-    },
-    {
-      "label": "position shortfall fill request",
-      "label_key": "position shortfall fill request",
-      "signal": "instance",
-      "note": "",
-      "quote": "We are short 2 pieces of BOM at SP-15 7-22.",
-      "message_id": "williams-w3/sent_items/175",
-      "seen_in_message_id": "williams-w3/sent_items/175",
-      "section": "own"
-    },
-    {
-      "label": "position shortfall fill request",
-      "label_key": "position shortfall fill request",
+      "label": "real time short fill request",
+      "label_key": "real time short fill request",
       "signal": "instance",
       "note": "",
       "quote": "Please Buy to fill this short at the MidC, for the STNW book.",
@@ -73,8 +13,38 @@
       "section": "quoted"
     },
     {
-      "label": "daily schedule sheet adjustment",
-      "label_key": "daily schedule sheet adjustment",
+      "label": "real time short fill request",
+      "label_key": "real time short fill request",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 2 pieces of BOM at SP-15 7-22.",
+      "message_id": "williams-w3/sent_items/175",
+      "seen_in_message_id": "williams-w3/sent_items/175",
+      "section": "own"
+    },
+    {
+      "label": "real time short fill request",
+      "label_key": "real time short fill request",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index.",
+      "message_id": "williams-w3/sent_items/171",
+      "seen_in_message_id": "williams-w3/sent_items/171",
+      "section": "own"
+    },
+    {
+      "label": "real time short fill request",
+      "label_key": "real time short fill request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please sell this energy in the off-peak (on-peak will go to fill our W-BOM short).",
+      "message_id": "williams-w3/sent_items/148",
+      "seen_in_message_id": "williams-w3/sent_items/148",
+      "section": "own"
+    },
+    {
+      "label": "deal sheet adjustment request",
+      "label_key": "deal sheet adjustment request",
       "signal": "instance",
       "note": "",
       "quote": "If you could adjust your sheets for tomorrow I would appreciate it.",
@@ -83,8 +53,48 @@
       "section": "own"
     },
     {
-      "label": "pipeline delivery point rule",
-      "label_key": "pipeline delivery point rule",
+      "label": "tie point schedule mismatch",
+      "label_key": "tie point schedule mismatch",
+      "signal": "stall",
+      "note": "",
+      "quote": "SRP transmission still showed the 75 mw schedule from HE 13.",
+      "message_id": "williams-w3/sent_items/182",
+      "seen_in_message_id": "williams-w3/sent_items/182",
+      "section": "own"
+    },
+    {
+      "label": "congestion bid settlement dispute",
+      "label_key": "congestion bid settlement dispute",
+      "signal": "rework",
+      "note": "",
+      "quote": "I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect.",
+      "message_id": "williams-w3/sent_items/169",
+      "seen_in_message_id": "williams-w3/sent_items/169",
+      "section": "own"
+    },
+    {
+      "label": "congestion bid settlement dispute",
+      "label_key": "congestion bid settlement dispute",
+      "signal": "stall",
+      "note": "",
+      "quote": "The CISO is again having difficulties reading our bids. They have been working on this for a week.",
+      "message_id": "williams-w3/sent_items/159",
+      "seen_in_message_id": "williams-w3/sent_items/159",
+      "section": "own"
+    },
+    {
+      "label": "position report reconciliation",
+      "label_key": "position report reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "I think this application (as I saw it last) has the potential to improve our reports and reduce our time spent running them.",
+      "message_id": "williams-w3/sent_items/167",
+      "seen_in_message_id": "williams-w3/sent_items/167",
+      "section": "own"
+    },
+    {
+      "label": "parking lending schedule instruction",
+      "label_key": "parking lending schedule instruction",
       "signal": "instance",
       "note": "",
       "quote": "Going forward we will be delivering parking or taking lending energy at one point per schedule with Portland General.",
@@ -93,13 +103,43 @@
       "section": "own"
     },
     {
-      "label": "imbalance payback resolution",
-      "label_key": "imbalance payback resolution",
-      "signal": "handoff",
+      "label": "system downtime notice",
+      "label_key": "system downtime notice",
+      "signal": "instance",
       "note": "",
-      "quote": "On physical payback, I think the best way would be to have the imbalance transfered to our agreement and then schedule the payback directly to us.",
-      "message_id": "farmer-d/logistics/45",
-      "seen_in_message_id": "farmer-d/logistics/45",
+      "quote": "Enpower will be down from 5 AM to 7 AM.",
+      "message_id": "williams-w3/sent_items/160",
+      "seen_in_message_id": "williams-w3/sent_items/160",
+      "section": "own"
+    },
+    {
+      "label": "deal summary documentation",
+      "label_key": "deal summary documentation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please specify Pacific time zone in your summary of your deal at the end of each phone call",
+      "message_id": "williams-w3/sent_items/146",
+      "seen_in_message_id": "williams-w3/sent_items/146",
+      "section": "own"
+    },
+    {
+      "label": "month-end adjustment entry",
+      "label_key": "month-end adjustment entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "Also, at this moment I am working on all other pma items which you shall expect to go into your P&L this month-end.",
+      "message_id": "williams-w3/sent_items/145",
+      "seen_in_message_id": "williams-w3/sent_items/145",
+      "section": "quoted"
+    },
+    {
+      "label": "scheduling contingency preparation",
+      "label_key": "scheduling contingency preparation",
+      "signal": "instance",
+      "note": "",
+      "quote": "I think we should work to have everything submitted early to the CISO, tags made, etc.",
+      "message_id": "williams-w3/sent_items/161",
+      "seen_in_message_id": "williams-w3/sent_items/161",
       "section": "own"
     },
     {
@@ -107,24 +147,24 @@
       "label_key": "deal counterparty correction",
       "signal": "rework",
       "note": "",
-      "quote": "Each has a relatively recent deal booked to it that need to be changed as described above: Sitara 1085609 for TXU and 1086002 for Enbridge Consumers Gas.",
+      "quote": "Each has a relatively recent deal booked to it that need to be changed as described above",
       "message_id": "farmer-d/logistics/40",
       "seen_in_message_id": "farmer-d/logistics/40",
       "section": "quoted"
     },
     {
-      "label": "meter data verification request",
-      "label_key": "meter data verification request",
-      "signal": "instance",
+      "label": "deal counterparty correction",
+      "label_key": "deal counterparty correction",
+      "signal": "handoff",
       "note": "",
-      "quote": "Will you please review this spreadsheet and provide the State and County information that you may have for the listed meters.",
-      "message_id": "farmer-d/logistics/38",
-      "seen_in_message_id": "farmer-d/logistics/38",
-      "section": "quoted"
+      "quote": "Can you make the change?",
+      "message_id": "farmer-d/logistics/40",
+      "seen_in_message_id": "farmer-d/logistics/40",
+      "section": "own"
     },
     {
-      "label": "missing meter volume report",
-      "label_key": "missing meter volume report",
+      "label": "meter volume missing from production",
+      "label_key": "meter volume missing from production",
       "signal": "stall",
       "note": "",
       "quote": "I am missing the following meters:",
@@ -133,18 +173,8 @@
       "section": "own"
     },
     {
-      "label": "meter setup for volumes",
-      "label_key": "meter setup for volumes",
-      "signal": "instance",
-      "note": "",
-      "quote": "As you may recall, this meter needs to be set up for May 2001 just as it was for April 2001.",
-      "message_id": "farmer-d/logistics/39",
-      "seen_in_message_id": "farmer-d/logistics/39",
-      "section": "quoted"
-    },
-    {
-      "label": "invoice routing question",
-      "label_key": "invoice routing question",
+      "label": "invoice payment question",
+      "label_key": "invoice payment question",
       "signal": "instance",
       "note": "",
       "quote": "I received another invoice for September production for Blue Dolphin.",
@@ -163,28 +193,88 @@
       "section": "own"
     },
     {
-      "label": "headcount approval request",
-      "label_key": "headcount approval request",
-      "signal": "handoff",
+      "label": "meter state county verification",
+      "label_key": "meter state county verification",
+      "signal": "instance",
       "note": "",
-      "quote": "Please email justification to me when hiring replacements.",
-      "message_id": "farmer-d/logistics/37",
-      "seen_in_message_id": "farmer-d/logistics/37",
+      "quote": "Will you please review this spreadsheet and provide the State and County information that you may have for the listed meters.",
+      "message_id": "farmer-d/logistics/38",
+      "seen_in_message_id": "farmer-d/logistics/38",
+      "section": "quoted"
+    },
+    {
+      "label": "meter setup and volume entry",
+      "label_key": "meter setup and volume entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "As you may recall, this meter needs to be set up for May 2001 just as it was for April 2001.",
+      "message_id": "farmer-d/logistics/39",
+      "seen_in_message_id": "farmer-d/logistics/39",
+      "section": "quoted"
+    },
+    {
+      "label": "meter setup and volume entry",
+      "label_key": "meter setup and volume entry",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have been advised that this volume needs to be entered by the end of October if at all possible",
+      "message_id": "farmer-d/logistics/39",
+      "seen_in_message_id": "farmer-d/logistics/39",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance payback scheduling",
+      "label_key": "imbalance payback scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "This relates to an imbalance due Enron pre-June 2001.",
+      "message_id": "farmer-d/logistics/46",
+      "seen_in_message_id": "farmer-d/logistics/46",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance payback scheduling",
+      "label_key": "imbalance payback scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "On physical payback, I think the best way would be to have the imbalance transfered to our agreement and then schedule the payback directly to us.",
+      "message_id": "farmer-d/logistics/45",
+      "seen_in_message_id": "farmer-d/logistics/45",
       "section": "own"
     },
     {
-      "label": "system rewrite tester assignment",
-      "label_key": "system rewrite tester assignment",
-      "signal": "stall",
+      "label": "imbalance payback scheduling",
+      "label_key": "imbalance payback scheduling",
+      "signal": "handoff",
       "note": "",
-      "quote": "I wanted to follow-up from the staff meeting this week on the item to get a representative from each of the desks, who will be the designated tester in addition to Richard.",
+      "quote": "Can you guys follow up and let me know what you decided.",
+      "message_id": "farmer-d/logistics/45",
+      "seen_in_message_id": "farmer-d/logistics/45",
+      "section": "own"
+    },
+    {
+      "label": "critical notice review",
+      "label_key": "critical notice review",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please go through and prioritize the list by pipeline name and send that back to me",
+      "message_id": "farmer-d/logistics/49",
+      "seen_in_message_id": "farmer-d/logistics/49",
+      "section": "quoted"
+    },
+    {
+      "label": "system testing resource request",
+      "label_key": "system testing resource request",
+      "signal": "instance",
+      "note": "",
+      "quote": "It would be helpful to all us to know when you will need these resources so we can manage the workload.",
       "message_id": "farmer-d/logistics/47",
       "seen_in_message_id": "farmer-d/logistics/47",
       "section": "own"
     },
     {
-      "label": "system rewrite tester assignment",
-      "label_key": "system rewrite tester assignment",
+      "label": "work assignment handoff",
+      "label_key": "work assignment handoff",
       "signal": "handoff",
       "note": "",
       "quote": "Cora and Mark will tag team this one.",
@@ -193,93 +283,13 @@
       "section": "own"
     },
     {
-      "label": "path manager rewrite review",
-      "label_key": "path manager rewrite review",
+      "label": "desk data request",
+      "label_key": "desk data request",
       "signal": "instance",
       "note": "",
-      "quote": "I would eliminate that processing.",
-      "message_id": "farmer-d/logistics/48",
-      "seen_in_message_id": "farmer-d/logistics/48",
-      "section": "own"
-    },
-    {
-      "label": "critical notice prioritization",
-      "label_key": "critical notice prioritization",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Can you please go through and prioritize the list by pipeline name and send that back to me",
-      "message_id": "farmer-d/logistics/49",
-      "seen_in_message_id": "farmer-d/logistics/49",
-      "section": "quoted"
-    },
-    {
-      "label": "desk data collection request",
-      "label_key": "desk data collection request",
-      "signal": "stall",
-      "note": "",
-      "quote": "This is just a friendly reminder that I need the information for the Gas Logistics PowerPoint presentation by tomorrow, Friday, October 12th.",
+      "quote": "Please return the attached presentation with your additions and/or changes to me by Friday, October 12th.",
       "message_id": "farmer-d/logistics/51",
       "seen_in_message_id": "farmer-d/logistics/51",
-      "section": "own"
-    },
-    {
-      "label": "contingency survey request",
-      "label_key": "contingency survey request",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please forward this memo and ask your respective schedulers to take a moment to fill in the requested data from your desk spreadsheets below.",
-      "message_id": "farmer-d/logistics/36",
-      "seen_in_message_id": "farmer-d/logistics/36",
-      "section": "own"
-    },
-    {
-      "label": "customer issue routing",
-      "label_key": "customer issue routing",
-      "signal": "handoff",
-      "note": "",
-      "quote": "I have passed on your concerns to Darron Giron who works Mid-Market and Origination on the Central Gas Desk.",
-      "message_id": "giron-d/inbox/243",
-      "seen_in_message_id": "giron-d/inbox/243",
-      "section": "own"
-    },
-    {
-      "label": "gas hedge volume request",
-      "label_key": "gas hedge volume request",
-      "signal": "instance",
-      "note": "",
-      "quote": "Here are the volumes to hedge as requested in our phone conversation yesterday.",
-      "message_id": "giron-d/inbox/254",
-      "seen_in_message_id": "giron-d/inbox/254",
-      "section": "quoted"
-    },
-    {
-      "label": "regulatory comment review",
-      "label_key": "regulatory comment review",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Please review and comment to either Greg Porter or myself by the end of today.",
-      "message_id": "lokay-m/inbox/16",
-      "seen_in_message_id": "lokay-m/inbox/16",
-      "section": "own"
-    },
-    {
-      "label": "pipeline point setup",
-      "label_key": "pipeline point setup",
-      "signal": "instance",
-      "note": "",
-      "quote": "On October 18, 2001, the Commission issued an order approving Northern's tariff filing to add eight (8) additional storage points.",
-      "message_id": "lokay-m/inbox/14",
-      "seen_in_message_id": "lokay-m/inbox/14",
-      "section": "quoted"
-    },
-    {
-      "label": "tariff rate matrix posting",
-      "label_key": "tariff rate matrix posting",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please post the attached TW rate matrix, MATRIX200111.doc, effective 11/1/2001.",
-      "message_id": "lokay-m/inbox/8",
-      "seen_in_message_id": "lokay-m/inbox/8",
       "section": "quoted"
     },
     {
@@ -293,181 +303,61 @@
       "section": "own"
     },
     {
-      "label": "customer supply lead follow-up",
-      "label_key": "customer supply lead follow-up",
-      "signal": "stall",
-      "note": "",
-      "quote": "TK, just checking to see if you have heard who may be supplying the supply for this plant?",
-      "message_id": "lokay-m/inbox/15",
-      "seen_in_message_id": "lokay-m/inbox/15",
-      "section": "quoted"
-    },
-    {
-      "label": "deal time zone standard",
-      "label_key": "deal time zone standard",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please specify Pacific time zone in your summary of your deal at the end of each phone call",
-      "message_id": "williams-w3/sent_items/146",
-      "seen_in_message_id": "williams-w3/sent_items/146",
-      "section": "own"
-    },
-    {
-      "label": "system downtime planning",
-      "label_key": "system downtime planning",
-      "signal": "instance",
-      "note": "",
-      "quote": "I think we should work to have everything submitted early to the CISO, tags made, etc.",
-      "message_id": "williams-w3/sent_items/161",
-      "seen_in_message_id": "williams-w3/sent_items/161",
-      "section": "own"
-    },
-    {
-      "label": "position report reconciliation",
-      "label_key": "position report reconciliation",
-      "signal": "instance",
-      "note": "",
-      "quote": "I think this application (as I saw it last) has the potential to improve our reports and reduce our time spent running them.",
-      "message_id": "williams-w3/sent_items/167",
-      "seen_in_message_id": "williams-w3/sent_items/167",
-      "section": "own"
-    },
-    {
-      "label": "real-time dispatch adjustment",
-      "label_key": "real-time dispatch adjustment",
-      "signal": "instance",
-      "note": "",
-      "quote": "start putting all our gas-fired generation down to their minimums and replacing it with purchased power",
-      "message_id": "williams-w3/sent_items/165",
-      "seen_in_message_id": "williams-w3/sent_items/165",
-      "section": "quoted"
-    },
-    {
-      "label": "prior month adjustment review",
-      "label_key": "prior month adjustment review",
-      "signal": "instance",
-      "note": "",
-      "quote": "Also, at this moment I am working on all other pma items which you shall expect to go into your P&L this month-end.",
-      "message_id": "williams-w3/sent_items/145",
-      "seen_in_message_id": "williams-w3/sent_items/145",
-      "section": "quoted"
-    },
-    {
-      "label": "market rule clarification request",
-      "label_key": "market rule clarification request",
-      "signal": "instance",
-      "note": "",
-      "quote": "Does uninstructed energy still get paid (if not, we cannot hedge financials)",
-      "message_id": "williams-w3/sent_items/149",
-      "seen_in_message_id": "williams-w3/sent_items/149",
-      "section": "own"
-    },
-    {
-      "label": "parking deal recording",
-      "label_key": "parking deal recording",
-      "signal": "instance",
-      "note": "",
-      "quote": "We are also long HE2 through HE5 at PV, 20 mws parked with PNM at $16.",
-      "message_id": "williams-w3/sent_items/171",
-      "seen_in_message_id": "williams-w3/sent_items/171",
-      "section": "own"
-    },
-    {
-      "label": "position manager update",
-      "label_key": "position manager update",
-      "signal": "instance",
-      "note": "",
-      "quote": "We will be long 10 mws each hour in position manager in SP-15 as a result.",
-      "message_id": "williams-w3/sent_items/148",
-      "seen_in_message_id": "williams-w3/sent_items/148",
-      "section": "own"
-    },
-    {
-      "label": "agreement draft revision",
-      "label_key": "agreement draft revision",
+      "label": "tariff rate posting",
+      "label_key": "tariff rate posting",
       "signal": "handoff",
       "note": "",
-      "quote": "Here is an updated version of the agreement I sent to Steve on Friday.",
-      "message_id": "williams-w3/sent_items/173",
-      "seen_in_message_id": "williams-w3/sent_items/173",
-      "section": "own"
-    },
-    {
-      "label": "agreement draft revision",
-      "label_key": "agreement draft revision",
-      "signal": "instance",
-      "note": "",
-      "quote": "I have attached a draft of the Control Area Services Agreement to this email.",
-      "message_id": "williams-w3/sent_items/178",
-      "seen_in_message_id": "williams-w3/sent_items/178",
-      "section": "own"
-    },
-    {
-      "label": "index template review",
-      "label_key": "index template review",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Do you want to take a look at this and her template and give me your feedback.",
-      "message_id": "williams-w3/sent_items/180",
-      "seen_in_message_id": "williams-w3/sent_items/180",
-      "section": "own"
-    },
-    {
-      "label": "distribution list update",
-      "label_key": "distribution list update",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please update your email list to read Bill Williams and not Bill Williams III.",
-      "message_id": "williams-w3/sent_items/184",
-      "seen_in_message_id": "williams-w3/sent_items/184",
-      "section": "own"
-    },
-    {
-      "label": "candidate interview feedback",
-      "label_key": "candidate interview feedback",
-      "signal": "stall",
-      "note": "",
-      "quote": "I still need to interview Stacy but will have feedback when I finish.",
-      "message_id": "williams-w3/sent_items/147",
-      "seen_in_message_id": "williams-w3/sent_items/147",
-      "section": "own"
-    },
-    {
-      "label": "system profile rename request",
-      "label_key": "system profile rename request",
-      "signal": "instance",
-      "note": "",
-      "quote": "Could we please rename Michael Miers Profile.",
-      "message_id": "williams-w3/sent_items/153",
-      "seen_in_message_id": "williams-w3/sent_items/153",
+      "quote": "Please post the attached TW rate matrix, MATRIX200111.doc, effective 11/1/2001.",
+      "message_id": "lokay-m/inbox/8",
+      "seen_in_message_id": "lokay-m/inbox/8",
       "section": "quoted"
     },
     {
-      "label": "change order execution request",
-      "label_key": "change order execution request",
+      "label": "tariff rate posting",
+      "label_key": "tariff rate posting",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "There is a new tab for each change in Current Shipper Rates.",
+      "message_id": "lokay-m/inbox/7",
+      "seen_in_message_id": "lokay-m/inbox/7",
+      "section": "own"
+    },
+    {
+      "label": "delivery point setup request",
+      "label_key": "delivery point setup request",
       "signal": "handoff",
       "note": "",
-      "quote": "Please send us an executed copy, as we are obligated to pass it on to the banks.",
-      "message_id": "williams-w3/sent_items/189",
-      "seen_in_message_id": "williams-w3/sent_items/189",
+      "quote": "Please set up the corresponding deferred delivery points for the following new storage points",
+      "message_id": "lokay-m/inbox/14",
+      "seen_in_message_id": "lokay-m/inbox/14",
       "section": "quoted"
     },
     {
-      "label": "deal counterparty fill rule",
-      "label_key": "deal counterparty fill rule",
-      "signal": "instance",
+      "label": "customer issue routing",
+      "label_key": "customer issue routing",
+      "signal": "handoff",
       "note": "",
-      "quote": "Please do not fill any sale to EnMax with MPC energy.",
-      "message_id": "williams-w3/sent_items/166",
-      "seen_in_message_id": "williams-w3/sent_items/166",
+      "quote": "I have passed on your concerns to Darron Giron who works Mid-Market and Origination on the Central Gas Desk.",
+      "message_id": "giron-d/inbox/243",
+      "seen_in_message_id": "giron-d/inbox/243",
+      "section": "own"
+    },
+    {
+      "label": "hiring approval sign-off",
+      "label_key": "hiring approval sign-off",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please email justification to me when hiring replacements.",
+      "message_id": "farmer-d/logistics/37",
+      "seen_in_message_id": "farmer-d/logistics/37",
       "section": "own"
     }
   ],
   "rejected": [],
-  "total": 46,
+  "total": 35,
   "failure_rate": 0.0,
   "needs_retry": false,
   "rejected_total": 0,
-  "extract_sha": "847558ce5c51ece9c37f5f123ad37874fb566eebbdb2c5ca6219e4a2c5a0a1dd",
+  "extract_sha": "3941a826b154412c197f9db1a4b584c8f0e6382e2b017b0ccf9b0f50be4baa4e",
   "attempts": 1
 }

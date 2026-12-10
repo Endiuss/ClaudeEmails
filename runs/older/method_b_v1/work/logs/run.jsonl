@@ -1,0 +1,95 @@
+{"ts": "2026-12-07T16:58:07+00:00", "stage": "ingest", "cached": false, "messages": 3240, "canonical": 3237, "duplicates": 3}
+{"ts": "2026-12-07T16:58:08+00:00", "stage": "batch", "batches": 28, "new": 28, "est_tokens_total": 955679}
+{"ts": "2026-12-07T16:58:08+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-07T16:58:50+00:00", "stage": "ingest", "cached": false, "messages": 3240, "canonical": 3199, "duplicates": 41}
+{"ts": "2026-12-07T16:58:51+00:00", "stage": "batch", "batches": 28, "new": 20, "est_tokens_total": 946227}
+{"ts": "2026-12-07T16:59:07+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-07T16:59:08+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 946227}
+{"ts": "2026-12-07T17:05:13+00:00", "stage": "batch", "batches": 28, "new": 28, "est_tokens_total": 946227}
+{"ts": "2026-12-07T17:10:40+00:00", "stage": "run_start", "method": "B", "until": "drafts", "workers": 1}
+{"ts": "2026-12-07T17:10:41+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-07T17:10:41+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 946227}
+{"ts": "2026-12-07T17:12:22+00:00", "stage": "model_call", "step": "extract", "item": "d16c438be92bd6b2", "model": "haiku", "attempt": 1, "ok": true, "seconds": 101.4, "reply_chars": 14728}
+{"ts": "2026-12-07T17:12:22+00:00", "stage": "validate", "batch_id": "d16c438be92bd6b2", "attempt": 1, "total": 74, "accepted_this_attempt": 74, "accepted_kept": 74, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T17:14:12+00:00", "stage": "model_call", "step": "extract", "item": "39dab248974eed6c", "model": "haiku", "attempt": 1, "ok": true, "seconds": 109.6, "reply_chars": 18930}
+{"ts": "2026-12-07T17:14:12+00:00", "stage": "validate", "batch_id": "39dab248974eed6c", "attempt": 1, "total": 95, "accepted_this_attempt": 95, "accepted_kept": 95, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T17:16:34+00:00", "stage": "model_call", "step": "extract", "item": "3df7e0db21b745d1", "model": "haiku", "attempt": 1, "ok": true, "seconds": 141.5, "reply_chars": 23983}
+{"ts": "2026-12-07T17:16:34+00:00", "stage": "validate", "batch_id": "3df7e0db21b745d1", "attempt": 1, "total": 118, "accepted_this_attempt": 118, "accepted_kept": 118, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T17:18:00+00:00", "stage": "model_call", "step": "extract", "item": "e89673295fdc34ec", "model": "haiku", "attempt": 1, "ok": true, "seconds": 85.4, "reply_chars": 10991}
+{"ts": "2026-12-07T17:18:00+00:00", "stage": "validate", "batch_id": "e89673295fdc34ec", "attempt": 1, "total": 52, "accepted_this_attempt": 52, "accepted_kept": 52, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:10:00+00:00", "stage": "run_start", "method": "B", "until": "drafts", "workers": 6}
+{"ts": "2026-12-07T18:10:01+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-07T18:10:01+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 946227}
+{"ts": "2026-12-07T18:10:51+00:00", "stage": "model_call", "step": "extract", "item": "7b92d90ecfe3a4fd", "model": "haiku", "attempt": 1, "ok": true, "seconds": 49.8, "reply_chars": 4850}
+{"ts": "2026-12-07T18:10:59+00:00", "stage": "model_call", "step": "extract", "item": "6f8ab54b81ec3d34", "model": "haiku", "attempt": 1, "ok": true, "seconds": 57.7, "reply_chars": 5027}
+{"ts": "2026-12-07T18:11:18+00:00", "stage": "model_call", "step": "extract", "item": "9836a5fe8983c586", "model": "haiku", "attempt": 1, "ok": true, "seconds": 77.2, "reply_chars": 10560}
+{"ts": "2026-12-07T18:11:20+00:00", "stage": "model_call", "step": "extract", "item": "04b14a27cc3bb166", "model": "haiku", "attempt": 1, "ok": true, "seconds": 78.6, "reply_chars": 10054}
+{"ts": "2026-12-07T18:11:23+00:00", "stage": "model_call", "step": "extract", "item": "279258554dc3c2e3", "model": "haiku", "attempt": 1, "ok": true, "seconds": 82.1, "reply_chars": 8077}
+{"ts": "2026-12-07T18:11:37+00:00", "stage": "model_call", "step": "extract", "item": "8024af59a56b32cd", "model": "haiku", "attempt": 1, "ok": true, "seconds": 95.6, "reply_chars": 10584}
+{"ts": "2026-12-07T18:11:41+00:00", "stage": "model_call", "step": "extract", "item": "bbc0d1e20094cebc", "model": "haiku", "attempt": 1, "ok": true, "seconds": 50.5, "reply_chars": 4216}
+{"ts": "2026-12-07T18:12:22+00:00", "stage": "model_call", "step": "extract", "item": "9f8b2ba36f5c84a4", "model": "haiku", "attempt": 1, "ok": true, "seconds": 83.3, "reply_chars": 10551}
+{"ts": "2026-12-07T18:12:30+00:00", "stage": "model_call", "step": "extract", "item": "84c196f4e4da532d", "model": "haiku", "attempt": 1, "ok": true, "seconds": 53.3, "reply_chars": 6987}
+{"ts": "2026-12-07T18:12:36+00:00", "stage": "model_call", "step": "extract", "item": "8ab6c58d3533fd6b", "model": "haiku", "attempt": 1, "ok": true, "seconds": 73.4, "reply_chars": 9370}
+{"ts": "2026-12-07T18:12:39+00:00", "stage": "model_call", "step": "extract", "item": "f343bf01353af445", "model": "haiku", "attempt": 1, "ok": true, "seconds": 79.6, "reply_chars": 8954}
+{"ts": "2026-12-07T18:12:58+00:00", "stage": "model_call", "step": "extract", "item": "62b88b80f2341b5d", "model": "haiku", "attempt": 1, "ok": true, "seconds": 99.6, "reply_chars": 11050}
+{"ts": "2026-12-07T18:13:01+00:00", "stage": "model_call", "step": "extract", "item": "399a5df2c749f547", "model": "haiku", "attempt": 1, "ok": true, "seconds": 79.7, "reply_chars": 9994}
+{"ts": "2026-12-07T18:13:16+00:00", "stage": "model_call", "step": "extract", "item": "21145bb5178821bb", "model": "haiku", "attempt": 1, "ok": true, "seconds": 46.3, "reply_chars": 5894}
+{"ts": "2026-12-07T18:13:17+00:00", "stage": "model_call", "step": "extract", "item": "5c52ce035d884b4a", "model": "haiku", "attempt": 1, "ok": true, "seconds": 37.9, "reply_chars": 5096}
+{"ts": "2026-12-07T18:13:18+00:00", "stage": "model_call", "step": "extract", "item": "fc4b6c6df01404d2", "model": "haiku", "attempt": 1, "ok": true, "seconds": 55.9, "reply_chars": 8650}
+{"ts": "2026-12-07T18:13:27+00:00", "stage": "model_call", "step": "extract", "item": "ebf6e433f2adde7b", "model": "haiku", "attempt": 1, "ok": true, "seconds": 50.9, "reply_chars": 6869}
+{"ts": "2026-12-07T18:13:33+00:00", "stage": "model_call", "step": "extract", "item": "76f24962b6f53b9c", "model": "haiku", "attempt": 1, "ok": true, "seconds": 34.8, "reply_chars": 3899}
+{"ts": "2026-12-07T18:13:43+00:00", "stage": "model_call", "step": "extract", "item": "d0e078e3d5fbe989", "model": "haiku", "attempt": 1, "ok": true, "seconds": 25.8, "reply_chars": 3050}
+{"ts": "2026-12-07T18:13:55+00:00", "stage": "model_call", "step": "extract", "item": "a4f3791a238bfa03", "model": "haiku", "attempt": 1, "ok": true, "seconds": 38.9, "reply_chars": 6316}
+{"ts": "2026-12-07T18:13:58+00:00", "stage": "model_call", "step": "extract", "item": "bcb4f644f1341878", "model": "haiku", "attempt": 1, "ok": true, "seconds": 25.5, "reply_chars": 2960}
+{"ts": "2026-12-07T18:14:01+00:00", "stage": "model_call", "step": "extract", "item": "16516a5aaecb36a8", "model": "haiku", "attempt": 1, "ok": true, "seconds": 60.5, "reply_chars": 8390}
+{"ts": "2026-12-07T18:14:07+00:00", "stage": "model_call", "step": "extract", "item": "aefb2093c68dd115", "model": "haiku", "attempt": 1, "ok": true, "seconds": 49.6, "reply_chars": 6584}
+{"ts": "2026-12-07T18:14:15+00:00", "stage": "model_call", "step": "extract", "item": "e646498ace0201af", "model": "haiku", "attempt": 1, "ok": true, "seconds": 48.1, "reply_chars": 5366}
+{"ts": "2026-12-07T18:14:15+00:00", "stage": "validate", "batch_id": "6f8ab54b81ec3d34", "attempt": 1, "total": 28, "accepted_this_attempt": 24, "accepted_kept": 24, "rejected": 4, "failure_rate": 0.1429, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "279258554dc3c2e3", "attempt": 1, "total": 44, "accepted_this_attempt": 44, "accepted_kept": 44, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "7b92d90ecfe3a4fd", "attempt": 1, "total": 25, "accepted_this_attempt": 24, "accepted_kept": 24, "rejected": 1, "failure_rate": 0.04, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "8024af59a56b32cd", "attempt": 1, "total": 53, "accepted_this_attempt": 53, "accepted_kept": 53, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "04b14a27cc3bb166", "attempt": 1, "total": 54, "accepted_this_attempt": 54, "accepted_kept": 54, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "9836a5fe8983c586", "attempt": 1, "total": 55, "accepted_this_attempt": 55, "accepted_kept": 55, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "bbc0d1e20094cebc", "attempt": 1, "total": 20, "accepted_this_attempt": 19, "accepted_kept": 19, "rejected": 1, "failure_rate": 0.05, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "9f8b2ba36f5c84a4", "attempt": 1, "total": 55, "accepted_this_attempt": 55, "accepted_kept": 55, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "62b88b80f2341b5d", "attempt": 1, "total": 53, "accepted_this_attempt": 53, "accepted_kept": 53, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "f343bf01353af445", "attempt": 1, "total": 47, "accepted_this_attempt": 47, "accepted_kept": 47, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "8ab6c58d3533fd6b", "attempt": 1, "total": 51, "accepted_this_attempt": 51, "accepted_kept": 51, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "84c196f4e4da532d", "attempt": 1, "total": 35, "accepted_this_attempt": 35, "accepted_kept": 35, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "399a5df2c749f547", "attempt": 1, "total": 50, "accepted_this_attempt": 50, "accepted_kept": 50, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "fc4b6c6df01404d2", "attempt": 1, "total": 41, "accepted_this_attempt": 41, "accepted_kept": 41, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "21145bb5178821bb", "attempt": 1, "total": 30, "accepted_this_attempt": 30, "accepted_kept": 30, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "ebf6e433f2adde7b", "attempt": 1, "total": 33, "accepted_this_attempt": 33, "accepted_kept": 33, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "5c52ce035d884b4a", "attempt": 1, "total": 23, "accepted_this_attempt": 23, "accepted_kept": 23, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "76f24962b6f53b9c", "attempt": 1, "total": 19, "accepted_this_attempt": 19, "accepted_kept": 19, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "16516a5aaecb36a8", "attempt": 1, "total": 43, "accepted_this_attempt": 42, "accepted_kept": 42, "rejected": 1, "failure_rate": 0.0233, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "a4f3791a238bfa03", "attempt": 1, "total": 31, "accepted_this_attempt": 31, "accepted_kept": 31, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "d0e078e3d5fbe989", "attempt": 1, "total": 15, "accepted_this_attempt": 15, "accepted_kept": 15, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "aefb2093c68dd115", "attempt": 1, "total": 34, "accepted_this_attempt": 34, "accepted_kept": 34, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:16+00:00", "stage": "validate", "batch_id": "e646498ace0201af", "attempt": 1, "total": 27, "accepted_this_attempt": 27, "accepted_kept": 27, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:14:17+00:00", "stage": "validate", "batch_id": "bcb4f644f1341878", "attempt": 1, "total": 14, "accepted_this_attempt": 14, "accepted_kept": 14, "rejected": 0, "failure_rate": 0.0, "needs_retry": false, "schema_errors": []}
+{"ts": "2026-12-07T18:15:26+00:00", "stage": "model_call", "step": "consolidate", "item": "consolidation", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 69.8, "reply_chars": 32890}
+{"ts": "2026-12-07T18:15:27+00:00", "stage": "consolidation_check", "attempt": 1, "ok": true, "errors": [], "coverage": 0.9975, "processes": 18, "ignored_labels": 2}
+{"ts": "2026-12-07T18:15:27+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:15:27+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:15:27+00:00", "stage": "run_end", "method": "B", "seconds": 327, "hours_month": "7.4", "dollars_month": "633", "hourly_rate_usd": "85", "draft_threshold_usd_month": "1000"}
+{"ts": "2026-12-07T18:35:03+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:35:08+00:00", "stage": "run_start", "method": "B", "until": "drafts", "workers": 5}
+{"ts": "2026-12-07T18:35:09+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-07T18:35:09+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 946227}
+{"ts": "2026-12-07T18:35:09+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:35:28+00:00", "stage": "model_call", "step": "draft", "item": "power-realtime-scheduling", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 18.3, "reply_chars": 5710}
+{"ts": "2026-12-07T18:35:30+00:00", "stage": "model_call", "step": "draft", "item": "volume-imbalance-reconciliation", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 20.4, "reply_chars": 5328}
+{"ts": "2026-12-07T18:35:32+00:00", "stage": "model_call", "step": "draft", "item": "nominations-scheduling", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 22.4, "reply_chars": 6036}
+{"ts": "2026-12-07T18:35:32+00:00", "stage": "model_call", "step": "draft", "item": "deal-corrections", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 23.2, "reply_chars": 6040}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "model_call", "step": "draft", "item": "meter-allocation-exceptions", "model": "sonnet", "attempt": 1, "ok": true, "seconds": 23.6, "reply_chars": 6353}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "draft_check", "process_id": "power-realtime-scheduling", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "draft_check", "process_id": "nominations-scheduling", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "draft_check", "process_id": "meter-allocation-exceptions", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "draft_check", "process_id": "volume-imbalance-reconciliation", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "draft_check", "process_id": "deal-corrections", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:35:33+00:00", "stage": "run_end", "method": "B", "seconds": 25, "hours_month": "7.4", "dollars_month": "633", "hourly_rate_usd": "85", "draft_rule": "Top 5 opportunities by observed $/month among those with at least 30 observed occurrences"}
+{"ts": "2026-12-07T18:39:14+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0}
+{"ts": "2026-12-07T18:44:16+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0, "citations_in_report": 1207, "messages_cited": 1151}
+{"ts": "2026-12-07T18:45:36+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "633", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1212, "observations_rejected": 7, "batches_with_retries": 0, "citations_in_report": 1207, "messages_cited": 1151}

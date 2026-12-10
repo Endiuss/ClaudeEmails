@@ -1,0 +1,64 @@
+{
+  "batch_id": "c48e82d6cdeb53f0",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you extend deal #465490 to cover a flow volume of 141 dec. for 11/21/2000?",
+      "message_id": "farmer-d/logistics/1982",
+      "seen_in_message_id": "farmer-d/logistics/1982",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I know that this is a busy part of the day for you. But, when you get a minute, can you please extend deal #465322 for cover a flow volume of 140 dec. for 11/21/2000?",
+      "message_id": "farmer-d/logistics/1999",
+      "seen_in_message_id": "farmer-d/logistics/1999",
+      "section": "own"
+    },
+    {
+      "label": "unaccounted gas writeoff request",
+      "label_key": "unaccounted gas writeoff request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Volume Mgmt had previously requested a deal to cover these volumes from someone, but never received one.",
+      "message_id": "farmer-d/logistics/1973",
+      "seen_in_message_id": "farmer-d/logistics/1973",
+      "section": "own"
+    },
+    {
+      "label": "unaccounted gas writeoff request",
+      "label_key": "unaccounted gas writeoff request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Currently, these volumes are being booked under the HPL Strangers Gas Contract. Logistics needs either (1) have Deal #120891 extended, (2) new deal, or (3) approval to writeoff these volumes to Unaccounted for Gas.",
+      "message_id": "farmer-d/logistics/2002",
+      "seen_in_message_id": "farmer-d/logistics/2002",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 4,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "allocation correction",
+        "message_id": "farmer-d/logistics/2003",
+        "quote": "Daren J Farmer 12/21/2000 10:42 AM Didn't the deal that Victor extended cover these days?",
+        "signal": "rework"
+      }
+    }
+  ],
+  "total": 5,
+  "failure_rate": 0.2,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "6106f013c5f2b5adc7aeb531ba246acf9dcbb3a700d86bc762bddc0ba6b644a1",
+  "attempts": 1
+}

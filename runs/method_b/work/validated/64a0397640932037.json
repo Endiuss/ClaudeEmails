@@ -1,0 +1,254 @@
+{
+  "batch_id": "64a0397640932037",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pathing deal correction",
+      "label_key": "pathing deal correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I show you pathed deal 951474 on 8/23/01 for production months January and February 2001. This deal expired 12/31/00, and the late pathing has caused a bridgeback error for January and February 2001.",
+      "message_id": "farmer-d/logistics/63",
+      "seen_in_message_id": "farmer-d/logistics/63",
+      "section": "own"
+    },
+    {
+      "label": "pathing deal correction",
+      "label_key": "pathing deal correction",
+      "signal": "handoff",
+      "note": "",
+      "quote": "It has been taken care of. Let me know if you need anythign further.",
+      "message_id": "farmer-d/logistics/58",
+      "seen_in_message_id": "farmer-d/logistics/58",
+      "section": "own"
+    },
+    {
+      "label": "meter data reconciliation",
+      "label_key": "meter data reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "This is the e-mail that we sent to you on the 27th of August.",
+      "message_id": "farmer-d/logistics/62",
+      "seen_in_message_id": "farmer-d/logistics/62",
+      "section": "quoted"
+    },
+    {
+      "label": "deal ticket request",
+      "label_key": "deal ticket request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please review this information and pull your relevant date. We will be using this for Phase 2 of the market lists.",
+      "message_id": "giron-d/inbox/219",
+      "seen_in_message_id": "giron-d/inbox/219",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket request",
+      "label_key": "deal ticket request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need another deal ticket. I need the opposite of 1038590.",
+      "message_id": "farmer-d/logistics/60",
+      "seen_in_message_id": "farmer-d/logistics/60",
+      "section": "own"
+    },
+    {
+      "label": "congestion bid adjustment",
+      "label_key": "congestion bid adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "We should be running wheels N-S and S-N across Path 15, the COI and NOB.",
+      "message_id": "williams-w3/sent_items/261",
+      "seen_in_message_id": "williams-w3/sent_items/261",
+      "section": "own"
+    },
+    {
+      "label": "tiered bid entry",
+      "label_key": "tiered bid entry",
+      "signal": "rework",
+      "note": "",
+      "quote": "If a tiered bid is entered incorrectly you will have to flow a large amount of mws for loss or no gain.",
+      "message_id": "williams-w3/sent_items/250",
+      "seen_in_message_id": "williams-w3/sent_items/250",
+      "section": "own"
+    },
+    {
+      "label": "schedule tagging",
+      "label_key": "schedule tagging",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please remember to put the Tag # in the inc sheet. Every schedule should now be tagged if it is outside of the CAISO.",
+      "message_id": "williams-w3/sent_items/244",
+      "seen_in_message_id": "williams-w3/sent_items/244",
+      "section": "own"
+    },
+    {
+      "label": "deal documentation change",
+      "label_key": "deal documentation change",
+      "signal": "instance",
+      "note": "",
+      "quote": "This situation outlines the extreme importance of documenting changes in deals as they're being made.",
+      "message_id": "williams-w3/sent_items/226",
+      "seen_in_message_id": "williams-w3/sent_items/226",
+      "section": "quoted"
+    },
+    {
+      "label": "shift schedule change",
+      "label_key": "shift schedule change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please send Bert and I an email notifying us of the changes and be sure to write your changes on the schedule.",
+      "message_id": "williams-w3/sent_items/237",
+      "seen_in_message_id": "williams-w3/sent_items/237",
+      "section": "own"
+    },
+    {
+      "label": "enpower deal entry",
+      "label_key": "enpower deal entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "It details how we will be entering our Enpower and CAPS 99% of the time.",
+      "message_id": "williams-w3/sent_items/239",
+      "seen_in_message_id": "williams-w3/sent_items/239",
+      "section": "own"
+    },
+    {
+      "label": "shift coverage request",
+      "label_key": "shift coverage request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We will be covering for Enron Canada Corp as stated below.",
+      "message_id": "williams-w3/sent_items/233",
+      "seen_in_message_id": "williams-w3/sent_items/233",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "rework",
+      "note": "",
+      "quote": "We had two wheels that were not in the inc sheet but were awarded by the CAISO and are in finals in CAPS.",
+      "message_id": "williams-w3/sent_items/194",
+      "seen_in_message_id": "williams-w3/sent_items/194",
+      "section": "own"
+    },
+    {
+      "label": "position sell-off",
+      "label_key": "position sell-off",
+      "signal": "instance",
+      "note": "",
+      "quote": "The night shift will average the sales price and make one strip for the on-peak piece.",
+      "message_id": "williams-w3/sent_items/254",
+      "seen_in_message_id": "williams-w3/sent_items/254",
+      "section": "own"
+    },
+    {
+      "label": "volume adjustment",
+      "label_key": "volume adjustment",
+      "signal": "rework",
+      "note": "",
+      "quote": "This deal was not transported on contract 1856, the 15,000 was sold to El Paso Merchant directly at that point.",
+      "message_id": "farmer-d/logistics/52",
+      "seen_in_message_id": "farmer-d/logistics/52",
+      "section": "own"
+    },
+    {
+      "label": "path request",
+      "label_key": "path request",
+      "signal": "instance",
+      "note": "",
+      "quote": "A path is needed on Delivery 17054701 for 19087mmbtus with the Receipt point 175054701.",
+      "message_id": "farmer-d/logistics/53",
+      "seen_in_message_id": "farmer-d/logistics/53",
+      "section": "own"
+    },
+    {
+      "label": "expense approval",
+      "label_key": "expense approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "farmer-d/logistics/57",
+      "seen_in_message_id": "farmer-d/logistics/57",
+      "section": "own"
+    },
+    {
+      "label": "schedule coordinator id change",
+      "label_key": "schedule coordinator id change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "ALLEGHENY ENERGY SUPPLY Scheduling Coordinator ID--",
+      "message_id": "williams-w3/sent_items/205",
+      "seen_in_message_id": "williams-w3/sent_items/205",
+      "section": "own"
+    },
+    {
+      "label": "outage window coordination",
+      "label_key": "outage window coordination",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We would have the following hourly physical products out until 6 PM CST (4 PST) on Friday",
+      "message_id": "williams-w3/sent_items/211",
+      "seen_in_message_id": "williams-w3/sent_items/211",
+      "section": "own"
+    },
+    {
+      "label": "outage window coordination",
+      "label_key": "outage window coordination",
+      "signal": "instance",
+      "note": "",
+      "quote": "Proposed Rule Extends Marketing Affiliate Regulations to All Affiliates",
+      "message_id": "farmer-d/logistics/54",
+      "seen_in_message_id": "farmer-d/logistics/54",
+      "section": "own"
+    },
+    {
+      "label": "ancillary service schedule",
+      "label_key": "ancillary service schedule",
+      "signal": "handoff",
+      "note": "",
+      "quote": "EPMI makes a forward deal with Duke to provide its \"obligation\" for A/S.",
+      "message_id": "williams-w3/sent_items/191",
+      "seen_in_message_id": "williams-w3/sent_items/191",
+      "section": "quoted"
+    },
+    {
+      "label": "transmission rate update",
+      "label_key": "transmission rate update",
+      "signal": "instance",
+      "note": "",
+      "quote": "BPA non-firm point to point (or network) will be $2.92 with 1.9% losses",
+      "message_id": "williams-w3/sent_items/203",
+      "seen_in_message_id": "williams-w3/sent_items/203",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are long at MIDC for Tuesday, 10/02/01.",
+      "message_id": "williams-w3/sent_items/198",
+      "seen_in_message_id": "williams-w3/sent_items/198",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 13,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "volume dispute resolution",
+        "message_id": "giron-d/inbox/222",
+        "quote": "We will be long 50 mw on peak @ SP15 - 25 mw under STWBOM, 25 mw under STCA.",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 24,
+  "failure_rate": 0.0417,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "aa5bb88a65d92884703053c5078ea73f98a5d9381244317eaf14c4f174f94570",
+  "attempts": 1
+}

@@ -14,6 +14,7 @@ from decimal import Decimal
 
 from . import config
 from .ingest import Message
+from .textutil import is_reply_subject
 from .validate import label_key
 
 MAX_SAMPLE_QUOTES = 3
@@ -81,18 +82,39 @@ def _frequency(evidence: list[dict], messages: dict[str, Message]) -> dict:
     }
 
 
+def _reply_gaps(thread: list[Message]) -> list[tuple[Message, Message, float]]:
+    """(message, the reply that followed it, hours between). A pair counts only if the later message
+    is a reply from another sender, within MAX_REPLY_GAP_HOURS."""
+    dated = sorted((m for m in thread if m.date), key=lambda m: (datetime.fromisoformat(m.date), m.id))
+    pairs = []
+    for before, after in zip(dated, dated[1:]):
+        gap = (datetime.fromisoformat(after.date) - datetime.fromisoformat(before.date)).total_seconds() / 3600
+        if (is_reply_subject(after.subject) and after.sender != before.sender
+                and gap <= config.MAX_REPLY_GAP_HOURS):
+            pairs.append((before, after, gap))
+    return pairs
+
+
 def _stalls(thread_keys: list[str], threads: dict[str, list[Message]]) -> dict:
+    """Reply gaps inside these threads (see _reply_gaps). Every gap over STALL_GAP_HOURS is listed
+    with the message that waited and the reply that ended the wait, so each counted wait can be opened."""
     gaps: list[float] = []
+    long_waits: list[dict] = []
     for key in thread_keys:
-        stamps = sorted(datetime.fromisoformat(m.date) for m in threads.get(key, []) if m.date)
-        gaps += [(b - a).total_seconds() / 3600 for a, b in zip(stamps, stamps[1:])]
+        for before, after, gap in _reply_gaps(threads.get(key, [])):
+            gaps.append(gap)
+            if gap > config.STALL_GAP_HOURS:
+                long_waits.append({"gap_hours": round(gap, 1), "subject": before.subject or "(none)",
+                                   "waited_after": before.id, "answered_by": after.id})
     if not gaps:
-        return {"gaps_measured": 0, "median_gap_hours": None, "p90_gap_hours": None, "long_gaps": 0}
+        return {"gaps_measured": 0, "median_gap_hours": None, "p90_gap_hours": None, "long_gaps": 0,
+                "long_waits": []}
     return {
         "gaps_measured": len(gaps),
         "median_gap_hours": round(_percentile(gaps, 0.5), 1),
         "p90_gap_hours": round(_percentile(gaps, 0.9), 1),
-        "long_gaps": sum(1 for g in gaps if g > config.STALL_GAP_HOURS),
+        "long_gaps": len(long_waits),
+        "long_waits": sorted(long_waits, key=lambda w: (-w["gap_hours"], w["waited_after"])),
     }
 
 

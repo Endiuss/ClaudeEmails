@@ -1,0 +1,243 @@
+{
+  "batch_id": "7fded18b40cb702d",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Would you please see that someone contacts Linda and advises her how to submit future nominations via e-mail, fax or voice?",
+      "message_id": "farmer-d/logistics/578",
+      "seen_in_message_id": "farmer-d/logistics/578",
+      "section": "quoted"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please make sure these volumes are moved off the Reliant contract prior to November close.",
+      "message_id": "farmer-d/logistics/581",
+      "seen_in_message_id": "farmer-d/logistics/581",
+      "section": "quoted"
+    },
+    {
+      "label": "expired deal extension",
+      "label_key": "expired deal extension",
+      "signal": "stall",
+      "note": "",
+      "quote": "Sitara Deal 92943 for meter 1431 has expired on Oct 31, 1999 . Settlements is unable to draft an invoice for this deal.",
+      "message_id": "farmer-d/logistics/590",
+      "seen_in_message_id": "farmer-d/logistics/590",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket creation request",
+      "label_key": "deal ticket creation request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Daren. I need a deal ticket for this.",
+      "message_id": "farmer-d/logistics/679",
+      "seen_in_message_id": "farmer-d/logistics/679",
+      "section": "own"
+    },
+    {
+      "label": "buyback status inquiry",
+      "label_key": "buyback status inquiry",
+      "signal": "instance",
+      "note": "",
+      "quote": "My latest understanding is the buyback will be in place through 12/31/99.",
+      "message_id": "farmer-d/logistics/593",
+      "seen_in_message_id": "farmer-d/logistics/593",
+      "section": "own"
+    },
+    {
+      "label": "production volume reporting",
+      "label_key": "production volume reporting",
+      "signal": "instance",
+      "note": "",
+      "quote": "TECO TAP 60.000/ ENRON",
+      "message_id": "farmer-d/logistics/627",
+      "seen_in_message_id": "farmer-d/logistics/627",
+      "section": "own"
+    },
+    {
+      "label": "daily nomination file",
+      "label_key": "daily nomination file",
+      "signal": "instance",
+      "note": "",
+      "quote": "(See attached file: hpl1228.xls)",
+      "message_id": "farmer-d/logistics/615",
+      "seen_in_message_id": "farmer-d/logistics/615",
+      "section": "own"
+    },
+    {
+      "label": "daily nomination file",
+      "label_key": "daily nomination file",
+      "signal": "instance",
+      "note": "",
+      "quote": "(See attached file: hpl0115.xls)",
+      "message_id": "farmer-d/logistics/685",
+      "seen_in_message_id": "farmer-d/logistics/685",
+      "section": "own"
+    },
+    {
+      "label": "allocation volume discrepancy",
+      "label_key": "allocation volume discrepancy",
+      "signal": "rework",
+      "note": "",
+      "quote": "Here are the days I have discrepancies with PG&E. Please let me know which numbers are good.",
+      "message_id": "farmer-d/logistics/680",
+      "seen_in_message_id": "farmer-d/logistics/680",
+      "section": "own"
+    },
+    {
+      "label": "shut-in notification",
+      "label_key": "shut-in notification",
+      "signal": "instance",
+      "note": "",
+      "quote": "The following meters will be shut in at approximately 8:00 AM on January 4, 2000 and be brought back on-line sometime during the evening of January 6,2000:",
+      "message_id": "farmer-d/logistics/632",
+      "seen_in_message_id": "farmer-d/logistics/632",
+      "section": "quoted"
+    },
+    {
+      "label": "unpathed gas handoff",
+      "label_key": "unpathed gas handoff",
+      "signal": "stall",
+      "note": "",
+      "quote": "HPL Operational - This Shipper on HPL has been left unpathed for December and January 1. Who is this assigned to?",
+      "message_id": "farmer-d/logistics/640",
+      "seen_in_message_id": "farmer-d/logistics/640",
+      "section": "own"
+    },
+    {
+      "label": "industrial account transition",
+      "label_key": "industrial account transition",
+      "signal": "handoff",
+      "note": "",
+      "quote": "As of January 2000, I have taken over scheduling all \"Industrial Accounts\" without the assistance of Kenneth Seaman.",
+      "message_id": "farmer-d/logistics/665",
+      "seen_in_message_id": "farmer-d/logistics/665",
+      "section": "own"
+    },
+    {
+      "label": "buyback deal tracking",
+      "label_key": "buyback deal tracking",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached are the current buyback deals I'm aware of.",
+      "message_id": "farmer-d/logistics/645",
+      "seen_in_message_id": "farmer-d/logistics/645",
+      "section": "own"
+    },
+    {
+      "label": "meter reallocation",
+      "label_key": "meter reallocation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Meter 1517, Sweeny Phillips, has been reallocated for 12/99.",
+      "message_id": "farmer-d/logistics/677",
+      "seen_in_message_id": "farmer-d/logistics/677",
+      "section": "own"
+    },
+    {
+      "label": "allocation volume discrepancy",
+      "label_key": "allocation volume discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "HL&P was short on the following days:",
+      "message_id": "farmer-d/logistics/682",
+      "seen_in_message_id": "farmer-d/logistics/682",
+      "section": "own"
+    },
+    {
+      "label": "contract rollover request",
+      "label_key": "contract rollover request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I'll need a K @ each specified meter for the month following the noted month that had a K @ it.",
+      "message_id": "farmer-d/logistics/693",
+      "seen_in_message_id": "farmer-d/logistics/693",
+      "section": "own"
+    },
+    {
+      "label": "expired deal extension",
+      "label_key": "expired deal extension",
+      "signal": "stall",
+      "note": "",
+      "quote": "I checked the deal ticket (286824) and it ends on 6/17. There is still two more days that need to be reallocated.",
+      "message_id": "farmer-d/logistics/1224",
+      "seen_in_message_id": "farmer-d/logistics/1224",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket creation request",
+      "label_key": "deal ticket creation request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please put in a ticket in sitara to reflect the aforementioned information.",
+      "message_id": "farmer-d/logistics/686",
+      "seen_in_message_id": "farmer-d/logistics/686",
+      "section": "own"
+    },
+    {
+      "label": "budget allocation worksheet",
+      "label_key": "budget allocation worksheet",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need each of you to review the 2000 Plan allocations as I submitted them earlier today, and provide an accurate allocation of your RC for 1/00.",
+      "message_id": "farmer-d/logistics/700",
+      "seen_in_message_id": "farmer-d/logistics/700",
+      "section": "own"
+    },
+    {
+      "label": "gas control shut-in scheduling",
+      "label_key": "gas control shut-in scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "At approximately 11:00 AM on Tuesday, January 11, 2000, meter 986240 El Campon/Shanghai Common Point was shut in due to a leak",
+      "message_id": "farmer-d/logistics/671",
+      "seen_in_message_id": "farmer-d/logistics/671",
+      "section": "own"
+    },
+    {
+      "label": "valero contract allocation",
+      "label_key": "valero contract allocation",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Volume Management will need to set up accounting arrangements to cover November and December 1999.",
+      "message_id": "farmer-d/logistics/662",
+      "seen_in_message_id": "farmer-d/logistics/662",
+      "section": "own"
+    },
+    {
+      "label": "contract rollover request",
+      "label_key": "contract rollover request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Just a reminder for you to roll the first six days of December 1999 for 98-9789 Sitara #108246.",
+      "message_id": "farmer-d/logistics/695",
+      "seen_in_message_id": "farmer-d/logistics/695",
+      "section": "own"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "In November volume was applied to deal #92963 when, in fact, all volume should be on 125066.",
+      "message_id": "farmer-d/logistics/605",
+      "seen_in_message_id": "farmer-d/logistics/605",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 23,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "5bc9ecb194811d7e8536a1a49101a7cc2d7317219bf3e4c98bf173a4fb66ffa5",
+  "attempts": 1
+}

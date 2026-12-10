@@ -3,36 +3,6 @@
   "schema_errors": [],
   "accepted": [
     {
-      "label": "price calculation redraft",
-      "label_key": "price calculation redraft",
-      "signal": "rework",
-      "note": "",
-      "quote": "The Sitara was not updated for Aug. I just corrected Sitara.",
-      "message_id": "giron-d/sent/636",
-      "seen_in_message_id": "giron-d/sent/636",
-      "section": "own"
-    },
-    {
-      "label": "invoice price discrepancy",
-      "label_key": "invoice price discrepancy",
-      "signal": "instance",
-      "note": "",
-      "quote": "We have the NXAVC settle for Aug at $31.138. So just pay the lesser of.",
-      "message_id": "giron-d/sent/635",
-      "seen_in_message_id": "giron-d/sent/635",
-      "section": "own"
-    },
-    {
-      "label": "invoice price discrepancy",
-      "label_key": "invoice price discrepancy",
-      "signal": "rework",
-      "note": "",
-      "quote": "The difference in the price is in the value for Crude Merc.",
-      "message_id": "giron-d/sent/635",
-      "seen_in_message_id": "giron-d/sent/635",
-      "section": "quoted"
-    },
-    {
       "label": "invoice payment question",
       "label_key": "invoice payment question",
       "signal": "stall",
@@ -40,6 +10,156 @@
       "quote": "Megan was not receiving invoices, and since it is our policy to withhold payment unless we are invoiced, payment was not made on this until now.",
       "message_id": "farmer-d/logistics/1420",
       "seen_in_message_id": "farmer-d/logistics/1420",
+      "section": "own"
+    },
+    {
+      "label": "price discrepancy check",
+      "label_key": "price discrepancy check",
+      "signal": "stall",
+      "note": "",
+      "quote": "For 08/00 production, there is a $.56 difference from what is in Sitara and what the customer invoiced us.",
+      "message_id": "giron-d/sent/636",
+      "seen_in_message_id": "giron-d/sent/636",
+      "section": "quoted"
+    },
+    {
+      "label": "price discrepancy check",
+      "label_key": "price discrepancy check",
+      "signal": "instance",
+      "note": "",
+      "quote": "The difference in the price is in the value for Crude Merc. Your spreadsheet has $31.138 and they show $29.965.",
+      "message_id": "giron-d/sent/635",
+      "seen_in_message_id": "giron-d/sent/635",
+      "section": "quoted"
+    },
+    {
+      "label": "pipeline nomination cut notice",
+      "label_key": "pipeline nomination cut notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "Oasis made cut to WGR sale to HPL on Sunday 9/24 & Monday 9/25 for 5.0 /day",
+      "message_id": "farmer-d/logistics/1422",
+      "seen_in_message_id": "farmer-d/logistics/1422",
+      "section": "own"
+    },
+    {
+      "label": "monthly gas nomination",
+      "label_key": "monthly gas nomination",
+      "signal": "instance",
+      "note": "",
+      "quote": "Enron Methanol nominates the following natural gas requirements for the Methanol Plant for October 2000:",
+      "message_id": "farmer-d/logistics/1423",
+      "seen_in_message_id": "farmer-d/logistics/1423",
+      "section": "own"
+    },
+    {
+      "label": "deal evergreen correction",
+      "label_key": "deal evergreen correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "However, the evergreen flag is activated in Sitara and a new line has been created for November.",
+      "message_id": "farmer-d/logistics/1454",
+      "seen_in_message_id": "farmer-d/logistics/1454",
+      "section": "own"
+    },
+    {
+      "label": "meter flow nomination mismatch",
+      "label_key": "meter flow nomination mismatch",
+      "signal": "stall",
+      "note": "",
+      "quote": "The flow is 328.817, a difference of 68.817.",
+      "message_id": "farmer-d/logistics/1428",
+      "seen_in_message_id": "farmer-d/logistics/1428",
+      "section": "own"
+    },
+    {
+      "label": "basis officialization recalc",
+      "label_key": "basis officialization recalc",
+      "signal": "rework",
+      "note": "",
+      "quote": "Again this month, you are going to have to calculate your basis positions (officialize) twice.",
+      "message_id": "giron-d/sent/631",
+      "seen_in_message_id": "giron-d/sent/631",
+      "section": "quoted"
+    },
+    {
+      "label": "meter flow nomination mismatch",
+      "label_key": "meter flow nomination mismatch",
+      "signal": "stall",
+      "note": "",
+      "quote": "Beginning with August production, I noticed that Big Cowboy, into King Ranch appeared to be flowing approximately 9M over the nomination/day.",
+      "message_id": "farmer-d/logistics/1429",
+      "seen_in_message_id": "farmer-d/logistics/1429",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment deal lookup",
+      "label_key": "invoice payment deal lookup",
+      "signal": "stall",
+      "note": "",
+      "quote": "I cannot find a Sitara deal for this amount.",
+      "message_id": "giron-d/sent/630",
+      "seen_in_message_id": "giron-d/sent/630",
+      "section": "quoted"
+    },
+    {
+      "label": "volume reconciliation question",
+      "label_key": "volume reconciliation question",
+      "signal": "stall",
+      "note": "",
+      "quote": "See April tab for non-NSS and NSS volumes (each should come to zero respectively so how do we handle?)",
+      "message_id": "giron-d/sent/629",
+      "seen_in_message_id": "giron-d/sent/629",
+      "section": "own"
+    },
+    {
+      "label": "imbalance report quality issue",
+      "label_key": "imbalance report quality issue",
+      "signal": "rework",
+      "note": "",
+      "quote": "Some of the columns did not add and there seemed to be a lot of missing information.",
+      "message_id": "farmer-d/logistics/1433",
+      "seen_in_message_id": "farmer-d/logistics/1433",
+      "section": "own"
+    },
+    {
+      "label": "imbalance resolution follow-up",
+      "label_key": "imbalance resolution follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "We need to resolve this imbalance.",
+      "message_id": "farmer-d/logistics/1433",
+      "seen_in_message_id": "farmer-d/logistics/1433",
+      "section": "own"
+    },
+    {
+      "label": "financial deal reconciliation",
+      "label_key": "financial deal reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "Dave at The New Power Group is wanting his money.",
+      "message_id": "giron-d/sent/625",
+      "seen_in_message_id": "giron-d/sent/625",
+      "section": "own"
+    },
+    {
+      "label": "book trader lookup",
+      "label_key": "book trader lookup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Darron - please provide me with the trader's name for the following books:",
+      "message_id": "giron-d/sent/623",
+      "seen_in_message_id": "giron-d/sent/623",
+      "section": "own"
+    },
+    {
+      "label": "monthly hours survey",
+      "label_key": "monthly hours survey",
+      "signal": "rework",
+      "note": "",
+      "quote": "In addition, I noticed you allocated 15 hours to the activity ES002 - Non Routine Trade Monitoring & Reporting.",
+      "message_id": "farmer-d/logistics/1447",
+      "seen_in_message_id": "farmer-d/logistics/1447",
       "section": "own"
     },
     {
@@ -53,8 +173,8 @@
       "section": "own"
     },
     {
-      "label": "suspended payment investigation",
-      "label_key": "suspended payment investigation",
+      "label": "suspense amount reclass",
+      "label_key": "suspense amount reclass",
       "signal": "instance",
       "note": "",
       "quote": "We just need to move the suspense amount.",
@@ -63,68 +183,58 @@
       "section": "own"
     },
     {
-      "label": "pipeline nomination change",
-      "label_key": "pipeline nomination change",
+      "label": "book move request",
+      "label_key": "book move request",
       "signal": "instance",
       "note": "",
-      "quote": "Oasis made cut to WGR sale to HPL on Sunday 9/24 & Monday 9/25 for 5.0 /day",
-      "message_id": "farmer-d/logistics/1422",
-      "seen_in_message_id": "farmer-d/logistics/1422",
+      "quote": "I want to move all deals currently in the INTRA-EMWMEH book into the FT-IM-ENOV book.",
+      "message_id": "giron-d/sent/619",
+      "seen_in_message_id": "giron-d/sent/619",
       "section": "own"
     },
     {
-      "label": "monthly nomination submission",
-      "label_key": "monthly nomination submission",
-      "signal": "instance",
+      "label": "meter change handoff",
+      "label_key": "meter change handoff",
+      "signal": "handoff",
       "note": "",
-      "quote": "Enron Methanol nominates the following natural gas requirements for the Methanol Plant for October 2000:",
-      "message_id": "farmer-d/logistics/1423",
-      "seen_in_message_id": "farmer-d/logistics/1423",
+      "quote": "Please do Step 1 today, 10/4/00.",
+      "message_id": "farmer-d/logistics/1439",
+      "seen_in_message_id": "farmer-d/logistics/1439",
       "section": "own"
     },
     {
-      "label": "pipeline nomination change",
-      "label_key": "pipeline nomination change",
-      "signal": "instance",
+      "label": "meter change handoff",
+      "label_key": "meter change handoff",
+      "signal": "handoff",
       "note": "",
-      "quote": "First of the month nom is now expected to be 5,479 MMBtu/d.",
-      "message_id": "farmer-d/logistics/1467",
-      "seen_in_message_id": "farmer-d/logistics/1467",
-      "section": "quoted"
-    },
-    {
-      "label": "meter flow nomination discrepancy",
-      "label_key": "meter flow nomination discrepancy",
-      "signal": "instance",
-      "note": "",
-      "quote": "The flow is 328.817, a difference of 68.817.",
-      "message_id": "farmer-d/logistics/1428",
-      "seen_in_message_id": "farmer-d/logistics/1428",
+      "quote": "Sherlyn, verify step # 2 tomorrow and call me when completed.",
+      "message_id": "farmer-d/logistics/1442",
+      "seen_in_message_id": "farmer-d/logistics/1442",
       "section": "own"
     },
     {
-      "label": "meter flow nomination discrepancy",
-      "label_key": "meter flow nomination discrepancy",
+      "label": "meter change handoff",
+      "label_key": "meter change handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "If there is a problem, then you will need to get with Romeo.",
+      "message_id": "farmer-d/logistics/1444",
+      "seen_in_message_id": "farmer-d/logistics/1444",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
       "signal": "instance",
       "note": "",
-      "quote": "Beginning with August production, I noticed that Big Cowboy, into King Ranch appeared to be flowing approximately 9M over the nomination/day.",
-      "message_id": "farmer-d/logistics/1429",
-      "seen_in_message_id": "farmer-d/logistics/1429",
+      "quote": "As we discussed yesterday, I need access to West deals in Sitara.",
+      "message_id": "giron-d/sent/618",
+      "seen_in_message_id": "giron-d/sent/618",
       "section": "own"
     },
     {
-      "label": "deal expiry correction",
-      "label_key": "deal expiry correction",
-      "signal": "rework",
-      "note": "",
-      "quote": "However, the evergreen flag is activated in Sitara and a new line has been created for November.",
-      "message_id": "farmer-d/logistics/1454",
-      "seen_in_message_id": "farmer-d/logistics/1454",
-      "section": "own"
-    },
-    {
-      "label": "deal meter assignment check",
-      "label_key": "deal meter assignment check",
+      "label": "deal meter verification request",
+      "label_key": "deal meter verification request",
       "signal": "instance",
       "note": "",
       "quote": "Please verify if Duke deal #387571 should be on HPL meter #1040.",
@@ -133,143 +243,23 @@
       "section": "own"
     },
     {
-      "label": "deal extension request",
-      "label_key": "deal extension request",
+      "label": "demand charge deal entry",
+      "label_key": "demand charge deal entry",
       "signal": "instance",
       "note": "",
-      "quote": "The deal for this meter (400289) did not start until 9/15.",
-      "message_id": "farmer-d/logistics/1448",
-      "seen_in_message_id": "farmer-d/logistics/1448",
-      "section": "own"
-    },
-    {
-      "label": "meter change nomination reset",
-      "label_key": "meter change nomination reset",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please change the confirmed noms to zero for all contracts that have be nominated for period 1/1/00 thru 10/31/00 for the above meter.",
-      "message_id": "farmer-d/logistics/1439",
-      "seen_in_message_id": "farmer-d/logistics/1439",
-      "section": "own"
-    },
-    {
-      "label": "meter change verification",
-      "label_key": "meter change verification",
-      "signal": "stall",
-      "note": "",
-      "quote": "It appears there is still a volume for meter 6892 until Oct 6.",
-      "message_id": "farmer-d/logistics/1442",
-      "seen_in_message_id": "farmer-d/logistics/1442",
-      "section": "own"
-    },
-    {
-      "label": "system downtime coordination",
-      "label_key": "system downtime coordination",
-      "signal": "instance",
-      "note": "",
-      "quote": "The POPS Production database server will be down over the weekend for a 3 hour period for memory upgrade.",
-      "message_id": "farmer-d/logistics/1464",
-      "seen_in_message_id": "farmer-d/logistics/1464",
-      "section": "own"
-    },
-    {
-      "label": "volume write off approval",
-      "label_key": "volume write off approval",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Get Daren to put the proper deal tickets in MOPS and then let me know how to path this gas.",
-      "message_id": "farmer-d/logistics/1468",
-      "seen_in_message_id": "farmer-d/logistics/1468",
-      "section": "own"
-    },
-    {
-      "label": "imbalance volume tracking",
-      "label_key": "imbalance volume tracking",
-      "signal": "stall",
-      "note": "",
-      "quote": "El Paso still has not indicated the daily volume yet.",
-      "message_id": "farmer-d/logistics/1470",
-      "seen_in_message_id": "farmer-d/logistics/1470",
-      "section": "own"
-    },
-    {
-      "label": "imbalance resolution follow up",
-      "label_key": "imbalance resolution follow up",
-      "signal": "stall",
-      "note": "",
-      "quote": "We need to resolve this imbalance.",
-      "message_id": "farmer-d/logistics/1433",
-      "seen_in_message_id": "farmer-d/logistics/1433",
-      "section": "own"
-    },
-    {
-      "label": "monthly hours survey",
-      "label_key": "monthly hours survey",
-      "signal": "instance",
-      "note": "",
-      "quote": "As communicated to you in an email dated September 19, 2000, we have developed an easier and more efficient method of handling the Operations Pricing Model hours survey using Microsoft Access.",
-      "message_id": "farmer-d/logistics/1436",
-      "seen_in_message_id": "farmer-d/logistics/1436",
-      "section": "own"
-    },
-    {
-      "label": "monthly hours survey",
-      "label_key": "monthly hours survey",
-      "signal": "stall",
-      "note": "",
-      "quote": "As a reminder, today is the deadline for completion of the OPM Survey.",
-      "message_id": "farmer-d/logistics/1445",
-      "seen_in_message_id": "farmer-d/logistics/1445",
-      "section": "own"
-    },
-    {
-      "label": "monthly hours survey",
-      "label_key": "monthly hours survey",
-      "signal": "rework",
-      "note": "",
-      "quote": "I noticed you allocated 15 hours to the activity ES002 - Non Routine Trade Monitoring & Reporting.",
-      "message_id": "farmer-d/logistics/1447",
-      "seen_in_message_id": "farmer-d/logistics/1447",
-      "section": "own"
-    },
-    {
-      "label": "book officialization check",
-      "label_key": "book officialization check",
-      "signal": "instance",
-      "note": "",
-      "quote": "Again this month, you are going to have to calculate your basis positions (officialize) twice.",
-      "message_id": "giron-d/sent/631",
-      "seen_in_message_id": "giron-d/sent/631",
+      "quote": "Can you input that on that deal #157584 and let me know when you're done.",
+      "message_id": "giron-d/sent/605",
+      "seen_in_message_id": "giron-d/sent/605",
       "section": "quoted"
     },
     {
-      "label": "book officialization check",
-      "label_key": "book officialization check",
+      "label": "deal booking consistency",
+      "label_key": "deal booking consistency",
       "signal": "rework",
       "note": "",
-      "quote": "The reason my mistake was not caught on the benchmark signoff procedure is that the postid in question did not have a net position.",
-      "message_id": "giron-d/sent/595",
-      "seen_in_message_id": "giron-d/sent/595",
-      "section": "own"
-    },
-    {
-      "label": "book officialization check",
-      "label_key": "book officialization check",
-      "signal": "instance",
-      "note": "",
-      "quote": "We have been tracking books that are not officialized on a daily basis.",
-      "message_id": "giron-d/sent/586",
-      "seen_in_message_id": "giron-d/sent/586",
-      "section": "quoted"
-    },
-    {
-      "label": "book officialization check",
-      "label_key": "book officialization check",
-      "signal": "instance",
-      "note": "",
-      "quote": "Use it to make sure all your postid's that need to be, are officialized each night.",
-      "message_id": "giron-d/sent/582",
-      "seen_in_message_id": "giron-d/sent/582",
+      "quote": "It looks like we need to be consistent in booking the GD spread deals.",
+      "message_id": "giron-d/sent/615",
+      "seen_in_message_id": "giron-d/sent/615",
       "section": "own"
     },
     {
@@ -283,18 +273,28 @@
       "section": "quoted"
     },
     {
-      "label": "deal reference linking",
-      "label_key": "deal reference linking",
+      "label": "book officialization check",
+      "label_key": "book officialization check",
       "signal": "instance",
       "note": "",
-      "quote": "Please remember to link up all deals.",
-      "message_id": "giron-d/sent/591",
-      "seen_in_message_id": "giron-d/sent/591",
+      "quote": "We are currently looking into a query which will allow us to see all of our officialized books each night.",
+      "message_id": "giron-d/sent/590",
+      "seen_in_message_id": "giron-d/sent/590",
       "section": "own"
     },
     {
-      "label": "manual deal entry",
-      "label_key": "manual deal entry",
+      "label": "book officialization check",
+      "label_key": "book officialization check",
+      "signal": "instance",
+      "note": "",
+      "quote": "Use it to make sure all your postid's that need to be, are officialized each night.",
+      "message_id": "giron-d/sent/582",
+      "seen_in_message_id": "giron-d/sent/582",
+      "section": "own"
+    },
+    {
+      "label": "manual deal entry linking",
+      "label_key": "manual deal entry linking",
       "signal": "manual_step",
       "note": "",
       "quote": "When you are manually entering the EMW deals into tagg, are you referencing the EOL number?",
@@ -303,28 +303,28 @@
       "section": "own"
     },
     {
-      "label": "book deal review reminder",
-      "label_key": "book deal review reminder",
+      "label": "deal system linking",
+      "label_key": "deal system linking",
       "signal": "instance",
       "note": "",
-      "quote": "Just a friendly reminder for you to please go through all your books to make sure there aren't any deals between ECC and a third counterparty.",
+      "quote": "By this, I mean Tagg numbers in Sitara, Sitara numbers in Tagg, Tagg numbers in SCI, and especially EOL numbers in Tagg.",
+      "message_id": "giron-d/sent/591",
+      "seen_in_message_id": "giron-d/sent/591",
+      "section": "own"
+    },
+    {
+      "label": "deal flip invoicing",
+      "label_key": "deal flip invoicing",
+      "signal": "instance",
+      "note": "",
+      "quote": "Especially those deals that are Nymex vs. a fixed price for January 2001, these need to be invoiced tomorrow.",
       "message_id": "giron-d/sent/360",
       "seen_in_message_id": "giron-d/sent/360",
       "section": "quoted"
     },
     {
-      "label": "system access approval",
-      "label_key": "system access approval",
-      "signal": "handoff",
-      "note": "",
-      "quote": "I would like a primary & secondary individual to be set up for approving SRRS request from each desk.",
-      "message_id": "giron-d/sent/578",
-      "seen_in_message_id": "giron-d/sent/578",
-      "section": "own"
-    },
-    {
-      "label": "request routing handoff",
-      "label_key": "request routing handoff",
+      "label": "p&l support request routing",
+      "label_key": "p&l support request routing",
       "signal": "handoff",
       "note": "",
       "quote": "Please send him all future requests for the west desk.",
@@ -343,11 +343,11 @@
       "section": "own"
     },
     {
-      "label": "deal expiry correction",
-      "label_key": "deal expiry correction",
-      "signal": "instance",
+      "label": "feedback error allocation fix",
+      "label_key": "feedback error allocation fix",
+      "signal": "handoff",
       "note": "",
-      "quote": "no, it was a GTC Firm. You will need to create a new deal.",
+      "quote": "You will need to create a new deal.",
       "message_id": "farmer-d/logistics/1457",
       "seen_in_message_id": "farmer-d/logistics/1457",
       "section": "own"
@@ -357,139 +357,19 @@
       "label_key": "feedback error allocation fix",
       "signal": "stall",
       "note": "",
-      "quote": "Daren said to wait until he gets back next week before we do anything with it.",
+      "quote": "The deal expired 8/31/00, and they are allocating the gas to us for September.",
       "message_id": "farmer-d/logistics/1458",
       "seen_in_message_id": "farmer-d/logistics/1458",
-      "section": "quoted"
-    },
-    {
-      "label": "monthly price calculation",
-      "label_key": "monthly price calculation",
-      "signal": "instance",
-      "note": "",
-      "quote": "According to the contract the pricing of the gas we are selling back to Cannon is a WACOG of what we bought it for this summer.",
-      "message_id": "farmer-d/logistics/1461",
-      "seen_in_message_id": "farmer-d/logistics/1461",
       "section": "own"
     },
     {
-      "label": "deal book move",
-      "label_key": "deal book move",
+      "label": "book move request",
+      "label_key": "book move request",
       "signal": "instance",
       "note": "",
-      "quote": "I want to move all deals currently in the INTRA-EMWMEH book into the FT-IM-ENOV book.",
-      "message_id": "giron-d/sent/619",
-      "seen_in_message_id": "giron-d/sent/619",
-      "section": "own"
-    },
-    {
-      "label": "deal book move",
-      "label_key": "deal book move",
-      "signal": "instance",
-      "note": "",
-      "quote": "Currently, all of our index deals are in the FT-WEST book. I would like to move them all to the GD-NEW book.",
+      "quote": "I would like to move them all to the GD-NEW book.",
       "message_id": "giron-d/sent/575",
       "seen_in_message_id": "giron-d/sent/575",
-      "section": "own"
-    },
-    {
-      "label": "deal reference lookup",
-      "label_key": "deal reference lookup",
-      "signal": "instance",
-      "note": "",
-      "quote": "The Sitara numbers for both of these deals are in the comments section of each deal in Tagg.",
-      "message_id": "giron-d/sent/571",
-      "seen_in_message_id": "giron-d/sent/571",
-      "section": "own"
-    },
-    {
-      "label": "demand charge deal entry",
-      "label_key": "demand charge deal entry",
-      "signal": "instance",
-      "note": "",
-      "quote": "Can you input that on that deal #157584 and let me know when you're done.",
-      "message_id": "giron-d/sent/605",
-      "seen_in_message_id": "giron-d/sent/605",
-      "section": "quoted"
-    },
-    {
-      "label": "invoice without deal lookup",
-      "label_key": "invoice without deal lookup",
-      "signal": "stall",
-      "note": "",
-      "quote": "I cannot find a Sitara deal for this amount.",
-      "message_id": "giron-d/sent/630",
-      "seen_in_message_id": "giron-d/sent/630",
-      "section": "quoted"
-    },
-    {
-      "label": "invoice without deal lookup",
-      "label_key": "invoice without deal lookup",
-      "signal": "instance",
-      "note": "",
-      "quote": "I need to get the Sitara number if this has been set up so I can pay Peoples.",
-      "message_id": "giron-d/sent/630",
-      "seen_in_message_id": "giron-d/sent/630",
-      "section": "quoted"
-    },
-    {
-      "label": "top level approval",
-      "label_key": "top level approval",
-      "signal": "handoff",
-      "note": "",
-      "quote": "John Lavorato needs to approve that top level before it can go into the books.",
-      "message_id": "giron-d/sent/565",
-      "seen_in_message_id": "giron-d/sent/565",
-      "section": "quoted"
-    },
-    {
-      "label": "deal change audit minibook",
-      "label_key": "deal change audit minibook",
-      "signal": "instance",
-      "note": "",
-      "quote": "I need to have access to calc all books on a minibook level.",
-      "message_id": "giron-d/sent/568",
-      "seen_in_message_id": "giron-d/sent/568",
-      "section": "own"
-    },
-    {
-      "label": "pipeline outage nomination impact",
-      "label_key": "pipeline outage nomination impact",
-      "signal": "instance",
-      "note": "",
-      "quote": "7am to 12 noon and will require that HPL shut-in the 20M del. for that time frame.",
-      "message_id": "farmer-d/logistics/1418",
-      "seen_in_message_id": "farmer-d/logistics/1418",
-      "section": "own"
-    },
-    {
-      "label": "pipeline outage nomination impact",
-      "label_key": "pipeline outage nomination impact",
-      "signal": "instance",
-      "note": "",
-      "quote": "Per Duke Energy Field Services, we can ramp up after the outtage and keep the meter whole at 20M, if we choose.",
-      "message_id": "farmer-d/logistics/1419",
-      "seen_in_message_id": "farmer-d/logistics/1419",
-      "section": "own"
-    },
-    {
-      "label": "pipeline outage nomination impact",
-      "label_key": "pipeline outage nomination impact",
-      "signal": "instance",
-      "note": "",
-      "quote": "This will begin @ 2:00 A.M. on the 28th but PG&E will keep the noms whole for the 28th.",
-      "message_id": "farmer-d/logistics/1816",
-      "seen_in_message_id": "farmer-d/logistics/1816",
-      "section": "own"
-    },
-    {
-      "label": "deal entry format standard",
-      "label_key": "deal entry format standard",
-      "signal": "rework",
-      "note": "",
-      "quote": "It looks like we need to be consistent in booking the GD spread deals.",
-      "message_id": "giron-d/sent/615",
-      "seen_in_message_id": "giron-d/sent/615",
       "section": "own"
     },
     {
@@ -503,32 +383,142 @@
       "section": "own"
     },
     {
-      "label": "volume reconciliation question",
-      "label_key": "volume reconciliation question",
+      "label": "cross system deal number lookup",
+      "label_key": "cross system deal number lookup",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "The Sitara numbers for both of these deals are in the comments section of each deal in Tagg.",
+      "message_id": "giron-d/sent/571",
+      "seen_in_message_id": "giron-d/sent/571",
+      "section": "own"
+    },
+    {
+      "label": "system downtime maintenance",
+      "label_key": "system downtime maintenance",
+      "signal": "instance",
+      "note": "",
+      "quote": "The POPS Production database server will be down over the weekend for a 3 hour period for memory upgrade.",
+      "message_id": "farmer-d/logistics/1464",
+      "seen_in_message_id": "farmer-d/logistics/1464",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need to have access to calc all books on a minibook level.",
+      "message_id": "giron-d/sent/568",
+      "seen_in_message_id": "giron-d/sent/568",
+      "section": "own"
+    },
+    {
+      "label": "deal change documentation",
+      "label_key": "deal change documentation",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We have some new procedures for changing deals that affect other books.",
+      "message_id": "giron-d/sent/567",
+      "seen_in_message_id": "giron-d/sent/567",
+      "section": "own"
+    },
+    {
+      "label": "top level approval",
+      "label_key": "top level approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "John Lavorato needs to approve that top level before it can go into the books.",
+      "message_id": "giron-d/sent/565",
+      "seen_in_message_id": "giron-d/sent/565",
+      "section": "quoted"
+    },
+    {
+      "label": "volume write-off approval",
+      "label_key": "volume write-off approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Get Daren to put the proper deal tickets in MOPS and then let me know how to path this gas.",
+      "message_id": "farmer-d/logistics/1468",
+      "seen_in_message_id": "farmer-d/logistics/1468",
+      "section": "own"
+    },
+    {
+      "label": "imbalance volume chase",
+      "label_key": "imbalance volume chase",
       "signal": "stall",
       "note": "",
-      "quote": "See April tab for non-NSS and NSS volumes (each should come to zero respectively so how do we handle?)",
-      "message_id": "giron-d/sent/629",
-      "seen_in_message_id": "giron-d/sent/629",
+      "quote": "El Paso still has not indicated the daily volume yet.",
+      "message_id": "farmer-d/logistics/1470",
+      "seen_in_message_id": "farmer-d/logistics/1470",
+      "section": "own"
+    },
+    {
+      "label": "first of month nomination update",
+      "label_key": "first of month nomination update",
+      "signal": "instance",
+      "note": "",
+      "quote": "First of the month nom is now expected to be 5,479 MMBtu/d.",
+      "message_id": "farmer-d/logistics/1467",
+      "seen_in_message_id": "farmer-d/logistics/1467",
+      "section": "quoted"
+    },
+    {
+      "label": "nomination coverage handoff",
+      "label_key": "nomination coverage handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Mary Poorman will handle the nomination to Oasis and Cornhusker if necessary",
+      "message_id": "farmer-d/logistics/1443",
+      "seen_in_message_id": "farmer-d/logistics/1443",
+      "section": "own"
+    },
+    {
+      "label": "deal extension request",
+      "label_key": "deal extension request",
+      "signal": "stall",
+      "note": "",
+      "quote": "The deal for this meter (400289) did not start until 9/15.",
+      "message_id": "farmer-d/logistics/1448",
+      "seen_in_message_id": "farmer-d/logistics/1448",
+      "section": "own"
+    },
+    {
+      "label": "meter outage notice",
+      "label_key": "meter outage notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "Per Duke Energy Field Services, we can ramp up after the outtage and keep the meter whole at 20M, if we choose.",
+      "message_id": "farmer-d/logistics/1419",
+      "seen_in_message_id": "farmer-d/logistics/1419",
+      "section": "own"
+    },
+    {
+      "label": "meter outage notice",
+      "label_key": "meter outage notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "PG&E will keep the noms whole for the 28th.",
+      "message_id": "farmer-d/logistics/1816",
+      "seen_in_message_id": "farmer-d/logistics/1816",
       "section": "own"
     }
   ],
   "rejected": [
     {
-      "index": 48,
+      "index": 15,
       "reason": "quote_not_found",
       "item": {
-        "label": "nomination coverage handoff",
-        "message_id": "farmer-d/logistics/1443",
-        "quote": "In my absence Tom Acton will be handling the Oasis & Lonestar interconnects at Katy, and Mary Poorman will handle the nomination to Oasis and Cornhusker if necessary.",
-        "signal": "handoff"
+        "label": "monthly hours survey",
+        "message_id": "farmer-d/logistics/1436",
+        "quote": "We are asking for a quick turn around of the completion of the survey and although it is month end, quarter end and the planning process is near completion.",
+        "signal": "instance"
       }
     }
   ],
-  "total": 52,
-  "failure_rate": 0.0192,
+  "total": 51,
+  "failure_rate": 0.0196,
   "needs_retry": false,
   "rejected_total": 1,
-  "extract_sha": "f0b5f6ae92f4c33c4a62348a180b164aa8e29a73ba3ea50eb246c21f52ab9e40",
+  "extract_sha": "81f8a1e8cc9a403ac250d524a32a738815ff9c033c5312eeafb5a90b1e1f24bc",
   "attempts": 1
 }

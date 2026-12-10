@@ -1,0 +1,394 @@
+{
+  "batch_id": "96e191273ac0f419",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "stall",
+      "note": "",
+      "quote": "Daren - There is flow at meters 6387 & 5192 for Oct. without a nom.",
+      "message_id": "farmer-d/logistics/1474",
+      "seen_in_message_id": "farmer-d/logistics/1474",
+      "section": "own"
+    },
+    {
+      "label": "unallocated flow deal extension",
+      "label_key": "unallocated flow deal extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have 2 allocation exceptions that require a deal to be extended.",
+      "message_id": "farmer-d/logistics/1478",
+      "seen_in_message_id": "farmer-d/logistics/1478",
+      "section": "own"
+    },
+    {
+      "label": "unallocated flow deal extension",
+      "label_key": "unallocated flow deal extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have some flow at the above referenced meter without a deal.",
+      "message_id": "farmer-d/logistics/1479",
+      "seen_in_message_id": "farmer-d/logistics/1479",
+      "section": "own"
+    },
+    {
+      "label": "unallocated flow deal extension",
+      "label_key": "unallocated flow deal extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have a sale at the above referenced meter which begins on the 5th of October.",
+      "message_id": "farmer-d/logistics/1480",
+      "seen_in_message_id": "farmer-d/logistics/1480",
+      "section": "own"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "Daren would you look at the price for 29 and 30th of March 2000 .",
+      "message_id": "farmer-d/logistics/1507",
+      "seen_in_message_id": "farmer-d/logistics/1507",
+      "section": "own"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "rework",
+      "note": "",
+      "quote": "We should not have scheduled any volume for the 29-30th.",
+      "message_id": "farmer-d/logistics/1519",
+      "seen_in_message_id": "farmer-d/logistics/1519",
+      "section": "own"
+    },
+    {
+      "label": "counterparty correction request",
+      "label_key": "counterparty correction request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I need some assistance getting these deals corrected in the system for the weekend, so that I can get my errors clear.",
+      "message_id": "farmer-d/logistics/1497",
+      "seen_in_message_id": "farmer-d/logistics/1497",
+      "section": "own"
+    },
+    {
+      "label": "allocation writeoff approval",
+      "label_key": "allocation writeoff approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Logistics needs approval to writeoff this volume to Unaccounted for Gas Loss.",
+      "message_id": "farmer-d/logistics/1499",
+      "seen_in_message_id": "farmer-d/logistics/1499",
+      "section": "own"
+    },
+    {
+      "label": "meter flow without deal",
+      "label_key": "meter flow without deal",
+      "signal": "instance",
+      "note": "",
+      "quote": "Meter 1601 last deal 412219 for 10/00 flowed 11/9",
+      "message_id": "farmer-d/logistics/1508",
+      "seen_in_message_id": "farmer-d/logistics/1508",
+      "section": "own"
+    },
+    {
+      "label": "meter flow without deal",
+      "label_key": "meter flow without deal",
+      "signal": "instance",
+      "note": "",
+      "quote": "meter 1601 has flow from 11/8-11/10. There is no deal for these days.",
+      "message_id": "farmer-d/logistics/1512",
+      "seen_in_message_id": "farmer-d/logistics/1512",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception deal extension",
+      "label_key": "allocation exception deal extension",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Can the deal be extended for 6/4 (548 dec.) and 6/9 (40 dec.) to cover this flow so that Volume Management can create an accounting arrangement for these two days?",
+      "message_id": "farmer-d/logistics/1486",
+      "seen_in_message_id": "farmer-d/logistics/1486",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception deal extension",
+      "label_key": "allocation exception deal extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "I created a new ticket for those two days (461059).",
+      "message_id": "farmer-d/logistics/1482",
+      "seen_in_message_id": "farmer-d/logistics/1482",
+      "section": "own"
+    },
+    {
+      "label": "meter volume review request",
+      "label_key": "meter volume review request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need to verify that flow occured so that I can have a deal(s) extended to allocate the flow to.",
+      "message_id": "farmer-d/logistics/1483",
+      "seen_in_message_id": "farmer-d/logistics/1483",
+      "section": "own"
+    },
+    {
+      "label": "sitara deal correction",
+      "label_key": "sitara deal correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Deal 397957 was priced at ship less .18 which was incorrect and deal 449243 is priced at ship less .15.",
+      "message_id": "farmer-d/logistics/1890",
+      "seen_in_message_id": "farmer-d/logistics/1890",
+      "section": "own"
+    },
+    {
+      "label": "sitara deal correction",
+      "label_key": "sitara deal correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I think Sitara deal 286147 is not pulling the correct price in Unify.",
+      "message_id": "giron-d/sent/561",
+      "seen_in_message_id": "giron-d/sent/561",
+      "section": "own"
+    },
+    {
+      "label": "tagg eol sitara number update",
+      "label_key": "tagg eol sitara number update",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please update the deal with the EOL and Sitara number.",
+      "message_id": "giron-d/sent/549",
+      "seen_in_message_id": "giron-d/sent/549",
+      "section": "own"
+    },
+    {
+      "label": "book setup request",
+      "label_key": "book setup request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "This book is set up. Please contact me if you have any questions.",
+      "message_id": "giron-d/sent/526",
+      "seen_in_message_id": "giron-d/sent/526",
+      "section": "quoted"
+    },
+    {
+      "label": "book code request",
+      "label_key": "book code request",
+      "signal": "instance",
+      "note": "",
+      "quote": "We don't have any new books for this month.",
+      "message_id": "giron-d/sent/556",
+      "seen_in_message_id": "giron-d/sent/556",
+      "section": "own"
+    },
+    {
+      "label": "book transfer request",
+      "label_key": "book transfer request",
+      "signal": "instance",
+      "note": "",
+      "quote": "There are a few deals in the MGMT-WEST book that need to be moved to the FT-US/CAND-ERMS BOOK.",
+      "message_id": "giron-d/sent/550",
+      "seen_in_message_id": "giron-d/sent/550",
+      "section": "quoted"
+    },
+    {
+      "label": "book transfer request",
+      "label_key": "book transfer request",
+      "signal": "instance",
+      "note": "",
+      "quote": "If there are any that are with counterparties other than RISKMANTRA, they need to be flipped to the FT-US/CAND-ERMS book as soon as possible.",
+      "message_id": "giron-d/sent/539",
+      "seen_in_message_id": "giron-d/sent/539",
+      "section": "quoted"
+    },
+    {
+      "label": "book transfer request",
+      "label_key": "book transfer request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you please make sure that there aren't any more deals with ECC and a third counterparty in this book as it messes up invoicing and settlement.",
+      "message_id": "giron-d/sent/407",
+      "seen_in_message_id": "giron-d/sent/407",
+      "section": "quoted"
+    },
+    {
+      "label": "curve shift pl report request",
+      "label_key": "curve shift pl report request",
+      "signal": "instance",
+      "note": "",
+      "quote": "P&L top sheet for the last day of August.",
+      "message_id": "giron-d/sent/516",
+      "seen_in_message_id": "giron-d/sent/516",
+      "section": "quoted"
+    },
+    {
+      "label": "curve shift pl report request",
+      "label_key": "curve shift pl report request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please provide us with the P&L top sheet as of October 31 for the following books.",
+      "message_id": "giron-d/sent/515",
+      "seen_in_message_id": "giron-d/sent/515",
+      "section": "quoted"
+    },
+    {
+      "label": "daily v@r post id run",
+      "label_key": "daily v@r post id run",
+      "signal": "instance",
+      "note": "",
+      "quote": "Let's make sure we are doing this every night.",
+      "message_id": "giron-d/sent/533",
+      "seen_in_message_id": "giron-d/sent/533",
+      "section": "own"
+    },
+    {
+      "label": "permission access request",
+      "label_key": "permission access request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I don't have access to run this book. Will you please get me authorization?",
+      "message_id": "giron-d/sent/532",
+      "seen_in_message_id": "giron-d/sent/532",
+      "section": "own"
+    },
+    {
+      "label": "meter flow without deal",
+      "label_key": "meter flow without deal",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have flow at this meter for the first, 118 Dth.",
+      "message_id": "farmer-d/logistics/1502",
+      "seen_in_message_id": "farmer-d/logistics/1502",
+      "section": "own"
+    },
+    {
+      "label": "rate change in sitara",
+      "label_key": "rate change in sitara",
+      "signal": "stall",
+      "note": "",
+      "quote": "The rate at some locations has not been changed in Sitara.",
+      "message_id": "giron-d/sent/508",
+      "seen_in_message_id": "giron-d/sent/508",
+      "section": "quoted"
+    },
+    {
+      "label": "invoice price correction",
+      "label_key": "invoice price correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I've already received invoice for 9/00 production. Could you please change its price to 4.417791 (S#27239)?",
+      "message_id": "giron-d/sent/508",
+      "seen_in_message_id": "giron-d/sent/508",
+      "section": "quoted"
+    },
+    {
+      "label": "unallocated flow deal extension",
+      "label_key": "unallocated flow deal extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "I now have this on the strangers contract till we get a new transport contract assigned.",
+      "message_id": "farmer-d/logistics/1504",
+      "seen_in_message_id": "farmer-d/logistics/1504",
+      "section": "own"
+    },
+    {
+      "label": "book admin list request",
+      "label_key": "book admin list request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have updated the list to include every book we officialize each night.",
+      "message_id": "giron-d/sent/500",
+      "seen_in_message_id": "giron-d/sent/500",
+      "section": "own"
+    },
+    {
+      "label": "book admin list request",
+      "label_key": "book admin list request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I believe this is all of the Enovate/EMW books that are officialized each night.",
+      "message_id": "giron-d/sent/492",
+      "seen_in_message_id": "giron-d/sent/492",
+      "section": "own"
+    },
+    {
+      "label": "pep supervisor change",
+      "label_key": "pep supervisor change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Kimberly S. Olinger is listed as reporting to me in the PEP system.",
+      "message_id": "giron-d/sent/523",
+      "seen_in_message_id": "giron-d/sent/523",
+      "section": "own"
+    },
+    {
+      "label": "supervisor record change",
+      "label_key": "supervisor record change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Since the following Associates and Analysts are outside of ENA in Corporate, I can't change their supervisor information.",
+      "message_id": "giron-d/sent/511",
+      "seen_in_message_id": "giron-d/sent/511",
+      "section": "quoted"
+    },
+    {
+      "label": "tagg eol sitara number update",
+      "label_key": "tagg eol sitara number update",
+      "signal": "instance",
+      "note": "",
+      "quote": "Put me down for the 15th also.",
+      "message_id": "giron-d/sent/485",
+      "seen_in_message_id": "giron-d/sent/485",
+      "section": "own"
+    },
+    {
+      "label": "liquidation amount inquiry",
+      "label_key": "liquidation amount inquiry",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I looked in tagg - deal capture and for the tagg numbers listed in the detail OA-liquidation spreadsheet",
+      "message_id": "giron-d/sent/513",
+      "seen_in_message_id": "giron-d/sent/513",
+      "section": "quoted"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "rework",
+      "note": "",
+      "quote": "EC3952.11 was changed by Kathy Reeves from ending in '08 to ending in '01 on 4/4/00.",
+      "message_id": "giron-d/sent/486",
+      "seen_in_message_id": "giron-d/sent/486",
+      "section": "own"
+    },
+    {
+      "label": "pricing change request",
+      "label_key": "pricing change request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We will definitely be able to do somthing with this on our side and not involve the East Desk.",
+      "message_id": "farmer-d/logistics/1493",
+      "seen_in_message_id": "farmer-d/logistics/1493",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 33,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "curve shift pl report request",
+        "message_id": "giron-d/sent/547",
+        "quote": "Central Intra-Month FT - West Mgmt- West West Gas Daily Storage (Curve shift reports only)",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 38,
+  "failure_rate": 0.0263,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "44f29cb3afa6b653d0cbe71e9310ac40dcb708700bea77d640e35b685a85d62a",
+  "attempts": 1
+}

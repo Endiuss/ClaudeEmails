@@ -1,0 +1,193 @@
+{
+  "batch_id": "d053a7c3785ecabf",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please increase the MDQ of TW #27792 by 10000 to 20000/d for January 1-2, 2002 at the same rates.",
+      "message_id": "lokay-m/sent_items/60",
+      "seen_in_message_id": "lokay-m/sent_items/60",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity report schedule",
+      "label_key": "capacity report schedule",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 959 MMBtu/d (88%), with San Juan lateral throughput at 827 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/63",
+      "seen_in_message_id": "lokay-m/sent_items/63",
+      "section": "own"
+    },
+    {
+      "label": "capacity report correction",
+      "label_key": "capacity report correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Sorry, the effective date for this new report is 01/07-01/11.",
+      "message_id": "lokay-m/sent_items/46",
+      "seen_in_message_id": "lokay-m/sent_items/46",
+      "section": "own"
+    },
+    {
+      "label": "import schedule correction",
+      "label_key": "import schedule correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong.",
+      "message_id": "williams-w3/inbox/126",
+      "seen_in_message_id": "williams-w3/inbox/126",
+      "section": "own"
+    },
+    {
+      "label": "import schedule correction",
+      "label_key": "import schedule correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please enter a few test deals on Saturday after the databases are brought back up.",
+      "message_id": "williams-w3/sent_items/24",
+      "seen_in_message_id": "williams-w3/sent_items/24",
+      "section": "quoted"
+    },
+    {
+      "label": "offset tracking hourly deal sheet",
+      "label_key": "offset tracking hourly deal sheet",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are currently missing the deal sheet for 12/30/01 to 01/01/02.",
+      "message_id": "williams-w3/inbox/122",
+      "seen_in_message_id": "williams-w3/inbox/122",
+      "section": "own"
+    },
+    {
+      "label": "off-schedule change tracking",
+      "label_key": "off-schedule change tracking",
+      "signal": "instance",
+      "note": "",
+      "quote": "There have been a fair amount of changes to the schedule recently--we need to start tracking these \"off-schedule sheet\" changes.",
+      "message_id": "williams-w3/inbox/124",
+      "seen_in_message_id": "williams-w3/inbox/124",
+      "section": "own"
+    },
+    {
+      "label": "da ha final report creation",
+      "label_key": "da ha final report creation",
+      "signal": "stall",
+      "note": "",
+      "quote": "We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports.",
+      "message_id": "williams-w3/sent_items/37",
+      "seen_in_message_id": "williams-w3/sent_items/37",
+      "section": "own"
+    },
+    {
+      "label": "book access request",
+      "label_key": "book access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "These are book requests for the Netco books for all regions.",
+      "message_id": "giron-d/inbox/161",
+      "seen_in_message_id": "giron-d/inbox/161",
+      "section": "own"
+    },
+    {
+      "label": "book access request",
+      "label_key": "book access request",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please add Financial and Control group to these book requests if they are missing.",
+      "message_id": "giron-d/inbox/159",
+      "seen_in_message_id": "giron-d/inbox/159",
+      "section": "own"
+    },
+    {
+      "label": "curve mapping update",
+      "label_key": "curve mapping update",
+      "signal": "instance",
+      "note": "",
+      "quote": "Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.",
+      "message_id": "giron-d/inbox/155",
+      "seen_in_message_id": "giron-d/inbox/155",
+      "section": "own"
+    },
+    {
+      "label": "curve mapping update",
+      "label_key": "curve mapping update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I highlighted the rows to be changed in yellow.",
+      "message_id": "giron-d/inbox/154",
+      "seen_in_message_id": "giron-d/inbox/154",
+      "section": "own"
+    },
+    {
+      "label": "eol product assignment",
+      "label_key": "eol product assignment",
+      "signal": "handoff",
+      "note": "",
+      "quote": "To keep things consistent all of the traders, except the financial group, will use their physical books to log in for EOL.",
+      "message_id": "giron-d/inbox/131",
+      "seen_in_message_id": "giron-d/inbox/131",
+      "section": "own"
+    },
+    {
+      "label": "eol product assignment",
+      "label_key": "eol product assignment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.",
+      "message_id": "giron-d/inbox/63",
+      "seen_in_message_id": "giron-d/inbox/63",
+      "section": "own"
+    },
+    {
+      "label": "enpower outage",
+      "label_key": "enpower outage",
+      "signal": "stall",
+      "note": "",
+      "quote": "The EnPower database will be down from 4 PM Friday afternoon (6 PM Houston) to 4 PM Saturday afternoon (6PM Houston).",
+      "message_id": "williams-w3/inbox/110",
+      "seen_in_message_id": "williams-w3/inbox/110",
+      "section": "own"
+    },
+    {
+      "label": "trader matrix update",
+      "label_key": "trader matrix update",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "There is a column for that in the trader matrix under the controls folder.",
+      "message_id": "giron-d/inbox/147",
+      "seen_in_message_id": "giron-d/inbox/147",
+      "section": "own"
+    },
+    {
+      "label": "netco curve list",
+      "label_key": "netco curve list",
+      "signal": "instance",
+      "note": "",
+      "quote": "When you all are done identifying those curves could you please get me a list of the curves by risk type?",
+      "message_id": "giron-d/inbox/150",
+      "seen_in_message_id": "giron-d/inbox/150",
+      "section": "own"
+    },
+    {
+      "label": "intercompany offset",
+      "label_key": "intercompany offset",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Upon conversation with Jeff Hodge the intercompany AR/AP with ENA can be offset.",
+      "message_id": "giron-d/inbox/124",
+      "seen_in_message_id": "giron-d/inbox/124",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 18,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "7c979356a0d39aa317d869203fda66a55099b8a93c4b0ffbf9d089a777fba916",
+  "attempts": 1
+}

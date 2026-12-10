@@ -1,63 +1,50 @@
-# SOP: Real-time power scheduling and settlement shift
+# Checklist: Real-time power scheduling and position management
 
-This SOP covers West power real-time desk work: schedules, CAPS and Enpower deal entry, ISO and congestion settlement, position notices and hourly checkouts. The archive observes 145 threads (152 messages) from 2001-06 to 2002-02, about 16.11 per month. The observed opportunity is 4.0 hours/month, $340/month (16.1111 occurrences/mo x 30 min x 50% automatable = 4.0 h/mo x $85/h). These figures are observed in 4 mailboxes and are a floor, not the company's total cost. Threads stall on missing ISO finals, incomplete schedule sheets and unmatched deals [S1][S3][S11]. Reply gaps have a median of 2.3 h, but p90 is 742.5 h and 6 gaps exceed 48 h.
+This checklist exists because the West real-time desk's scheduling work shows repeated stalls. The archive shows 123 threads (131 messages) from 2000-03 to 2002-02, about 5.13 per month. Observed reply gaps have a median of 12.0 h and a p90 of 187.3 h, with 2 gaps over 48 h. The observed opportunity is 0.9 hours/month, or $77/month. These figures are what the archive directly shows, not the company's total cost. Typical stalls are missing instructions to dispatchers [S1], missing deal sheets [S2], and schedules that do not match between systems [S6].
 
-## Purpose
+## 1. Before the shift: deals and sheets
+- [ ] Confirm a deal sheet exists for every delivery day, including holiday spans. Catches: "We are currently missing the deal sheet for 12/30/01 to 01/01/02." [S2]
+- [ ] Confirm every schedule is included in the EPE schedule sheet. Catches: schedules missing from the sheet day after day. [S3]
+- [ ] Confirm each transaction is scheduled correctly when it is entered. Catches: "This transaction has not been scheduled correctly." [S13]
+- [ ] Confirm any ID-S (inter-scheduling-coordinator) trade needed for the weekend is entered, for example ST-WBOM to ST-CALI. Catches: "We are missing an ID-S from ST-WBOM to ST-CALI for Saturday." [S9]
 
-Run each shift the same way. Catch missing finals, schedules and deals early, and report variances the same day.
+## 2. Handoffs and instructions
+- [ ] Name who tells the dispatchers the details, and confirm they were told. Catches: "Steve was supposed to let the dispatchers know all the details." [S1]
+- [ ] Check that dispatch instructions arrived through ADR. If they did not, check the dispatched quantities. Catches: instructions not received through ADR and strange dispatched quantities. [S5]
+- [ ] Before a weekend, assign who handles cuts, especially imports into California. Catches: weekend cuts becoming "a nightmare". [S12]
+- [ ] Confirm the log-in card or access for each system works before the shift. Catches: an expired card that blocked log-in. [S11] Assumption: the desk has a named backup who can request access.
 
-## Scope
+## 3. Hourly: Enpower, CAPS and transmission
+- [ ] Compare Enpower and CAPS schedules for the hour. List each mismatch and who resolves it. Catches: Bloomberg deals that cannot be matched to Enpower deals. [S6]
+- [ ] Check that the transmission schedule shows the current hour's quantity, not an earlier one. Catches: "SRP transmission still showed the 75 mw schedule from HE 13." [S4]
+- [ ] Check position manager against the deals. Catches: "We are off in position manager at Mid Columbia because of Enron Canada." [S7]
+- [ ] Check that the hour-ahead final schedules were created and reports can run. Catches: HA finals failing with SQL errors, so reports could not run. [S8]
 
-Real-time and day-ahead schedule handling, deal entry in Enpower/CAPS, ISO and congestion settlement checks, position notices, hourly checkouts and daily reconciliation. Assumption: the shift follows the order below, because the facts do not give a fixed timetable.
+## 4. Corrections
+- [ ] When an import ID is wrong, send a correction that names the date and the ID. Example: "for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong." [S15]
+- [ ] Send a follow-up confirming the fix and its scope. Example: "ENRJ_CISO_8000 has been corrected for the whole day." [S14]
+- [ ] If no reply arrives within 12.0 h (the observed median gap), chase it. Escalate any item still open after 48 h, since 2 observed gaps ran longer. Assumption: the 12 h and 48 h chase points are desk choices, not policies shown in the sources.
 
-## Roles
+## 5. Transmission cost check
+- [ ] Release or flow any reserved transmission. Catches: "We have recently paid PACE $57,000 for transmission in May that we reserved but did not flow." [S10]
 
-- Real-time scheduler: owns steps 1 to 5. In the archive, bill.williams@enron.com sends most of this traffic (131 messages).
-- Settlements and Risk contacts: receive true-up and variance information (step 8) [S10].
-- ISO contacts (for example marketopshourahead@caiso.com): receive bid and award questions (step 6).
-- Assumption: backup coverage is assigned by the desk lead. The facts name no one.
-
-## Procedure
-
-1. Confirm the HA finals and DA finals were created. If the ISO download failed or finals were not created, tell the team and the ISO the same day [S1][S4].
-2. Check that HA final creation did not hit SQL errors. If it did, report it before reports are run, because reports cannot run without the finals [S15].
-3. Confirm every schedule is in the EPE schedule sheet. If any are missing, list which ones and chase them now [S3].
-4. Confirm a deal sheet exists for every day, including holiday and weekend spans. Request any missing sheet, for example 12/30/01 to 01/01/02 [S2].
-5. Enter deals in Enpower/CAPS. Match outside deals (for example Bloomberg) to Enpower. Send unmatched deals in a spreadsheet to the owner [S11].
-6. Check congestion awards against bids. If published prices do not match your bids, or the ISO cannot read your bids, send the ISO the specifics. Check the issue on your side too [S5][S6][S7].
-7. Check the flash for missing congestion revenue by hour, with MW and price. Raise any gap [S13].
-8. Reconcile positions daily. Compare position manager and the SAR for variances, and name the book and point, for example Mid Columbia or the West BOM Book [S12][S14].
-9. Send ISO true-up and variance amounts to Risk, and confirm Risk has all of them [S10].
-10. Check ADS. Name one person who is staying current on it for the shift [S8].
-11. After any flow problem, check counterparty disputes. Log them against the affected dates [S9].
-
-## Exceptions and escalation
-
-- No reply within 2.3 h (the observed median gap): follow up once. Assumption: the desk lead is the next escalation point.
-- No reply after 48 h: escalate. The archive shows 6 gaps over 48 h.
-- A problem lasting several days, such as the ISO bid-reading difficulty that ran for a week, goes to a named owner on day one [S6].
-- Many counterparty disputes at once (about 30 after the 20th and 21st) means a flow problem went unreported. Review steps 1 to 5 for those dates [S9].
-
-## Done-when
-
-- HA and DA finals exist for every day, and reports have run [S4][S15].
-- All schedules and deal sheets are present [S2][S3].
-- Outside deals match Enpower, and congestion revenue and awards agree with the flash and bids [S5][S11][S13].
-- Position variances are explained, and Risk has the true-up information [S10][S14].
+## Done when
+- [ ] Every mismatch from the hourly comparison has an owner or is resolved.
+- [ ] No open correction is older than the chase point above.
 
 ## Sources
-- [S1] williams-w3/inbox/102 "I was not able to download HA finals from the ISO and finals were not created."
+- [S1] williams-w3/inbox/103 "Steve was supposed to let the dispatchers know all the details."
 - [S2] williams-w3/inbox/122 "We are currently missing the deal sheet for 12/30/01 to 01/01/02."
 - [S3] williams-w3/inbox/52 "For yet another day we seem to be having problems including all the schedules in our EPE schedule sheet."
-- [S4] williams-w3/inbox/93 "Therefore, there were no DA or HA finals created for 1/27 or the 1/28."
-- [S5] williams-w3/sent_items/117 "Basically, we were awarded mw's on a congestion management schedule and the published prices did not match our bids."
-- [S6] williams-w3/sent_items/159 "The CISO is again having difficulties reading our bids. They have been working on this for a week."
-- [S7] williams-w3/sent_items/169 "I would like to figure this out as soon as possible so that we can fix any problems that might exist on our end."
-- [S8] williams-w3/sent_items/195 "Is anyone working on this - or staying up to date on ADS?"
-- [S9] williams-w3/sent_items/226 "We have already received approximately 30 disputes filed by various counterparties regarding deals that flowed on the 20th and 21st."
-- [S10] williams-w3/sent_items/266 "It looks as though the only ISO true-up information Risk received was regarding our July variance of $86,743."
-- [S11] williams-w3/sent_items/273 "Please find attached an excel spreadsheet of Bloomberg deals I can't seem to match up with our deals in Enpower."
-- [S12] williams-w3/sent_items/291 "We are off in position manager at Mid Columbia because of Enron Canada."
-- [S13] williams-w3/sent_items/302 "We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday."
-- [S14] williams-w3/sent_items/312 "We had a variance in the SAR for the West BOM Book on Friday night."
-- [S15] williams-w3/sent_items/37 "We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports."
+- [S4] williams-w3/sent_items/182 "SRP transmission still showed the 75 mw schedule from HE 13."
+- [S5] williams-w3/sent_items/234 "In addition to not getting the instructions through ADR, it looks to me like we are getting dispatched for some strange quantities."
+- [S6] williams-w3/sent_items/273 "Please find attached an excel spreadsheet of Bloomberg deals I can't seem to match up with our deals in Enpower."
+- [S7] williams-w3/sent_items/291 "We are off in position manager at Mid Columbia because of Enron Canada."
+- [S8] williams-w3/sent_items/37 "We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports."
+- [S9] williams-w3/sent_items/390 "We are missing an ID-S from ST-WBOM to ST-CALI for Saturday."
+- [S10] williams-w3/sent_items/395 "We have recently paid PACE $57,000 for transmission in May that we reserved but did not flow."
+- [S11] williams-w3/sent_items/469 "Unfortunately Brett's card appears to have expired this morning as we can no longer log in."
+- [S12] williams-w3/sent_items/61 "We are having a nightmare taking care of weekend cuts, particularly imports into California."
+- [S13] farmer-d/logistics/929 "This transaction has not been scheduled correctly."
+- [S14] williams-w3/inbox/125 "ENRJ_CISO_8000 has been corrected for the whole day."
+- [S15] williams-w3/inbox/126 "Please note that for Wednesday 01/02/02, Import ID ENRJ_CISO_8000 is wrong."

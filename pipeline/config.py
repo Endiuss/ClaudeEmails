@@ -62,6 +62,10 @@ MAX_DRAFT_ATTEMPTS = 2
 
 # --- metrics & money --------------------------------------------------------
 STALL_GAP_HOURS = 48
+# A reply gap is measured only from a message to a later reply (a "Re:" subject from another sender)
+# in the same thread, and only if it came within this many hours. Without these rules, recurring
+# mail that shares a subject ("Calpine Daily Gas Nomination") looks like a thread waiting for months.
+MAX_REPLY_GAP_HOURS = 30 * 24
 HOURLY_RATE_USD = Decimal("85")
 # Estimates. Minutes per occurrence and the automatable share are model judgment, so they are
 # constrained: the estimator may only pick values on these fixed scales, ESTIMATE_RUNS independent

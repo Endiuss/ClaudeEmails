@@ -3,18 +3,38 @@
   "schema_errors": [],
   "accepted": [
     {
-      "label": "deal ticket correction",
-      "label_key": "deal ticket correction",
+      "label": "settlement sheet revision",
+      "label_key": "settlement sheet revision",
       "signal": "instance",
       "note": "",
-      "quote": "Here is a preliminary list of what needs to be done to finish out the transactions for March, April and May.",
-      "message_id": "farmer-d/logistics/83",
-      "seen_in_message_id": "farmer-d/logistics/83",
+      "quote": "Spin was exercised for HE 9 and HE 10 at 08:35 and 09:35 respectively.",
+      "message_id": "williams-w3/sent_items/325",
+      "seen_in_message_id": "williams-w3/sent_items/325",
       "section": "own"
     },
     {
-      "label": "deal ticket correction",
-      "label_key": "deal ticket correction",
+      "label": "system access change request",
+      "label_key": "system access change request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I would like to restrict access to this directory.",
+      "message_id": "williams-w3/sent_items/323",
+      "seen_in_message_id": "williams-w3/sent_items/323",
+      "section": "own"
+    },
+    {
+      "label": "time survey allocation",
+      "label_key": "time survey allocation",
+      "signal": "rework",
+      "note": "",
+      "quote": "I noticed you both attributed hours to the ES002 Activity in the hours survey.",
+      "message_id": "farmer-d/logistics/84",
+      "seen_in_message_id": "farmer-d/logistics/84",
+      "section": "own"
+    },
+    {
+      "label": "deal correction rework",
+      "label_key": "deal correction rework",
       "signal": "rework",
       "note": "",
       "quote": "Julie zeroed this out, but O'Neal put it back.",
@@ -23,13 +43,43 @@
       "section": "own"
     },
     {
-      "label": "meter record change",
-      "label_key": "meter record change",
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
       "signal": "instance",
       "note": "",
-      "quote": "Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT.",
-      "message_id": "farmer-d/logistics/82",
-      "seen_in_message_id": "farmer-d/logistics/82",
+      "quote": "We recieved congestion relief revenue from the CAISO for Sunday and Monday, August 12th and 13th.",
+      "message_id": "williams-w3/sent_items/311",
+      "seen_in_message_id": "williams-w3/sent_items/311",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday.",
+      "message_id": "williams-w3/sent_items/302",
+      "seen_in_message_id": "williams-w3/sent_items/302",
+      "section": "own"
+    },
+    {
+      "label": "daily exposure tally",
+      "label_key": "daily exposure tally",
+      "signal": "instance",
+      "note": "",
+      "quote": "We tally up our exposure each day based on the California flash.",
+      "message_id": "williams-w3/sent_items/317",
+      "seen_in_message_id": "williams-w3/sent_items/317",
+      "section": "own"
+    },
+    {
+      "label": "enpower report variance fix",
+      "label_key": "enpower report variance fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "I have added deals to Enpower to flatten the report, these deals are only necessary for the sake of the report.",
+      "message_id": "williams-w3/sent_items/308",
+      "seen_in_message_id": "williams-w3/sent_items/308",
       "section": "own"
     },
     {
@@ -43,18 +93,8 @@
       "section": "own"
     },
     {
-      "label": "book variance investigation",
-      "label_key": "book variance investigation",
-      "signal": "stall",
-      "note": "",
-      "quote": "We had a variance in the SAR for the West BOM Book on Friday night.",
-      "message_id": "williams-w3/sent_items/312",
-      "seen_in_message_id": "williams-w3/sent_items/312",
-      "section": "quoted"
-    },
-    {
-      "label": "after the fact schedule correction",
-      "label_key": "after the fact schedule correction",
+      "label": "after the fact schedule adjustment",
+      "label_key": "after the fact schedule adjustment",
       "signal": "rework",
       "note": "",
       "quote": "I have changed enpower deal #727620 (SCL) to a zero for HE 1, and enpower deal #727622 (Avista) to 250 mws from 150 mws for HE 1.",
@@ -63,61 +103,21 @@
       "section": "own"
     },
     {
-      "label": "congestion revenue tracking",
-      "label_key": "congestion revenue tracking",
-      "signal": "stall",
-      "note": "",
-      "quote": "We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday.",
-      "message_id": "williams-w3/sent_items/302",
-      "seen_in_message_id": "williams-w3/sent_items/302",
-      "section": "own"
-    },
-    {
-      "label": "congestion revenue tracking",
-      "label_key": "congestion revenue tracking",
+      "label": "meter pipe code change",
+      "label_key": "meter pipe code change",
       "signal": "instance",
       "note": "",
-      "quote": "We tally up our exposure each day based on the California flash.",
-      "message_id": "williams-w3/sent_items/317",
-      "seen_in_message_id": "williams-w3/sent_items/317",
+      "quote": "Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT.",
+      "message_id": "farmer-d/logistics/82",
+      "seen_in_message_id": "farmer-d/logistics/82",
       "section": "own"
     },
     {
-      "label": "report variance flattening",
-      "label_key": "report variance flattening",
-      "signal": "manual_step",
-      "note": "",
-      "quote": "I have added deals to Enpower to flatten the report, these deals are only necessary for the sake of the report.",
-      "message_id": "williams-w3/sent_items/308",
-      "seen_in_message_id": "williams-w3/sent_items/308",
-      "section": "own"
-    },
-    {
-      "label": "enpower deal entry standard",
-      "label_key": "enpower deal entry standard",
+      "label": "swing volume data request",
+      "label_key": "swing volume data request",
       "signal": "instance",
       "note": "",
-      "quote": "All deals will be done under ST-Whourly.",
-      "message_id": "williams-w3/sent_items/275",
-      "seen_in_message_id": "williams-w3/sent_items/275",
-      "section": "own"
-    },
-    {
-      "label": "inc sheet maintenance",
-      "label_key": "inc sheet maintenance",
-      "signal": "instance",
-      "note": "",
-      "quote": "INC SHEETS MUST BE MAINTAINED, DEALS ENTERED AND ROUTED EACH HOUR",
-      "message_id": "williams-w3/sent_items/268",
-      "seen_in_message_id": "williams-w3/sent_items/268",
-      "section": "own"
-    },
-    {
-      "label": "swing volume reporting",
-      "label_key": "swing volume reporting",
-      "signal": "instance",
-      "note": "",
-      "quote": "Here are the swing volumes as you requested.",
+      "quote": "I appreciate your prompt attention to this matter. Here are the swing volumes as you requested.",
       "message_id": "farmer-d/logistics/79",
       "seen_in_message_id": "farmer-d/logistics/79",
       "section": "own"
@@ -125,7 +125,7 @@
     {
       "label": "volume discrepancy check",
       "label_key": "volume discrepancy check",
-      "signal": "rework",
+      "signal": "instance",
       "note": "",
       "quote": "On day 18, did you intentionally enter 50,000 days or was it a slip of the fingers?",
       "message_id": "farmer-d/logistics/78",
@@ -133,41 +133,11 @@
       "section": "own"
     },
     {
-      "label": "sitara deal correction request",
-      "label_key": "sitara deal correction request",
-      "signal": "rework",
-      "note": "",
-      "quote": "For June, I need a couple of things changed in Sitara:",
-      "message_id": "farmer-d/logistics/74",
-      "seen_in_message_id": "farmer-d/logistics/74",
-      "section": "own"
-    },
-    {
-      "label": "sitara deal correction request",
-      "label_key": "sitara deal correction request",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Please notify me when these changes have been made.",
-      "message_id": "farmer-d/logistics/74",
-      "seen_in_message_id": "farmer-d/logistics/74",
-      "section": "own"
-    },
-    {
-      "label": "sitara deal correction request",
-      "label_key": "sitara deal correction request",
-      "signal": "rework",
-      "note": "",
-      "quote": "The pricing on the base deal should also be based on GD.",
-      "message_id": "farmer-d/logistics/73",
-      "seen_in_message_id": "farmer-d/logistics/73",
-      "section": "quoted"
-    },
-    {
       "label": "volume discrepancy check",
       "label_key": "volume discrepancy check",
       "signal": "stall",
       "note": "",
-      "quote": "Daren Farmer called and said that on 4/30/2001, on HPL deal #108058, that there was around 20,000 MMBTU scheduled, but when it was actualized, it was actualized at 0.",
+      "quote": "Can you check into this and get back with Daren?",
       "message_id": "farmer-d/logistics/77",
       "seen_in_message_id": "farmer-d/logistics/77",
       "section": "own"
@@ -177,24 +147,34 @@
       "label_key": "volume contact routing",
       "signal": "handoff",
       "note": "",
-      "quote": "ENA Volume Management has assumed all of the volume duties associated with all Texas deals that are not specifically on Houston Pipe Line.",
+      "quote": "Since the volume on this ENA deal is on PGEV (EPGT Texas) Pipeline, the ENA Volume Management contact is Hakeem Ogunbunmi.",
       "message_id": "farmer-d/logistics/75",
       "seen_in_message_id": "farmer-d/logistics/75",
       "section": "own"
     },
     {
-      "label": "counterparty volume dispute",
-      "label_key": "counterparty volume dispute",
-      "signal": "stall",
+      "label": "sitara price correction",
+      "label_key": "sitara price correction",
+      "signal": "handoff",
       "note": "",
-      "quote": "Conoco is saying that we did not buy that gas from them.",
-      "message_id": "farmer-d/logistics/70",
-      "seen_in_message_id": "farmer-d/logistics/70",
+      "quote": "I'll wait to see how these changes come across. Please notify me when these changes have been made.",
+      "message_id": "farmer-d/logistics/74",
+      "seen_in_message_id": "farmer-d/logistics/74",
       "section": "own"
     },
     {
-      "label": "missing deal lookup",
-      "label_key": "missing deal lookup",
+      "label": "volume correction",
+      "label_key": "volume correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "The volume of 50,000 for deal 819594 was a mistake.",
+      "message_id": "farmer-d/logistics/74",
+      "seen_in_message_id": "farmer-d/logistics/74",
+      "section": "quoted"
+    },
+    {
+      "label": "deal lookup request",
+      "label_key": "deal lookup request",
       "signal": "stall",
       "note": "",
       "quote": "We are not able to find out July deal for TGLO in the system.",
@@ -203,11 +183,31 @@
       "section": "own"
     },
     {
-      "label": "month end close schedule",
-      "label_key": "month end close schedule",
+      "label": "invoice deal verification",
+      "label_key": "invoice deal verification",
+      "signal": "stall",
+      "note": "",
+      "quote": "ENA was invoiced by Coral Energy for two deals on Tejas for June 2001 that I do not see in the system.",
+      "message_id": "farmer-d/logistics/67",
+      "seen_in_message_id": "farmer-d/logistics/67",
+      "section": "own"
+    },
+    {
+      "label": "purchase deal verification",
+      "label_key": "purchase deal verification",
+      "signal": "stall",
+      "note": "",
+      "quote": "I think I will try to have Conoco send our money back until we can determine who we bought the gas from.",
+      "message_id": "farmer-d/logistics/69",
+      "seen_in_message_id": "farmer-d/logistics/69",
+      "section": "own"
+    },
+    {
+      "label": "month end close reports",
+      "label_key": "month end close reports",
       "signal": "instance",
       "note": "",
-      "quote": "after Friday, August 31st at 6PM there can be no changes (i.e. re-nominate, re-track, re-balance, bridge back to Sitara etc.) made to August production until Wednesday morning, September 5th.",
+      "quote": "At 6PM Friday (or before if you are ready) I will be by to pick up the reports and exceptions dialogue.",
       "message_id": "farmer-d/logistics/68",
       "seen_in_message_id": "farmer-d/logistics/68",
       "section": "own"
@@ -217,30 +217,90 @@
       "label_key": "system downtime scheduling",
       "signal": "instance",
       "note": "",
-      "quote": "It looks like we have a consensus on down time for Unify Gas Production on Saturday.",
+      "quote": "We will be bringing the server down at 6pm.",
       "message_id": "farmer-d/logistics/76",
       "seen_in_message_id": "farmer-d/logistics/76",
       "section": "quoted"
     },
     {
-      "label": "hours survey allocation",
-      "label_key": "hours survey allocation",
-      "signal": "rework",
+      "label": "schedule change notice",
+      "label_key": "schedule change notice",
+      "signal": "instance",
       "note": "",
-      "quote": "I noticed you both attributed hours to the ES002 Activity in the hours survey.",
-      "message_id": "farmer-d/logistics/84",
-      "seen_in_message_id": "farmer-d/logistics/84",
+      "quote": "There will be a 100 mw schedule delivered at COB to NCPA going on NCPA rights into NP-15.",
+      "message_id": "williams-w3/sent_items/296",
+      "seen_in_message_id": "williams-w3/sent_items/296",
       "section": "own"
     },
     {
-      "label": "iso true-up variance tracking",
-      "label_key": "iso true-up variance tracking",
+      "label": "congestion charge allocation",
+      "label_key": "congestion charge allocation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Per our discussion, please allocate all Hour-Ahead Congestion charges or revenues to the ECTRT group.",
+      "message_id": "williams-w3/sent_items/270",
+      "seen_in_message_id": "williams-w3/sent_items/270",
+      "section": "own"
+    },
+    {
+      "label": "real-time shortfall notice",
+      "label_key": "real-time shortfall notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short for HE 21 through HE 23 at Malin.",
+      "message_id": "williams-w3/sent_items/267",
+      "seen_in_message_id": "williams-w3/sent_items/267",
+      "section": "own"
+    },
+    {
+      "label": "inc sheet maintenance",
+      "label_key": "inc sheet maintenance",
+      "signal": "instance",
+      "note": "",
+      "quote": "The hours and volumes are in the inc sheet.",
+      "message_id": "williams-w3/sent_items/300",
+      "seen_in_message_id": "williams-w3/sent_items/300",
+      "section": "own"
+    },
+    {
+      "label": "inc sheet maintenance",
+      "label_key": "inc sheet maintenance",
+      "signal": "instance",
+      "note": "",
+      "quote": "A \"skeleton\" of an inc sheet should be developed as soon as possible each day.",
+      "message_id": "williams-w3/sent_items/275",
+      "seen_in_message_id": "williams-w3/sent_items/275",
+      "section": "own"
+    },
+    {
+      "label": "iso true up variance",
+      "label_key": "iso true up variance",
       "signal": "stall",
       "note": "",
-      "quote": "It looks as though the only ISO true-up information Risk received was regarding our July variance of $86,743.",
+      "quote": "This does not take into account the August variances totalling approx. $42,000 in revenue we did not receive throughout the month.",
       "message_id": "williams-w3/sent_items/266",
       "seen_in_message_id": "williams-w3/sent_items/266",
       "section": "quoted"
+    },
+    {
+      "label": "imbalance dispute resolution",
+      "label_key": "imbalance dispute resolution",
+      "signal": "stall",
+      "note": "",
+      "quote": "As we have been back and forth for 5 months now, there has to be a decision made on the Montana Imbalance piece for March 2001.",
+      "message_id": "williams-w3/sent_items/276",
+      "seen_in_message_id": "williams-w3/sent_items/276",
+      "section": "quoted"
+    },
+    {
+      "label": "book annuity adjustment",
+      "label_key": "book annuity adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Revenue was moved from ST-NW to ST-Whourly for 70/30 split between LP and ST-Whourly.",
+      "message_id": "williams-w3/sent_items/271",
+      "seen_in_message_id": "williams-w3/sent_items/271",
+      "section": "own"
     },
     {
       "label": "broker deal matching",
@@ -253,48 +313,28 @@
       "section": "quoted"
     },
     {
-      "label": "congestion charge allocation",
-      "label_key": "congestion charge allocation",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Per our discussion, please allocate all Hour-Ahead Congestion charges or revenues to the ECTRT group.",
-      "message_id": "williams-w3/sent_items/270",
-      "seen_in_message_id": "williams-w3/sent_items/270",
-      "section": "own"
-    },
-    {
-      "label": "annuity profit share booking",
-      "label_key": "annuity profit share booking",
+      "label": "deal entry standards",
+      "label_key": "deal entry standards",
       "signal": "instance",
       "note": "",
-      "quote": "There are several annuities related to the profit sharing of this deal.",
-      "message_id": "williams-w3/sent_items/272",
-      "seen_in_message_id": "williams-w3/sent_items/272",
-      "section": "own"
-    },
-    {
-      "label": "imbalance dispute resolution",
-      "label_key": "imbalance dispute resolution",
-      "signal": "stall",
-      "note": "",
-      "quote": "If I don't hear from you by tomorrow morning, I'll adjust our system according to MPC's numbers until I do.",
-      "message_id": "williams-w3/sent_items/276",
-      "seen_in_message_id": "williams-w3/sent_items/276",
+      "quote": "Specify EPEC as the group when entering deals for El Paso.",
+      "message_id": "williams-w3/sent_items/304",
+      "seen_in_message_id": "williams-w3/sent_items/304",
       "section": "quoted"
     },
     {
-      "label": "tape request verification",
-      "label_key": "tape request verification",
+      "label": "deal tape verification",
+      "label_key": "deal tape verification",
       "signal": "instance",
       "note": "",
-      "quote": "I have filled out tape requests for these 6.",
-      "message_id": "williams-w3/sent_items/276",
-      "seen_in_message_id": "williams-w3/sent_items/276",
+      "quote": "In an effort to curb El Paso settlements issues, I've requested several sets of tapes over the past few days.",
+      "message_id": "williams-w3/sent_items/278",
+      "seen_in_message_id": "williams-w3/sent_items/278",
       "section": "quoted"
     },
     {
-      "label": "deal confirmation recheck",
-      "label_key": "deal confirmation recheck",
+      "label": "deal confirmation check",
+      "label_key": "deal confirmation check",
       "signal": "instance",
       "note": "",
       "quote": "Because mistakes are almost inevitable in a job as abstruse as yours, re-confirming deals just after making them is a valuable habit to form.",
@@ -303,9 +343,19 @@
       "section": "quoted"
     },
     {
-      "label": "el paso dispatch rule",
-      "label_key": "el paso dispatch rule",
-      "signal": "rework",
+      "label": "el paso checkout reconciliation",
+      "label_key": "el paso checkout reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Marketing for EPE, making appropriate choices with regards to the units, checking out with dispatchers on time, and reconciling the CARP are basic expectations for this position and MUST be met.",
+      "message_id": "williams-w3/sent_items/289",
+      "seen_in_message_id": "williams-w3/sent_items/289",
+      "section": "own"
+    },
+    {
+      "label": "el paso dispatch instruction",
+      "label_key": "el paso dispatch instruction",
+      "signal": "instance",
       "note": "",
       "quote": "DO NOT SELL BELOW $15 FOR EL PASO WITHOUT RAMPING DOWN FOUR CORNERS!",
       "message_id": "williams-w3/sent_items/298",
@@ -313,24 +363,14 @@
       "section": "own"
     },
     {
-      "label": "el paso model reconciliation",
-      "label_key": "el paso model reconciliation",
-      "signal": "instance",
+      "label": "generation waiver notification",
+      "label_key": "generation waiver notification",
+      "signal": "handoff",
       "note": "",
-      "quote": "Our checkout with Kathy and the Settlements group took approximately five minutes, as opposed to the five days we spent sorting it out last month.",
-      "message_id": "williams-w3/sent_items/315",
-      "seen_in_message_id": "williams-w3/sent_items/315",
-      "section": "quoted"
-    },
-    {
-      "label": "el paso model reconciliation",
-      "label_key": "el paso model reconciliation",
-      "signal": "instance",
-      "note": "",
-      "quote": "El Paso model must tie out with CARP when trading day is done.",
-      "message_id": "williams-w3/sent_items/304",
-      "seen_in_message_id": "williams-w3/sent_items/304",
-      "section": "quoted"
+      "quote": "When we are notified by the CAISO Generation desk regarding a \"waiver\" for an Enron managed unit in California, we should notify the services desk if it is during the day, and should email the services desk (and me) if it is after normal work hours.",
+      "message_id": "williams-w3/sent_items/262",
+      "seen_in_message_id": "williams-w3/sent_items/262",
+      "section": "own"
     },
     {
       "label": "monthly roster verification",
@@ -343,71 +383,71 @@
       "section": "quoted"
     },
     {
-      "label": "short position notice",
-      "label_key": "short position notice",
-      "signal": "instance",
-      "note": "",
-      "quote": "We are short 25 mws in SP15 at $43 for Tuesday.",
-      "message_id": "williams-w3/sent_items/310",
-      "seen_in_message_id": "williams-w3/sent_items/310",
-      "section": "own"
-    },
-    {
-      "label": "hour ahead schedule submission",
-      "label_key": "hour ahead schedule submission",
-      "signal": "instance",
-      "note": "",
-      "quote": "Phil Platter will be scheduling the purchase from NCPA in CAPS and submitting an HA 24 schedule.",
-      "message_id": "williams-w3/sent_items/296",
-      "seen_in_message_id": "williams-w3/sent_items/296",
-      "section": "own"
-    },
-    {
-      "label": "generation waiver notification",
-      "label_key": "generation waiver notification",
-      "signal": "instance",
-      "note": "",
-      "quote": "we should notify the services desk if it is during the day, and should email the services desk (and me) if it is after normal work hours.",
-      "message_id": "williams-w3/sent_items/262",
-      "seen_in_message_id": "williams-w3/sent_items/262",
-      "section": "own"
-    },
-    {
-      "label": "settlement revised sheet",
-      "label_key": "settlement revised sheet",
-      "signal": "instance",
-      "note": "",
-      "quote": "Spin was exercised for HE 9 and HE 10 at 08:35 and 09:35 respectively.",
-      "message_id": "williams-w3/sent_items/325",
-      "seen_in_message_id": "williams-w3/sent_items/325",
-      "section": "own"
-    },
-    {
       "label": "pipeline nomination change",
       "label_key": "pipeline nomination change",
       "signal": "instance",
-      "note": "",
-      "quote": "Please find attached the estimated nomination for gas flow beginning Saturday, August 25, 2001, and until further notice.",
-      "message_id": "giron-d/inbox/211",
-      "seen_in_message_id": "giron-d/inbox/211",
-      "section": "quoted"
-    },
-    {
-      "label": "pipeline nomination change",
-      "label_key": "pipeline nomination change",
-      "signal": "handoff",
       "note": "",
       "quote": "Please confirm the receipt of this nom change.",
       "message_id": "giron-d/inbox/211",
       "seen_in_message_id": "giron-d/inbox/211",
       "section": "quoted"
+    },
+    {
+      "label": "system change notice",
+      "label_key": "system change notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "The RUNM application will be changed in the near future.",
+      "message_id": "giron-d/inbox/210",
+      "seen_in_message_id": "giron-d/inbox/210",
+      "section": "own"
+    },
+    {
+      "label": "pre-send review",
+      "label_key": "pre-send review",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Because we're under close watch by El Paso, would you mind looking over this e-mail to Kathy before I send it out?",
+      "message_id": "williams-w3/sent_items/280",
+      "seen_in_message_id": "williams-w3/sent_items/280",
+      "section": "quoted"
+    },
+    {
+      "label": "system access change request",
+      "label_key": "system access change request",
+      "signal": "instance",
+      "note": "",
+      "quote": "How do I get David removed from schedule crawler?",
+      "message_id": "williams-w3/sent_items/281",
+      "seen_in_message_id": "williams-w3/sent_items/281",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "This should be at total revenue of $22,269.00.",
+      "message_id": "williams-w3/sent_items/322",
+      "seen_in_message_id": "williams-w3/sent_items/322",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reconciliation",
+      "label_key": "congestion revenue reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "As indicated, we got that exact amount in the flash today.",
+      "message_id": "williams-w3/sent_items/321",
+      "seen_in_message_id": "williams-w3/sent_items/321",
+      "section": "quoted"
     }
   ],
   "rejected": [],
-  "total": 40,
+  "total": 44,
   "failure_rate": 0.0,
   "needs_retry": false,
   "rejected_total": 0,
-  "extract_sha": "7aab3865e71349a14271b7abd7499be160621bb606910c89908298540950d7c7",
+  "extract_sha": "c9495025dca7e44ec41a1bb8aaec3d1b60013c67e82e928f1051c671dafca2de",
   "attempts": 1
 }

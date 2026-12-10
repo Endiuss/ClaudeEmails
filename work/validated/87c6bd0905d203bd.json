@@ -3,14 +3,24 @@
   "schema_errors": [],
   "accepted": [
     {
-      "label": "deal ticket setup",
-      "label_key": "deal ticket setup",
+      "label": "real time scheduling guidance",
+      "label_key": "real time scheduling guidance",
       "signal": "instance",
       "note": "",
-      "quote": "Do we need to execute a seperate deal ticket for the origination deduct?",
-      "message_id": "farmer-d/logistics/34",
-      "seen_in_message_id": "farmer-d/logistics/34",
-      "section": "quoted"
+      "quote": "We should be using congestion wheels as hedges.",
+      "message_id": "williams-w3/sent_items/138",
+      "seen_in_message_id": "williams-w3/sent_items/138",
+      "section": "own"
+    },
+    {
+      "label": "deal entry booking rule",
+      "label_key": "deal entry booking rule",
+      "signal": "instance",
+      "note": "",
+      "quote": "These deals should be scheduled in MST on the deal scheduling portion of Enpower as well.",
+      "message_id": "williams-w3/sent_items/137",
+      "seen_in_message_id": "williams-w3/sent_items/137",
+      "section": "own"
     },
     {
       "label": "monthly budget variance report",
@@ -23,8 +33,18 @@
       "section": "own"
     },
     {
-      "label": "deal lookup request",
-      "label_key": "deal lookup request",
+      "label": "volume discrepancy investigation",
+      "label_key": "volume discrepancy investigation",
+      "signal": "instance",
+      "note": "",
+      "quote": "it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted.",
+      "message_id": "farmer-d/logistics/34",
+      "seen_in_message_id": "farmer-d/logistics/34",
+      "section": "quoted"
+    },
+    {
+      "label": "deal and path lookup request",
+      "label_key": "deal and path lookup request",
       "signal": "stall",
       "note": "",
       "quote": "I can follow the ENA deals in path Manager, but I am having a hard time with the HPLC deals.",
@@ -33,93 +53,33 @@
       "section": "own"
     },
     {
-      "label": "deal lookup request",
-      "label_key": "deal lookup request",
-      "signal": "manual_step",
+      "label": "unpaid supplier invoice",
+      "label_key": "unpaid supplier invoice",
+      "signal": "stall",
       "note": "",
-      "quote": "I did not see a deal in Unify, so I went to POPS to find the meter.",
+      "quote": "I received an invoice from Four Square Gas Company today for May 2001 gas that was never paid.",
       "message_id": "farmer-d/logistics/29",
       "seen_in_message_id": "farmer-d/logistics/29",
       "section": "own"
     },
     {
-      "label": "deal correction request",
-      "label_key": "deal correction request",
+      "label": "deal entry correction",
+      "label_key": "deal entry correction",
       "signal": "instance",
       "note": "",
-      "quote": "Please set up a valid deal for March 2000 just like either one of these deals",
+      "quote": "Please set up a valid deal for March 2000 just like either one of these deals whereby HPL is buying gas from ENA on Tejas at the same points.",
       "message_id": "farmer-d/logistics/33",
       "seen_in_message_id": "farmer-d/logistics/33",
       "section": "own"
     },
     {
-      "label": "deal correction request",
-      "label_key": "deal correction request",
+      "label": "deal entry correction",
+      "label_key": "deal entry correction",
       "signal": "rework",
       "note": "",
-      "quote": "it needs to be Brokered instead of Service as Tejas does not show any transport.",
+      "quote": "Yes, the gas on Deal 210722 is going to Reliant, however, it needs to be Brokered instead of Service as Tejas does not show any transport.",
       "message_id": "farmer-d/logistics/31",
       "seen_in_message_id": "farmer-d/logistics/31",
-      "section": "own"
-    },
-    {
-      "label": "deal backdating request",
-      "label_key": "deal backdating request",
-      "signal": "instance",
-      "note": "",
-      "quote": "The meters are on the deals for 1/1/2001 through 5/31/01, but I need to book ua4 back to 6/1/99?",
-      "message_id": "farmer-d/logistics/22",
-      "seen_in_message_id": "farmer-d/logistics/22",
-      "section": "own"
-    },
-    {
-      "label": "imbalance manual entry",
-      "label_key": "imbalance manual entry",
-      "signal": "manual_step",
-      "note": "",
-      "quote": "Because the payback was done for October 2001, we can't do it in POPS so we will have to make manual entries to clear the imbalance from the books",
-      "message_id": "farmer-d/logistics/21",
-      "seen_in_message_id": "farmer-d/logistics/21",
-      "section": "own"
-    },
-    {
-      "label": "weekend system outage schedule",
-      "label_key": "weekend system outage schedule",
-      "signal": "instance",
-      "note": "",
-      "quote": "Purpose: Scheduled @ 2 week interval on 1st and the 3rd Friday of each month.",
-      "message_id": "farmer-d/logistics/25",
-      "seen_in_message_id": "farmer-d/logistics/25",
-      "section": "own"
-    },
-    {
-      "label": "business continuity desk coverage",
-      "label_key": "business continuity desk coverage",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please make sure you have the desk covered for this weekend by getting them to test their spot if they need to do business from the building.",
-      "message_id": "farmer-d/logistics/24",
-      "seen_in_message_id": "farmer-d/logistics/24",
-      "section": "own"
-    },
-    {
-      "label": "pipeline nomination access survey",
-      "label_key": "pipeline nomination access survey",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please ask your schedulers to e-mail me which pipelines still maintain the ability to do Nominations via a dial up connection to their EBB (modem and a phone line).",
-      "message_id": "farmer-d/logistics/20",
-      "seen_in_message_id": "farmer-d/logistics/20",
-      "section": "own"
-    },
-    {
-      "label": "data request between teams",
-      "label_key": "data request between teams",
-      "signal": "stall",
-      "note": "",
-      "quote": "Have you had a chance to complete the Texas logistics information for the PowerPoint presentation?",
-      "message_id": "farmer-d/logistics/27",
-      "seen_in_message_id": "farmer-d/logistics/27",
       "section": "own"
     },
     {
@@ -137,35 +97,25 @@
       "label_key": "prior month adjustment review",
       "signal": "handoff",
       "note": "",
-      "quote": "I will certainly go over these PMAs when I receive the document from Risk.",
+      "quote": "I will, as usual, review each charge and determine its validity before anything hits these books.",
       "message_id": "williams-w3/sent_items/134",
       "seen_in_message_id": "williams-w3/sent_items/134",
       "section": "quoted"
     },
     {
-      "label": "reconciliation entry",
-      "label_key": "reconciliation entry",
-      "signal": "manual_step",
+      "label": "deal annuity reconciliation",
+      "label_key": "deal annuity reconciliation",
+      "signal": "instance",
       "note": "",
-      "quote": "I have entered the following annuities to reconcile El Paso records and Enpower for 2000.",
+      "quote": "All annuities are retroactively scheduled to liquidate on the first hour of the first day of the month they are intended to reconcile.",
       "message_id": "williams-w3/sent_items/133",
       "seen_in_message_id": "williams-w3/sent_items/133",
       "section": "quoted"
     },
     {
-      "label": "daily data mail-out",
-      "label_key": "daily data mail-out",
-      "signal": "instance",
-      "note": "",
-      "quote": "If you would like to add EES Hourly data into your daily mail-out",
-      "message_id": "williams-w3/sent_items/132",
-      "seen_in_message_id": "williams-w3/sent_items/132",
-      "section": "quoted"
-    },
-    {
       "label": "counterparty dispute handling",
       "label_key": "counterparty dispute handling",
-      "signal": "handoff",
+      "signal": "instance",
       "note": "",
       "quote": "I need you to send emails regarding our disputes to myself and Kate Symes.",
       "message_id": "williams-w3/sent_items/131",
@@ -173,8 +123,8 @@
       "section": "own"
     },
     {
-      "label": "schedule import to system",
-      "label_key": "schedule import to system",
+      "label": "schedule import to new system",
+      "label_key": "schedule import to new system",
       "signal": "instance",
       "note": "",
       "quote": "I was able to import all of the Palo Verde Heavy Load schedules into Path Confrimation!",
@@ -183,18 +133,8 @@
       "section": "quoted"
     },
     {
-      "label": "system issue blocking report",
-      "label_key": "system issue blocking report",
-      "signal": "stall",
-      "note": "",
-      "quote": "There are still some issues with running the build route report, but they are being worked on now.",
-      "message_id": "williams-w3/sent_items/128",
-      "seen_in_message_id": "williams-w3/sent_items/128",
-      "section": "quoted"
-    },
-    {
-      "label": "outage notification to traders",
-      "label_key": "outage notification to traders",
+      "label": "outage status notification",
+      "label_key": "outage status notification",
       "signal": "instance",
       "note": "",
       "quote": "Please use the fundies website to send out a message confirming it to Traders and RT.",
@@ -203,11 +143,51 @@
       "section": "own"
     },
     {
-      "label": "system access list request",
-      "label_key": "system access list request",
+      "label": "imbalance swap booking",
+      "label_key": "imbalance swap booking",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Then we need to give Services the swap deal # and the price.",
+      "message_id": "williams-w3/sent_items/126",
+      "seen_in_message_id": "williams-w3/sent_items/126",
+      "section": "own"
+    },
+    {
+      "label": "data request for presentation",
+      "label_key": "data request for presentation",
+      "signal": "stall",
+      "note": "",
+      "quote": "I need this info. ASAP so that I can send the presentation to all of the Logistics managers.",
+      "message_id": "farmer-d/logistics/27",
+      "seen_in_message_id": "farmer-d/logistics/27",
+      "section": "own"
+    },
+    {
+      "label": "counterparty trading block",
+      "label_key": "counterparty trading block",
       "signal": "instance",
       "note": "",
-      "quote": "Please send me a list of the real time traders who will be using FSP.",
+      "quote": "Do not sell to them, do not buy from them.",
+      "message_id": "williams-w3/sent_items/124",
+      "seen_in_message_id": "williams-w3/sent_items/124",
+      "section": "own"
+    },
+    {
+      "label": "position data reconciliation",
+      "label_key": "position data reconciliation",
+      "signal": "rework",
+      "note": "",
+      "quote": "so it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower.",
+      "message_id": "williams-w3/sent_items/120",
+      "seen_in_message_id": "williams-w3/sent_items/120",
+      "section": "quoted"
+    },
+    {
+      "label": "system access for traders",
+      "label_key": "system access for traders",
+      "signal": "stall",
+      "note": "",
+      "quote": "We have found that people who started after our last attempted roll-out (like Serena), had access problems to the FSP applications.",
       "message_id": "williams-w3/sent_items/119",
       "seen_in_message_id": "williams-w3/sent_items/119",
       "section": "quoted"
@@ -215,7 +195,7 @@
     {
       "label": "schedule submission price mismatch",
       "label_key": "schedule submission price mismatch",
-      "signal": "stall",
+      "signal": "rework",
       "note": "",
       "quote": "Basically, we were awarded mw's on a congestion management schedule and the published prices did not match our bids.",
       "message_id": "williams-w3/sent_items/117",
@@ -223,9 +203,9 @@
       "section": "own"
     },
     {
-      "label": "enpower deal entry",
-      "label_key": "enpower deal entry",
-      "signal": "instance",
+      "label": "deal entry correction",
+      "label_key": "deal entry correction",
+      "signal": "rework",
       "note": "",
       "quote": "The deal is built in Caps but not in enpower.",
       "message_id": "williams-w3/sent_items/112",
@@ -233,8 +213,28 @@
       "section": "quoted"
     },
     {
-      "label": "caps schedule entry",
-      "label_key": "caps schedule entry",
+      "label": "deal entry correction",
+      "label_key": "deal entry correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "The meters are on the deals for 1/1/2001 through 5/31/01, but I need to book ua4 back to 6/1/99?",
+      "message_id": "farmer-d/logistics/22",
+      "seen_in_message_id": "farmer-d/logistics/22",
+      "section": "own"
+    },
+    {
+      "label": "imbalance manual entry",
+      "label_key": "imbalance manual entry",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Because the payback was done for October 2001, we can't do it in POPS so we will have to make manual entries to clear the imbalance from the books and show the sale from HPL to ENA.",
+      "message_id": "farmer-d/logistics/21",
+      "seen_in_message_id": "farmer-d/logistics/21",
+      "section": "own"
+    },
+    {
+      "label": "reconciliation report run",
+      "label_key": "reconciliation report run",
       "signal": "instance",
       "note": "",
       "quote": "We will return to running the Enpower to CAPS report as usual.",
@@ -243,68 +243,18 @@
       "section": "own"
     },
     {
-      "label": "caps schedule entry",
-      "label_key": "caps schedule entry",
-      "signal": "instance",
+      "label": "invoice underpayment follow-up",
+      "label_key": "invoice underpayment follow-up",
+      "signal": "stall",
       "note": "",
-      "quote": "I have entered the schedule in CAPS and it should be good to go.",
-      "message_id": "williams-w3/sent_items/101",
-      "seen_in_message_id": "williams-w3/sent_items/101",
+      "quote": "This past due amount is getting old and it needs to be resolved?",
+      "message_id": "lokay-m/inbox/42",
+      "seen_in_message_id": "lokay-m/inbox/42",
       "section": "own"
     },
     {
-      "label": "congestion hedge scheduling",
-      "label_key": "congestion hedge scheduling",
-      "signal": "instance",
-      "note": "",
-      "quote": "We should be using congestion wheels as hedges.",
-      "message_id": "williams-w3/sent_items/138",
-      "seen_in_message_id": "williams-w3/sent_items/138",
-      "section": "own"
-    },
-    {
-      "label": "deal booking convention",
-      "label_key": "deal booking convention",
-      "signal": "instance",
-      "note": "",
-      "quote": "These deals should be scheduled in MST on the deal scheduling portion of Enpower as well.",
-      "message_id": "williams-w3/sent_items/137",
-      "seen_in_message_id": "williams-w3/sent_items/137",
-      "section": "own"
-    },
-    {
-      "label": "position deal number reconciliation",
-      "label_key": "position deal number reconciliation",
-      "signal": "rework",
-      "note": "",
-      "quote": "it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower.",
-      "message_id": "williams-w3/sent_items/120",
-      "seen_in_message_id": "williams-w3/sent_items/120",
-      "section": "quoted"
-    },
-    {
-      "label": "e-tag submission compliance",
-      "label_key": "e-tag submission compliance",
-      "signal": "instance",
-      "note": "",
-      "quote": "Everything must be tagged both light load and heavy load.",
-      "message_id": "williams-w3/sent_items/100",
-      "seen_in_message_id": "williams-w3/sent_items/100",
-      "section": "own"
-    },
-    {
-      "label": "invoice approval write up",
-      "label_key": "invoice approval write up",
-      "signal": "handoff",
-      "note": "",
-      "quote": "When you do the write up for Sally, put down that the invoice approval piece is handled and leave it off the list.",
-      "message_id": "giron-d/inbox/481",
-      "seen_in_message_id": "giron-d/inbox/481",
-      "section": "own"
-    },
-    {
-      "label": "data request between teams",
-      "label_key": "data request between teams",
+      "label": "market data request",
+      "label_key": "market data request",
       "signal": "instance",
       "note": "",
       "quote": "Periodically, I need some help in data gathering for analysis.",
@@ -313,31 +263,71 @@
       "section": "own"
     },
     {
+      "label": "scheduled system outage notice",
+      "label_key": "scheduled system outage notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "Purpose: Scheduled @ 2 week interval on 1st and the 3rd Friday of each month.",
+      "message_id": "farmer-d/logistics/25",
+      "seen_in_message_id": "farmer-d/logistics/25",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination access check",
+      "label_key": "pipeline nomination access check",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please ask your schedulers to e-mail me which pipelines still maintain the ability to do Nominations via a dial up connection to their EBB (modem and a phone line).",
+      "message_id": "farmer-d/logistics/20",
+      "seen_in_message_id": "farmer-d/logistics/20",
+      "section": "own"
+    },
+    {
+      "label": "e-tag submission compliance",
+      "label_key": "e-tag submission compliance",
+      "signal": "instance",
+      "note": "",
+      "quote": "We just need to make sure we submit tags for every transaction whether is on time or late.",
+      "message_id": "williams-w3/sent_items/100",
+      "seen_in_message_id": "williams-w3/sent_items/100",
+      "section": "quoted"
+    },
+    {
+      "label": "deal and schedule booking",
+      "label_key": "deal and schedule booking",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have entered the schedule in CAPS and it should be good to go.",
+      "message_id": "williams-w3/sent_items/101",
+      "seen_in_message_id": "williams-w3/sent_items/101",
+      "section": "own"
+    },
+    {
+      "label": "origination fee deduction handling",
+      "label_key": "origination fee deduction handling",
+      "signal": "handoff",
+      "note": "",
+      "quote": "We will handle this via the OA process, where I'm working with the OA group that will allow us a bucket of income or loss",
+      "message_id": "farmer-d/logistics/28",
+      "seen_in_message_id": "farmer-d/logistics/28",
+      "section": "own"
+    },
+    {
       "label": "customer list consolidation",
       "label_key": "customer list consolidation",
       "signal": "instance",
       "note": "",
-      "quote": "I would like each of you to forward your \"working\" customer list to Lindsay.",
+      "quote": "Lindsay will then begin to build a list like that attached for the Central group.",
       "message_id": "giron-d/inbox/373",
       "seen_in_message_id": "giron-d/inbox/373",
-      "section": "own"
-    },
-    {
-      "label": "invoice payment followup",
-      "label_key": "invoice payment followup",
-      "signal": "stall",
-      "note": "",
-      "quote": "This past due amount is getting old and it needs to be resolved?",
-      "message_id": "lokay-m/inbox/42",
-      "seen_in_message_id": "lokay-m/inbox/42",
       "section": "own"
     }
   ],
   "rejected": [],
-  "total": 33,
+  "total": 32,
   "failure_rate": 0.0,
   "needs_retry": false,
   "rejected_total": 0,
-  "extract_sha": "18e6b368dc6cc66ed1504c6c2647855ce0aaf89af63ab7302d8270c425414e18",
+  "extract_sha": "b94ca5baae438cebe1dc907530bcadce23c2ef360a527c47001b1d9a5b0d23d8",
   "attempts": 1
 }

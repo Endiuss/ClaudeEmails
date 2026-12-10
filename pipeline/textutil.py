@@ -37,6 +37,12 @@ def split_own_quoted(body: str) -> tuple[str, str]:
 
 
 _SUBJECT_PREFIX = re.compile(r"^\s*(?:(?:re|fw|fwd)\s*(?:\[\d+\])?\s*:\s*)+", re.I)
+_REPLY_PREFIX = re.compile(r"^\s*(?:(?:fw|fwd)\s*(?:\[\d+\])?\s*:\s*)*re\s*(?:\[\d+\])?\s*:", re.I)
+
+
+def is_reply_subject(subject: str) -> bool:
+    """True for "Re: ..." (also behind forward prefixes, e.g. "FW: RE: ..."); False for new mail and plain forwards."""
+    return bool(_REPLY_PREFIX.match(subject or ""))
 
 
 def normalize_subject(subject: str) -> str:

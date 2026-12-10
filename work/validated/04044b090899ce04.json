@@ -7,24 +7,24 @@
       "label_key": "missing deal lookup",
       "signal": "instance",
       "note": "",
-      "quote": "Can you assist me in finding out if there was a sale to D&H in 05/01, and if so, what is the deal number and where is sales draft?",
+      "quote": "Per my e-mail to Julie and her reply (see below), Can you help me with this?",
       "message_id": "farmer-d/logistics/117",
       "seen_in_message_id": "farmer-d/logistics/117",
-      "section": "quoted"
+      "section": "own"
     },
     {
-      "label": "contract extension request",
-      "label_key": "contract extension request",
-      "signal": "handoff",
+      "label": "missing deal lookup",
+      "label_key": "missing deal lookup",
+      "signal": "stall",
       "note": "",
-      "quote": "Can you extend the contract with D&H under deal 70120 for 1 month to cover this volume?",
-      "message_id": "farmer-d/logistics/116",
-      "seen_in_message_id": "farmer-d/logistics/116",
+      "quote": "I don't reflect any 05/01 sales to AEP in Unify.",
+      "message_id": "farmer-d/logistics/105",
+      "seen_in_message_id": "farmer-d/logistics/105",
       "section": "quoted"
     },
     {
-      "label": "contract extension request",
-      "label_key": "contract extension request",
+      "label": "deal contract extension",
+      "label_key": "deal contract extension",
       "signal": "stall",
       "note": "",
       "quote": "Unable to add May production as contract needs to be exteneded.",
@@ -33,8 +33,8 @@
       "section": "own"
     },
     {
-      "label": "contract extension request",
-      "label_key": "contract extension request",
+      "label": "deal contract extension",
+      "label_key": "deal contract extension",
       "signal": "instance",
       "note": "",
       "quote": "Deal 70120 has been extended through May 31, 2001.",
@@ -43,11 +43,11 @@
       "section": "own"
     },
     {
-      "label": "deal settlement sync stall",
-      "label_key": "deal settlement sync stall",
+      "label": "deal settlement system posting",
+      "label_key": "deal settlement system posting",
       "signal": "stall",
       "note": "",
-      "quote": "Unable to get deal to come across to Unify Settlements.",
+      "quote": "Has contract expired? Unable to get deal to come across to Unify Settlements.",
       "message_id": "farmer-d/logistics/112",
       "seen_in_message_id": "farmer-d/logistics/112",
       "section": "own"
@@ -63,138 +63,8 @@
       "section": "own"
     },
     {
-      "label": "demand charge deal entry",
-      "label_key": "demand charge deal entry",
-      "signal": "instance",
-      "note": "",
-      "quote": "I needed the demand charge for April entered on supply deal 229758.",
-      "message_id": "farmer-d/logistics/113",
-      "seen_in_message_id": "farmer-d/logistics/113",
-      "section": "own"
-    },
-    {
-      "label": "price discrepancy resolution",
-      "label_key": "price discrepancy resolution",
-      "signal": "instance",
-      "note": "",
-      "quote": "The customer is showing a pricing difference according to what we have in Sitara.",
-      "message_id": "farmer-d/logistics/110",
-      "seen_in_message_id": "farmer-d/logistics/110",
-      "section": "own"
-    },
-    {
-      "label": "price discrepancy resolution",
-      "label_key": "price discrepancy resolution",
-      "signal": "stall",
-      "note": "",
-      "quote": "I have not received a response from you regarding the pricing discrepancies on these deals.",
-      "message_id": "farmer-d/logistics/99",
-      "seen_in_message_id": "farmer-d/logistics/99",
-      "section": "own"
-    },
-    {
-      "label": "price discrepancy resolution",
-      "label_key": "price discrepancy resolution",
-      "signal": "stall",
-      "note": "",
-      "quote": "Daren, Sitara has two different prices for May 31,2001 causing a problem.",
-      "message_id": "farmer-d/logistics/106",
-      "seen_in_message_id": "farmer-d/logistics/106",
-      "section": "own"
-    },
-    {
-      "label": "deal invoice dispute escalation",
-      "label_key": "deal invoice dispute escalation",
-      "signal": "stall",
-      "note": "",
-      "quote": "Client Services needs to get an answer.",
-      "message_id": "farmer-d/logistics/111",
-      "seen_in_message_id": "farmer-d/logistics/111",
-      "section": "own"
-    },
-    {
-      "label": "deal entry request",
-      "label_key": "deal entry request",
-      "signal": "instance",
-      "note": "",
-      "quote": "As my voice mail said, could you add deals for the following:",
-      "message_id": "farmer-d/logistics/103",
-      "seen_in_message_id": "farmer-d/logistics/103",
-      "section": "quoted"
-    },
-    {
-      "label": "recurring spreadsheet distribution",
-      "label_key": "recurring spreadsheet distribution",
-      "signal": "instance",
-      "note": "",
-      "quote": "Please add Ainsley Gaddis and remove Daniel Kang from your list when sending the spreadsheets to EES.",
-      "message_id": "williams-w3/sent_items/489",
-      "seen_in_message_id": "williams-w3/sent_items/489",
-      "section": "own"
-    },
-    {
-      "label": "recurring spreadsheet distribution",
-      "label_key": "recurring spreadsheet distribution",
-      "signal": "stall",
-      "note": "",
-      "quote": "the people who need the sheet are still not getting it - namely, Brooklyn Couch and Ainsley Gaddis.",
-      "message_id": "williams-w3/sent_items/456",
-      "seen_in_message_id": "williams-w3/sent_items/456",
-      "section": "quoted"
-    },
-    {
-      "label": "pipeline schedule change call-in",
-      "label_key": "pipeline schedule change call-in",
-      "signal": "instance",
-      "note": "",
-      "quote": "These schedule changes must be called in.",
-      "message_id": "williams-w3/sent_items/487",
-      "seen_in_message_id": "williams-w3/sent_items/487",
-      "section": "own"
-    },
-    {
-      "label": "system access blocking scheduling",
-      "label_key": "system access blocking scheduling",
-      "signal": "stall",
-      "note": "",
-      "quote": "Unfortunately Brett's card appears to have expired this morning as we can no longer log in.",
-      "message_id": "williams-w3/sent_items/469",
-      "seen_in_message_id": "williams-w3/sent_items/469",
-      "section": "own"
-    },
-    {
-      "label": "system outage workaround",
-      "label_key": "system outage workaround",
-      "signal": "instance",
-      "note": "",
-      "quote": "Submit HE 17 and HE 18 before 2 PM.",
-      "message_id": "williams-w3/sent_items/423",
-      "seen_in_message_id": "williams-w3/sent_items/423",
-      "section": "own"
-    },
-    {
-      "label": "outage notification handoff",
-      "label_key": "outage notification handoff",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Services will communicate outages to Real Time.",
-      "message_id": "williams-w3/sent_items/422",
-      "seen_in_message_id": "williams-w3/sent_items/422",
-      "section": "quoted"
-    },
-    {
-      "label": "system outage workaround",
-      "label_key": "system outage workaround",
-      "signal": "instance",
-      "note": "",
-      "quote": "CAPS will be down from HE 20 through HE 1 on Saturday morning.",
-      "message_id": "williams-w3/sent_items/473",
-      "seen_in_message_id": "williams-w3/sent_items/473",
-      "section": "own"
-    },
-    {
-      "label": "daily position deal instruction",
-      "label_key": "daily position deal instruction",
+      "label": "daily length position notice",
+      "label_key": "daily length position notice",
       "signal": "instance",
       "note": "",
       "quote": "We are long 25 mws 7-22 on Monday in SP-15 at $65.",
@@ -203,18 +73,8 @@
       "section": "own"
     },
     {
-      "label": "daily position deal instruction",
-      "label_key": "daily position deal instruction",
-      "signal": "instance",
-      "note": "",
-      "quote": "We are short 50 mws in SP-15 for HE 7-22 on Wednesday at $61.44.",
-      "message_id": "williams-w3/sent_items/414",
-      "seen_in_message_id": "williams-w3/sent_items/414",
-      "section": "own"
-    },
-    {
-      "label": "daily position deal instruction",
-      "label_key": "daily position deal instruction",
+      "label": "daily length position notice",
+      "label_key": "daily length position notice",
       "signal": "instance",
       "note": "",
       "quote": "We are long 25 mws on peak for 06/27/01 in SP-15.",
@@ -223,8 +83,18 @@
       "section": "own"
     },
     {
-      "label": "transmission losses scheduling",
-      "label_key": "transmission losses scheduling",
+      "label": "daily length position notice",
+      "label_key": "daily length position notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 50 mws in SP-15 for HE 7-22 on Wednesday at $61.44.",
+      "message_id": "williams-w3/sent_items/414",
+      "seen_in_message_id": "williams-w3/sent_items/414",
+      "section": "own"
+    },
+    {
+      "label": "preschedule losses scheduling",
+      "label_key": "preschedule losses scheduling",
       "signal": "instance",
       "note": "",
       "quote": "We need to send APS losses, 2 mws for HE 1 at 4C345 from EPE.",
@@ -233,8 +103,8 @@
       "section": "own"
     },
     {
-      "label": "transmission losses scheduling",
-      "label_key": "transmission losses scheduling",
+      "label": "preschedule losses scheduling",
+      "label_key": "preschedule losses scheduling",
       "signal": "instance",
       "note": "",
       "quote": "We will pay APS losses of 1 mw for HE 1 PDT only on July 4th.",
@@ -243,51 +113,21 @@
       "section": "own"
     },
     {
-      "label": "transmission scheduling rule",
-      "label_key": "transmission scheduling rule",
-      "signal": "instance",
-      "note": "",
-      "quote": "When scheduling transmission on Portland General Electric from John Day to Malin we MUST use deal #146517, we MUST make the price zero.",
-      "message_id": "williams-w3/sent_items/434",
-      "seen_in_message_id": "williams-w3/sent_items/434",
-      "section": "own"
-    },
-    {
-      "label": "transmission scheduling rule",
-      "label_key": "transmission scheduling rule",
-      "signal": "instance",
-      "note": "",
-      "quote": "When scheduling from BOBR to FC3 on PAC (t) be sure to just put in the POR/POD and do NOT schedule each wheel seperately.",
-      "message_id": "williams-w3/sent_items/444",
-      "seen_in_message_id": "williams-w3/sent_items/444",
-      "section": "own"
-    },
-    {
-      "label": "financial swap entry",
-      "label_key": "financial swap entry",
-      "signal": "instance",
-      "note": "",
-      "quote": "When doing swaps please use the swap function in Enpower.",
-      "message_id": "williams-w3/sent_items/432",
-      "seen_in_message_id": "williams-w3/sent_items/432",
-      "section": "own"
-    },
-    {
       "label": "deal entry correction",
       "label_key": "deal entry correction",
       "signal": "rework",
       "note": "",
-      "quote": "Consequently I zeroed the following deals out this morning after receiving the DPR and running a BOM SAR.",
+      "quote": "We had some double deal-entry last night under the ST-WBOM book.",
       "message_id": "williams-w3/sent_items/453",
       "seen_in_message_id": "williams-w3/sent_items/453",
       "section": "own"
     },
     {
-      "label": "imbalance allocation fix",
-      "label_key": "imbalance allocation fix",
+      "label": "real time schedule cut adjustment",
+      "label_key": "real time schedule cut adjustment",
       "signal": "instance",
       "note": "",
-      "quote": "Therefore, the -20 mws of generation deviation for Harbor needs to be allocated to ECTRT as Load Deviation.",
+      "quote": "Yesterday for HE 10 and HE 11 we were cut Real Time by El Paso Electric on an import (EPMI_CISO_BLUE).",
       "message_id": "williams-w3/sent_items/425",
       "seen_in_message_id": "williams-w3/sent_items/425",
       "section": "own"
@@ -303,16 +143,6 @@
       "section": "own"
     },
     {
-      "label": "customer finals creation",
-      "label_key": "customer finals creation",
-      "signal": "instance",
-      "note": "",
-      "quote": "Volume management needs us to create customer finals by 3AM each night in CAPS or FSP.",
-      "message_id": "williams-w3/sent_items/413",
-      "seen_in_message_id": "williams-w3/sent_items/413",
-      "section": "own"
-    },
-    {
       "label": "daily reconciliation sheet",
       "label_key": "daily reconciliation sheet",
       "signal": "instance",
@@ -323,38 +153,28 @@
       "section": "own"
     },
     {
-      "label": "transmission loss billing entry",
-      "label_key": "transmission loss billing entry",
-      "signal": "instance",
+      "label": "settlement dispute handling",
+      "label_key": "settlement dispute handling",
+      "signal": "handoff",
       "note": "",
-      "quote": "Please be advised that we have been billed for BPA tranny and I have entered deal # 676688.1 for February 2001 losses.",
+      "quote": "I have a dispute for you and Mike regarding WAPA on June 2nd.",
       "message_id": "williams-w3/sent_items/421",
       "seen_in_message_id": "williams-w3/sent_items/421",
-      "section": "quoted"
+      "section": "own"
     },
     {
-      "label": "pma adjustment dispute",
-      "label_key": "pma adjustment dispute",
-      "signal": "stall",
+      "label": "prior month adjustment dispute",
+      "label_key": "prior month adjustment dispute",
+      "signal": "instance",
       "note": "",
-      "quote": "The appropriate price is in Enpower, but the revenue has never appeared (Deal #590753).",
+      "quote": "I have one question on this month's PMA and some questions from last month.",
       "message_id": "williams-w3/sent_items/442",
       "seen_in_message_id": "williams-w3/sent_items/442",
       "section": "own"
     },
     {
-      "label": "pma adjustment dispute",
-      "label_key": "pma adjustment dispute",
-      "signal": "stall",
-      "note": "",
-      "quote": "The PMA indicates a charge of $42750 for a reduction in our purchase from Transalta.",
-      "message_id": "williams-w3/sent_items/441",
-      "seen_in_message_id": "williams-w3/sent_items/441",
-      "section": "own"
-    },
-    {
-      "label": "pma adjustment dispute",
-      "label_key": "pma adjustment dispute",
+      "label": "prior month adjustment dispute",
+      "label_key": "prior month adjustment dispute",
       "signal": "stall",
       "note": "",
       "quote": "I am still having a problem with the WBOM $108,000 as you are aware.",
@@ -363,18 +183,208 @@
       "section": "own"
     },
     {
-      "label": "pma adjustment dispute",
-      "label_key": "pma adjustment dispute",
-      "signal": "stall",
+      "label": "prior month adjustment dispute",
+      "label_key": "prior month adjustment dispute",
+      "signal": "handoff",
       "note": "",
-      "quote": "Any word on the BOM PMA?",
-      "message_id": "williams-w3/sent_items/426",
-      "seen_in_message_id": "williams-w3/sent_items/426",
+      "quote": "Kate could you check with the trader on this.",
+      "message_id": "williams-w3/sent_items/419",
+      "seen_in_message_id": "williams-w3/sent_items/419",
       "section": "own"
     },
     {
-      "label": "trade tape pull request",
-      "label_key": "trade tape pull request",
+      "label": "prior month adjustment dispute",
+      "label_key": "prior month adjustment dispute",
+      "signal": "stall",
+      "note": "",
+      "quote": "Enpower and the inc sheet do not reflect this change.",
+      "message_id": "williams-w3/sent_items/441",
+      "seen_in_message_id": "williams-w3/sent_items/441",
+      "section": "own"
+    },
+    {
+      "label": "demand charge deal entry",
+      "label_key": "demand charge deal entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "I needed the demand charge for April entered on supply deal 229758.",
+      "message_id": "farmer-d/logistics/113",
+      "seen_in_message_id": "farmer-d/logistics/113",
+      "section": "own"
+    },
+    {
+      "label": "pricing discrepancy resolution",
+      "label_key": "pricing discrepancy resolution",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have two outstanding pricing issues that I tried to resolve with Gary Lamphier, but didn't have any luck.",
+      "message_id": "farmer-d/logistics/110",
+      "seen_in_message_id": "farmer-d/logistics/110",
+      "section": "own"
+    },
+    {
+      "label": "pricing discrepancy resolution",
+      "label_key": "pricing discrepancy resolution",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have not received a response from you regarding the pricing discrepancies on these deals.",
+      "message_id": "farmer-d/logistics/99",
+      "seen_in_message_id": "farmer-d/logistics/99",
+      "section": "own"
+    },
+    {
+      "label": "pricing discrepancy resolution",
+      "label_key": "pricing discrepancy resolution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Daren, Sitara has two different prices for May 31,2001 causing a problem.",
+      "message_id": "farmer-d/logistics/106",
+      "seen_in_message_id": "farmer-d/logistics/106",
+      "section": "own"
+    },
+    {
+      "label": "imbalance deal entry request",
+      "label_key": "imbalance deal entry request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The deals listed below are related to TUFCO imbalances",
+      "message_id": "farmer-d/logistics/103",
+      "seen_in_message_id": "farmer-d/logistics/103",
+      "section": "quoted"
+    },
+    {
+      "label": "deal release follow up",
+      "label_key": "deal release follow up",
+      "signal": "stall",
+      "note": "",
+      "quote": "I looked in Sitara and deal 70550 is still not released.",
+      "message_id": "farmer-d/logistics/100",
+      "seen_in_message_id": "farmer-d/logistics/100",
+      "section": "quoted"
+    },
+    {
+      "label": "iso schedule submission deadline",
+      "label_key": "iso schedule submission deadline",
+      "signal": "instance",
+      "note": "",
+      "quote": "Submit HE 17 and HE 18 before 2 PM.",
+      "message_id": "williams-w3/sent_items/423",
+      "seen_in_message_id": "williams-w3/sent_items/423",
+      "section": "own"
+    },
+    {
+      "label": "pipeline deal pathing",
+      "label_key": "pipeline deal pathing",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need deal #854688 pathed for EPGT and for TETC.",
+      "message_id": "farmer-d/logistics/108",
+      "seen_in_message_id": "farmer-d/logistics/108",
+      "section": "own"
+    },
+    {
+      "label": "pipeline deal pathing",
+      "label_key": "pipeline deal pathing",
+      "signal": "stall",
+      "note": "",
+      "quote": "Daren - can you please let me know the status on this for 02/2000?",
+      "message_id": "farmer-d/logistics/97",
+      "seen_in_message_id": "farmer-d/logistics/97",
+      "section": "own"
+    },
+    {
+      "label": "pipeline deal pathing",
+      "label_key": "pipeline deal pathing",
+      "signal": "stall",
+      "note": "",
+      "quote": "It doesn't look like it's been pathed for HPL and CHAN.",
+      "message_id": "farmer-d/logistics/102",
+      "seen_in_message_id": "farmer-d/logistics/102",
+      "section": "own"
+    },
+    {
+      "label": "pipeline deal pathing",
+      "label_key": "pipeline deal pathing",
+      "signal": "instance",
+      "note": "",
+      "quote": "I am down to the last few error messages on the EPGT Quick Response and also looking into the external pool for WH034 in Unify.",
+      "message_id": "farmer-d/logistics/18",
+      "seen_in_message_id": "farmer-d/logistics/18",
+      "section": "own"
+    },
+    {
+      "label": "pipeline deal pathing",
+      "label_key": "pipeline deal pathing",
+      "signal": "instance",
+      "note": "",
+      "quote": "If we transport then we must use the External Pool.",
+      "message_id": "farmer-d/logistics/17",
+      "seen_in_message_id": "farmer-d/logistics/17",
+      "section": "own"
+    },
+    {
+      "label": "system outage workaround",
+      "label_key": "system outage workaround",
+      "signal": "instance",
+      "note": "",
+      "quote": "CAPS will be down from HE 20 through HE 1 on Saturday morning.",
+      "message_id": "williams-w3/sent_items/473",
+      "seen_in_message_id": "williams-w3/sent_items/473",
+      "section": "own"
+    },
+    {
+      "label": "iso outage reporting",
+      "label_key": "iso outage reporting",
+      "signal": "handoff",
+      "note": "",
+      "quote": "First, we fill out an outage report and send it to the Generation Outage Desk.",
+      "message_id": "williams-w3/sent_items/422",
+      "seen_in_message_id": "williams-w3/sent_items/422",
+      "section": "quoted"
+    },
+    {
+      "label": "iso system access blocked",
+      "label_key": "iso system access blocked",
+      "signal": "stall",
+      "note": "",
+      "quote": "Unfortunately Brett's card appears to have expired this morning as we can no longer log in.",
+      "message_id": "williams-w3/sent_items/469",
+      "seen_in_message_id": "williams-w3/sent_items/469",
+      "section": "own"
+    },
+    {
+      "label": "customer finals creation",
+      "label_key": "customer finals creation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Volume management needs us to create customer finals by 3AM each night in CAPS or FSP.",
+      "message_id": "williams-w3/sent_items/413",
+      "seen_in_message_id": "williams-w3/sent_items/413",
+      "section": "own"
+    },
+    {
+      "label": "financial swap deal entry",
+      "label_key": "financial swap deal entry",
+      "signal": "instance",
+      "note": "",
+      "quote": "When doing swaps please use the swap function in Enpower.",
+      "message_id": "williams-w3/sent_items/432",
+      "seen_in_message_id": "williams-w3/sent_items/432",
+      "section": "own"
+    },
+    {
+      "label": "transmission path scheduling",
+      "label_key": "transmission path scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "When scheduling from BOBR to FC3 on PAC (t) be sure to just put in the POR/POD and do NOT schedule each wheel seperately.",
+      "message_id": "williams-w3/sent_items/444",
+      "seen_in_message_id": "williams-w3/sent_items/444",
+      "section": "own"
+    },
+    {
+      "label": "recorded tape pull request",
+      "label_key": "recorded tape pull request",
       "signal": "instance",
       "note": "",
       "quote": "I need to have a tape pulled for Ryan Slinger on July 3 at 14:40 and 14:45.",
@@ -383,13 +393,13 @@
       "section": "own"
     },
     {
-      "label": "preschedule coverage change",
-      "label_key": "preschedule coverage change",
-      "signal": "instance",
+      "label": "counterparty dispute check",
+      "label_key": "counterparty dispute check",
+      "signal": "handoff",
       "note": "",
-      "quote": "As of today, the marketing personnel will no longer be on call on the weekends.",
-      "message_id": "williams-w3/sent_items/427",
-      "seen_in_message_id": "williams-w3/sent_items/427",
+      "quote": "Could you guys please check your counterparties to see if anyone has a dispute on 3-14-01 regarding a purchase or sale of 40 MW at HE 3?",
+      "message_id": "williams-w3/sent_items/426",
+      "seen_in_message_id": "williams-w3/sent_items/426",
       "section": "quoted"
     },
     {
@@ -403,111 +413,61 @@
       "section": "quoted"
     },
     {
-      "label": "ancillary capacity payment claim",
-      "label_key": "ancillary capacity payment claim",
+      "label": "daily counterparty bid offer",
+      "label_key": "daily counterparty bid offer",
       "signal": "instance",
       "note": "",
-      "quote": "The capacity payment should be at least $91.86 for each hour it was received.",
-      "message_id": "williams-w3/sent_items/431",
-      "seen_in_message_id": "williams-w3/sent_items/431",
+      "quote": "Enron Canada will contact us each morning to inquire about possiblities for export and import.",
+      "message_id": "williams-w3/sent_items/488",
+      "seen_in_message_id": "williams-w3/sent_items/488",
       "section": "own"
     },
     {
-      "label": "price cap verification",
-      "label_key": "price cap verification",
+      "label": "customer invoice dispute",
+      "label_key": "customer invoice dispute",
+      "signal": "stall",
+      "note": "",
+      "quote": "I've called Gary Lamphier, but no response and Client Services needs to get an answer.",
+      "message_id": "farmer-d/logistics/111",
+      "seen_in_message_id": "farmer-d/logistics/111",
+      "section": "own"
+    },
+    {
+      "label": "real time schedule call in",
+      "label_key": "real time schedule call in",
+      "signal": "instance",
+      "note": "",
+      "quote": "These schedule changes must be called in.",
+      "message_id": "williams-w3/sent_items/487",
+      "seen_in_message_id": "williams-w3/sent_items/487",
+      "section": "own"
+    },
+    {
+      "label": "settlement spreadsheet distribution",
+      "label_key": "settlement spreadsheet distribution",
       "signal": "handoff",
       "note": "",
-      "quote": "If it is $91.87 rather than $108.49 as indicated in the FERC order, we will use that as a cap as soon as FERC (or you) recommends it.",
-      "message_id": "williams-w3/sent_items/475",
-      "seen_in_message_id": "williams-w3/sent_items/475",
+      "quote": "Please add Ainsley Gaddis and remove Daniel Kang from your list when sending the spreadsheets to EES.",
+      "message_id": "williams-w3/sent_items/489",
+      "seen_in_message_id": "williams-w3/sent_items/489",
       "section": "own"
     },
     {
-      "label": "energy imbalance sourcing",
-      "label_key": "energy imbalance sourcing",
-      "signal": "instance",
+      "label": "settlement spreadsheet distribution",
+      "label_key": "settlement spreadsheet distribution",
+      "signal": "stall",
       "note": "",
-      "quote": "We have asked every single counterparty in the NW to sell us energy.",
-      "message_id": "williams-w3/sent_items/474",
-      "seen_in_message_id": "williams-w3/sent_items/474",
-      "section": "own"
-    },
-    {
-      "label": "recurring enpower review meeting",
-      "label_key": "recurring enpower review meeting",
-      "signal": "instance",
-      "note": "",
-      "quote": "We will have our regular bi-weekly Enpower meeting this Wednesday at 1 PM in the CASCADE conference room",
-      "message_id": "williams-w3/sent_items/490",
-      "seen_in_message_id": "williams-w3/sent_items/490",
+      "quote": "the people who need the sheet are still not getting it - namely, Brooklyn Couch and Ainsley Gaddis.",
+      "message_id": "williams-w3/sent_items/456",
+      "seen_in_message_id": "williams-w3/sent_items/456",
       "section": "quoted"
-    },
-    {
-      "label": "pipeline pathing request",
-      "label_key": "pipeline pathing request",
-      "signal": "instance",
-      "note": "",
-      "quote": "I need deal #854688 pathed for EPGT and for TETC.",
-      "message_id": "farmer-d/logistics/108",
-      "seen_in_message_id": "farmer-d/logistics/108",
-      "section": "own"
-    },
-    {
-      "label": "pipeline pathing request",
-      "label_key": "pipeline pathing request",
-      "signal": "stall",
-      "note": "",
-      "quote": "It doesn't look like it's been pathed for HPL and CHAN.",
-      "message_id": "farmer-d/logistics/102",
-      "seen_in_message_id": "farmer-d/logistics/102",
-      "section": "own"
-    },
-    {
-      "label": "pipeline pathing request",
-      "label_key": "pipeline pathing request",
-      "signal": "stall",
-      "note": "",
-      "quote": "Daren - can you please let me know the status on this for 02/2000?",
-      "message_id": "farmer-d/logistics/97",
-      "seen_in_message_id": "farmer-d/logistics/97",
-      "section": "own"
-    },
-    {
-      "label": "deal release request",
-      "label_key": "deal release request",
-      "signal": "stall",
-      "note": "",
-      "quote": "I looked in Sitara and deal 70550 is still not released.",
-      "message_id": "farmer-d/logistics/100",
-      "seen_in_message_id": "farmer-d/logistics/100",
-      "section": "quoted"
-    },
-    {
-      "label": "pipeline error cleanup",
-      "label_key": "pipeline error cleanup",
-      "signal": "instance",
-      "note": "",
-      "quote": "I am down to the last few error messages on the EPGT Quick Response and also looking into the external pool for WH034 in Unify.",
-      "message_id": "farmer-d/logistics/18",
-      "seen_in_message_id": "farmer-d/logistics/18",
-      "section": "own"
-    },
-    {
-      "label": "pipeline error cleanup",
-      "label_key": "pipeline error cleanup",
-      "signal": "instance",
-      "note": "",
-      "quote": "I have terminated about 12 to 13 inactive inter pipe/internal pools effective 12/01/01.",
-      "message_id": "farmer-d/logistics/17",
-      "seen_in_message_id": "farmer-d/logistics/17",
-      "section": "own"
     }
   ],
   "rejected": [],
-  "total": 50,
+  "total": 46,
   "failure_rate": 0.0,
   "needs_retry": false,
   "rejected_total": 0,
-  "extract_sha": "374c401678a36b8bbde5455c52ddfbcbc2cab8683f113b7d23fd5e3be60d7602",
+  "extract_sha": "823137c8746502e4020cba49bd8dcf0391551cb5619afb43af37dc897e987ab0",
   "attempts": 1
 }

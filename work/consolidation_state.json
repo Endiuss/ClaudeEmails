@@ -1,40 +1,40 @@
 {
-  "inventory_sha": "f1b986de58ec0450438eef86877f8529c3f8df4696be5263daebab9bf9405bc1",
+  "inventory_sha": "901e104c5321e473eabd023ece8fc8632bcfb697a8840898ffc7a2394cbc4fdb",
   "runs": {
     "1": {
-      "attempts": 2,
-      "ok": true,
-      "errors": [],
-      "checked_sha": "447cc069493ec9aa856e1a57297d2f4ebf139a8beb874ec90b0235e49a84efbb",
-      "stale_sha": null,
-      "stats": {
-        "coverage": 0.9859,
-        "processes": 33,
-        "ignored_labels": 12
-      }
-    },
-    "2": {
       "attempts": 1,
       "ok": true,
       "errors": [],
-      "checked_sha": "e3d6045345b369e205a44840c8fa29fed8ab2b22affed8c1c3eeb4b7a4f7183f",
+      "checked_sha": "77a333a82bff40d0c7eff2ffd1ceac6306b99571cc68c44af60a6dc5e0a6517e",
       "stale_sha": null,
       "stats": {
         "coverage": 1.0,
-        "processes": 22,
-        "ignored_labels": 2
+        "processes": 17,
+        "ignored_labels": 0
       }
     },
-    "3": {
+    "2": {
       "attempts": 2,
       "ok": true,
       "errors": [],
-      "checked_sha": "e1cbb30e7c9cc081b1a2e6f93562e7dd0ec2cbc7491f497f591763761e80de7d",
+      "checked_sha": "9fb1533e7983af4ae9da27f7a909c69c53131dd1e34645c4a19307efd62b8cb8",
       "stale_sha": null,
       "stats": {
         "coverage": 1.0,
         "processes": 20,
-        "ignored_labels": 6
+        "ignored_labels": 0
+      }
+    },
+    "3": {
+      "attempts": 1,
+      "ok": true,
+      "errors": [],
+      "checked_sha": "18abb64ceff3d5f8128f4bd0cd51e9782613e8725f3f286264cc1a82e9f3bb09",
+      "stale_sha": null,
+      "stats": {
+        "coverage": 1.0,
+        "processes": 17,
+        "ignored_labels": 2
       }
     }
   }

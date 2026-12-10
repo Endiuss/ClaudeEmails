@@ -15,18 +15,8 @@
     {
       "label": "congestion revenue settlement",
       "label_key": "congestion revenue settlement",
-      "signal": "rework",
-      "note": "",
-      "quote": "We also received congestion revenue for HE 10 through HE 18.",
-      "message_id": "williams-w3/sent_items/90",
-      "seen_in_message_id": "williams-w3/sent_items/90",
-      "section": "own"
-    },
-    {
-      "label": "congestion revenue settlement",
-      "label_key": "congestion revenue settlement",
       "signal": "manual_step",
-      "note": "",
+      "note": "Settlement amount recalculated by hand from a paper copy of the inc sheet until the system is back.",
       "quote": "I got a hard copy of your inc sheet, and the above is what I calced for yesterday.",
       "message_id": "williams-w3/sent_items/90",
       "seen_in_message_id": "williams-w3/sent_items/90",
@@ -35,7 +25,7 @@
     {
       "label": "congestion revenue settlement",
       "label_key": "congestion revenue settlement",
-      "signal": "manual_step",
+      "signal": "instance",
       "note": "",
       "quote": "You can find HE 10 through 18 at the bottom of the November Service Sheet.",
       "message_id": "williams-w3/sent_items/89",
@@ -43,20 +33,20 @@
       "section": "own"
     },
     {
-      "label": "transmission capacity lookup",
-      "label_key": "transmission capacity lookup",
-      "signal": "instance",
+      "label": "daily imbalance check handoff",
+      "label_key": "daily imbalance check handoff",
+      "signal": "handoff",
       "note": "",
-      "quote": "Extra ST-SW transmission can be viewed in the Available Transmission Sheet.",
-      "message_id": "williams-w3/sent_items/95",
-      "seen_in_message_id": "williams-w3/sent_items/95",
+      "quote": "The daily imbalance check is Bill's and has been since the reorg.",
+      "message_id": "giron-d/inbox/483",
+      "seen_in_message_id": "giron-d/inbox/483",
       "section": "own"
     },
     {
       "label": "purchase requisition processing",
       "label_key": "purchase requisition processing",
       "signal": "stall",
-      "note": "",
+      "note": "Requisitions sit with one person and nobody else takes them.",
       "quote": "And between you and me the purchase requisition process eats half my week, every single week.",
       "message_id": "giron-d/inbox/482",
       "seen_in_message_id": "giron-d/inbox/482",
@@ -73,53 +63,13 @@
       "section": "own"
     },
     {
-      "label": "meter confirmation request",
-      "label_key": "meter confirmation request",
+      "label": "meter position confirmation",
+      "label_key": "meter position confirmation",
       "signal": "instance",
       "note": "",
       "quote": "Please pull your own meters out of this and confirm back to me by close of business Thursday.",
       "message_id": "farmer-d/logistics/3221",
       "seen_in_message_id": "farmer-d/logistics/3221",
-      "section": "own"
-    },
-    {
-      "label": "expense report approval",
-      "label_key": "expense report approval",
-      "signal": "stall",
-      "note": "",
-      "quote": "I am at a class today and need to approve these expense reports in the system.",
-      "message_id": "williams-w3/sent_items/91",
-      "seen_in_message_id": "williams-w3/sent_items/91",
-      "section": "own"
-    },
-    {
-      "label": "imbalance check sign-off",
-      "label_key": "imbalance check sign-off",
-      "signal": "handoff",
-      "note": "",
-      "quote": "Darron has owned the daily imbalance check since March.",
-      "message_id": "williams-w3/sent_items/526",
-      "seen_in_message_id": "williams-w3/sent_items/526",
-      "section": "own"
-    },
-    {
-      "label": "imbalance check sign-off",
-      "label_key": "imbalance check sign-off",
-      "signal": "handoff",
-      "note": "",
-      "quote": "He is the only one with sign off authority on it, so anything you send me I have to walk over to him anyway.",
-      "message_id": "giron-d/inbox/483",
-      "seen_in_message_id": "giron-d/inbox/483",
-      "section": "own"
-    },
-    {
-      "label": "system access request",
-      "label_key": "system access request",
-      "signal": "instance",
-      "note": "",
-      "quote": "I would like to obtain Global Trader ID's for the following traders on the Short Term West Hourly desk in Portland, Oregon.",
-      "message_id": "williams-w3/sent_items/80",
-      "seen_in_message_id": "williams-w3/sent_items/80",
       "section": "own"
     },
     {
@@ -135,26 +85,76 @@
     {
       "label": "deal entry business practice",
       "label_key": "deal entry business practice",
-      "signal": "rework",
+      "signal": "instance",
       "note": "",
-      "quote": "Epmicalpool deals continue to provide problems with reports.",
+      "quote": "EpmiCalPool deals have a $0 price in the buy and sell portions.",
       "message_id": "williams-w3/sent_items/88",
       "seen_in_message_id": "williams-w3/sent_items/88",
       "section": "own"
     },
     {
-      "label": "forward gas price quote",
-      "label_key": "forward gas price quote",
-      "signal": "instance",
+      "label": "system outage routine task",
+      "label_key": "system outage routine task",
+      "signal": "stall",
       "note": "",
-      "quote": "We are looking to lock in some gas for May, June and July of 2002.",
-      "message_id": "giron-d/inbox/389",
-      "seen_in_message_id": "giron-d/inbox/389",
+      "quote": "During the shutdown deal entry and scheduling that are essential to trading activities will be afffected.",
+      "message_id": "williams-w3/sent_items/83",
+      "seen_in_message_id": "williams-w3/sent_items/83",
+      "section": "quoted"
+    },
+    {
+      "label": "system access blocking approval",
+      "label_key": "system access blocking approval",
+      "signal": "stall",
+      "note": "",
+      "quote": "I am at a class today and need to approve these expense reports in the system. However,I cannot access the system.",
+      "message_id": "williams-w3/sent_items/91",
+      "seen_in_message_id": "williams-w3/sent_items/91",
       "section": "own"
     },
     {
-      "label": "deal ticket entry",
-      "label_key": "deal ticket entry",
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "stall",
+      "note": "",
+      "quote": "The following reports have been waiting for your approval for more than 4 days.",
+      "message_id": "williams-w3/sent_items/91",
+      "seen_in_message_id": "williams-w3/sent_items/91",
+      "section": "quoted"
+    },
+    {
+      "label": "trader system access setup",
+      "label_key": "trader system access setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "I would like to obtain Global Trader ID's for the following traders on the Short Term West Hourly desk in Portland, Oregon.",
+      "message_id": "williams-w3/sent_items/80",
+      "seen_in_message_id": "williams-w3/sent_items/80",
+      "section": "own"
+    },
+    {
+      "label": "enpower data report request",
+      "label_key": "enpower data report request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Pull deals for WHourly at Mid-Columbia, WSCC_N, NP15, SP15, and (Palo Verde +) WSCC_S",
+      "message_id": "williams-w3/sent_items/75",
+      "seen_in_message_id": "williams-w3/sent_items/75",
+      "section": "quoted"
+    },
+    {
+      "label": "gas nomination cut handling",
+      "label_key": "gas nomination cut handling",
+      "signal": "instance",
+      "note": "",
+      "quote": "Reliant informed us that Domtar was not taking gas, and we had to get an additional 10/d for the weekend off their system.",
+      "message_id": "giron-d/inbox/395",
+      "seen_in_message_id": "giron-d/inbox/395",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket entry delay",
+      "label_key": "deal ticket entry delay",
       "signal": "stall",
       "note": "",
       "quote": "Bonnie said that we needed to wait until she could see all of the deal tickets in Sitara.",
@@ -163,51 +163,71 @@
       "section": "own"
     },
     {
-      "label": "gas nomination change",
-      "label_key": "gas nomination change",
-      "signal": "rework",
-      "note": "",
-      "quote": "Later in the day Reliant told us that we had been cut at Laquiba--only 2/d of flow there for the weekend, so we had to find another home for the remaining 9718/d.",
-      "message_id": "giron-d/inbox/395",
-      "seen_in_message_id": "giron-d/inbox/395",
-      "section": "own"
-    },
-    {
-      "label": "spreadsheet report data pull",
-      "label_key": "spreadsheet report data pull",
+      "label": "fixed forward price quote",
+      "label_key": "fixed forward price quote",
       "signal": "instance",
       "note": "",
-      "quote": "Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded.",
-      "message_id": "williams-w3/sent_items/75",
-      "seen_in_message_id": "williams-w3/sent_items/75",
+      "quote": "Would you check with the traders on the price qoutes for 1,000 per day at Ventura.",
+      "message_id": "giron-d/inbox/389",
+      "seen_in_message_id": "giron-d/inbox/389",
       "section": "own"
     },
     {
-      "label": "request handoff between teams",
-      "label_key": "request handoff between teams",
+      "label": "daily position update",
+      "label_key": "daily position update",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are long 20 mws in SDG1 for HE 2 and HE 3.",
+      "message_id": "williams-w3/sent_items/97",
+      "seen_in_message_id": "williams-w3/sent_items/97",
+      "section": "own"
+    },
+    {
+      "label": "transmission availability check",
+      "label_key": "transmission availability check",
+      "signal": "instance",
+      "note": "",
+      "quote": "Extra ST-SW transmission can be viewed in the Available Transmission Sheet.",
+      "message_id": "williams-w3/sent_items/95",
+      "seen_in_message_id": "williams-w3/sent_items/95",
+      "section": "own"
+    },
+    {
+      "label": "request routing between desks",
+      "label_key": "request routing between desks",
       "signal": "handoff",
       "note": "",
-      "quote": "If so, please let Perry know that you are the marketing contact.",
+      "quote": "Can you follow up with the marketing on this?",
       "message_id": "lokay-m/inbox/44",
       "seen_in_message_id": "lokay-m/inbox/44",
-      "section": "own"
+      "section": "quoted"
     },
     {
-      "label": "system outage blocking deal entry",
-      "label_key": "system outage blocking deal entry",
-      "signal": "stall",
+      "label": "deal reference sharing",
+      "label_key": "deal reference sharing",
+      "signal": "instance",
       "note": "",
-      "quote": "During the shutdown deal entry and scheduling that are essential to trading activities will be afffected.",
-      "message_id": "williams-w3/sent_items/83",
-      "seen_in_message_id": "williams-w3/sent_items/83",
+      "quote": "The Enpower deal #'s for the Sunday deal is as follows:",
+      "message_id": "williams-w3/sent_items/79",
+      "seen_in_message_id": "williams-w3/sent_items/79",
       "section": "quoted"
+    },
+    {
+      "label": "daily imbalance check handoff",
+      "label_key": "daily imbalance check handoff",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Darron has owned the daily imbalance check since March.",
+      "message_id": "williams-w3/sent_items/526",
+      "seen_in_message_id": "williams-w3/sent_items/526",
+      "section": "own"
     }
   ],
   "rejected": [],
-  "total": 20,
+  "total": 22,
   "failure_rate": 0.0,
   "needs_retry": false,
-  "rejected_total": 0,
-  "extract_sha": "d83840a34f4d0dd408fa3f755851b5c8e614f2ba1c4c6af3d48048fa96bb0efa",
-  "attempts": 1
+  "rejected_total": 1,
+  "extract_sha": "6b4ae84bd9f9629c53c51915358da6b6723cd750b150f3c5e1584cf6e8ae67dd",
+  "attempts": 2
 }

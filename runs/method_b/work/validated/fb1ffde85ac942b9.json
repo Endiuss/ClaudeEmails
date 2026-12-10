@@ -1,0 +1,144 @@
+{
+  "batch_id": "fb1ffde85ac942b9",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "schedule deal correction",
+      "label_key": "schedule deal correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "I told Bhavin the export -EPMI_CISO_SALSA- would be going to CERS and that it was effectively a net schedule(90 mws out at PV devers/90 mws in at PV devers).",
+      "message_id": "williams-w3/sent_items/182",
+      "seen_in_message_id": "williams-w3/sent_items/182",
+      "section": "own"
+    },
+    {
+      "label": "volume shortfall lending",
+      "label_key": "volume shortfall lending",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are short 2 pieces of BOM at SP-15 7-22.",
+      "message_id": "williams-w3/sent_items/175",
+      "seen_in_message_id": "williams-w3/sent_items/175",
+      "section": "own"
+    },
+    {
+      "label": "meter volume discrepancy",
+      "label_key": "meter volume discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "I am missing the following meters:",
+      "message_id": "farmer-d/logistics/43",
+      "seen_in_message_id": "farmer-d/logistics/43",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment question",
+      "label_key": "invoice payment question",
+      "signal": "stall",
+      "note": "",
+      "quote": "Currently, the August invoices have not been paid.",
+      "message_id": "farmer-d/logistics/41",
+      "seen_in_message_id": "farmer-d/logistics/41",
+      "section": "own"
+    },
+    {
+      "label": "congestion bid settlement dispute",
+      "label_key": "congestion bid settlement dispute",
+      "signal": "rework",
+      "note": "",
+      "quote": "I am concerned that our bids to relieve congestion were awarded but that the respective dollar value for those bids was incorrect.",
+      "message_id": "williams-w3/sent_items/169",
+      "seen_in_message_id": "williams-w3/sent_items/169",
+      "section": "own"
+    },
+    {
+      "label": "counterparty entity correction",
+      "label_key": "counterparty entity correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "For TXU Gas Distribution, this is a unconsolidated division of TXU Gas Company and all deals booked under TXU Gas Distribution should be confirmed as TXU Gas Company.",
+      "message_id": "farmer-d/logistics/40",
+      "seen_in_message_id": "farmer-d/logistics/40",
+      "section": "quoted"
+    },
+    {
+      "label": "metering data request",
+      "label_key": "metering data request",
+      "signal": "stall",
+      "note": "",
+      "quote": "Please be advised that we have discrepancies with the State and County information for the meter No. (s) listed on the attached spreadsheet.",
+      "message_id": "farmer-d/logistics/38",
+      "seen_in_message_id": "farmer-d/logistics/38",
+      "section": "quoted"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "PGE real-time has had difficulty with scheduling the energy in real-time to or from a point other than originally prescheduled. Therefore ONLY schedule the energy to or from the originally prescheduled delivery point.",
+      "message_id": "williams-w3/sent_items/172",
+      "seen_in_message_id": "williams-w3/sent_items/172",
+      "section": "own"
+    },
+    {
+      "label": "meter volume discrepancy",
+      "label_key": "meter volume discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "As I am unfamiliar with this process and the Global Counterparty personnel, I do not have a contact for you.",
+      "message_id": "farmer-d/logistics/39",
+      "seen_in_message_id": "farmer-d/logistics/39",
+      "section": "quoted"
+    },
+    {
+      "label": "congestion bid settlement dispute",
+      "label_key": "congestion bid settlement dispute",
+      "signal": "stall",
+      "note": "",
+      "quote": "The CISO is again having difficulties reading our bids. They have been working on this for a week.",
+      "message_id": "williams-w3/sent_items/159",
+      "seen_in_message_id": "williams-w3/sent_items/159",
+      "section": "own"
+    },
+    {
+      "label": "gas volume reporting",
+      "label_key": "gas volume reporting",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Lobo wants to pay this gas back on Wednesday.",
+      "message_id": "farmer-d/logistics/46",
+      "seen_in_message_id": "farmer-d/logistics/46",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 0,
+      "reason": "quote_has_elision",
+      "item": {
+        "label": "pipeline nomination change",
+        "message_id": "farmer-d/logistics/48",
+        "quote": "On # 4, We use this functionality alot on CGAS, TENN, TRCO and SAB...When we path one to many or many to one in \"chunks,\" it does seem to go faster than one path at a time.",
+        "signal": "instance"
+      }
+    },
+    {
+      "index": 11,
+      "reason": "quote_has_elision",
+      "item": {
+        "label": "system access blocking routine work",
+        "message_id": "williams-w3/sent_items/160",
+        "quote": "Also on Saturday morning...Enpower will be down from 5 AM to 7 AM.",
+        "signal": "stall"
+      }
+    }
+  ],
+  "total": 13,
+  "failure_rate": 0.1538,
+  "needs_retry": false,
+  "rejected_total": 2,
+  "extract_sha": "172ef42a23bd1764fb25f0a3050bc44fdeb62815ffdd1bfc8b6630f6e53cb5e6",
+  "attempts": 1
+}

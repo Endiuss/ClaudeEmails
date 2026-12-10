@@ -1,14 +1,17 @@
-extract: dispatching 24 batch(es)
+extract: dispatching 28 batch(es)
 extract: 0 batch(es) still pending
-consolidate: attempt 1
+consolidate: dispatching 3 run(s)
+consolidate: dispatching 1 run(s)
+estimate: dispatching 3 run(s)
+drafts: dispatching 5
 {
-  "hours_month": "7.4",
-  "dollars_month": "633",
+  "hours_month": "6.8",
+  "dollars_month": "582",
   "hourly_rate_usd": "85",
-  "draft_threshold_usd_month": "1000",
-  "opportunities": 18,
-  "artifacts": 0,
+  "draft_rule": "Top 5 opportunities by observed $/month among those with at least 30 observed occurrences and a grouping the other consolidation runs reproduce at least 50% of",
+  "min_support_to_draft": 0.5,
+  "opportunities": 17,
+  "artifacts": 5,
   "drafts_failed": [],
-  "seconds": 327
+  "seconds": 284
 }
-exit=0

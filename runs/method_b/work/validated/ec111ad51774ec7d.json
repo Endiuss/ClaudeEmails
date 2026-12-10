@@ -1,0 +1,234 @@
+{
+  "batch_id": "ec111ad51774ec7d",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please set up the following points and combinations. The receipts and deliveries will be marketed daily starting December 1.",
+      "message_id": "lokay-m/inbox/52",
+      "seen_in_message_id": "lokay-m/inbox/52",
+      "section": "own"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "rework",
+      "note": "",
+      "quote": "Can you change the counterparty name on deal 93836 to Black Marlin Pipeline Company Inc.?",
+      "message_id": "farmer-d/logistics/15",
+      "seen_in_message_id": "farmer-d/logistics/15",
+      "section": "quoted"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "stall",
+      "note": "",
+      "quote": "Will you let me know when this change has been made? I need to get some payments finaled by 3pm tomorrow.",
+      "message_id": "farmer-d/logistics/16",
+      "seen_in_message_id": "farmer-d/logistics/16",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity contract amendment",
+      "label_key": "capacity contract amendment",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please generate amendments for PPL's Red Rock expansion contract #27641.",
+      "message_id": "lokay-m/sent_items/164",
+      "seen_in_message_id": "lokay-m/sent_items/164",
+      "section": "own"
+    },
+    {
+      "label": "capacity increase approval",
+      "label_key": "capacity increase approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please increase the Total Quantity from 10000 to 23115 for TODAY. Points remain the same.",
+      "message_id": "lokay-m/sent_items/2",
+      "seen_in_message_id": "lokay-m/sent_items/2",
+      "section": "own"
+    },
+    {
+      "label": "credit approval request",
+      "label_key": "credit approval request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Credit Approval Requested Contract Submitted to CAS for Capacity Approval",
+      "message_id": "lokay-m/inbox/71",
+      "seen_in_message_id": "lokay-m/inbox/71",
+      "section": "own"
+    },
+    {
+      "label": "cut handling procedure",
+      "label_key": "cut handling procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "We need to zero out all cut deals in Enpower, we then need to calculate the value of the deals and make an annuity.",
+      "message_id": "williams-w3/sent_items/66",
+      "seen_in_message_id": "williams-w3/sent_items/66",
+      "section": "own"
+    },
+    {
+      "label": "cut handling procedure",
+      "label_key": "cut handling procedure",
+      "signal": "instance",
+      "note": "",
+      "quote": "ZERO OUT CUT SCHEDULES IN DEAL SCHEDULING. On imports to CALI, please zero out the purchase outside of CALI",
+      "message_id": "williams-w3/sent_items/61",
+      "seen_in_message_id": "williams-w3/sent_items/61",
+      "section": "own"
+    },
+    {
+      "label": "schedule cut deal correction",
+      "label_key": "schedule cut deal correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "I attempted to enter this in the cuts database but got several errors and do not have confidence that this occurred.",
+      "message_id": "williams-w3/sent_items/69",
+      "seen_in_message_id": "williams-w3/sent_items/69",
+      "section": "own"
+    },
+    {
+      "label": "deal correction schedule pull",
+      "label_key": "deal correction schedule pull",
+      "signal": "rework",
+      "note": "",
+      "quote": "I just tested the schedule pull again and found one more deal type we need to exclude - ANNUITIES.",
+      "message_id": "williams-w3/inbox/137",
+      "seen_in_message_id": "williams-w3/inbox/137",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Logistics, as stated in earlier e-mails, call Stacey Richardson in contracts if any volumes have flowed after 11/30 on these deals.",
+      "message_id": "farmer-d/logistics/3",
+      "seen_in_message_id": "farmer-d/logistics/3",
+      "section": "own"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "stall",
+      "note": "",
+      "quote": "Even though it is better to zero out deals we(VM) wouldn't want to go in and zero out 2000 deals.",
+      "message_id": "farmer-d/logistics/4",
+      "seen_in_message_id": "farmer-d/logistics/4",
+      "section": "own"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "handoff",
+      "note": "",
+      "quote": "If a deal is killed it poses a problem for us in Unify if there are any paths associated with the deal; therefore, we request the deals be zeroed out.",
+      "message_id": "farmer-d/logistics/5",
+      "seen_in_message_id": "farmer-d/logistics/5",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment question",
+      "label_key": "invoice payment question",
+      "signal": "stall",
+      "note": "",
+      "quote": "Final approval received! I have an executed document signed by Williams and Danny McCarty. Cash in amount of $268,702 is forthcoming.",
+      "message_id": "lokay-m/sent_items/9",
+      "seen_in_message_id": "lokay-m/sent_items/9",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment question",
+      "label_key": "invoice payment question",
+      "signal": "stall",
+      "note": "",
+      "quote": "They have another level of approval left. If that happens, we will receive either check or wire.",
+      "message_id": "lokay-m/sent_items/6",
+      "seen_in_message_id": "lokay-m/sent_items/9",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance settlement cash",
+      "label_key": "imbalance settlement cash",
+      "signal": "stall",
+      "note": "",
+      "quote": "This is the wire transfer that I have been looking for since last week.",
+      "message_id": "lokay-m/sent_items/68",
+      "seen_in_message_id": "lokay-m/sent_items/68",
+      "section": "own"
+    },
+    {
+      "label": "capacity contract amendment",
+      "label_key": "capacity contract amendment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Per our earlier conversation, please increase our 27748 MDQ from 10,000 to 16,000 effective 12/11 for one day only.",
+      "message_id": "lokay-m/sent_items/3",
+      "seen_in_message_id": "lokay-m/sent_items/3",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I would like to request a password change for the following EPMI logins. Please notify me when these changes will be effective.",
+      "message_id": "williams-w3/sent_items/52",
+      "seen_in_message_id": "williams-w3/sent_items/52",
+      "section": "own"
+    },
+    {
+      "label": "data request between desks",
+      "label_key": "data request between desks",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Jeff, here is the information you requested on where we were as of December 11th.",
+      "message_id": "farmer-d/logistics/8",
+      "seen_in_message_id": "farmer-d/logistics/8",
+      "section": "own"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "instance",
+      "note": "",
+      "quote": "The deals have been pathed and I have just actualized and balanced them.",
+      "message_id": "farmer-d/logistics/9",
+      "seen_in_message_id": "farmer-d/logistics/9",
+      "section": "own"
+    },
+    {
+      "label": "deal correction counterparty",
+      "label_key": "deal correction counterparty",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are getting the contracts and counter parties activated so they can be pathed for September 2001.",
+      "message_id": "farmer-d/logistics/10",
+      "seen_in_message_id": "farmer-d/logistics/10",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 10,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "deal correction schedule pull",
+        "message_id": "williams-w3/sent_items/67",
+        "quote": "The schedule was cut earlier in the day.",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 22,
+  "failure_rate": 0.0455,
+  "needs_retry": false,
+  "rejected_total": 1,
+  "extract_sha": "4ecf965cddc2a8286613b673a9be4e6515460b573c8dd4fd1c4fd54e8035399b",
+  "attempts": 1
+}

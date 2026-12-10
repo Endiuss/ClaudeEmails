@@ -1,0 +1,273 @@
+{
+  "batch_id": "b4c9354cd44650be",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Imperial Sugar's volumes will be 142,000-144,000 mmbtu for the month of may instead of the 155,000 which we have scheduled.",
+      "message_id": "farmer-d/logistics/131",
+      "seen_in_message_id": "farmer-d/logistics/131",
+      "section": "own"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "BP invoiced HPL at $4.955 for the deal below, and Sitara shows $4.95.",
+      "message_id": "farmer-d/logistics/147",
+      "seen_in_message_id": "farmer-d/logistics/147",
+      "section": "own"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "I have a price discrepancy with one of Stacey's deals with Texaco Natural Gas for April 2001.",
+      "message_id": "farmer-d/logistics/138",
+      "seen_in_message_id": "farmer-d/logistics/138",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you please change the following deal tickets to the rates detailed below:",
+      "message_id": "farmer-d/logistics/151",
+      "seen_in_message_id": "farmer-d/logistics/151",
+      "section": "own"
+    },
+    {
+      "label": "imbalance variance follow up",
+      "label_key": "imbalance variance follow up",
+      "signal": "instance",
+      "note": "",
+      "quote": "we are seeing some OA variances between flash to actual on the PLE contracts on PGEV for 10/00-12/00.",
+      "message_id": "farmer-d/logistics/161",
+      "seen_in_message_id": "farmer-d/logistics/161",
+      "section": "own"
+    },
+    {
+      "label": "invoice payment question",
+      "label_key": "invoice payment question",
+      "signal": "instance",
+      "note": "",
+      "quote": "They sent me an invoice for 40,000 from the 24th to the 31st at $3.975.",
+      "message_id": "farmer-d/logistics/119",
+      "seen_in_message_id": "farmer-d/logistics/119",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please update the 04/01 price for deal # 27253 in Sitara?",
+      "message_id": "giron-d/sent/12",
+      "seen_in_message_id": "giron-d/sent/12",
+      "section": "quoted"
+    },
+    {
+      "label": "credit report distribution",
+      "label_key": "credit report distribution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Subject: Credit Report -4/18/01",
+      "message_id": "giron-d/sent/61",
+      "seen_in_message_id": "giron-d/sent/61",
+      "section": "quoted"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "please change and/or review a change of price for the Mar 15 item from $0.00000 to $7.20000 and advise when complete.",
+      "message_id": "giron-d/sent/57",
+      "seen_in_message_id": "giron-d/sent/57",
+      "section": "own"
+    },
+    {
+      "label": "curve validation query",
+      "label_key": "curve validation query",
+      "signal": "instance",
+      "note": "",
+      "quote": "Before I send out the memo for March, I have a few questions about 3 curves that were reviewed this month.",
+      "message_id": "giron-d/sent/47",
+      "seen_in_message_id": "giron-d/sent/47",
+      "section": "own"
+    },
+    {
+      "label": "book admin setup",
+      "label_key": "book admin setup",
+      "signal": "stall",
+      "note": "",
+      "quote": "I cannot change tha Trading Group. Do you do this as well?",
+      "message_id": "giron-d/sent/17",
+      "seen_in_message_id": "giron-d/sent/17",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "V83030.1: shows a term of Nov02-Mar03.",
+      "message_id": "giron-d/sent/9",
+      "seen_in_message_id": "giron-d/sent/9",
+      "section": "quoted"
+    },
+    {
+      "label": "shut-in notification",
+      "label_key": "shut-in notification",
+      "signal": "stall",
+      "note": "",
+      "quote": "I need help on this one.",
+      "message_id": "farmer-d/logistics/172",
+      "seen_in_message_id": "farmer-d/logistics/172",
+      "section": "own"
+    },
+    {
+      "label": "outage scheduling",
+      "label_key": "outage scheduling",
+      "signal": "handoff",
+      "note": "",
+      "quote": "What would you like to do with the two day outage on May 8th and 9th.",
+      "message_id": "farmer-d/logistics/150",
+      "seen_in_message_id": "farmer-d/logistics/150",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "I think that I have found the missing volumes on Big Cowboy.",
+      "message_id": "farmer-d/logistics/159",
+      "seen_in_message_id": "farmer-d/logistics/159",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception fix",
+      "label_key": "allocation exception fix",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need deal ticket 745546 extended on both ends.",
+      "message_id": "farmer-d/logistics/148",
+      "seen_in_message_id": "farmer-d/logistics/148",
+      "section": "own"
+    },
+    {
+      "label": "payment allocation stall",
+      "label_key": "payment allocation stall",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I received the above allocation for this deal where there is a purchase from Spinnaker and a sale to Dow.",
+      "message_id": "farmer-d/logistics/134",
+      "seen_in_message_id": "farmer-d/logistics/134",
+      "section": "own"
+    },
+    {
+      "label": "payment allocation stall",
+      "label_key": "payment allocation stall",
+      "signal": "stall",
+      "note": "",
+      "quote": "Payment MUST be set up by noon 5/24/01 for prompt payment to Spinnaker.",
+      "message_id": "farmer-d/logistics/130",
+      "seen_in_message_id": "farmer-d/logistics/130",
+      "section": "own"
+    },
+    {
+      "label": "invoice price correction",
+      "label_key": "invoice price correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Mary - Confirmed $5.30 price per correct deal for cowtrap & will send corrected invoice to you via e-mail for this.",
+      "message_id": "farmer-d/logistics/124",
+      "seen_in_message_id": "farmer-d/logistics/124",
+      "section": "own"
+    },
+    {
+      "label": "deal price discrepancy",
+      "label_key": "deal price discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "DEFS says the price on 4/4 should be 5.25 and we have 5.20 in Sitara.",
+      "message_id": "farmer-d/logistics/133",
+      "seen_in_message_id": "farmer-d/logistics/133",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "Could you fix asap because payment is due on 25th.",
+      "message_id": "farmer-d/logistics/132",
+      "seen_in_message_id": "farmer-d/logistics/132",
+      "section": "own"
+    },
+    {
+      "label": "meter statement reconciliation",
+      "label_key": "meter statement reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Looks like the meter statement is showing some gas was pulled on days April 04 & 07 that was not priced or pathed.",
+      "message_id": "farmer-d/logistics/143",
+      "seen_in_message_id": "farmer-d/logistics/143",
+      "section": "own"
+    },
+    {
+      "label": "hub balancing delay",
+      "label_key": "hub balancing delay",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are not receiving timely information from the Hub regarding our Park and Lend Agreement.",
+      "message_id": "farmer-d/logistics/140",
+      "seen_in_message_id": "farmer-d/logistics/140",
+      "section": "own"
+    },
+    {
+      "label": "meter volume discrepancy",
+      "label_key": "meter volume discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "The volume has been anywhere from 6,000 to 10,000/Day over the nomination for at least the past six months.",
+      "message_id": "farmer-d/logistics/160",
+      "seen_in_message_id": "farmer-d/logistics/160",
+      "section": "own"
+    },
+    {
+      "label": "imbalance nomination correction",
+      "label_key": "imbalance nomination correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "We need to update our forward position and our nomination by 4,000/day to stay in balance to entitlements.",
+      "message_id": "farmer-d/logistics/170",
+      "seen_in_message_id": "farmer-d/logistics/170",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I have a letter I can send on this one Cheryl.",
+      "message_id": "farmer-d/logistics/171",
+      "seen_in_message_id": "farmer-d/logistics/171",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 26,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "b19727628eff32886db2bbfda32d0f056732915228f55a8031fb48461fd7c9b2",
+  "attempts": 1
+}

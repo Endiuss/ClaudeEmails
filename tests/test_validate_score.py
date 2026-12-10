@@ -18,7 +18,7 @@ REPLY_BODY = "Done.\n\n-----Original Message-----\nFrom: x\nSent: y\n" + ORIGIN_
 
 def _corpus():
     origin = make_message("u/1", ORIGIN_TEXT, message_id="", subject="Noms")
-    reply = make_message("u/2", REPLY_BODY, message_id="", subject="RE: Noms",
+    reply = make_message("u/2", REPLY_BODY, message_id="", subject="RE: Noms", sender="c.person@enron.com",
                          date="Tue, 06 Mar 2001 15:00:00 -0800")
     other = make_message("u/3", "We still have not received the confirmation from the pipeline.",
                          message_id="", subject="Confirms", date="Thu, 05 Apr 2001 09:00:00 -0800")
@@ -165,6 +165,30 @@ class AggregateScoreTest(unittest.TestCase):
         self.assertEqual(diag["unmapped_labels"], [("unmapped thing", 1)])
         self.assertEqual(processes[0]["signals"], {"instance": 1, "stall": 1})
         self.assertEqual(processes[0]["stalls"]["gaps_measured"], 1)
+
+    def test_every_counted_wait_names_its_two_messages(self):
+        from pipeline.aggregate import _stalls
+
+        def msg(i, date, subject="RE: Deal 42", sender="b.person@enron.com"):
+            return make_message(f"w/{i}", "Any news on the confirmation for this deal?", subject=subject,
+                                message_id="", date=date, sender=sender)
+        thread = [msg(0, "Mon, 01 Jan 2001 09:00:00 -0800", subject="Deal 42", sender="a.person@enron.com"),
+                  msg(1, "Fri, 05 Jan 2001 09:00:00 -0800"),                                   # reply after 96 h
+                  msg(2, "Sat, 06 Jan 2001 09:00:00 -0800", sender="a.person@enron.com"),       # reply after 24 h
+                  msg(3, "Mon, 08 Jan 2001 09:00:00 -0800", sender="a.person@enron.com"),       # same sender again
+                  msg(4, "Wed, 10 Jan 2001 09:00:00 -0800", subject="Deal 42"),                 # not a reply
+                  msg(5, "Mon, 30 Apr 2001 09:00:00 -0700", sender="a.person@enron.com")]       # months later
+        stalls = _stalls(["deal 42"], {"deal 42": thread})
+        self.assertEqual(stalls["gaps_measured"], 2)
+        self.assertEqual(stalls["long_gaps"], len(stalls["long_waits"]))
+        self.assertEqual([(w["waited_after"], w["answered_by"], w["gap_hours"]) for w in stalls["long_waits"]],
+                         [("w/0", "w/1", 96.0)])
+
+    def test_reply_subjects(self):
+        from pipeline.textutil import is_reply_subject
+        self.assertEqual([is_reply_subject(s) for s in ("RE: noms", "Re[2]: noms", "FW: RE: noms", "FW: noms",
+                                                         "Calpine Daily Gas Nomination", "")],
+                         [True, True, True, False, False, False])
 
     @staticmethod
     def _proc(pid, rate, occurrences, minutes=45, share=0.6):

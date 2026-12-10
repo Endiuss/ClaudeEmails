@@ -87,7 +87,9 @@ function viewOverview(S) {
   const hero = h("section", { class: "card hero" },
     h("div", {},
       h("div", { class: "hero-label", text: "Observed automation opportunity" }),
-      h("div", { class: "hero-value" }, fmtMoney(t.dollars_month), h("span", { class: "unit", text: "/ month" })),
+      h("a", { class: "hero-value", href: "#/", title: `The sum of the ${opps.length} ranked rows below; click to see them`,
+        onclick: (e) => { e.preventDefault(); document.getElementById("ranked")?.scrollIntoView({ block: "start" }); } },
+        fmtMoney(t.dollars_month), h("span", { class: "unit", text: "/ month" })),
       h("div", { class: "hero-sub", text: `${fmtHours(t.hours_month)} staff-hours a month across ${opps.length} recurring processes, at a blended $${t.hourly_rate_usd}/hour.` })),
     h("div", { class: "scope-note" }, h("strong", { text: "Measured, not projected. " }), S.scope.statement));
 
@@ -144,9 +146,9 @@ function viewOverview(S) {
         h("th", { class: "r", text: "Slowest 10% wait over" }), h("th", { class: "r", text: "Waits over 48 h" }))),
       h("tbody", {}, waits.map((p) => h("tr", { onclick: () => { location.hash = procHref(p.process_id); } },
         h("td", {}, h("a", { href: procHref(p.process_id), text: p.name })),
-        h("td", { class: "r num", text: `${fmtHours(p.stalls.median_gap_hours)} h` }),
-        h("td", { class: "r num", text: `${fmtHours(p.stalls.p90_gap_hours)} h` }),
-        h("td", { class: "r num", text: fmtInt(p.stalls.long_gaps) }))))));
+        h("td", { class: "r num" }, h("a", { href: procHref(p.process_id, "waits"), text: `${fmtHours(p.stalls.median_gap_hours)} h`, onclick: (e) => e.stopPropagation() })),
+        h("td", { class: "r num" }, h("a", { href: procHref(p.process_id, "waits"), text: `${fmtHours(p.stalls.p90_gap_hours)} h`, onclick: (e) => e.stopPropagation() })),
+        h("td", { class: "r num" }, h("a", { href: procHref(p.process_id, "waits"), text: fmtInt(p.stalls.long_gaps), onclick: (e) => e.stopPropagation() })))))));
 
   return h("div", { class: "stack" }, hero, tiles, table, stallCard);
 }
@@ -201,12 +203,21 @@ async function viewProcess(id, params) {
     h("p", { text: p.automation_idea }));
 
   const evidence = evidenceCard(d, p);
+  const waitsCard = h("section", { class: "card", id: "waits" }, h("h2", { text: "Every wait over 48 hours" }),
+    h("p", { class: "muted small", text: "Each row is one reply gap counted above: the message that waited, and the reply that ended the wait. Measured from message timestamps." }),
+    (s.long_waits || []).length
+      ? h("ul", { class: "list-plain waits", style: { marginTop: "8px" } }, s.long_waits.map((w) => h("li", {},
+          h("span", {}, h("span", { class: "num", text: `${fmtHours(w.gap_hours)} h` }), " · ", w.subject),
+          h("span", { class: "small" },
+            h("a", { href: msgHref(w.waited_after), text: "waited" }), " → ",
+            h("a", { href: msgHref(w.answered_by), text: "answered" })))))
+      : h("p", { class: "muted small", text: "No reply gap in these threads was longer than 48 hours." }));
   const side = h("div", { class: "stack" },
     h("section", { class: "card" }, h("h2", { text: "Where it waits" }),
       h("dl", { class: "kv", style: { marginTop: "12px" } },
         h("dt", { text: "Median reply gap" }), h("dd", { class: "num", text: s.median_gap_hours === null ? "n/a" : `${fmtHours(s.median_gap_hours)} h` }),
         h("dt", { text: "Slowest 10% over" }), h("dd", { class: "num", text: s.p90_gap_hours === null ? "n/a" : `${fmtHours(s.p90_gap_hours)} h` }),
-        h("dt", { text: "Waits over 48 h" }), h("dd", { class: "num", text: fmtInt(s.long_gaps) }),
+        h("dt", { text: "Waits over 48 h" }), h("dd", { class: "num" }, h("a", { href: procHref(p.process_id, "waits"), text: fmtInt(s.long_gaps) })),
         h("dt", { text: "Gaps measured" }), h("dd", { class: "num", text: fmtInt(s.gaps_measured) }))),
     h("section", { class: "card" }, h("h2", { text: "Who sends it" }),
       h("ul", { class: "list-plain", style: { marginTop: "8px" } },
@@ -217,8 +228,9 @@ async function viewProcess(id, params) {
 
   const page = h("div", { class: "stack" },
     h("a", { class: "crumb", href: "#/", text: "← All opportunities" }), header, formula,
-    h("div", { class: "grid-2" }, evidence, side));
+    h("div", { class: "grid-2" }, evidence, side), waitsCard);
   if (params.get("focus") === "evidence") requestAnimationFrame(() => evidence.scrollIntoView({ block: "start" }));
+  if (params.get("focus") === "waits") requestAnimationFrame(() => waitsCard.scrollIntoView({ block: "start" }));
   return page;
 }
 

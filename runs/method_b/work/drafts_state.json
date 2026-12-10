@@ -1,42 +1,47 @@
 {
-  "power-realtime-scheduling": {
-    "input_sha": "b4e7ad68da67e8c933123aa650b145a98609133263e04f7bcc115435bb970e60",
+  "power-schedule-deal-entry": {
+    "input_sha": "5df8a3a50593b0b755d7e175742d65ca69da6628e2e215a02c21a0f8658a9dcd",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "9bd9b435078e6d8ff50dd63cce15308c48128f456c414f187e6c0d46f60e11e1",
-    "artifact_type": "checklist"
-  },
-  "nominations-scheduling": {
-    "input_sha": "f2e05745718f8dc678e0b72af386e0f0c763c037aff91ea7eece2e37d5c4d610",
-    "attempts": 1,
-    "ok": true,
-    "errors": [],
-    "checked_sha": "16baf32e11ec4d4d824b27f38d70e8661dce207c07f0786cb2637c7b2c0e66e5",
-    "artifact_type": "template"
-  },
-  "meter-allocation-exceptions": {
-    "input_sha": "65db731dd193345b32cea7111f2c12b0308920310a2b674955493a168407a77d",
-    "attempts": 1,
-    "ok": true,
-    "errors": [],
-    "checked_sha": "c83f2fac6bcc61e91b86be46cde2da685a47825200e2521efc6e1e64612a2bc1",
-    "artifact_type": "sop"
-  },
-  "volume-imbalance-reconciliation": {
-    "input_sha": "d0ae6b2a4dd372afac24845a28398310913b81c6b07a799baaa8664be9b90d1f",
-    "attempts": 1,
-    "ok": true,
-    "errors": [],
-    "checked_sha": "0dd62bc411cf071cfbe3d453f03a4917ef21641403ea316054d16828a3b84692",
+    "checked_sha": "6f0d5a7881fc13c3d97bae3ea80ed4531b6cb6ec413db08e470a2dde2223a586",
+    "stale_sha": null,
     "artifact_type": "checklist"
   },
   "deal-corrections": {
-    "input_sha": "4e687c3d3979103356c6145f3c9a760edc21fc790aa333a0bf2431772d5d8e08",
+    "input_sha": "880bcb962d1d48940f2b293508ae5a9ac555d0eb7b4134f5aac66ee934598dcb",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "e726b45f5fa3019845295884993cf4b7aac8e59cbe772a6899c91cd9e7d4bdf1",
+    "checked_sha": "330f00ca27c3f381510b5546d74266075af4aac7377e221bbc1da7f8a316b58b",
+    "stale_sha": null,
+    "artifact_type": "template"
+  },
+  "flow-without-deal": {
+    "input_sha": "150f402fbd87e2a9e0efc826c3d7d179634a8bc86924c996e95dacf1e8c89b4b",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "4f767b7484d73aa853cfcdd7412221d83a09cebcb96085eec680edddef7e1ace",
+    "stale_sha": null,
+    "artifact_type": "email_template"
+  },
+  "volume-imbalance-reconciliation": {
+    "input_sha": "a405ecdd1a43745996282f7d5d6279e128d0a17a5cb949d1c2d68c08ad84d600",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "36d313d09b342b9c5e1afa3fe6d7ea75b4f0a7572f443e395dddf7409ec89968",
+    "stale_sha": null,
+    "artifact_type": "checklist"
+  },
+  "nomination-changes": {
+    "input_sha": "9f233b9782e62cfb8dc4c14516c469a0f044509e1a9fd8a790fe7d2a4ebbdd9e",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "af9f0664b4e80c6f3117d03dfa478932dfd513063c60a4c01d5d830accd34241",
+    "stale_sha": null,
     "artifact_type": "sop"
   }
 }

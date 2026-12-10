@@ -1,0 +1,284 @@
+{
+  "batch_id": "d738b443bb676fbf",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "congestion revenue reporting",
+      "label_key": "congestion revenue reporting",
+      "signal": "instance",
+      "note": "",
+      "quote": "We have congestion revenue again for 08_07. We moved 272 mws at $194. Total revenue should be $52768.",
+      "message_id": "williams-w3/sent_items/318",
+      "seen_in_message_id": "williams-w3/sent_items/318",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reporting",
+      "label_key": "congestion revenue reporting",
+      "signal": "instance",
+      "note": "",
+      "quote": "We relieved Path 15 congestion for HE 7 on Saturday morning. We flowed 10 mws from Malin to FC345.",
+      "message_id": "williams-w3/sent_items/308",
+      "seen_in_message_id": "williams-w3/sent_items/308",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reporting",
+      "label_key": "congestion revenue reporting",
+      "signal": "stall",
+      "note": "",
+      "quote": "We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday.",
+      "message_id": "williams-w3/sent_items/302",
+      "seen_in_message_id": "williams-w3/sent_items/302",
+      "section": "own"
+    },
+    {
+      "label": "congestion revenue reporting",
+      "label_key": "congestion revenue reporting",
+      "signal": "stall",
+      "note": "",
+      "quote": "I think the only variances we still have out there for the WHOURLY book are the four that occurred in August",
+      "message_id": "williams-w3/sent_items/266",
+      "seen_in_message_id": "williams-w3/sent_items/266",
+      "section": "quoted"
+    },
+    {
+      "label": "iso true-up variance tracking",
+      "label_key": "iso true-up variance tracking",
+      "signal": "stall",
+      "note": "",
+      "quote": "It looks as though the only ISO true-up information Risk received was regarding our July variance of $86,743.",
+      "message_id": "williams-w3/sent_items/266",
+      "seen_in_message_id": "williams-w3/sent_items/266",
+      "section": "quoted"
+    },
+    {
+      "label": "deal entry standardization",
+      "label_key": "deal entry standardization",
+      "signal": "rework",
+      "note": "",
+      "quote": "We have had significant difficulty integrating the increased volume of EOL trades into our current business practice.",
+      "message_id": "williams-w3/sent_items/275",
+      "seen_in_message_id": "williams-w3/sent_items/275",
+      "section": "own"
+    },
+    {
+      "label": "deal entry standardization",
+      "label_key": "deal entry standardization",
+      "signal": "instance",
+      "note": "",
+      "quote": "ONE DEAL FOR AN INTER-DESK SALE or PURCHASE--done by the NIGHT SHIFT at the weighted average price for the entire strip, transmission costs should be included.",
+      "message_id": "williams-w3/sent_items/268",
+      "seen_in_message_id": "williams-w3/sent_items/268",
+      "section": "own"
+    },
+    {
+      "label": "interdesk deal routing",
+      "label_key": "interdesk deal routing",
+      "signal": "instance",
+      "note": "",
+      "quote": "When buying from any desk on the floor, you should have a sale from that desk (say ST-CALI) to either WHourly or WBOM, then do enpower as normal.",
+      "message_id": "williams-w3/sent_items/312",
+      "seen_in_message_id": "williams-w3/sent_items/312",
+      "section": "own"
+    },
+    {
+      "label": "book variance correction",
+      "label_key": "book variance correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "HERE ARE THE BOOK TO BOOK TRANSFER NUMBERS FOR BOM AND STSW",
+      "message_id": "williams-w3/sent_items/293",
+      "seen_in_message_id": "williams-w3/sent_items/293",
+      "section": "quoted"
+    },
+    {
+      "label": "deal correction after scheduling",
+      "label_key": "deal correction after scheduling",
+      "signal": "rework",
+      "note": "",
+      "quote": "I have changed enpower deal #727620 (SCL) to a zero for HE 1, and enpower deal #727622 (Avista) to 250 mws from 150 mws for HE 1.",
+      "message_id": "williams-w3/sent_items/309",
+      "seen_in_message_id": "williams-w3/sent_items/309",
+      "section": "own"
+    },
+    {
+      "label": "deal correction after scheduling",
+      "label_key": "deal correction after scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "Spin was exercised for HE 9 and HE 10 at 08:35 and 09:35 respectively.",
+      "message_id": "williams-w3/sent_items/325",
+      "seen_in_message_id": "williams-w3/sent_items/325",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "rework",
+      "note": "",
+      "quote": "The pricing on the base deal should also be based on GD. I have changed the price to GDP.",
+      "message_id": "farmer-d/logistics/73",
+      "seen_in_message_id": "farmer-d/logistics/73",
+      "section": "quoted"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please find attached the estimated nomination for gas flow beginning Saturday, August 25, 2001, and until further notice.",
+      "message_id": "giron-d/inbox/211",
+      "seen_in_message_id": "giron-d/inbox/211",
+      "section": "quoted"
+    },
+    {
+      "label": "deal volume correction",
+      "label_key": "deal volume correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Deal 895691 - swing deal - currently has 234,000 in the scheduled column and it should be 441,000 based on the spreadsheet I sent.",
+      "message_id": "farmer-d/logistics/74",
+      "seen_in_message_id": "farmer-d/logistics/74",
+      "section": "own"
+    },
+    {
+      "label": "deal volume correction",
+      "label_key": "deal volume correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "on HPL deal #108058, that there was around 20,000 MMBTU scheduled, but when it was actualized, it was actualized at 0.",
+      "message_id": "farmer-d/logistics/77",
+      "seen_in_message_id": "farmer-d/logistics/77",
+      "section": "own"
+    },
+    {
+      "label": "deal volume correction",
+      "label_key": "deal volume correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Enter a ticket for the sale from ENA-Wellhead to EGM for the value of the crude below.",
+      "message_id": "farmer-d/logistics/83",
+      "seen_in_message_id": "farmer-d/logistics/83",
+      "section": "own"
+    },
+    {
+      "label": "meter pipe code change",
+      "label_key": "meter pipe code change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT.",
+      "message_id": "farmer-d/logistics/82",
+      "seen_in_message_id": "farmer-d/logistics/82",
+      "section": "own"
+    },
+    {
+      "label": "meter pipe code change",
+      "label_key": "meter pipe code change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I need to get the approval from Daren Farmer ext. 3-6905.",
+      "message_id": "farmer-d/logistics/82",
+      "seen_in_message_id": "farmer-d/logistics/82",
+      "section": "quoted"
+    },
+    {
+      "label": "gas volume reconciliation",
+      "label_key": "gas volume reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here are the swing volumes as you requested. Don't pay attention to anything other than the highlighted columns in July's spreadsheet b/c it's not finished.",
+      "message_id": "farmer-d/logistics/79",
+      "seen_in_message_id": "farmer-d/logistics/79",
+      "section": "own"
+    },
+    {
+      "label": "gas volume reconciliation",
+      "label_key": "gas volume reconciliation",
+      "signal": "rework",
+      "note": "",
+      "quote": "On day 18, did you intentionally enter 50,000 days or was it a slip of the fingers?",
+      "message_id": "farmer-d/logistics/78",
+      "seen_in_message_id": "farmer-d/logistics/78",
+      "section": "own"
+    },
+    {
+      "label": "volume discrepancy follow up",
+      "label_key": "volume discrepancy follow up",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Since the volume on this ENA deal is on PGEV (EPGT Texas) Pipeline, the ENA Volume Management contact is Hakeem Ogunbunmi.",
+      "message_id": "farmer-d/logistics/75",
+      "seen_in_message_id": "farmer-d/logistics/75",
+      "section": "own"
+    },
+    {
+      "label": "gas deal ticket entry",
+      "label_key": "gas deal ticket entry",
+      "signal": "stall",
+      "note": "",
+      "quote": "ENA was invoiced by Coral Energy for two deals on Tejas for June 2001 that I do not see in the system.",
+      "message_id": "farmer-d/logistics/67",
+      "seen_in_message_id": "farmer-d/logistics/67",
+      "section": "own"
+    },
+    {
+      "label": "gas deal ticket entry",
+      "label_key": "gas deal ticket entry",
+      "signal": "stall",
+      "note": "",
+      "quote": "I think I will try to have Conoco send our money back until we can determine who we bought the gas from.",
+      "message_id": "farmer-d/logistics/69",
+      "seen_in_message_id": "farmer-d/logistics/69",
+      "section": "own"
+    },
+    {
+      "label": "month end close deadline",
+      "label_key": "month end close deadline",
+      "signal": "instance",
+      "note": "",
+      "quote": "after Friday, August 31st at 6PM there can be no changes (i.e. re-nominate, re-track, re-balance, bridge back to Sitara etc.) made to August production until Wednesday morning, September 5th.",
+      "message_id": "farmer-d/logistics/68",
+      "seen_in_message_id": "farmer-d/logistics/68",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I would like to restrict access to this directory. It is P:\\RealTime\\",
+      "message_id": "williams-w3/sent_items/323",
+      "seen_in_message_id": "williams-w3/sent_items/323",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 0,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "congestion revenue reporting",
+        "message_id": "williams-w3/sent_items/322",
+        "quote": "We relieved congestion this morning (08/16/01). The hours and volumes are in the inc sheet.",
+        "signal": "instance"
+      }
+    },
+    {
+      "index": 10,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "book variance correction",
+        "message_id": "williams-w3/sent_items/313",
+        "quote": "We in a purchase from the imbalance under the WBOM Book (deal #727440), and built an annuity (deal #72741)",
+        "signal": "rework"
+      }
+    }
+  ],
+  "total": 27,
+  "failure_rate": 0.0741,
+  "needs_retry": false,
+  "rejected_total": 2,
+  "extract_sha": "f22c6ead45634238a8d3c95e8417e5b06e16a6024e2ec40e7ea10003dfb4e898",
+  "attempts": 1
+}

@@ -1,0 +1,193 @@
+{
+  "batch_id": "f2f946c9c568059f",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "Due to loss of production from the SG Marshall leases, a nom change from 3,300 to 2,400 mmbtu/d at HPL Meter 98-6296 delivery @ HPL Thompsonville (PG&E Meter 834134) will be effective May 27, 2000.",
+      "message_id": "farmer-d/logistics/1151",
+      "seen_in_message_id": "farmer-d/logistics/1151",
+      "section": "quoted"
+    },
+    {
+      "label": "volume discrepancy confirmation",
+      "label_key": "volume discrepancy confirmation",
+      "signal": "stall",
+      "note": "",
+      "quote": "Charlotte Hawkins is having trouble confirming the volume of 5,733 with El Paso. El Paso will not confirm the volume that high.",
+      "message_id": "farmer-d/logistics/1163",
+      "seen_in_message_id": "farmer-d/logistics/1163",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket extension",
+      "label_key": "deal ticket extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "98-6892 has a spill-over of 15 decatherms for 5/24/2000. Can you please extend deal ticket 274443 for cover this?",
+      "message_id": "farmer-d/logistics/1158",
+      "seen_in_message_id": "farmer-d/logistics/1158",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket extension",
+      "label_key": "deal ticket extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please extend deal (one more time for me) for 5/31/2000.",
+      "message_id": "farmer-d/logistics/1174",
+      "seen_in_message_id": "farmer-d/logistics/1174",
+      "section": "own"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "I never heard back from Aimee on which Transport contract to attach the deal 269123 to so for the months in question the gas is still allocated to the Strangers Gas contract.",
+      "message_id": "farmer-d/logistics/1178",
+      "seen_in_message_id": "farmer-d/logistics/1178",
+      "section": "own"
+    },
+    {
+      "label": "deal correction request",
+      "label_key": "deal correction request",
+      "signal": "rework",
+      "note": "",
+      "quote": "Did you mean to put the deal in for July and November of 1999 and inadvertently put it in for July and November 2000?",
+      "message_id": "farmer-d/logistics/1184",
+      "seen_in_message_id": "farmer-d/logistics/1184",
+      "section": "own"
+    },
+    {
+      "label": "contract routing status",
+      "label_key": "contract routing status",
+      "signal": "stall",
+      "note": "",
+      "quote": "I need to know if you still have possession of this contract or who has possession of this contract.",
+      "message_id": "farmer-d/logistics/1181",
+      "seen_in_message_id": "farmer-d/logistics/1181",
+      "section": "own"
+    },
+    {
+      "label": "pipeline nomination change",
+      "label_key": "pipeline nomination change",
+      "signal": "instance",
+      "note": "",
+      "quote": "This is to nominate 33,450 mmbtu/d into Eastrans for GD 6/22/2000 forward.",
+      "message_id": "farmer-d/logistics/1222",
+      "seen_in_message_id": "farmer-d/logistics/1222",
+      "section": "quoted"
+    },
+    {
+      "label": "deal ticket extension",
+      "label_key": "deal ticket extension",
+      "signal": "instance",
+      "note": "",
+      "quote": "can you please roll the above deal to cover flow for the 10th and 11th of May 2000?",
+      "message_id": "farmer-d/logistics/1197",
+      "seen_in_message_id": "farmer-d/logistics/1197",
+      "section": "own"
+    },
+    {
+      "label": "cut allocation notice",
+      "label_key": "cut allocation notice",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Daren chose Hardy Street (mtr. # 68) to balance with Midcon for continuing to serve Entex on HPL's behalve.",
+      "message_id": "farmer-d/logistics/1171",
+      "seen_in_message_id": "farmer-d/logistics/1171",
+      "section": "own"
+    },
+    {
+      "label": "meter allocation correction",
+      "label_key": "meter allocation correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please extend the sale at Lockhart to Southern Union for two extra days at the same price.",
+      "message_id": "farmer-d/logistics/1168",
+      "seen_in_message_id": "farmer-d/logistics/1168",
+      "section": "own"
+    },
+    {
+      "label": "unfinaled invoice coordination",
+      "label_key": "unfinaled invoice coordination",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please have your team members contact the coordinators directly for the information needed to final the invoice.",
+      "message_id": "farmer-d/logistics/1199",
+      "seen_in_message_id": "farmer-d/logistics/1199",
+      "section": "own"
+    },
+    {
+      "label": "new book setup request",
+      "label_key": "new book setup request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please add the following book to Tagg:",
+      "message_id": "giron-d/sent/772",
+      "seen_in_message_id": "giron-d/sent/772",
+      "section": "own"
+    },
+    {
+      "label": "new book setup request",
+      "label_key": "new book setup request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I wanted to show you when I sent this and how long it took to set it up.",
+      "message_id": "giron-d/sent/755",
+      "seen_in_message_id": "giron-d/sent/755",
+      "section": "own"
+    },
+    {
+      "label": "new book setup request",
+      "label_key": "new book setup request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I looked in Sitara and could not find the new names.",
+      "message_id": "giron-d/sent/768",
+      "seen_in_message_id": "giron-d/sent/768",
+      "section": "own"
+    },
+    {
+      "label": "deal correction request",
+      "label_key": "deal correction request",
+      "signal": "stall",
+      "note": "",
+      "quote": "how do I correct this since the deal ticket is protected???",
+      "message_id": "farmer-d/logistics/1204",
+      "seen_in_message_id": "farmer-d/logistics/1204",
+      "section": "own"
+    },
+    {
+      "label": "revised nomination notice",
+      "label_key": "revised nomination notice",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please advise if you want me to adjust.",
+      "message_id": "farmer-d/logistics/1239",
+      "seen_in_message_id": "farmer-d/logistics/1239",
+      "section": "own"
+    },
+    {
+      "label": "revised nomination notice",
+      "label_key": "revised nomination notice",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Do you want me to adjust? Please advise.",
+      "message_id": "farmer-d/logistics/1169",
+      "seen_in_message_id": "farmer-d/logistics/1169",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 18,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "24d4fa23d97deac94b10eae79b27fcb8a55409da9d1185060526e73cc2fab3e0",
+  "attempts": 1
+}

@@ -1,0 +1,283 @@
+{
+  "batch_id": "4b4009273de545d9",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "curve file preparation",
+      "label_key": "curve file preparation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Since we will be testing everything on Thursday, we need to have our curve files ready to load on Wednesday to give a prior day curve for portcalc.",
+      "message_id": "giron-d/inbox/23",
+      "seen_in_message_id": "giron-d/inbox/23",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I am trying to request access to this for the traders so they can't see the rest of our files.",
+      "message_id": "giron-d/inbox/12",
+      "seen_in_message_id": "giron-d/inbox/12",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am attaching the application that you can use to grant access to the books in your regions.",
+      "message_id": "giron-d/inbox/10",
+      "seen_in_message_id": "giron-d/inbox/10",
+      "section": "own"
+    },
+    {
+      "label": "curve file publishing",
+      "label_key": "curve file publishing",
+      "signal": "stall",
+      "note": "",
+      "quote": "This will be fixed after the code freeze that is now in place is released.",
+      "message_id": "giron-d/inbox/11",
+      "seen_in_message_id": "giron-d/inbox/11",
+      "section": "own"
+    },
+    {
+      "label": "system access or outage blocking",
+      "label_key": "system access or outage blocking",
+      "signal": "stall",
+      "note": "",
+      "quote": "Due to a variety of circumstances we did not migrate employees to the UBSWE environment tonight (Monday, February 4, 2002).",
+      "message_id": "giron-d/inbox/17",
+      "seen_in_message_id": "giron-d/inbox/17",
+      "section": "own"
+    },
+    {
+      "label": "deal booking review",
+      "label_key": "deal booking review",
+      "signal": "instance",
+      "note": "",
+      "quote": "I pushed a few test deals for Canadian products through and need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.",
+      "message_id": "giron-d/inbox/5",
+      "seen_in_message_id": "giron-d/inbox/5",
+      "section": "own"
+    },
+    {
+      "label": "report access change",
+      "label_key": "report access change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please use new URL for NETCO Sitara Reporting Production system.",
+      "message_id": "giron-d/inbox/9",
+      "seen_in_message_id": "giron-d/inbox/9",
+      "section": "quoted"
+    },
+    {
+      "label": "procedure handover request",
+      "label_key": "procedure handover request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Could you please let me know if there are any procedures that any UBS people are still running that should be run by the estate team?",
+      "message_id": "giron-d/inbox/4",
+      "seen_in_message_id": "giron-d/inbox/4",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Note to approvers - please approve these expense reports quickly.",
+      "message_id": "giron-d/inbox/15",
+      "seen_in_message_id": "giron-d/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "data migration copy",
+      "label_key": "data migration copy",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Each person will have to move any data over personally from the old H drive (which is now Z:) drive to their new H drive.",
+      "message_id": "giron-d/inbox/7",
+      "seen_in_message_id": "giron-d/inbox/7",
+      "section": "own"
+    },
+    {
+      "label": "deal valuation spreadsheet",
+      "label_key": "deal valuation spreadsheet",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "One summarizes the monthly cash flow into two columns (Peoples Deal and PERC Deal).",
+      "message_id": "giron-d/inbox/19",
+      "seen_in_message_id": "giron-d/inbox/19",
+      "section": "quoted"
+    },
+    {
+      "label": "client report distribution",
+      "label_key": "client report distribution",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please distribute the attached cover letter along with the appropriate reports to your various clients.",
+      "message_id": "williams-w3/inbox/48",
+      "seen_in_message_id": "williams-w3/inbox/48",
+      "section": "quoted"
+    },
+    {
+      "label": "system access or outage blocking",
+      "label_key": "system access or outage blocking",
+      "signal": "stall",
+      "note": "",
+      "quote": "I was also unable to get into CAPS (Trading cluster is not reconfigured).",
+      "message_id": "williams-w3/inbox/24",
+      "seen_in_message_id": "williams-w3/inbox/24",
+      "section": "own"
+    },
+    {
+      "label": "daily settlement run",
+      "label_key": "daily settlement run",
+      "signal": "instance",
+      "note": "",
+      "quote": "The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday.",
+      "message_id": "williams-w3/inbox/8",
+      "seen_in_message_id": "williams-w3/inbox/8",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "williams-w3/inbox/28",
+      "seen_in_message_id": "williams-w3/inbox/28",
+      "section": "own"
+    },
+    {
+      "label": "onboarding paperwork follow-up",
+      "label_key": "onboarding paperwork follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Our records indicate that you have not taken your pre-employment drug test for UBS.",
+      "message_id": "williams-w3/inbox/30",
+      "seen_in_message_id": "williams-w3/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "onboarding paperwork follow-up",
+      "label_key": "onboarding paperwork follow-up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Some information is missing on your UBS application.",
+      "message_id": "williams-w3/inbox/42",
+      "seen_in_message_id": "williams-w3/inbox/42",
+      "section": "own"
+    },
+    {
+      "label": "system access exception request",
+      "label_key": "system access exception request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I need to know now who will need an exception to this.",
+      "message_id": "williams-w3/inbox/21",
+      "seen_in_message_id": "williams-w3/inbox/21",
+      "section": "own"
+    },
+    {
+      "label": "system access exception request",
+      "label_key": "system access exception request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I have not heard from anyone yet as to the expected transition time frame.",
+      "message_id": "williams-w3/inbox/20",
+      "seen_in_message_id": "williams-w3/inbox/20",
+      "section": "own"
+    },
+    {
+      "label": "email export backup",
+      "label_key": "email export backup",
+      "signal": "stall",
+      "note": "",
+      "quote": "When exporting your EMAIL messages listed in the instructions or via the Outlook Export utility, attachments WILL NOT BE SAVED!",
+      "message_id": "williams-w3/inbox/16",
+      "seen_in_message_id": "williams-w3/inbox/16",
+      "section": "own"
+    },
+    {
+      "label": "compliance form collection",
+      "label_key": "compliance form collection",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am going to send all of our File Migration compliance forms in one batch, so give them to me when you have signed the Document Migration Certificate.",
+      "message_id": "williams-w3/inbox/15",
+      "seen_in_message_id": "williams-w3/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "market re-publication notice",
+      "label_key": "market re-publication notice",
+      "signal": "rework",
+      "note": "",
+      "quote": "HA market HE's 0700-1100 GMM's and TMM's have been re-published.",
+      "message_id": "williams-w3/inbox/34",
+      "seen_in_message_id": "williams-w3/inbox/34",
+      "section": "own"
+    },
+    {
+      "label": "schedule adjustment notice",
+      "label_key": "schedule adjustment notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "The first applicable hour to submit adjusted schedules in the Hour-Ahead Market is HE4 for operating day 2/7/02.",
+      "message_id": "williams-w3/inbox/1",
+      "seen_in_message_id": "williams-w3/inbox/1",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/86",
+      "seen_in_message_id": "lokay-m/sent_items/86",
+      "section": "own"
+    },
+    {
+      "label": "sales confirmation copy",
+      "label_key": "sales confirmation copy",
+      "signal": "instance",
+      "note": "",
+      "quote": "Copy of confirmation of gas sales.",
+      "message_id": "lokay-m/sent_items/84",
+      "seen_in_message_id": "lokay-m/sent_items/84",
+      "section": "own"
+    },
+    {
+      "label": "report format review",
+      "label_key": "report format review",
+      "signal": "rework",
+      "note": "",
+      "quote": "When you print it the header nor disclaimer no longer shows up.",
+      "message_id": "lokay-m/sent_items/87",
+      "seen_in_message_id": "lokay-m/sent_items/87",
+      "section": "quoted"
+    },
+    {
+      "label": "report format review",
+      "label_key": "report format review",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please go to http://twdev.ets.enron.com our testing site to view the modified TW Unsubscribed Capacity web page and see if this is what you guys want.",
+      "message_id": "lokay-m/sent_items/83",
+      "seen_in_message_id": "lokay-m/sent_items/83",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 27,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "98bec2f81e6f6edb1e502d646adc4c5629592f5cf0fad9877f4e557f8f0dbdc5",
+  "attempts": 1
+}

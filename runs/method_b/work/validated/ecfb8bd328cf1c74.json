@@ -1,0 +1,234 @@
+{
+  "batch_id": "ecfb8bd328cf1c74",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "mojave imbalance reconciliation",
+      "label_key": "mojave imbalance reconciliation",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.",
+      "message_id": "lokay-m/sent_items/89",
+      "seen_in_message_id": "lokay-m/sent_items/89",
+      "section": "own"
+    },
+    {
+      "label": "scheduled volume discrepancy",
+      "label_key": "scheduled volume discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "Hi Michelle - here are the months that there are scheduling discrepencies from January 1998 forward and the scheduled volume that I have.",
+      "message_id": "lokay-m/sent_items/89",
+      "seen_in_message_id": "lokay-m/sent_items/89",
+      "section": "quoted"
+    },
+    {
+      "label": "scheduled volume discrepancy",
+      "label_key": "scheduled volume discrepancy",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:",
+      "message_id": "lokay-m/sent_items/123",
+      "seen_in_message_id": "lokay-m/sent_items/123",
+      "section": "quoted"
+    },
+    {
+      "label": "scheduled volume discrepancy",
+      "label_key": "scheduled volume discrepancy",
+      "signal": "rework",
+      "note": "",
+      "quote": "Could you re-check your scheduled volumes?",
+      "message_id": "lokay-m/sent_items/101",
+      "seen_in_message_id": "lokay-m/sent_items/101",
+      "section": "quoted"
+    },
+    {
+      "label": "time report submission",
+      "label_key": "time report submission",
+      "signal": "instance",
+      "note": "",
+      "quote": "Don't forget to submit your time reports by Thursday morning.",
+      "message_id": "lokay-m/sent_items/99",
+      "seen_in_message_id": "lokay-m/sent_items/99",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity report",
+      "label_key": "capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 972 MMBtu/d (89%), with San Juan lateral throughput at 851 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/97",
+      "seen_in_message_id": "lokay-m/sent_items/97",
+      "section": "own"
+    },
+    {
+      "label": "capacity report",
+      "label_key": "capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1015 MMBtu/d (93%), with San Juan lateral throughput at 873 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/110",
+      "seen_in_message_id": "lokay-m/sent_items/110",
+      "section": "own"
+    },
+    {
+      "label": "capacity report",
+      "label_key": "capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 884 MMBtu/d (81%), with San Juan lateral throughput at 773 MMBtu/d.",
+      "message_id": "lokay-m/inbox/32",
+      "seen_in_message_id": "lokay-m/inbox/32",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are currently not utilizing these systems.",
+      "message_id": "lokay-m/sent_items/95",
+      "seen_in_message_id": "lokay-m/sent_items/95",
+      "section": "own"
+    },
+    {
+      "label": "capacity release system training",
+      "label_key": "capacity release system training",
+      "signal": "instance",
+      "note": "",
+      "quote": "Is there still room in the 03/21 class?",
+      "message_id": "lokay-m/sent_items/124",
+      "seen_in_message_id": "lokay-m/sent_items/124",
+      "section": "own"
+    },
+    {
+      "label": "capacity release system training",
+      "label_key": "capacity release system training",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Michelle will meet with you on Friday morning 3/22/02 from 10:30 to 11:00 for CAS training.",
+      "message_id": "lokay-m/inbox/31",
+      "seen_in_message_id": "lokay-m/inbox/31",
+      "section": "own"
+    },
+    {
+      "label": "imbalance cashout reconciliation",
+      "label_key": "imbalance cashout reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Finalized OBA reconciliations with Mojave Pipeline.",
+      "message_id": "lokay-m/sent_items/160",
+      "seen_in_message_id": "lokay-m/sent_items/160",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance cashout reconciliation",
+      "label_key": "imbalance cashout reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "line pack has increased by approximately 253,000 mmbtus during March as a result of oba activity",
+      "message_id": "lokay-m/inbox/30",
+      "seen_in_message_id": "lokay-m/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "contract amendment request",
+      "label_key": "contract amendment request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated 3/13/02 on the subject contract be changed from 2,500 Dth to 2,200 Dth.",
+      "message_id": "lokay-m/sent_items/154",
+      "seen_in_message_id": "lokay-m/sent_items/154",
+      "section": "quoted"
+    },
+    {
+      "label": "tcr surcharge billing",
+      "label_key": "tcr surcharge billing",
+      "signal": "stall",
+      "note": "",
+      "quote": "We still need to bill Conoco the TCR II Surcharges on 20,000 MMBtu per day.",
+      "message_id": "lokay-m/sent_items/126",
+      "seen_in_message_id": "lokay-m/sent_items/126",
+      "section": "quoted"
+    },
+    {
+      "label": "bullets reporting",
+      "label_key": "bullets reporting",
+      "signal": "instance",
+      "note": "",
+      "quote": "TW sold a total of 229,023 MMBtu/day of operational line pack at an average rate of $3.197/MMBtu.",
+      "message_id": "lokay-m/sent_items/160",
+      "seen_in_message_id": "lokay-m/sent_items/160",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity posting delay",
+      "label_key": "capacity posting delay",
+      "signal": "stall",
+      "note": "",
+      "quote": "The posting went up late again and we had two shippers call about it before it was live.",
+      "message_id": "lokay-m/inbox/74",
+      "seen_in_message_id": "lokay-m/inbox/74",
+      "section": "own"
+    },
+    {
+      "label": "meter recap",
+      "label_key": "meter recap",
+      "signal": "stall",
+      "note": "",
+      "quote": "Volumes tie to the scheduled quantity except for the 14th, which I am still working through with the operator.",
+      "message_id": "williams-w3/inbox/142",
+      "seen_in_message_id": "williams-w3/inbox/142",
+      "section": "own"
+    }
+  ],
+  "rejected": [
+    {
+      "index": 5,
+      "reason": "quote_too_short",
+      "item": {
+        "label": "time report submission",
+        "message_id": "lokay-m/sent_items/115",
+        "quote": "Please submit today.....",
+        "signal": "stall"
+      }
+    },
+    {
+      "index": 16,
+      "reason": "quote_not_found",
+      "item": {
+        "label": "contract status tracking",
+        "message_id": "lokay-m/inbox/37",
+        "quote": "TW Contract Status as of March 25th @ 5:15 pm",
+        "signal": "instance"
+      }
+    },
+    {
+      "index": 17,
+      "reason": "quote_has_elision",
+      "item": {
+        "label": "bullets reporting",
+        "message_id": "lokay-m/sent_items/132",
+        "quote": "No bullets....ongoing with TXU, Burlington, Mojave.",
+        "signal": "instance"
+      }
+    },
+    {
+      "index": 20,
+      "reason": "quote_has_elision",
+      "item": {
+        "label": "mojave index price request",
+        "message_id": "lokay-m/sent_items/125",
+        "quote": "Nov 2.92, Dec 2.56, Jan 2.67...I will get Feb.",
+        "signal": "instance"
+      }
+    }
+  ],
+  "total": 22,
+  "failure_rate": 0.1818,
+  "needs_retry": false,
+  "rejected_total": 4,
+  "extract_sha": "908dbab890c07124763a29dbb8f26fc8604f6ca85fe62270836ca3bec4f566eb",
+  "attempts": 1
+}
