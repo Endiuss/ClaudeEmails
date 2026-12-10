@@ -61,7 +61,16 @@ MAX_DRAFT_ATTEMPTS = 2
 # --- metrics & money --------------------------------------------------------
 STALL_GAP_HOURS = 48
 HOURLY_RATE_USD = Decimal("85")
-MAX_MINUTES_PER_OCCURRENCE = 480
+# Estimates. Minutes per occurrence and the automatable share are model judgment, so they are
+# constrained: the estimator may only pick values on these fixed scales, ESTIMATE_RUNS independent
+# estimators answer, and code takes the median of their answers (an odd count keeps it on the scale).
+MINUTES_SCALE = (5, 10, 15, 20, 30, 45, 60, 90, 120)
+SHARE_SCALE = (Decimal("0.1"), Decimal("0.2"), Decimal("0.3"), Decimal("0.4"), Decimal("0.5"),
+               Decimal("0.6"), Decimal("0.7"), Decimal("0.8"))
+ESTIMATE_RUNS = 3
+ESTIMATE_MODEL = "sonnet"
+MAX_ESTIMATE_ATTEMPTS = 2
+ESTIMATE_SAMPLE_QUOTES = 6
 # Draft rule. All dollar figures are what the archive slice directly shows (4 mailboxes), so a
 # fixed dollar cutoff would be arbitrary. Instead: draft for the top MAX_DRAFTS opportunities by
 # observed $/month that also rest on at least DRAFT_MIN_OCCURRENCES observed occurrences (threads),

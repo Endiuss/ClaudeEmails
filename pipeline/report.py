@@ -1,9 +1,11 @@
-"""Assemble out/report.json from validated extractions + consolidation. Refuses to ship a claim
-whose evidence does not re-verify against the raw message."""
+"""Assemble out/report.json from validated extractions + consolidation + the median estimates.
+Refuses to ship a claim whose evidence does not re-verify against the raw message, or figures whose
+estimates were not made for exactly these processes."""
 from pathlib import Path
 
 from .aggregate import build_processes
 from .drafts import finished_artifacts
+from .estimates import EstimatesNotReady, combined_estimates
 from .ingest import Message
 from .jsonio import log_event, read_json, write_json
 from .schemas import consolidation_errors
@@ -43,6 +45,11 @@ def build_report(work_dir: Path, messages: dict[str, Message]) -> dict:
         raise ReportError("consolidation.json invalid: " + "; ".join(errors[:10]))
     validated = load_validated(work_dir)
     processes, diagnostics = build_processes(consolidation, validated, messages)
+    try:
+        estimates = combined_estimates(work_dir, processes, messages)
+    except EstimatesNotReady as exc:
+        raise ReportError(str(exc)) from exc
+    processes = [{**p, **estimates[p["process_id"]]} for p in processes]
     evidence_errors = [e for p in processes for e in verify_evidence(p["evidence"], messages)]
     if evidence_errors:
         raise ReportError("evidence failed re-verification: " + "; ".join(evidence_errors[:10]))

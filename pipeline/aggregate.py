@@ -1,7 +1,7 @@
 """Turn validated observations + the consolidated process list into measured processes.
 
-The model decides which raw labels belong to which process and estimates minutes per
-occurrence. Everything counted here (occurrences, rates, actors, stall gaps) is code.
+The consolidator decides which raw labels belong to which process; the estimators judge minutes
+and the automatable share (see estimates.py). Everything counted here (occurrences, rates, actors, stall gaps) is code.
 
 Occurrence = one distinct thread in which the process was observed (five emails about the same
 nomination change are one occurrence, not five).
@@ -149,8 +149,7 @@ def build_processes(consolidation: dict, validated: list[dict],
         freq = _frequency(items, messages)
         processes.append({
             **{k: proc[k] for k in ("process_id", "name", "description", "labels",
-                                    "minutes_per_occurrence", "automation_share", "automation_idea",
-                                    "artifact_type", "estimate_rationale")},
+                                    "automation_idea", "artifact_type")},
             "metrics": {k: v for k, v in freq.items() if k != "threads"},
             "stalls": _stalls(freq["threads"], threads),
             "signals": dict(Counter(o["signal"] for o in items)),

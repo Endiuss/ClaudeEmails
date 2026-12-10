@@ -24,16 +24,17 @@ from pipeline import config  # noqa: E402
 from pipeline.batch import run_batching  # noqa: E402
 from pipeline.consolidation import consolidation_status, inventory_text  # noqa: E402
 from pipeline.drafts import draft_status  # noqa: E402
+from pipeline.estimates import estimates_status  # noqa: E402
 from pipeline.ingest import load_messages, run_ingest  # noqa: E402
 from pipeline.jsonio import log_event, read_json  # noqa: E402
-from pipeline.prompts import consolidation_prompt, draft_prompt, extraction_prompt  # noqa: E402
+from pipeline.prompts import consolidation_prompt, draft_prompt, estimate_prompt, extraction_prompt  # noqa: E402
 from pipeline.report import ReportError, write_report  # noqa: E402
 from pipeline.textutil import strip_code_fences  # noqa: E402
 from pipeline.validate import pending_batches  # noqa: E402
 
 AGENTS_DIR = ROOT / ".claude" / "agents"
 CALL_TIMEOUT_S = 900
-STAGES = ("extract", "consolidate", "report", "drafts")
+STAGES = ("extract", "consolidate", "estimate", "report", "drafts")
 
 
 class ClaudeError(RuntimeError):
@@ -139,6 +140,26 @@ def stage_consolidate(work: Path) -> dict:
     return consolidation_status(work)
 
 
+def estimate_one(work: Path, row: dict) -> None:
+    text = Path(row["input_path"]).read_text(encoding="utf-8")
+    prompt = estimate_prompt(row["run"], row["attempt"], row["errors"], mode="inline", input_text=text)
+    reply = timed_call(work, "estimate", f"run-{row['run']}", row["model"], row["attempt"], "estimator", prompt)
+    if reply is not None:
+        Path(row["output_path"]).write_text(strip_code_fences(reply), encoding="utf-8", newline="\n")
+
+
+def stage_estimate(work: Path, workers: int) -> dict:
+    messages = load_messages(work)
+    for _ in range(config.MAX_ESTIMATE_ATTEMPTS + 1):
+        status = estimates_status(work, messages)
+        if status["state"] != "pending":
+            return status
+        print(f"estimate: dispatching {len(status['pending'])} run(s)", flush=True)
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            list(pool.map(lambda r: estimate_one(work, r), status["pending"]))
+    return estimates_status(work, messages)
+
+
 def draft_one(work: Path, row: dict) -> None:
     facts = Path(row["input_path"]).read_text(encoding="utf-8")
     prompt = draft_prompt(row["process_id"], row["attempt"], row["errors"], mode="inline", input_text=facts)
@@ -183,6 +204,12 @@ def main(argv=None) -> int:
         sys.stderr.write(f"consolidation {status['state']}: {status.get('errors')}\n")
         return 1
     if args.until == "consolidate":
+        return 0
+    status = stage_estimate(work, args.workers)
+    if status["state"] != "done":
+        sys.stderr.write(f"estimates {status['state']}: {status.get('errors')}\n")
+        return 1
+    if args.until == "estimate":
         return 0
     try:
         report = write_report(work, out, load_messages(work))

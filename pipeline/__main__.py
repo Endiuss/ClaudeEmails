@@ -5,6 +5,7 @@
   python -m pipeline pending        validate new extractions; list batches to dispatch (with prompts)
   python -m pipeline validate       [--batch ID] validate extraction file(s); exit 2 if a retry is needed
   python -m pipeline consolidation  build consolidator input, check consolidation.json, say what to do
+  python -m pipeline estimates      build estimator input, check the runs' answers, say what to dispatch
   python -m pipeline report         -> out/report.json (aggregate + score + evidence re-verification)
   python -m pipeline drafts         write draft facts, check drafts, list drafts to dispatch
 """
@@ -17,6 +18,7 @@ from . import config
 from .batch import run_batching
 from .consolidation import consolidation_status
 from .drafts import draft_status
+from .estimates import EstimatesNotReady, estimates_status
 from .ingest import load_messages, run_ingest
 from .jsonio import read_json
 from .report import ReportError, write_report
@@ -67,6 +69,16 @@ def cmd_consolidation(args) -> int:
     return EXIT_FAILED if status["state"] == "failed" else 0
 
 
+def cmd_estimates(args) -> int:
+    try:
+        status = estimates_status(args.work, load_messages(args.work))
+    except (EstimatesNotReady, FileNotFoundError) as exc:
+        sys.stderr.write(f"estimates failed: {exc}\n")
+        return EXIT_FAILED
+    _print(status)
+    return EXIT_FAILED if status["state"] == "failed" else 0
+
+
 def cmd_report(args) -> int:
     try:
         report = write_report(args.work, args.out, load_messages(args.work))
@@ -85,7 +97,7 @@ def cmd_drafts(args) -> int:
 
 
 HANDLERS = {"ingest": cmd_ingest, "batch": cmd_batch, "pending": cmd_pending, "validate": cmd_validate,
-            "consolidation": cmd_consolidation, "report": cmd_report, "drafts": cmd_drafts}
+            "consolidation": cmd_consolidation, "estimates": cmd_estimates, "report": cmd_report, "drafts": cmd_drafts}
 
 
 def main(argv=None) -> int:

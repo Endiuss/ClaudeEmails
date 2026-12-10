@@ -1,5 +1,5 @@
 ---
-description: Full observation run, method A. Claude Code orchestrates Haiku extractors and Sonnet consolidator and drafters; Python does every exact step.
+description: Full observation run, method A. Claude Code orchestrates Haiku extractors and Sonnet consolidator, estimators and drafters; Python does every exact step.
 ---
 
 Run the observation pipeline end to end, unattended. You are the dispatcher. You do not read
@@ -34,17 +34,25 @@ Run `python -m pipeline consolidation`.
   verbatim, then run the command again. Do this at most 2 times.
 - `"state": "failed"`: stop and report the errors it printed.
 
-## 4. Report (deterministic)
+## 4. Estimate (Sonnet, parallel)
+
+Run `python -m pipeline estimates`.
+- `"state": "done"`: go on.
+- `"state": "pending"`: for every entry in `pending`, dispatch an `estimator` subagent with its
+  `model` and `prompt` verbatim, all in one message. Then run the command again. Do this at most 2 times.
+- `"state": "failed"`: stop and report the errors it printed.
+
+## 5. Report (deterministic)
 
 Run `python -m pipeline report`. If it fails, stop and report the error.
 
-## 5. Draft artifacts (Sonnet, parallel)
+## 6. Draft artifacts (Sonnet, parallel)
 
 Run `python -m pipeline drafts`. For every entry with `"state": "pending"`, dispatch a `drafter`
 subagent with its `model` and `prompt` verbatim, all in one message. Then run
 `python -m pipeline drafts` again, and dispatch any still pending once more.
 
-## 6. Finish
+## 7. Finish
 
 Run `python -m pipeline report` again, so the artifacts are linked in the report.
 

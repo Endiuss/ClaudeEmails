@@ -2,6 +2,7 @@
 
   work/extract/<batch>.json   -> citation validation of the extraction
   work/consolidation.json     -> consolidation checks
+  work/estimates/run-<k>.json -> estimate checks (scales, every process once)
   out/artifacts/<process>.md  -> draft checks
 
 Exit 2 sends the gate's findings back to the model that wrote the file, so it fixes them in the
@@ -9,6 +10,7 @@ same session (one in-session correction; after that the orchestrator escalates).
 to say. Exit 1 = the hook itself failed (shown to the user, does not block).
 """
 import json
+import re
 import sys
 import traceback
 from pathlib import Path
@@ -19,6 +21,7 @@ sys.path.insert(0, str(ROOT))
 from pipeline import config  # noqa: E402
 from pipeline.consolidation import consolidation_status  # noqa: E402
 from pipeline.drafts import draft_status  # noqa: E402
+from pipeline.estimates import estimates_status  # noqa: E402
 from pipeline.ingest import load_messages  # noqa: E402
 from pipeline.jsonio import read_json  # noqa: E402
 from pipeline.prompts import extraction_prompt  # noqa: E402
@@ -55,6 +58,14 @@ def check_consolidation() -> tuple[int, str]:
     return 0, ""
 
 
+def check_estimates(run: int) -> tuple[int, str]:
+    status = estimates_status(config.WORK_DIR, load_messages(config.WORK_DIR))
+    row = next((r for r in status.get("pending", []) if r["run"] == run), None)
+    if row and row["errors"]:
+        return BLOCK, row["prompt"]
+    return 0, ""
+
+
 def check_draft(process_id: str) -> tuple[int, str]:
     rows = draft_status(config.WORK_DIR, config.OUT_DIR, load_messages(config.WORK_DIR))
     row = next((r for r in rows if r["process_id"] == process_id), None)
@@ -70,6 +81,8 @@ def route(file_path: str) -> tuple[int, str]:
         return check_extraction(Path(rel_work).stem)
     if rel_work == "consolidation.json":
         return check_consolidation()
+    if rel_work and re.fullmatch(r"estimates/run-\d+\.json", rel_work):
+        return check_estimates(int(rel_work[len("estimates/run-"):-len(".json")]))
     if rel_out and rel_out.startswith("artifacts/") and rel_out.endswith(".md"):
         return check_draft(Path(rel_out).stem)
     return 0, ""

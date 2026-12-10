@@ -3,10 +3,10 @@
   "attempts": 1,
   "errors": [],
   "ok": true,
-  "checked_sha": "c7076d9426553a23da10332afb6b37354a7f623192b12e01d59ca40ca53f2e23",
+  "checked_sha": "5bd70477f374a9fbd93bad888af52d5e1db671b26200145f8ace2550d3dafa70",
   "stats": {
-    "coverage": 1.0,
-    "processes": 18,
-    "ignored_labels": 0
+    "coverage": 0.9993,
+    "processes": 22,
+    "ignored_labels": 15
   }
 }

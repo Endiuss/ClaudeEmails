@@ -1,47 +1,47 @@
 {
-  "west-power-real-time-scheduling": {
-    "input_sha": "e8d14ec2e8bf7903a19520eb86724ef18106202f7400c78d02ed6feb7f6e2a9f",
+  "realtime-power-scheduling": {
+    "input_sha": "c919bb51f68ce71d0027764b9d4cc7091dd16e901780fd386863cb8af96292f2",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "28868d0e0e92ed0235cd76aafcad67594a83800ce7731e0ac685f4ae33c0cfa1",
+    "checked_sha": "ae5443ae7bcc765cb71b9d882f5240a93de1d0f85d4383532542c97c2e8ed72f",
     "stale_sha": null,
-    "artifact_type": "sop"
+    "artifact_type": "checklist"
   },
-  "deal-ticket-setup-extension": {
-    "input_sha": "fdd2336977b55f52b7543ea65a1ab4d32a8cc5b7fd3e81e913bf1ff4d2f27883",
+  "capacity-contracts-and-reports": {
+    "input_sha": "e2aa3370454516d94597d62100b66235ae24d8f81b2a5b7774994b97a0dbd138",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "0b90ec0bd24acf4ced56db82c73ee216b23a642a5ef997bd1b4a4735d37e9ffd",
-    "stale_sha": null,
+    "checked_sha": "e7aee67c1da713f5744cee26c86f788304061ba5622106e4d0ece361627460b6",
+    "stale_sha": "dc0f6dff11eebb0ca234f8aaba5ec2afd335853e3dbc4f29deee173c3bdbee3c",
     "artifact_type": "template"
   },
-  "pipeline-nominations": {
-    "input_sha": "6d0cea302cecc6e845d29486ab1dbbdcc94f44ee9dc3b248e37bc213444b45cd",
+  "meter-allocation-and-pathing": {
+    "input_sha": "ab917d47a57dba264150d89e0536b1d56ac9f146b9d598e5df0b70b0d6a92bac",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "93eb9713db698429bfc849763d343c2adc9ae26e3b2f51401460c4276921465d",
+    "checked_sha": "777df0dc3c2aedcfee8b97aea1a5d771592e0dd463be560ae53d73617cc68d43",
     "stale_sha": null,
     "artifact_type": "sop"
   },
-  "meter-allocation-volume-reconciliation": {
-    "input_sha": "ac247f44087a804571c262bbc433c62ffcc837a9a64256911227d1af5ac3f1d5",
+  "pnl-and-month-end-close": {
+    "input_sha": "552bbc2b92c38fd57729fc92154c37e88719f9e604a8b8c613ce3da455856078",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "345d4dd0c9d800c4fb9e99a78a81f3bf439ae41711d501b87a395d921d322366",
+    "checked_sha": "9698cfb70757b6b40707be0dadf127071f7cc4873a68d8c5061736974ea2edab",
     "stale_sha": null,
-    "artifact_type": "sop"
+    "artifact_type": "checklist"
   },
-  "pnl-origination-position-reporting": {
-    "input_sha": "fdd930c3053ad9f79bd722cfd8a494b74ca1895dddb854dfbdb03c3091a4d494",
+  "deal-corrections": {
+    "input_sha": "89105e041aba13fff9b4a9a04412fd1ac109c8d5330e8b6eabc21a971bd803a7",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "8df12f587fbac214bd8b0e811bc3d79e4215f6e2487b66aa42b8701bc568d700",
+    "checked_sha": "081fbc7b50958208ce223227dc5cbe971d2b67dd7074afff6b5c405a059985f3",
     "stale_sha": null,
-    "artifact_type": "sop"
+    "artifact_type": "template"
   }
 }

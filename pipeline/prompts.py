@@ -83,3 +83,17 @@ def draft_prompt(process_id: str, attempt: int, errors: list[str], *, mode: str,
             f'Then reply with one line only: "{process_id}: drafted".'])
     return "\n".join(head + ["", "=== FACTS START ===", input_text or "", "=== FACTS END ===",
                              "Reply with only the Markdown artifact: no preamble, no code fences around it."])
+
+
+def estimate_prompt(run: int, attempt: int, errors: list[str], *, mode: str, input_path: Path | None = None,
+                    output_path: Path | None = None, input_text: str | None = None) -> str:
+    head = [f"Estimate run {run}, attempt {attempt}. Work independently: other runs exist, and code takes "
+            "the median, so give your own best judgment for every process."]
+    if errors:
+        head += ["The previous answer failed these checks; fix all of them:"] + [f"- {e}" for e in errors[:40]]
+    if mode == "file":
+        return "\n".join(head + [
+            f"Read the input file completely: {input_path}",
+            f"Write the JSON object to: {output_path}",
+            f'Then reply with one line only: "estimates run {run}: <N> processes".'])
+    return "\n".join(head + ["", "=== INPUT START ===", input_text or "", "=== INPUT END ===", _INLINE_REPLY])

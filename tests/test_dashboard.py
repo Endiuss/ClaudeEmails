@@ -15,7 +15,7 @@ from pipeline.ingest import load_messages, run_ingest
 from pipeline.jsonio import write_json
 from pipeline.report import write_report
 from pipeline.validate import pending_batches
-from tests.helpers import raw_email, write_corpus
+from tests.helpers import raw_email, write_corpus, write_estimates
 
 QUOTE = "We still have not received the confirmation"
 QP_BODY = "Please re-run the nomination for meter 9747 before noon or we will miss the=\n deadline again."
@@ -40,8 +40,8 @@ def build_fixture(root: Path) -> tuple[Path, Path, Path]:
     pending_batches(work, load_messages(work))
     write_json(work / "consolidation.json", {"processes": [{
         "process_id": "noms", "name": "Nominations", "description": "d",
-        "labels": ["confirmation chase", "nomination change"], "minutes_per_occurrence": 30,
-        "automation_share": 0.5, "automation_idea": "i", "artifact_type": "sop", "estimate_rationale": "r"}]})
+        "labels": ["confirmation chase", "nomination change"], "automation_idea": "i", "artifact_type": "sop"}]})
+    write_estimates(work, load_messages(work), minutes=(20, 30, 45))
     write_report(work, out, load_messages(work))
     return corpus, work, out
 
@@ -64,6 +64,11 @@ class DataTest(DashboardTestBase):
         self.assertEqual(s["totals"]["dollars_month"], self.data.report["totals"]["dollars_month"])
         self.assertEqual((s["corpus"]["files"], s["corpus"]["duplicates"]), (3, 1))
         self.assertNotIn("evidence", s["processes"][0])
+
+    def test_process_carries_median_estimate_and_its_runs(self):
+        p = self.data.process("noms")["process"]
+        self.assertEqual(p["minutes_per_occurrence"], 30)
+        self.assertEqual(p["estimate"]["minutes_values"], [20, 30, 45])
 
     def test_process_groups_evidence_by_thread(self):
         p = self.data.process("noms")

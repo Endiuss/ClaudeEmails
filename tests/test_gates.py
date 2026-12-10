@@ -11,7 +11,7 @@ from unittest import mock
 from pipeline import config
 from pipeline.batch import build_batches
 from pipeline.consolidation import check_consolidation, consolidation_status
-from pipeline.drafts import _check_one, _fresh_entry, _rate_text, check_draft, select_evidence
+from pipeline.drafts import _check_one, _fresh_entry, _rate_text, check_draft, retire_stale_artifacts, select_evidence
 from pipeline.jsonio import write_json
 from pipeline.prompts import extraction_prompt
 from tests.helpers import make_message, messages_by_id
@@ -30,8 +30,7 @@ INVENTORY = [
 
 def _process(pid, labels):
     return {"process_id": pid, "name": pid, "description": "d", "labels": labels,
-            "minutes_per_occurrence": 20, "automation_share": 0.5, "automation_idea": "i",
-            "artifact_type": "sop", "estimate_rationale": "r"}
+            "automation_idea": "i", "artifact_type": "sop"}
 
 
 class ConsolidationCheckTest(unittest.TestCase):
@@ -143,6 +142,16 @@ class StaleDraftTest(unittest.TestCase):
             rechecked = _check_one(work, out, "p", "facts", entry, {})
             self.assertEqual(rechecked["attempts"], 1)
 
+    def test_drafts_no_longer_selected_move_out_of_out(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work, out = Path(tmp) / "work", Path(tmp) / "out"
+            (out / "artifacts").mkdir(parents=True)
+            for pid in ("keep", "old"):
+                (out / "artifacts" / f"{pid}.md").write_text(pid, encoding="utf-8")
+            self.assertEqual(retire_stale_artifacts(work, out, {"keep"}), ["old"])
+            self.assertEqual(sorted(p.name for p in (out / "artifacts").iterdir()), ["keep.md"])
+            self.assertEqual((work / "artifacts_retired" / "old.md").read_text(encoding="utf-8"), "old")
+
     def test_missing_artifact_is_never_done(self):
         with tempfile.TemporaryDirectory() as tmp:
             entry = {"input_sha": "f", "attempts": 1, "ok": True, "errors": [], "checked_sha": "abc"}
@@ -222,6 +231,7 @@ class AgentConfigConsistencyTest(unittest.TestCase):
         self.assertEqual(run.parse_agent(agents / "extractor.md")[0]["model"], config.MODEL_BY_ATTEMPT[1])
         self.assertEqual(run.parse_agent(agents / "consolidator.md")[0]["model"], config.CONSOLIDATION_MODEL)
         self.assertEqual(run.parse_agent(agents / "drafter.md")[0]["model"], config.DRAFT_MODEL)
+        self.assertEqual(run.parse_agent(agents / "estimator.md")[0]["model"], config.ESTIMATE_MODEL)
         self.assertTrue(run.parse_agent(agents / "extractor.md")[1].startswith("You read one batch"))
 
 

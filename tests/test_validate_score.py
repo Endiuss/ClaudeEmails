@@ -128,15 +128,13 @@ class PendingTest(unittest.TestCase):
         self.assertIn("Produce the complete extraction again", entry["prompt"])
 
 
-def _consolidation(minutes=30, share=0.5):
+def _consolidation(artifact_type="sop"):
     return {"processes": [{
         "process_id": "nominations", "name": "Nomination changes", "description": "d",
-        "labels": ["Nomination Change", "confirmation chase"], "minutes_per_occurrence": minutes,
-        "automation_share": share, "automation_idea": "i", "artifact_type": "sop",
-        "estimate_rationale": "r"}, {
+        "labels": ["Nomination Change", "confirmation chase"], "automation_idea": "i",
+        "artifact_type": artifact_type}, {
         "process_id": "empty", "name": "Nothing", "description": "d", "labels": ["never seen"],
-        "minutes_per_occurrence": 10, "automation_share": 0.1, "automation_idea": "i",
-        "artifact_type": "checklist", "estimate_rationale": "r"}]}
+        "automation_idea": "i", "artifact_type": "checklist"}]}
 
 
 class AggregateScoreTest(unittest.TestCase):
@@ -199,9 +197,7 @@ class AggregateScoreTest(unittest.TestCase):
 
     def test_consolidation_schema(self):
         self.assertEqual(consolidation_errors(_consolidation()), [])
-        broken = _consolidation(minutes=0, share=2)
-        self.assertEqual(consolidation_errors(broken),
-                         ["process[0]: bad_minutes_per_occurrence", "process[0]: bad_automation_share"])
+        self.assertEqual(consolidation_errors(_consolidation(artifact_type="memo")), ["process[0]: bad_artifact_type"])
 
 
 if __name__ == "__main__":

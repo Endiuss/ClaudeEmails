@@ -21,7 +21,8 @@ Then open http://127.0.0.1:8765. Click any row, number or quote to reach the mes
 - `out/report.json`: the report (processes, opportunities, totals, every citation)
 - `out/artifacts/`: the 5 drafted artifacts
 - `work/logs/run.jsonl`: the run log (every stage, validation and gate decision)
-- `run_a_transcript.jsonl`: the full Claude Code transcript of the shipped run
+- `run_a_extract_transcript.jsonl`, `run_a_transcript.jsonl` and `run_a_estimates_rerun_transcript.jsonl`: Claude Code transcripts of the shipped run: extraction, then consolidation, estimates and drafts, then a second round of estimates
+- `work/artifacts_retired/`: drafts from earlier consolidations that the current report no longer selects
 - `runs/method_a_extract_v1/`: an earlier method A run (before long messages were split into parts), with its cached re-run transcripts
 - `runs/method_b/`: the same corpus run with method B, kept for comparison
 
@@ -39,7 +40,7 @@ Rename-Item work work_shipped; Rename-Item out out_shipped
 claude -p "/observe"
 ```
 
-It took 705 s for the full corpus: 28 Haiku extractors (up to 8 at a time), 1 Sonnet consolidator and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
+A full run takes about 16 minutes: 28 Haiku extractors (up to 8 at a time), 1 Sonnet consolidator, 3 independent Sonnet estimators (code takes the median) and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
 
 **Method B: Python orchestrates.** Same pipeline, prompts and cache, with `claude -p` calls run from a thread pool:
 
@@ -47,7 +48,7 @@ It took 705 s for the full corpus: 28 Haiku extractors (up to 8 at a time), 1 So
 python run.py
 ```
 
-Options: `--workers N` (default 6), `--until extract|consolidate|report|drafts` to stop early, and `--max-batches 1` for a quick smoke test.
+Options: `--workers N` (default 6), `--until extract|consolidate|estimate|report|drafts` to stop early, and `--max-batches 1` for a quick smoke test.
 
 **Single stages.** Every exact step is a plain command, and none of these call a model:
 
@@ -55,7 +56,7 @@ Options: `--workers N` (default 6), `--until extract|consolidate|report|drafts` 
 python -m pipeline ingest
 ```
 
-The stages, in order: `ingest`, `batch`, `pending`, `validate`, `consolidation`, `report` and `drafts`. `--corpus`, `--work` and `--out` change the folders.
+The stages, in order: `ingest`, `batch`, `pending`, `validate`, `consolidation`, `estimates`, `report` and `drafts`. `--corpus`, `--work` and `--out` change the folders.
 
 ## Tests
 
@@ -70,7 +71,7 @@ python -m unittest discover -s tests -t .
 - `pipeline/`: the deterministic code (parsing, dedupe, batching, citation checks, counting, scoring, the report)
 - `dashboard/`: the local server and the page
 - `run.py`: method B
-- `.claude/`: the `/observe` command, the extractor, consolidator and drafter agents, the settings and the validation hook
+- `.claude/`: the `/observe` command, the extractor, consolidator, estimator and drafter agents, the settings and the validation hook
 - `tests/`: unit tests
 
 ---

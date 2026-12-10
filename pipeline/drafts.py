@@ -17,6 +17,7 @@ from .validate import verify_evidence
 STATE_FILE = "drafts_state.json"
 INPUT_DIR = "draft_inputs"
 ARTIFACT_DIR = "artifacts"
+RETIRED_DIR = "artifacts_retired"
 _SIGNAL_PRIORITY = {"stall": 0, "rework": 1, "manual_step": 2, "handoff": 3, "instance": 4}
 _SOURCE_LINE = re.compile(r'^\s*[-*]\s*\[S(\d+)\]\s+(\S+?):?\s+(?:\([a-z_]+\)\s+)?"(.+)"\s*$')
 _INLINE_REF = re.compile(r"\[S(\d+)\]")
@@ -116,6 +117,25 @@ def _draft_targets(out_dir: Path) -> tuple[list[tuple[dict, dict]], str]:
     return targets, report["scope"]["statement"]
 
 
+def retire_stale_artifacts(work_dir: Path, out_dir: Path, current: set[str]) -> list[str]:
+    """Move drafts for processes the report no longer selects out of out/ (into work/), so out/
+    holds only what the report links. Nothing is deleted."""
+    folder = out_dir / ARTIFACT_DIR
+    if not folder.exists():
+        return []
+    retired = []
+    for path in sorted(folder.glob("*.md")):
+        if path.stem in current:
+            continue
+        target = work_dir / RETIRED_DIR / path.name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        path.replace(target)
+        retired.append(path.stem)
+    if retired:
+        log_event(work_dir, "artifacts_retired", process_ids=retired)
+    return retired
+
+
 def _fresh_entry(facts_sha: str, artifact: Path, had_facts: bool) -> dict:
     """State for new facts. A draft written against earlier facts is stale: it waits for a rewrite."""
     stale = sha256_text(artifact.read_text(encoding="utf-8")) if had_facts and artifact.exists() else None
@@ -144,6 +164,7 @@ def draft_status(work_dir: Path, out_dir: Path, messages: dict[str, Message]) ->
     state = read_json(state_path) if state_path.exists() else {}
     new_state, status = {}, []
     targets, scope_statement = _draft_targets(out_dir)
+    retire_stale_artifacts(work_dir, out_dir, {proc["process_id"] for proc, _ in targets})
     for proc, opp in targets:
         pid = proc["process_id"]
         facts = facts_text(proc, opp, scope_statement)

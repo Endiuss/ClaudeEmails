@@ -8,6 +8,7 @@
       "Read(/out/**)",
       "Edit(/work/extract/**)",
       "Edit(/work/consolidation.json)",
+      "Edit(/work/estimates/**)",
       "Edit(/out/artifacts/**)"
     ],
     "deny": [

@@ -46,6 +46,9 @@ const fmtDate = (iso) => (iso ? iso.slice(0, 10) : "no usable date");
 const enc = encodeURIComponent;
 const msgHref = (id, quote) => `#/message/${enc(id)}` + (quote ? `?q=${enc(quote)}` : "");
 const procHref = (id, focus) => `#/process/${enc(id)}` + (focus ? `?focus=${focus}` : "");
+const estimateOf = (p) => p.estimate || { runs: 1, minutes_values: [p.minutes_per_occurrence], share_values: [p.automation_share],
+  minutes_range: [p.minutes_per_occurrence, p.minutes_per_occurrence], share_range: [p.automation_share, p.automation_share], steps: [] };
+const withRange = (value, [lo, hi], fmt) => (lo === hi ? fmt(value) : `${fmt(value)} (${fmt(lo)}–${fmt(hi)})`);
 const SIGNAL_NAMES = { instance: "Work done", stall: "Stall", rework: "Rework", manual_step: "Manual step", handoff: "Hand-off" };
 
 function tag(kind) {
@@ -164,22 +167,26 @@ async function viewProcess(id, params) {
 
   const formula = h("section", { class: "card" },
     h("h2", { text: "How the figure is calculated" }),
-    h("p", { class: "muted small", text: "Frequency is counted from the archive. Time per occurrence and the automatable share are a model's judgment, shown with its reasoning." }),
+    h("p", { class: "muted small", text: `Frequency is counted from the archive. Time per occurrence and the automatable share are model judgment: ${estimateOf(p).runs} independent estimates on a fixed scale, and code uses the median.` }),
     h("div", { class: "formula" },
       factor(`${fmtRate(m.monthly_rate)} / month`, "Frequency",
         `${m.dated_occurrences} dated threads over ${m.span_months} months (${m.first_month} to ${m.last_month})` +
         (m.undated_occurrences ? `; ${m.undated_occurrences} undated not counted` : ""), "code"),
       h("div", { class: "op", text: "×" }),
-      factor(`${p.minutes_per_occurrence} min`, "Hands-on time per occurrence", "summed over everyone involved", "model"),
+      factor(`${p.minutes_per_occurrence} min`, "Hands-on time per occurrence",
+        `median of ${estimateOf(p).runs} estimates: ${estimateOf(p).minutes_values.join(", ")} min`, "model"),
       h("div", { class: "op", text: "×" }),
-      factor(fmtPct(p.automation_share), "Share a standard process or automation removes", "", "model"),
+      factor(fmtPct(p.automation_share), "Share a standard process or automation removes",
+        `median of ${estimateOf(p).runs} estimates: ${estimateOf(p).share_values.map(fmtPct).join(", ")}`, "model"),
       h("div", { class: "op", text: "=" }),
       h("div", { class: "factor result" },
         h("div", { class: "fv num", text: `${fmtMoney(o.dollars_month)} / mo` }),
         h("div", { class: "fl", text: `${fmtHours(o.hours_month)} h / month at $85/hour` }),
         tag("code"))),
     h("p", { class: "footnote num", text: `Exact: ${o.formula}` }),
-    h("div", { class: "rationale" }, h("strong", { text: "Why these estimates: " }), p.estimate_rationale),
+    h("div", { class: "rationale" }, h("strong", { text: "Why these estimates: " }), p.estimate_rationale,
+      estimateOf(p).steps.length ? h("div", { class: "muted small", style: { marginTop: "6px" },
+        text: `Steps counted: ${estimateOf(p).steps.join(" · ")}` }) : null),
     h("h3", { text: "What would remove it", style: { marginTop: "18px" } }),
     h("p", { text: p.automation_idea }));
 
@@ -447,17 +454,20 @@ function viewMethod(S) {
         step(`Split the ${fmtInt(c.messages_in_batches)} unique messages into ${c.batches} batches, keeping each thread together.`, "code"),
         step("Read every batch and record evidence of recurring work, each with a verbatim quote.", "Model: Haiku"),
         step(`Check every quote word for word against its message: ${fmtInt(c.observations_accepted)} accepted, ${c.observations_rejected} rejected.`, "code"),
-        step("Merge the evidence labels into processes; estimate the time per occurrence and the automatable share.", "Model: Sonnet"),
+        step("Merge the evidence labels into processes.", "Model: Sonnet"),
+        step("Estimate the time per occurrence and the automatable share on fixed scales, several times independently; code takes the median.", "Model: Sonnet"),
         step("Count occurrences and reply gaps; compute hours and dollars; re-verify every citation before writing the report.", "code"),
         step("Draft an SOP, checklist or template for each top opportunity; code checks every source and dollar figure in it.", "Model: Sonnet"))),
     h("div", { class: "grid-2" },
       h("section", { class: "card" }, h("h2", { text: "Judgment calls the figures rely on" }),
-        h("p", { class: "muted small", text: "Minutes per occurrence and the automatable share are model estimates. They cannot be checked against the archive; every dollar figure scales with them." }),
+        h("p", { class: "muted small", text: "Minutes per occurrence and the automatable share are model estimates: the median of independent runs, with their range in brackets where they differed. They cannot be checked against the archive; every dollar figure scales with them." }),
         h("table", { style: { marginTop: "10px" } },
           h("thead", {}, h("tr", {}, h("th", { text: "Process" }), h("th", { class: "r", text: "Min" }), h("th", { class: "r", text: "Share" }))),
           h("tbody", {}, S.processes.map((p) => withTip(h("tr", { onclick: () => { location.hash = procHref(p.process_id); } },
-            h("td", { text: p.name }), h("td", { class: "r num", text: String(p.minutes_per_occurrence) }),
-            h("td", { class: "r num", text: fmtPct(p.automation_share) })), p.estimate_rationale))))),
+            h("td", { text: p.name }),
+            h("td", { class: "r num", text: withRange(p.minutes_per_occurrence, estimateOf(p).minutes_range, String) }),
+            h("td", { class: "r num", text: withRange(p.automation_share, estimateOf(p).share_range, fmtPct) })),
+            p.estimate_rationale))))),
       h("div", { class: "stack" },
         h("section", { class: "card" }, h("h2", { text: "Run log (all runs)" }),
           h("p", { class: "muted small", text: "Model calls recorded in work/logs/run.jsonl, including cached re-runs that made none." }),

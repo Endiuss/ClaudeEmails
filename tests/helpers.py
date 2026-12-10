@@ -1,6 +1,8 @@
 """Synthetic emails for tests. No real corpus data, no model."""
 from pathlib import Path
 
+import json
+
 from pipeline.ingest import Message, dedupe, parse_message
 
 
@@ -29,3 +31,18 @@ def write_corpus(root: Path, files: dict[str, bytes]) -> Path:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     return root
+
+
+def write_estimates(work: Path, messages: dict[str, Message], minutes=(30, 30, 30), shares=(0.5, 0.5, 0.5)) -> None:
+    """Answer every estimate run for the processes now in `work`, one value per run."""
+    from pipeline.estimates import current_processes, estimates_status
+
+    estimates_status(work, messages)
+    ids = sorted(p["process_id"] for p in current_processes(work, messages))
+    for run, (m, s) in enumerate(zip(minutes, shares), start=1):
+        doc = {"estimates": [{"process_id": pid, "minutes": m, "automation_share": s, "steps": ["read", "reply"],
+                              "rationale": f"run {run}"} for pid in ids]}
+        path = work / "estimates" / f"run-{run}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(doc), encoding="utf-8")
+    estimates_status(work, messages)

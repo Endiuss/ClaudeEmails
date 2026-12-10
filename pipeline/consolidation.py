@@ -1,7 +1,7 @@
 """Consolidation gate: builds the consolidator's input and checks what it hands back.
 
-The consolidator (Sonnet) merges raw extraction labels into processes and estimates minutes per
-occurrence. Code checks that every label it names really exists, that no label is claimed twice,
+The consolidator (Sonnet) merges raw extraction labels into processes (estimates come later, from
+estimates.py). Code checks that every label it names really exists, that no label is claimed twice,
 and that it accounted for (mapped or explicitly ignored) nearly every accepted observation.
 """
 from pathlib import Path

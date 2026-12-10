@@ -38,3 +38,26 @@
 {"ts": "2026-12-10T12:08:41+00:00", "stage": "draft_check", "process_id": "meter-allocation-volume-reconciliation", "attempt": 1, "ok": true, "errors": []}
 {"ts": "2026-12-10T12:08:43+00:00", "stage": "draft_check", "process_id": "pnl-origination-position-reporting", "attempt": 1, "ok": true, "errors": []}
 {"ts": "2026-12-10T12:08:48+00:00", "stage": "report", "processes": 18, "opportunities": 18, "total_dollars_month": "838", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1418, "observations_rejected": 4, "batches_with_retries": 2, "citations_in_report": 1418, "messages_cited": 1330}
+{"ts": "2026-12-10T12:27:38+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-10T12:27:40+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 952798}
+{"ts": "2026-12-10T12:30:17+00:00", "stage": "consolidation_check", "attempt": 1, "ok": true, "errors": [], "coverage": 0.9993, "processes": 22, "ignored_labels": 15}
+{"ts": "2026-12-10T12:30:47+00:00", "stage": "estimate_check", "run": 1, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:30:50+00:00", "stage": "estimate_check", "run": 2, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:30:53+00:00", "stage": "estimate_check", "run": 3, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:30:57+00:00", "stage": "report", "processes": 22, "opportunities": 22, "total_dollars_month": "891", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1418, "observations_rejected": 4, "batches_with_retries": 2, "citations_in_report": 1400, "messages_cited": 1313}
+{"ts": "2026-12-10T12:31:19+00:00", "stage": "draft_check", "process_id": "realtime-power-scheduling", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:31:20+00:00", "stage": "draft_check", "process_id": "capacity-contracts-and-reports", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:31:20+00:00", "stage": "draft_check", "process_id": "pnl-and-month-end-close", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:31:27+00:00", "stage": "draft_check", "process_id": "deal-corrections", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:31:28+00:00", "stage": "draft_check", "process_id": "realtime-position-and-deal-entry", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:31:33+00:00", "stage": "report", "processes": 22, "opportunities": 22, "total_dollars_month": "891", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1418, "observations_rejected": 4, "batches_with_retries": 2, "citations_in_report": 1400, "messages_cited": 1313}
+{"ts": "2026-12-10T12:31:52+00:00", "stage": "ingest", "cached": true, "messages": 3240}
+{"ts": "2026-12-10T12:31:54+00:00", "stage": "batch", "batches": 28, "new": 0, "est_tokens_total": 952798}
+{"ts": "2026-12-10T12:32:24+00:00", "stage": "estimate_check", "run": 1, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:32:27+00:00", "stage": "estimate_check", "run": 2, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:32:31+00:00", "stage": "estimate_check", "run": 3, "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:32:36+00:00", "stage": "report", "processes": 22, "opportunities": 22, "total_dollars_month": "991", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1418, "observations_rejected": 4, "batches_with_retries": 2, "citations_in_report": 1400, "messages_cited": 1313}
+{"ts": "2026-12-10T12:33:00+00:00", "stage": "draft_check", "process_id": "capacity-contracts-and-reports", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:33:03+00:00", "stage": "draft_check", "process_id": "meter-allocation-and-pathing", "attempt": 1, "ok": true, "errors": []}
+{"ts": "2026-12-10T12:33:08+00:00", "stage": "report", "processes": 22, "opportunities": 22, "total_dollars_month": "991", "batches": 28, "batches_validated": 28, "messages_in_batches": 3199, "observations_accepted": 1418, "observations_rejected": 4, "batches_with_retries": 2, "citations_in_report": 1400, "messages_cited": 1313}
+{"ts": "2026-12-10T12:33:51+00:00", "stage": "artifacts_retired", "process_ids": ["deal-ticket-setup-extension", "meter-allocation-volume-reconciliation", "pipeline-nominations", "pnl-origination-position-reporting", "realtime-position-and-deal-entry", "west-power-real-time-scheduling"]}
