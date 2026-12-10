@@ -14,7 +14,9 @@ Reads all 3,240 messages in `corpus/`, finds the recurring processes, ranks auto
 python -m dashboard
 ```
 
-Open http://127.0.0.1:8765. Every number and quote links to the message it came from.
+Open http://127.0.0.1:8765. Every number and quote links to the message it came from. Screenshots of the shipped run: [overview](docs/dashboard-overview.png), [a process](docs/dashboard-process.png), [a cited message](docs/dashboard-message.png).
+
+![Overview](docs/dashboard-overview.png)
 
 - `out/report.json`: the report. `out/artifacts/`: the drafted artifacts.
 - `work/`: intermediate files and `logs/run.jsonl`, the run log.
