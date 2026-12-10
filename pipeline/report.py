@@ -64,6 +64,7 @@ def build_report(work_dir: Path, messages: dict[str, Message]) -> dict:
         "batches_with_retries": sum(1 for v in validated if v["attempts"] > 1),
         "citations_in_report": sum(len(p["evidence"]) for p in processes),
         "messages_cited": len({e["message_id"] for p in processes for e in p["evidence"]}),
+        "consolidation_runs": len(consolidation.get("consensus", {}).get("runs_used", [1])),
     }
     artifacts = {a["process_id"]: a for a in finished_artifacts(work_dir)}
     opportunities = [{**o, "artifact": artifacts.get(o["process_id"])} for o in opportunities]
@@ -73,7 +74,7 @@ def build_report(work_dir: Path, messages: dict[str, Message]) -> dict:
         "opportunities": opportunities,
         "processes": processes,
         "coverage": coverage,
-        "diagnostics": diagnostics,
+        "diagnostics": {**diagnostics, "consolidation_consensus": consolidation.get("consensus")},
     }
     log_event(work_dir, "report", processes=len(processes), opportunities=len(opportunities),
               total_dollars_month=report["totals"]["dollars_month"], **coverage)

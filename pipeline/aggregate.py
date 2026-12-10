@@ -150,6 +150,7 @@ def build_processes(consolidation: dict, validated: list[dict],
         processes.append({
             **{k: proc[k] for k in ("process_id", "name", "description", "labels",
                                     "automation_idea", "artifact_type")},
+            "support": proc.get("support", 1.0),
             "metrics": {k: v for k, v in freq.items() if k != "threads"},
             "stalls": _stalls(freq["threads"], threads),
             "signals": dict(Counter(o["signal"] for o in items)),

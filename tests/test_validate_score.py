@@ -195,6 +195,13 @@ class AggregateScoreTest(unittest.TestCase):
                          [f"p{i}" for i in range(config.MAX_DRAFTS)])
         self.assertIn(f"at least {config.DRAFT_MIN_OCCURRENCES}", totals(list(ranked.values()))["draft_rule"])
 
+    def test_unstable_grouping_is_not_drafted(self):
+        shaky = {**self._proc("shaky", "500", config.DRAFT_MIN_OCCURRENCES), "support": config.MIN_SUPPORT_TO_DRAFT - 0.01}
+        steady = {**self._proc("steady", "100", config.DRAFT_MIN_OCCURRENCES), "support": config.MIN_SUPPORT_TO_DRAFT}
+        ranked = {r["process_id"]: r for r in rank_opportunities([shaky, steady])}
+        self.assertEqual((ranked["shaky"]["rank"], ranked["shaky"]["draft_artifact"]), (1, False))
+        self.assertTrue(ranked["steady"]["draft_artifact"])
+
     def test_consolidation_schema(self):
         self.assertEqual(consolidation_errors(_consolidation()), [])
         self.assertEqual(consolidation_errors(_consolidation(artifact_type="memo")), ["process[0]: bad_artifact_type"])

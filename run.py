@@ -125,18 +125,22 @@ def stage_extract(work: Path, workers: int, max_batches: int | None) -> list[dic
     return pending_batches(work, messages)
 
 
-def stage_consolidate(work: Path) -> dict:
+def consolidate_one(work: Path, row: dict) -> None:
+    prompt = consolidation_prompt(row["pages"], row["attempt"], row["errors"], mode="inline",
+                                  inventory_text=inventory_text(work, row["pages"]), run=row["run"])
+    reply = timed_call(work, "consolidate", f"run-{row['run']}", row["model"], row["attempt"], "consolidator", prompt)
+    if reply is not None:
+        Path(row["output_path"]).write_text(strip_code_fences(reply), encoding="utf-8", newline="\n")
+
+
+def stage_consolidate(work: Path, workers: int) -> dict:
     for _ in range(config.MAX_CONSOLIDATION_ATTEMPTS + 1):
         status = consolidation_status(work)
         if status["state"] != "pending":
             return status
-        print(f"consolidate: attempt {status['attempt']}", flush=True)
-        prompt = consolidation_prompt(status["pages"], status["attempt"], status["errors"], mode="inline",
-                                      inventory_text=inventory_text(work, status["pages"]))
-        reply = timed_call(work, "consolidate", "consolidation", status["model"], status["attempt"],
-                           "consolidator", prompt)
-        if reply is not None:
-            (work / "consolidation.json").write_text(strip_code_fences(reply), encoding="utf-8", newline="\n")
+        print(f"consolidate: dispatching {len(status['pending'])} run(s)", flush=True)
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            list(pool.map(lambda r: consolidate_one(work, r), status["pending"]))
     return consolidation_status(work)
 
 
@@ -199,7 +203,7 @@ def main(argv=None) -> int:
     if args.until == "extract" or args.max_batches is not None:
         return 0
 
-    status = stage_consolidate(work)
+    status = stage_consolidate(work, args.workers)
     if status["state"] != "done":
         sys.stderr.write(f"consolidation {status['state']}: {status.get('errors')}\n")
         return 1

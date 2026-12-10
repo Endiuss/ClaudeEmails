@@ -49,6 +49,13 @@ const procHref = (id, focus) => `#/process/${enc(id)}` + (focus ? `?focus=${focu
 const estimateOf = (p) => p.estimate || { runs: 1, minutes_values: [p.minutes_per_occurrence], share_values: [p.automation_share],
   minutes_range: [p.minutes_per_occurrence, p.minutes_per_occurrence], share_range: [p.automation_share, p.automation_share], steps: [] };
 const withRange = (value, [lo, hi], fmt) => (lo === hi ? fmt(value) : `${fmt(value)} (${fmt(lo)}–${fmt(hi)})`);
+const isUnstable = (p, minSupport) => Boolean(p) && p.support !== undefined && minSupport !== undefined
+  && p.support < minSupport;
+const stabilityText = (p, coverage) => {
+  const others = (coverage.consolidation_runs || 1) - 1;
+  if (!others || p.support === undefined) return "";
+  return `Grouping stability ${fmtPct(p.support)}: the other ${others} consolidation runs grouped ${fmtPct(p.support)} of this process (by observations) the same way.`;
+};
 const SIGNAL_NAMES = { instance: "Work done", stall: "Stall", rework: "Rework", manual_step: "Manual step", handoff: "Hand-off" };
 
 function tag(kind) {
@@ -97,6 +104,8 @@ function viewOverview(S) {
     return h("tr", { onclick: () => { location.hash = procHref(o.process_id); } },
       h("td", { class: "rank num", text: String(o.rank) }),
       h("td", {}, h("a", { class: "pname", href: procHref(o.process_id), text: o.name }),
+        isUnstable(proc, t.min_support_to_draft) ? withTip(h("span", { class: "badge tag-model", text: "Unstable grouping", style: { marginLeft: "6px" } }),
+          `The other consolidation runs reproduce only ${fmtPct(proc.support)} of this process, so it is not drafted.`) : null,
         h("div", { class: "pdesc", text: proc ? proc.description : "" })),
       h("td", { class: "r num" }, h("a", { href: procHref(o.process_id, "evidence"), text: fmtInt(o.occurrences), onclick: (e) => e.stopPropagation() })),
       h("td", { class: "r num", text: fmtHours(o.hours_month) }),
@@ -158,6 +167,7 @@ async function viewProcess(id, params) {
     h("div", { class: "muted small", text: `Rank ${o.rank} of ${(await api("/api/summary")).opportunities.length}` }),
     h("h1", { text: p.name }),
     h("p", { class: "muted", text: p.description }),
+    h("p", { class: "muted small", text: stabilityText(p, (await api("/api/summary")).coverage) }),
     o.artifact ? h("a", { class: "badge doc", href: `#/artifact/${enc(p.process_id)}`, text: `Open the drafted ${artifactLabel(o.artifact).toLowerCase()}` }) : null,
     h("div", { class: "figs" },
       fig(`${fmtMoney(o.dollars_month)} / mo`, "observed opportunity"),
@@ -454,7 +464,7 @@ function viewMethod(S) {
         step(`Split the ${fmtInt(c.messages_in_batches)} unique messages into ${c.batches} batches, keeping each thread together.`, "code"),
         step("Read every batch and record evidence of recurring work, each with a verbatim quote.", "Model: Haiku"),
         step(`Check every quote word for word against its message: ${fmtInt(c.observations_accepted)} accepted, ${c.observations_rejected} rejected.`, "code"),
-        step("Merge the evidence labels into processes.", "Model: Sonnet"),
+        step(`Merge the evidence labels into processes, ${c.consolidation_runs || 1} times independently; code keeps the grouping that agrees most with the others and scores each process's stability.`, "Model: Sonnet"),
         step("Estimate the time per occurrence and the automatable share on fixed scales, several times independently; code takes the median.", "Model: Sonnet"),
         step("Count occurrences and reply gaps; compute hours and dollars; re-verify every citation before writing the report.", "code"),
         step("Draft an SOP, checklist or template for each top opportunity; code checks every source and dollar figure in it.", "Model: Sonnet"))),

@@ -1,61 +1,34 @@
-# Template: Deal ticket setup, extension and creation request
+# Checklist: Deal ticket setup, extension and missing-ticket requests
 
-Logistics schedulers ask the deal desk to create, extend, roll or set up Sitara deal tickets so flow can be scheduled and settled. The archive shows 118 threads (136 messages) from 1999-12 to 2001-11, about 4.92 per month. The observed opportunity is 0.8 hours/month, $68/month. These are observed figures from 4 mailboxes, not the company's total cost. Reply gaps in these threads have a median of 21.4 h and a p90 of 570.9 h, with 22 gaps over 48 h. Requests stall when a ticket is missing or expired, for example "Unable to draft volume in Unify due to the expired deal ticket;" [S10]. The form below puts the details the desk needs into the first message.
+Logistics asks the deal desk to create, extend, roll or add meters to Sitara deal tickets, and chases tickets missing for gas that is already flowing. The archive shows 142 threads (165 messages), 5.92 per month, from 1999-12 to 2001-11. Observed opportunity is 0.9 hours/month, $77/month (5.9167 occurrences/mo x 15 min x 60% automatable = 0.9 h/mo x $85/h). Replies are slow: median gap 23.6 h, p90 488.4 h, and 26 gaps over 48 h. Typical stalls are a deal that is not released [S1] and gas flowing with no deal [S11]. These figures are observed in 4 mailboxes (3,199 unique messages). They are a floor, not the company's total cost.
 
-## How to use
+## 1. Before you ask: check the deal status
+- [ ] Look up the deal in Sitara. Confirm whether it is released. Catches: "deal 70550 is still not released" [S1].
+- [ ] Check the deal's end date against the flow month. Catches: a deal that expired 3/31/2000 [S3] and a contract that needs to be extended before production can be added [S8].
+- [ ] Check that a deal exists at the meter for every day of flow. Catches: "no deal at the meter until Mar. 14" [S4] and gas that flowed without a purchase for the last days of a month [S14].
+- [ ] Check that a deal exists at the city gate if you plan to sell the gas there. Catches: [S5].
 
-1. Fill one form per deal ticket request. Send it to the deal desk.
-2. Mark the request type: new, extend, roll, or release.
-3. State the first day flow is at risk. Desk staff cannot rank "today" against other work unless it is written down [S6].
-4. If there is no reply, follow the follow-up rule at the end.
+## 2. Build the request
+- [ ] State the type: new ticket, extension, roll, or added meter. Assumption: the deal desk handles all four the same way.
+- [ ] Give the meter number, the flow month and the days affected. Catches: "flow at meter 6347, but there is no deal" [S11] and "flow at meter 989602 for July without a deal to allocate to" [S13].
+- [ ] Give the expected volume and start date. Example: "about 4,500/mo." beginning in May 2000 [S15].
+- [ ] Give the contract or deal reference, such as 98-6725 for 1/2000 production [S7].
+- [ ] Say what is blocked and by when. Examples: an invoice that cannot be drafted without the ticket [S12], a customer who has already called twice [S10], or "volume management would like this done today" [S6].
+- [ ] Say what happens if no ticket comes, if you know. Example: gas may flow with no contract applied [S2].
+- [ ] Send to the deal desk. Most of this traffic comes from aimee.lannou@enron.com (24), jackie.young@enron.com (20), mary.poorman@enron.com (16), michael.olsen@enron.com (8) and kenneth.seaman@enron.com (5).
 
-## Request form
+## 3. Follow up
+- [ ] Assumption: follow up if there is no reply within 24 hours, since the median reply gap is 23.6 h. Name the open item, not just "any update?" [S7].
+- [ ] If there is no reply after 48 hours, resend to the deal desk and add the blocked item. 26 gaps in these threads ran longer than 48 h.
+- [ ] Re-check Sitara for the ticket before each chase [S1].
 
-| Field | What to enter | Why it is needed |
-|---|---|---|
-| Request type | New / Extend / Roll / Release | Some requests are for tickets that exist but are "still not released" [S1]. |
-| Deal type | Spot, buyback, parking, storage or transport usage | These are the deal types the desk is asked to set up. |
-| Existing deal number | Sitara deal # and contract number, if any | Expiry is found by deal number, for example "Sitara deal #128952 expired 3/31/2000" [S3]. |
-| Counterparty | Name as it appears in Sitara | "Deal with inactive or suspended counterparty may not be extended." [S14] Check status before sending. |
-| Meter or city gate | Meter or delivery point | Gaps occur at a specific point: "We have no deal at the meter until Mar. 14." [S4] |
-| Start and end dates | First and last flow day | Production cannot be added past the end date: "Unable to add May production as contract needs to be exteneded." [S8] |
-| Volume | Daily volume in mmbtu | The desk needs the volume the ticket must cover [S11]. |
-| Price | Price or pricing basis | Assumption: price is required to create a ticket. The facts list it as a form field but show no example. |
-| Reason for request | Flow seen with no deal, expired ticket, or a new sale | Flow can run with no contract applied: "it will flow for this month with no K being applied." [S2] |
-| Needed by | Date and time | "Volume management would like this done today." [S6] |
-| Requester and contact | Name and email | Assumption: the desk replies to the sender. |
-| Affected days | Days already flowed without a ticket | Days may need to be reallocated afterward: "There is still two more days that need to be reallocated." [S9] |
+## 4. After the ticket exists
+- [ ] Confirm the ticket covers every flow day, with no gap at the start or end of the month [S4][S14].
+- [ ] Confirm all affected days are allocated. Catches: "two more days that need to be reallocated" [S9].
+- [ ] Tell the requester and whoever is waiting (billing or the customer) that the ticket is in place [S10][S12].
 
-## Worked example
-
-Based on [S11]: "But, when you get a minute, can you please extend deal #465322 for cover a flow volume of 140".
-
-| Field | Entry |
-|---|---|
-| Request type | Extend |
-| Deal type | {not stated in the source} |
-| Existing deal number | 465322 |
-| Counterparty | {counterparty} |
-| Meter or city gate | {meter} |
-| Start and end dates | {first flow day} to {new end date} |
-| Volume | 140 {unit as stated in the original message} |
-| Price | {price} |
-| Reason for request | Flow volume needs ticket cover |
-| Needed by | {date and time} |
-
-The original request left out the meter, dates and price. The desk would have to ask for them, and that adds a reply round.
-
-## Checks before sending
-
-- [ ] Look the deal up in Sitara. Confirm whether it is released [S1] or expired [S3].
-- [ ] Check the counterparty is active [S14].
-- [ ] Compare scheduled volumes against deals at the meter. A pipeline can show volume on a date with no deal: "CP&L shows 5,000 mmbtu on February 21, but we do not have a deal." [S13]
-- [ ] Check the dates cover the whole production period, including partial months such as the first 20 days [S7].
-- [ ] Check whether any downstream step is blocked, such as a sale at a city gate [S5].
-
-## Follow-up rule
-
-If there is no reply by the end of the next business day, send a reminder with the same form attached. Say what is blocked and the date it must be done. The archive shows a requester doing this: "I sent him an email today to remind him that I need an answer a.s.a.p." [S12] Assumption: one business day is the follow-up interval. The facts give no policy. Escalate any request still open after 48 h, since 22 reply gaps in these threads exceeded that.
+## Done when
+- The ticket is released in Sitara, covers all flow days, and the allocation is complete.
 
 ## Sources
 - [S1] farmer-d/logistics/100 "I looked in Sitara and deal 70550 is still not released."
@@ -67,8 +40,9 @@ If there is no reply by the end of the next business day, send a reminder with t
 - [S7] farmer-d/logistics/1156 "Have you anything about 98-6725 for 1/2000 production for the 1st 20 days of the month yet?"
 - [S8] farmer-d/logistics/116 "Unable to add May production as contract needs to be exteneded."
 - [S9] farmer-d/logistics/1224 "There is still two more days that need to be reallocated."
-- [S10] farmer-d/logistics/195 "Unable to draft volume in Unify due to the expired deal ticket;"
-- [S11] farmer-d/logistics/1999 "But, when you get a minute, can you please extend deal #465322 for cover a flow volume of 140"
-- [S12] farmer-d/logistics/2040 "I sent him an email today to remind him that I need an answer a.s.a.p."
-- [S13] farmer-d/logistics/207 "CP&L shows 5,000 mmbtu on February 21, but we do not have a deal."
-- [S14] farmer-d/logistics/2095 "Deal with inactive or suspended counterparty may not be extended."
+- [S10] farmer-d/logistics/1246 "Customer has already called twice asking us to invoice them for this."
+- [S11] farmer-d/logistics/1286 "During the month of June there is flow at meter 6347, but there is no deal."
+- [S12] farmer-d/logistics/1304 "Equistar invoice can not be drafted without this deal ticket."
+- [S13] farmer-d/logistics/1308 "I have flow at meter 989602 for July without a deal to allocate to."
+- [S14] farmer-d/logistics/1347 "Gas flowed without a purchase from the29th through the 31st."
+- [S15] farmer-d/logistics/1349 "We have deliveries of about 4,500/mo., more or less, at this meter beginning in May, 2000."

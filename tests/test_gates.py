@@ -10,7 +10,7 @@ from unittest import mock
 
 from pipeline import config
 from pipeline.batch import build_batches
-from pipeline.consolidation import check_consolidation, consolidation_status
+from pipeline.consolidation import check_consolidation
 from pipeline.drafts import _check_one, _fresh_entry, _rate_text, check_draft, retire_stale_artifacts, select_evidence
 from pipeline.jsonio import write_json
 from pipeline.prompts import extraction_prompt
@@ -48,24 +48,6 @@ class ConsolidationCheckTest(unittest.TestCase):
         self.assertTrue(any("in both a and b" in e for e in errors))
         self.assertTrue(any('"made up label" does not exist' in e for e in errors))
         self.assertTrue(any("only 8% of observations" in e and '"nomination change" (90)' in e for e in errors))
-
-    def test_status_flow_counts_attempts_and_resets_on_new_inventory(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            work = Path(tmp)
-            write_json(work / "batches" / "manifest.json", {"batch_ids": ["b1"]})
-            accepted = [{"label": "nomination change", "label_key": "nomination change", "signal": "instance",
-                         "message_id": "u/1", "quote": "q q q q q"}]
-            write_json(work / "validated" / "b1.json", {"accepted": accepted, "attempts": 1})
-            first = consolidation_status(work)
-            self.assertEqual((first["state"], first["attempt"], first["model"]), ("pending", 1, "sonnet"))
-            self.assertIn("consolidation_input", first["prompt"])
-            write_json(work / "consolidation.json", {"processes": [_process("x", ["nope"])]})
-            second = consolidation_status(work)
-            self.assertEqual((second["state"], second["attempt"]), ("pending", 2))
-            self.assertIn("does not exist", second["prompt"])
-            write_json(work / "consolidation.json", {"processes": [_process("x", ["nomination change"])]})
-            self.assertEqual(consolidation_status(work)["state"], "done")
-            self.assertEqual(consolidation_status(work)["state"], "done")  # unchanged file: no new attempt
 
 
 FACTS = """# Facts for: Noms (process_id: noms)

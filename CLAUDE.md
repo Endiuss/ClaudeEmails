@@ -8,7 +8,7 @@ automation opportunities in hours and dollars, cites every claim, drafts artifac
 **Models judge, code computes.** Anything that must be exactly right is in `pipeline/` (Python,
 standard library only): parsing, dedupe, batching, citation validation, counting, the hours and
 dollars arithmetic, the report. Models only label evidence and choose quotes (extractor, Haiku),
-merge labels into processes (consolidator, Sonnet), estimate minutes and the automatable share on
+merge labels into processes (consolidator, Sonnet, 3 independent runs; code keeps the most central grouping), estimate minutes and the automatable share on
 fixed scales (estimator, Sonnet, 3 independent runs; code takes the median), and write artifacts
 (drafter, Sonnet). Never compute or edit a number, a count or a citation by hand or by model.
 
@@ -25,7 +25,7 @@ Model choice per attempt is in `pipeline/config.py` (Haiku, Haiku with feedback,
 
 - `work/`: cache and intermediate state, keyed by content hash. Re-running skips finished work.
   - `messages.jsonl`, `batches/`, `extract/` (model output), `validated/` (code verdicts),
-    `consolidation.json`, `estimates/` (one file per estimator run), `draft_inputs/`, `logs/run.jsonl` (run log)
+    `consolidation/` (one file per consolidator run), `consolidation.json` (the consensus, written by code), `estimates/` (one file per estimator run), `draft_inputs/`, `logs/run.jsonl` (run log)
 - `out/report.json`: the report. `out/artifacts/`: drafted artifacts.
 - `.claude/hooks/check_output.py`: a PostToolUse gate that validates every model-written file the
   moment it is written and sends rejections back to the writer.

@@ -21,7 +21,7 @@ Then open http://127.0.0.1:8765. Click any row, number or quote to reach the mes
 - `out/report.json`: the report (processes, opportunities, totals, every citation)
 - `out/artifacts/`: the 5 drafted artifacts
 - `work/logs/run.jsonl`: the run log (every stage, validation and gate decision)
-- `run_a_extract_transcript.jsonl`, `run_a_transcript.jsonl` and `run_a_estimates_rerun_transcript.jsonl`: Claude Code transcripts of the shipped run: extraction, then consolidation, estimates and drafts, then a second round of estimates
+- `run_a_extract_transcript.jsonl` and `run_a_consensus_round2_transcript.jsonl`: Claude Code transcripts of the shipped run (extraction, then 3 consolidations, 3 estimates and drafts). `run_a_consensus_transcript.jsonl` is the first consensus round and `run_a_estimates_rerun_*` an estimate stability check, kept for the comparisons in NOTES
 - `work/artifacts_retired/`: drafts from earlier consolidations that the current report no longer selects
 - `runs/method_a_extract_v1/`: an earlier method A run (before long messages were split into parts), with its cached re-run transcripts
 - `runs/method_b/`: the same corpus run with method B, kept for comparison
@@ -40,7 +40,7 @@ Rename-Item work work_shipped; Rename-Item out out_shipped
 claude -p "/observe"
 ```
 
-A full run takes about 16 minutes: 28 Haiku extractors (up to 8 at a time), 1 Sonnet consolidator, 3 independent Sonnet estimators (code takes the median) and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
+A full run takes about 17 minutes: 28 Haiku extractors (up to 8 at a time), 3 independent Sonnet consolidators (code keeps the most central grouping), 3 independent Sonnet estimators (code takes the median) and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
 
 **Method B: Python orchestrates.** Same pipeline, prompts and cache, with `claude -p` calls run from a thread pool:
 

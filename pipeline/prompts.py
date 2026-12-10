@@ -57,16 +57,19 @@ def extraction_prompt(batch: dict, attempt: int, previous: dict | None, *, mode:
 
 
 def consolidation_prompt(pages: list[str], attempt: int, errors: list[str], *, mode: str,
-                         work_dir: Path | None = None, inventory_text: str | None = None) -> str:
-    head = [f"Consolidation, attempt {attempt}."]
+                         work_dir: Path | None = None, inventory_text: str | None = None, run: int = 1,
+                         output_path: Path | None = None) -> str:
+    head = [f"Consolidation run {run}, attempt {attempt}. Work independently: other runs exist, and code keeps "
+            "the grouping the runs agree on most, so give your own best grouping."]
     if errors:
         head += ["The previous consolidation failed these checks; fix all of them:"] + [f"- {e}" for e in errors[:40]]
     if mode == "file":
+        target = output_path or work_dir / "consolidation" / f"run-{run}.json"
         return "\n".join(head + [
             "Read every page of the label inventory below completely:",
             _page_list([work_dir / p for p in pages]),
-            f"Write the JSON object to: {work_dir / 'consolidation.json'}",
-            'Then reply with one line only: "consolidation: <N> processes".'])
+            f"Write the JSON object to: {target}",
+            f'Then reply with one line only: "consolidation run {run}: <N> processes".'])
     return "\n".join(head + ["", "=== INVENTORY START ===", inventory_text or "", "=== INVENTORY END ===",
                              _INLINE_REPLY])
 

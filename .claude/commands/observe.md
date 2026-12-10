@@ -26,12 +26,12 @@ Repeat at most 4 rounds:
    they run in parallel. Then send the next 8, until all are dispatched.
 3. Each subagent replies with one line. Do not read its files. A write hook validates them.
 
-## 3. Consolidate (Sonnet)
+## 3. Consolidate (Sonnet, parallel)
 
 Run `python -m pipeline consolidation`.
 - `"state": "done"`: go on.
-- `"state": "pending"`: dispatch one `consolidator` subagent with the given `model` and `prompt`
-  verbatim, then run the command again. Do this at most 2 times.
+- `"state": "pending"`: for every entry in `pending`, dispatch a `consolidator` subagent with its
+  `model` and `prompt` verbatim, all in one message. Then run the command again. Do this at most 2 times.
 - `"state": "failed"`: stop and report the errors it printed.
 
 ## 4. Estimate (Sonnet, parallel)

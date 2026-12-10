@@ -26,13 +26,14 @@ def score_process(proc: dict) -> dict:
                f"x {(share * 100).normalize():f}% automatable = {hours} h/mo "
                f"x ${config.HOURLY_RATE_USD}/h = ${dollars}/mo")
     return {"process_id": proc["process_id"], "name": proc["name"],
-            "occurrences": proc["metrics"]["occurrences"],
+            "occurrences": proc["metrics"]["occurrences"], "support": proc.get("support", 1.0),
             "hours_month": str(hours), "dollars_month": str(dollars), "formula": formula}
 
 
 def draft_rule_text() -> str:
     return (f"Top {config.MAX_DRAFTS} opportunities by observed $/month among those with at least "
-            f"{config.DRAFT_MIN_OCCURRENCES} observed occurrences")
+            f"{config.DRAFT_MIN_OCCURRENCES} observed occurrences and a grouping the other consolidation runs "
+            f"reproduce at least {config.MIN_SUPPORT_TO_DRAFT:.0%} of")
 
 
 def rank_opportunities(processes: list[dict]) -> list[dict]:
@@ -44,7 +45,8 @@ def rank_opportunities(processes: list[dict]) -> list[dict]:
     running = Decimal(0)
     ranked = []
     for rank, item in enumerate(ordered, start=1):
-        eligible = item["occurrences"] >= config.DRAFT_MIN_OCCURRENCES
+        eligible = (item["occurrences"] >= config.DRAFT_MIN_OCCURRENCES
+                    and item["support"] >= config.MIN_SUPPORT_TO_DRAFT)
         draft = eligible and drafted < config.MAX_DRAFTS
         drafted += int(draft)
         running += Decimal(item["dollars_month"])
@@ -65,4 +67,5 @@ def totals(opportunities: list[dict]) -> dict:
     hours = sum((Decimal(o["hours_month"]) for o in opportunities), Decimal(0))
     dollars = sum((Decimal(o["dollars_month"]) for o in opportunities), Decimal(0))
     return {"hours_month": str(hours), "dollars_month": str(dollars),
-            "hourly_rate_usd": str(config.HOURLY_RATE_USD), "draft_rule": draft_rule_text()}
+            "hourly_rate_usd": str(config.HOURLY_RATE_USD), "draft_rule": draft_rule_text(),
+            "min_support_to_draft": config.MIN_SUPPORT_TO_DRAFT}

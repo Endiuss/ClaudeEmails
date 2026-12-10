@@ -1,7 +1,7 @@
 """PostToolUse hook (Write|Edit): runs the deterministic gate for whatever a subagent just wrote.
 
   work/extract/<batch>.json   -> citation validation of the extraction
-  work/consolidation.json     -> consolidation checks
+  work/consolidation/run-<k>.json -> consolidation checks (labels exist, no conflicts, coverage)
   work/estimates/run-<k>.json -> estimate checks (scales, every process once)
   out/artifacts/<process>.md  -> draft checks
 
@@ -51,10 +51,11 @@ def check_extraction(batch_id: str) -> tuple[int, str]:
                    f"({len(record['rejected'])} of {record['total']}).\n" + feedback)
 
 
-def check_consolidation() -> tuple[int, str]:
+def check_consolidation(run: int) -> tuple[int, str]:
     status = consolidation_status(config.WORK_DIR)
-    if status["state"] == "pending" and status["errors"]:
-        return BLOCK, status["prompt"]
+    row = next((r for r in status.get("pending", []) if r["run"] == run), None)
+    if row and row["errors"]:
+        return BLOCK, row["prompt"]
     return 0, ""
 
 
@@ -79,8 +80,8 @@ def route(file_path: str) -> tuple[int, str]:
     rel_out = _relative(file_path, config.OUT_DIR)
     if rel_work and rel_work.startswith("extract/") and rel_work.count("/") == 1 and rel_work.endswith(".json"):
         return check_extraction(Path(rel_work).stem)
-    if rel_work == "consolidation.json":
-        return check_consolidation()
+    if rel_work and re.fullmatch(r"consolidation/run-\d+\.json", rel_work):
+        return check_consolidation(int(rel_work[len("consolidation/run-"):-len(".json")]))
     if rel_work and re.fullmatch(r"estimates/run-\d+\.json", rel_work):
         return check_estimates(int(rel_work[len("estimates/run-"):-len(".json")]))
     if rel_out and rel_out.startswith("artifacts/") and rel_out.endswith(".md"):

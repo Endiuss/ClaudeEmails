@@ -7,7 +7,7 @@
       "Read(/work/**)",
       "Read(/out/**)",
       "Edit(/work/extract/**)",
-      "Edit(/work/consolidation.json)",
+      "Edit(/work/consolidation/**)",
       "Edit(/work/estimates/**)",
       "Edit(/out/artifacts/**)"
     ],
@@ -15,7 +15,8 @@
       "Edit(/corpus/**)",
       "Edit(/work/validated/**)",
       "Edit(/work/batches/**)",
-      "Edit(/out/report.json)"
+      "Edit(/out/report.json)",
+      "Edit(/work/consolidation.json)"
     ]
   },
   "hooks": {

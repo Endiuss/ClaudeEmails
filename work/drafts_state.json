@@ -1,47 +1,47 @@
 {
-  "realtime-power-scheduling": {
-    "input_sha": "c919bb51f68ce71d0027764b9d4cc7091dd16e901780fd386863cb8af96292f2",
+  "real-time-power-scheduling": {
+    "input_sha": "a731c22142bf9fa81a35e5b3702e315afc6a973ce5228834ee8041a80b965e55",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "ae5443ae7bcc765cb71b9d882f5240a93de1d0f85d4383532542c97c2e8ed72f",
-    "stale_sha": null,
-    "artifact_type": "checklist"
-  },
-  "capacity-contracts-and-reports": {
-    "input_sha": "e2aa3370454516d94597d62100b66235ae24d8f81b2a5b7774994b97a0dbd138",
-    "attempts": 1,
-    "ok": true,
-    "errors": [],
-    "checked_sha": "e7aee67c1da713f5744cee26c86f788304061ba5622106e4d0ece361627460b6",
-    "stale_sha": "dc0f6dff11eebb0ca234f8aaba5ec2afd335853e3dbc4f29deee173c3bdbee3c",
-    "artifact_type": "template"
-  },
-  "meter-allocation-and-pathing": {
-    "input_sha": "ab917d47a57dba264150d89e0536b1d56ac9f146b9d598e5df0b70b0d6a92bac",
-    "attempts": 1,
-    "ok": true,
-    "errors": [],
-    "checked_sha": "777df0dc3c2aedcfee8b97aea1a5d771592e0dd463be560ae53d73617cc68d43",
-    "stale_sha": null,
+    "checked_sha": "5cf6c2f183c916b447ebc61f9a60dc4eb7850bc0ba2b5de3afd97bfb185eadb1",
+    "stale_sha": "71a236f8ba34865a9bc1dedf0707ed467a2bd6c3b7b107918f4c13a7d4db5da6",
     "artifact_type": "sop"
   },
-  "pnl-and-month-end-close": {
-    "input_sha": "552bbc2b92c38fd57729fc92154c37e88719f9e604a8b8c613ce3da455856078",
+  "pnl-and-month-end-reporting": {
+    "input_sha": "0132e563cd8bda5e085265e9b4db8291a5dd794a0f71273215a4869e177930fe",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "9698cfb70757b6b40707be0dadf127071f7cc4873a68d8c5061736974ea2edab",
+    "checked_sha": "77149cfa9f26179b81f4186a4e31133ae0e91227bbd0534d5a665c534aa6352a",
     "stale_sha": null,
     "artifact_type": "checklist"
   },
-  "deal-corrections": {
-    "input_sha": "89105e041aba13fff9b4a9a04412fd1ac109c8d5330e8b6eabc21a971bd803a7",
+  "nomination-processing": {
+    "input_sha": "f6759f20ea7f01ebf3e58e2746ac75a17c2902fecd3874157280600ac5f304d4",
     "attempts": 1,
     "ok": true,
     "errors": [],
-    "checked_sha": "081fbc7b50958208ce223227dc5cbe971d2b67dd7074afff6b5c405a059985f3",
+    "checked_sha": "5bfbd2beca230c32874db90a18809b46d2c701c0277f45deef7033f84a415f1a",
+    "stale_sha": "3c673176588f0f1670077b4ad1752dbcae8ec4ce59ddc0178507175a87077e86",
+    "artifact_type": "sop"
+  },
+  "volume-variance-and-unaccounted-gas": {
+    "input_sha": "b045fb4293c142220a06d3ad6515e65b6de421112fc537c86c2a66925570dc57",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "0cc15dde7af4a15d73f611ab611eb31bf31e92011361489155175a16307c33ab",
     "stale_sha": null,
-    "artifact_type": "template"
+    "artifact_type": "checklist"
+  },
+  "deal-book-moves": {
+    "input_sha": "cc31d1e4beca136f64f44bc934d7b767b3bda667f76919f49f596e027438daba",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "971c6d57bd9185fbdc0fd8ecf146501a741319f08b920a2943dfccb38fa1d045",
+    "stale_sha": null,
+    "artifact_type": "checklist"
   }
 }

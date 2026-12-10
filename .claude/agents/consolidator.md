@@ -1,6 +1,6 @@
 ---
 name: consolidator
-description: Merges the raw process labels produced by all extractor runs into a short list of recurring processes. One call per run. Minutes and the automatable share are estimated later, by the estimator.
+description: Merges the raw process labels produced by all extractor runs into a short list of recurring processes. Several independent runs; code keeps the grouping they agree on most. Minutes and the automatable share are estimated later, by the estimator.
 tools: Read, Write
 model: sonnet
 ---
