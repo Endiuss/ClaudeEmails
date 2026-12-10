@@ -1,0 +1,1212 @@
+=== MESSAGE id=giron-d/inbox/232
+Date: 2001-09-18T12:30:51-07:00 | From: kim.mayers@mail.sprint.com | To: c..giron@enron.com
+Subject: RE: Broadband Direct
+--- own text ---
+Cool... keep me posted on how you like the service.  It usually takes
+between 2-4 hours to install.
+
+Hope all is well!
+
+Kim
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Darron.C.Giron [mailto:Darron.C.Giron@enron.com]
+Sent: Tuesday, September 18, 2001 2:15 PM
+To: Darron.C.Giron; Mayers, Kim L.
+Subject: FW: Broadband Direct
+
+
+
+
+>  -----Original Message-----
+> From:     Giron, Darron C.
+> Sent:     Tuesday, September 18, 2001 11:47 AM
+> To: Kim Mayers (E-mail)
+> Subject:  Broadband Direct
+>
+> They are going to install the system on 9/29 (9am-11am).  My
+> brother-in-law got it recently and seems to like it.  He lives even
+> further away from the city than me, so it should be OK.  See ya.
+>
+> DG
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate
+and may contain confidential and privileged material for the sole use of
+the intended recipient (s). Any review, use, distribution or disclosure
+by others is strictly prohibited. If you are not the intended recipient
+(or authorized to receive for the recipient), please contact the sender
+or reply to Enron Corp. at enron.messaging.administration@enron.com and
+delete all copies of the message. This e-mail (and any attachments
+hereto) are not intended to be an offer (or an acceptance) and do not
+create or evidence a binding and enforceable contract between Enron
+Corp. (or any of its affiliates) and the intended recipient or any other
+party, and may not be relied on by anyone as the basis of a contract by
+estoppel or otherwise. Thank you.
+********************************************
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/234
+Date: 2001-09-18T18:51:58-07:00 | From: bill.williams@enron.com | To: alan.comnes@enron.com, dave.perrino@enron.com
+Subject: FW: ADS Dispatch Declines
+--- own text ---
+Here is the original email from Keoni, and the follow-up from Chris Foster.
+Just give me a call with any questions.
+
+Thanks,
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Almeida, Keoni [mailto:KAlmeida@caiso.com]
+Sent: Tuesday, September 18, 2001 8:13 AM
+To: Foster, Chris H.; Almeida, Keoni
+Cc: Cocke Jr., Stanley; Li, Kenny
+Subject: RE: ADS Dispatch Declines
+
+
+It still is in the master file at 87.92. I will follow-up and make sure that
+it is changed to 80.  
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+  
+
+
+
+-----Original Message-----
+From: Foster, Chris H. [mailto:Chris.H.Foster@ENRON.com]
+Sent: Tuesday, September 18, 2001 7:26 AM
+To: Almeida, Keoni
+Cc: Cocke Jr., Stanley
+Subject: RE: ADS Dispatch Declines
+
+
+K:
+
+Clearly there is some weird stuff going on here.  In addition to not
+getting the instructions through ADR, it looks to me like we are getting
+dispatched for some strange quantities.  My theory is we have reduced
+the PMAX on some of these units through formal unit outages, but the ISO
+dispatch system does not communicate with the unit outage system.  Can
+we check this theory for the dispatch on September 4 for Harbgn_7_units?
+Your spreadsheet is showing a dispatch of 7.92 MW.  Our records indicate
+that Harbor's PMax is 80 MW as we changed the PMax some time ago.  I
+believe the old PMax was approx. 87 and maybe even 87.92.  Can you check
+on this?  This might help explain what's going on.
+
+Chris
+
+-----Original Message-----
+From: Almeida, Keoni [mailto:KAlmeida@caiso.com]
+S
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/233
+Date: 2001-09-19T09:22:22-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: ENRON CANADA COVERAGE-FW: September 21 & 23
+--- own text ---
+Group,
+We will be covering for Enron Canada Corp as stated below. All submissions will have to be faxed to the Power Pool as we do not have a working digital certificate. Call me with any questions. Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Greenizan, Bill  
+Sent:	Monday, September 17, 2001 1:43 PM
+To:	Williams III, Bill
+Subject:	September 21 & 23
+
+
+Bill,
+
+We are looking for EPMI West real time to provide coverage for Enron Canada Corp. on Friday, September 21 and Sunday, September 23 from 7 AM to 7 PM (MPT). ECC will be looking for EPMI to dispatch the plant if necessary and to inform the Power Pool of Alberta of a change in availability. ECC will forward the real-time number to Portland and will also provide a cell phone number if you have any questions. 
+
+Let me know if you have any questions,
+
+Thanks in advance,
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/232
+Date: 2001-09-19T11:18:56-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: brain food
+--- own text ---
+LIBERALISM: The art of feeling superior to suburban drones and blue-collar workers through purported logic and philosophical jargon.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 8:05 AM
+To: Williams III, Bill
+Subject: FW: brain food
+
+
+And you thought your brother was the die-hard liberal.....
+
+-----Original Message-----
+From: jsymes [mailto:jsymes@gladstone.uoregon.edu]
+Sent: Tuesday, September 18, 2001 5:36 PM
+To: Symes, Kate
+Subject: brain food
+
+
+"it is commonly urged that, in a war between liberals and fanatics, the 
+fanatics are sure to win, owing to their unshakable belief in the 
+righteousness of their cause. this belief dies hard, although all history, 
+including that of the last few years, is against it. fanatics have failed, 
+over and over again, because they have attempted the impossible, or because, 
+even when what was aimed at was possible, they were too unscientific to adopt 
+the right means; they have failed also because they roused the hostility of 
+those whom they wished to coerce. in every important war since 1700 the more 
+democratic side has been victorious. this is partly because democracy and 
+empiricism (which are intimately interconnected) do not demand a distortion of 
+facts in the interests of theory. russia and canada, which have somewhat 
+similar climactic conditions, are both interested in obtaining better breeds  
+of wheat; in canada this aim is pursued experimentally, in russia by 
+interpreting marxist scripture.
+     "systems of dogma without empirical foundation, such as those of 
+scholastic theology, marxism, and fascism, have the advant
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/231
+Date: 2001-09-19T11:29:20-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: brain food
+--- own text ---
+HUBRIS: ex. 1.)--see Portland City Council-- 2.) Reed College
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 8:22 AM
+To: Williams III, Bill
+Subject: RE: brain food
+
+
+HUBRIS: The elevation of pomposity to such bloated and seemingly irrelevant levels as to transform it to stupidity.
+
+-----Original Message-----
+From: Williams III, Bill 
+Sent: Wednesday, September 19, 2001 8:19 AM
+To: Symes, Kate
+Subject: RE: brain food
+
+
+
+LIBERALISM: The art of feeling superior to suburban drones and blue-collar workers through purported logic and philosophical jargon.
+
+
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 8:05 AM
+To: Williams III, Bill
+Subject: FW: brain food
+
+
+And you thought your brother was the die-hard liberal.....
+
+-----Original Message-----
+From: jsymes [mailto:jsymes@gladstone.uoregon.edu]
+Sent: Tuesday, September 18, 2001 5:36 PM
+To: Symes, Kate
+Subject: brain food
+
+
+"it is commonly urged that, in a war between liberals and fanatics, the 
+fanatics are sure to win, owing to their unshakable belief in the 
+righteousness of their cause. this belief dies hard, although all history, 
+including that of the last few years, is against it. fanatics have failed, 
+over and over again, because they have attempted the impossible, or because, 
+even when what was aimed at was possible, they were too unscientific to adopt 
+the right means; they have failed also because they roused the hostility of 
+those whom they wished to coerce. in every important war since 1700 the more 
+democrat
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/230
+Date: 2001-09-19T12:32:26-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: brain food
+--- own text ---
+Of course you were. Don't feel bad though, we all get confused at times. Some of us just more than others.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 9:26 AM
+To: Williams III, Bill
+Subject: RE: brain food
+
+
+I was referring to you. But those are equally compelling examples.
+
+-----Original Message-----
+From: Williams III, Bill 
+Sent: Wednesday, September 19, 2001 8:29 AM
+To: Symes, Kate
+Subject: RE: brain food
+
+
+HUBRIS: ex. 1.)--see Portland City Council-- 2.) Reed College
+
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 8:22 AM
+To: Williams III, Bill
+Subject: RE: brain food
+
+
+HUBRIS: The elevation of pomposity to such bloated and seemingly irrelevant levels as to transform it to stupidity.
+
+-----Original Message-----
+From: Williams III, Bill 
+Sent: Wednesday, September 19, 2001 8:19 AM
+To: Symes, Kate
+Subject: RE: brain food
+
+
+
+LIBERALISM: The art of feeling superior to suburban drones and blue-collar workers through purported logic and philosophical jargon.
+
+
+-----Original Message-----
+From: Symes, Kate 
+Sent: Wednesday, September 19, 2001 8:05 AM
+To: Williams III, Bill
+Subject: FW: brain food
+
+
+And you thought your brother was the die-hard liberal.....
+
+-----Original Message-----
+From: jsymes [mailto:jsymes@gladstone.uoregon.edu]
+Sent: Tuesday, September 18, 2001 5:36 PM
+To: Symes, Kate
+Subject: brain food
+
+
+"it is commonly urged that, in a war between liberals and fanatics, the 
+fanatics are sure to win, owing to their unshakable belief in the 
+righteousness of their cause. this belief dies hard, although a
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/229
+Date: 2001-09-19T15:26:55-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: FW: Important insight into our crisis
+--- own text ---
+This is relatively irrelavent but thought you might enjoy it...of course...it is made up...just like everything else forwarded on the internet none of these people actually exist...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Gang, Lisa 
+Sent: Wednesday, September 19, 2001 11:37 AM
+To: Williams III, Bill
+Subject: FW: Important insight into our crisis
+
+
+
+
+-----Original Message-----
+From: Drager, Kevin [mailto:KDrager@idacorpenergy.com]
+Sent: Tuesday, September 18, 2001 1:36 PM
+To: Gang, Lisa
+Subject: FW: Important insight into our crisis
+
+
+Lisa,
+
+Just wanted to send this so you could look at it soon.  I'll send
+another e-mail later.
+
+Kevin
+
+-----Original Message-----
+From: Drager, Kevin 
+Sent: Tuesday, September 18, 2001 1:59 PM
+To: _Scheduler; Olson, Scott
+Subject: FW: Important insight into our crisis
+
+
+
+
+-----Original Message-----
+From: Johnson, Robyn 
+Sent: Tuesday, September 18, 2001 12:57 PM
+To: Drager, Kevin
+Subject: FW: Important insight into our crisis
+
+
+
+
+-----Original Message-----
+From: Jean Cheney [mailto:cheney@utahhumanities.org]
+Sent: Monday, September 17, 2001 2:26 PM
+To: Natasha Saje; Lisa Bickmore; Sandy Anderson; Charles Davidson;
+scottcheney@earthlink.net; Kate Cheney; sunray@alltel.net
+Subject: Important insight into our crisis
+
+
+
+> >-----Original Message-----
+> >From: TPElie@aol.com [mailto:TPElie@aol.com]
+> >Sent: Monday, September 17, 2001 4:51 AM
+> >To: SnagIt6391@aol.com
+> >Subject: a rare bit of intelligence on the coming war
+> >
+> >
+> >
+> >This is from an Afghani-American scholar, Tamim Ansary, whom friends
+of
+> >friends at the World Bank and in the academy respect immensely.  This
+is
+his
+> >take on
+> >Afghanistan and the whole mess we ar
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/57
+Date: 2001-09-19T16:00:14-07:00 | From: enron_update@concureworkplace.com | To: dfarmer@enron.com
+Subject: <<Concur Expense Document>> - September Cellular
+--- own text ---
+The following expense report is ready for approval:
+
+Employee Name: Michael T. Olsen
+Status last changed by:  Automated Administrator
+Expense Report Name: September Cellular
+Report Total: $213.12
+Amount Due Employee: $213.12
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com
+=== MESSAGE id=giron-d/inbox/233
+Date: 2001-09-20T09:32:18-07:00 | From: m..love@enron.com | To: kevin.bosse@enron.com, jimmy.simien@enron.com, bryan.hull@enron.com, eric.bass@enron.com, d..winfree@enron.com (+4 more)
+Subject: FW: The CODE
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Brady, Edward 
+Sent: Thursday, September 20, 2001 11:20 AM
+To: Love, Phillip M.; Mills, Bruce; Murray, Kevin;
+'chrisbarber@home.com'; 'franktruesdale@home.com';
+'dougbarber@home.com'; 'johnafritz@prodigy.net'
+Subject: FW: The CODE
+
+
+
+
+-----Original Message-----
+From: Eric Brady [mailto:ericbrady@earthlink.net]
+Sent: Wednesday, September 19, 2001 7:30 PM
+To: blair_wg99@yahoo.com; bbrady02@tampabay.rr.com; bocain@wmjobs.com;
+bryon_justice@yahoo.com; edwardcbrady@yahoo.com;
+ghaindel@stanfordeagle.com; RonClayton@aol.com; roy@imsmiami.com
+Subject: The CODE
+
+
+
+The CODE (rules for men): 
+
+1. Thou shall not rent 'Chocolat'. 
+
+2. Under no circumstances may 2 men share an umbrella. 
+
+3. Any man who brings a camera to a bachelor party may be legally killed and
+eaten by his fellow partygoers. 
+
+4. When you are queried by a buddy's wife, girlfriend, mother, father,
+priest, shrink, dentist, accountant, or dog walker, you need not and should
+not provide any useful information whatsoever as to his whereabouts. You are
+
+permitted to deny his very existence. 
+ 
+5. Unless he murdered someone in your immediate family, you must bail a
+friend out of jail within 12 hours. 
+
+6. You may exaggerate any anecdote told in a bar by 50 percent without
+recrimination; beyond that, anyone within 
+earshot is allowed to call bullshit. (Exception:  When trying to pick up a
+girl, the allowable exaggeration rate rises to 400 percent) 
+
+7. If you've known a guy for more than 24 hou
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/234
+Date: 2001-09-20T11:33:25-07:00 | From: jennifer.rosado@enron.com | To: houston.product@enron.com, joan.quick@enron.com, c..gossett@enron.com, m..love@enron.com, anne.bike@enron.com (+9 more)
+Subject: Baby Wilson is here
+--- own text ---
+It's official!  Dawn and Gary Wilson are the proud parents of a beautiful baby girl.  She was born at 10:41am on 9-20-01, and weighed in at 6lbs, 13oz.  They named her Grace Elizabeth.  Mom and baby are doing great and the proud  father delivered the news at 1:00pm.  Dawn is registered at Texas Womens Hospital under the last name of Kenne.
+
+I'm sure you will all join me in wishing the new family lots of joy!
+
+Thanks,
+
+JLR
+
+Jennifer Rosado
+(713) 853-6890
+Sr. Administrative Assistant for 
+EnronOnline-Product Control Group
+=== MESSAGE id=williams-w3/sent_items/228
+Date: 2001-09-20T11:40:17-07:00 | From: bill.williams@enron.com | To: darren.cavanaugh@enron.com
+Subject: RE: Sit in
+--- own text ---
+Darren,
+Just let me know when you have time and we will set it up.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Cavanaugh, Darren  
+Sent:	Wednesday, September 19, 2001 2:34 PM
+To:	Williams III, Bill
+Subject:	Sit in
+
+Hey Bill,
+
+      Been thinking that I understand the aspects of Real Time trading on a more general scale but I am interested in leaning more of the specifics.  I would like to sit in with some of the people at your desk to pick some of that stuff up.  If you don't mind I should have some time to do this in the next few weeks.  Let me know.
+
+Thanks,
+Darren
+=== MESSAGE id=williams-w3/sent_items/227
+Date: 2001-09-20T11:46:04-07:00 | From: bill.williams@enron.com | To: paul.choi@enron.com
+Subject: RE: Housewarming Party
+--- own text ---
+Paul,
+Thanks for the invitation but I will not be able to attend on Friday.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Choi, Paul  
+Sent:	Wednesday, September 19, 2001 11:14 AM
+To:	Rosman, Stewart; Foster, Chris H.; Cocke Jr., Stanley; Rawson, Lester; Mainzer, Elliot; Dunton, Heather; Motley, Matt; Belden, Tim; Swerzbin, Mike; Wente, Laura; Richter, Jeff; Perry, Todd; Ngo, Tracy; Rance, Susan; Lackey, Chris; Buerkle, Jim; Alonso, Tom; Fischer, Mark; Etringer, Michael; Mehrer, Anna; Van Gelder, John; Cadena, Angela; Fuller, Dave; Swain, Steve; Scholtes, Diana; Crandall, Sean; Gang, Lisa; Malowney, John; Bryson, Jesse; Fitzpatrick, Amy; Thompson, Virginia; Sheidun, Donna; Lee, Eugene; Oh, Jeffrey; Elafandi, Mo; Badeer, Robert; Gilbert, Jim; Mallory, Chris; Stokley, Chris; O'Neil, Murray P.; Calger, Christopher F.; Yoder, Christian; Williams III, Bill; Chen, Andy; Driscoll, Michael M.; Platter, Phillip; Semperger, Cara; Mays, Wayne; Hall, Steve C. (Legal)
+Subject:	Housewarming Party
+
+We will be having a housewarming party this Friday starting around 5:30.  We will be grilling salmon, burgers, and chicken.  Also I will be opening a double magnum of chardonnay.  If you want something else to eat or drink bring it by and we will put it on the grill or ice.  Email me if you can come and how many are coming.  The following link is the directions to my place from the office:
+
+http://www.mapquest.com/cgi-bin/mqtrip?link=btwn%2Ftwn-ddir_na_basic_main&uid=u9_787ebk8i3a5td%3Atn0z7xl6b&oabgcderr=&dabgcderr=&avoid_ferry=&avoid_lmTD_access=&avoid_toll_roads=&route_type=&resu
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/226
+Date: 2001-09-20T16:11:41-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: Important - Please Read
+--- own text ---
+Yes...sorry about implying that you did not have approval...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Thursday, September 20, 2001 1:07 PM
+To:	Williams III, Bill
+Subject:	FW: Important - Please Read
+Importance:	High
+
+So does no response mean I have approval?
+
+ -----Original Message-----
+From: 	Symes, Kate  
+Sent:	Wednesday, September 19, 2001 11:13 AM
+To:	Williams III, Bill
+Subject:	Important - Please Read
+Importance:	High
+
+Bill, your approval is requested.....
+
+As I'm sure you're all aware, it took the group a day or two to hit its stride after EOL was launched on Aug. 20. We have already received approximately 30 disputes filed by various counterparties regarding deals that flowed on the 20th and 21st. Many of these will be especially difficult to settle correctly given the fact there is virtually no documentation or information to be found about the original deal. Some deals done on EOL were altered; other bilateral trades were simply zeroed out; and still others exist only in the Inc sheets. 
+
+This situation outlines the extreme importance of documenting changes in deals as they're being made. If you have reason to zero out a trade done by an earlier shift, or to alter a trade executed online, please convey that reason. Some suggestions:
+
+1. If you have a notebook, and use it, please enter the date on the top of the page every time you start a shift. Without that, your notes are pretty much worthless.
+
+2. Type a short note into the Scheduling Comments section of deals you zero out or change, especially if you're changi
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/225
+Date: 2001-09-20T17:39:24-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: Coverage of Alberta Realtime desk
+--- own text ---
+Group,
+Here is some more inforation regarding taking care of Canada this weekend.
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Taylor, Michael J.  
+Sent:	Thursday, September 20, 2001 2:38 PM
+To:	Williams III, Bill
+Subject:	Coverage of Alberta Realtime desk
+
+Bill, 
+
+Attached is a memo outlining dispatch instructions for when your guys are covering our desk this weekend.  I thought with all your new guys they might need a little help.  We have it set up so there will only be a minimal amount of work.
+
+Also, if there are any problems, you can reach me on my cell, as I will be on-call on Friday and Sunday.  The number is (403) 620-5083.
+
+Have a good weekend,
+
+Mike Taylor
+=== MESSAGE id=giron-d/inbox/235
+Date: 2001-09-20T20:25:01-07:00 | From: 40enron@enron.com | To: UNKNOWN
+Subject: Media Reports
+--- own text ---
+As you know, the U.S. government is investigating hundreds, if not thousands, of relatives, acquaintances and associates of the individuals who may have been involved in the terrorist attacks on Sept. 11.  We believe that the media will soon be reporting that one of the many individuals being questioned is an Enron employee in Houston.  It is appropriate for us to withhold judgment and to continue to cooperate fully with federal authorities.  Because this is a matter in the hands of the federal authorities, we cannot provide additional information at this time.   However, we will keep you informed, to the greatest extent possible. 
+
+Please keep in mind that thousands of people who may or may not have any information about the terrorist attacks are being questioned as part of this investigation.  We continue to have every reason to believe that our employees and facilities are safe.  If you have concerns, please call Corporate Security at (713) 345-2804.  If you receive any media or external inquiries about this matter, please call Public Relations at (713) 853-5670.
+
+At Enron, diversity is one of our strengths, and we respect and embrace all people of all faiths and beliefs.  Please continue to keep our employees who have been impacted by this tragedy in your thoughts and prayers.
+=== MESSAGE id=giron-d/inbox/236
+Date: 2001-09-21T11:31:32-07:00 | From: carole.frank@enron.com | To: frank.ermis@enron.com, fred.lagrasta@enron.com, mike.grigsby@enron.com, c..giron@enron.com, anne.bike@enron.com
+Subject: Carole Frank's Letter of Recommendation
+--- own text ---
+Thank you for agreeing to write a letter of recommending me for the Analyst Program.  I appreciate your time and opinion.  I have included a one page outline to help give you an idea of my accomplishments, job performance, and job development.  This outline is a guideline to help you.  
+
+Please let me know if you have any questions.  Thank you again.
+
+Sincerely,
+
+Carole Frank
+=== MESSAGE id=williams-w3/sent_items/224
+Date: 2001-09-21T13:25:31-07:00 | From: bill.williams@enron.com | To: geir.solberg@enron.com
+Subject: EOL access
+--- own text ---
+Geir,
+You should be receiving an email regarding access to EOL. If you have any questions about getting set up just let me know.
+Bill
+=== MESSAGE id=farmer-d/logistics/56
+Date: 2001-09-21T13:27:20-07:00 | From: brian.redmond@enron.com | To: gary.bryan@enron.com, jd.buss@enron.com, mark.knippa@enron.com, bryan.hull@enron.com, j..farmer@enron.com (+5 more)
+Subject: Texas market analysis
+--- own text ---
+Team:
+
+I have asked Troy Denetsosie to be responsible for compiling and updating a detailed supply, market and infrastructure analysis of Texas.  This information will support both our origination and trading activities and we will use a lot of the format (website and other) developed by the other regions.  Spcifically,  Troy will offload a lot the analysis work that JD is currently doing on the market side and he will work closely with Bryan Hull to support the more immediate needs of the traders.
+
+The deliverables from Troy will be: (1) a Texas section on the gas fundamentals webpage modeled after the Central region, (2) a daily report on gas flows, deals, basis positons, etc., (3) a detailed infrastructure analysis (maps, flows, etc) that will support the development of our supply/market hub positions.  Please give him your support.
+
+Regards,
+Brian
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Bryan, Gary  
+Sent:	Friday, September 21, 2001 10:42 AM
+To:	Redmond, Brian
+Subject:	FW: CRM Database
+
+As you know, much of JD, Mark and my time to date has been geared around finding what companies, customers, phone numbers and past business that we may have done with the customers we started with and move forward from that starting point. In the few short weeks we have addressed, uncovered and started down the road to what I hope to be a very profitable 2001-2002. 
+
+The CRM Database should be a great tool for those that follow. It appears that the originators would log in calls, meetings and any other business that gets discussed with the customer. This would have been a great tool for our group to have had in starting from ground zero.
+
+There still appears to be some developmental issues around this program. In the meantime, we are using a number of spreadsheets to keep up with our business. Should the CRM Database not be approved or delayed, we have decided to populate the ACT 2000! database. This is currently supported by Enron but is not as user friendly as the CRM would be. The cost for ACT 2000! is relatively free!
+
+If you have any questions, please let me know. 
+
+
+ -----Original Message-----
+From: 	Buss, JD  
+Sent:	Friday, September 21, 2001 9:14 AM
+To:	Bryan, Gary; Knippa, Mark; Redmond, Brian
+Subject:	CRM Database
+
+On Thursday of this past week I went to a meeting regarding the CRM database which is designed by Siebel for the purpos
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/237
+Date: 2001-09-21T14:50:16-07:00 | From: ahadonation@heart.org | To: dgiron@enron.com
+Subject: Donation Confirmation
+--- own text ---
+Dear  Darron  Giron,
+Thank you for your contribution to the American Heart Association.
+We appreciate your thoughtfulness in joining us in the fight
+against heart disease and stroke.
+
+Sincerely,
+
+American Heart Association
+This e-mail is a receipt for your donation of $50.00.
+For future reference your transaction number is 49782.
+No goods or services were provided in consideration of this gift.
+=== MESSAGE id=williams-w3/sent_items/223
+Date: 2001-09-21T17:18:10-07:00 | From: bill.williams@enron.com | To: stewart.rosman@enron.com, legal <.hall@enron.com>
+Subject: FW: Real Time Contract Language
+--- own text ---
+This all looks good.  The real time phone number is 1-800-684-1336...
+
+Thanks for the hard work.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hall, Steve C. (Legal)  
+Sent:	Friday, September 21, 2001 1:52 PM
+To:	Rosman, Stewart
+Cc:	Williams III, Bill; Ngo, Tracy; Yoder, Christian
+Subject:	RE: Real Time Contract Language
+
+If Bill finds this language agreeable, you can cut and paste my revision and send it to the customer, with the following caveats that you must communicate to the customer:
+
+1.  We can do the load following service under the WSPP.  We cannot commit to term transactions without an EEI Master Power Purchase and Sale Contract in place
+
+2.  If the customer is interested, we can negotiate a more formalized contract for this service.
+
+3.  I reserve the right for Credit or Legal to change our mind about this arrangement and require a more formal contract at any point in the future.  If I change my mind, though, I'll give everyone plenty of notice.
+
+4.  If the customers' lawyers or contracts personnel have any questions about this arrangement, or doing business with Enron in general, I am available to meet with them by phone or in person.
+
+Steve
+
+
+
+ -----Original Message-----
+From: 	Rosman, Stewart  
+Sent:	Friday, September 21, 2001 1:40 PM
+To:	Hall, Steve C. (Legal)
+Subject:	RE: Real Time Contract Language
+
+THis works for me!
+
+
+Stewart
+
+ -----Original Message-----
+From: 	Hall, Steve C. (Legal)  
+Sent:	Friday, September 21, 2001 1:39 PM
+To:	Rosman, Stewart
+Cc:	Williams III, Bill
+Subject:	RE: Real Time Contract Language
+
+[Try this on for size.---sch]
+
+
+Enron is interested in
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/222
+Date: 2001-09-21T17:21:20-07:00 | From: bill.williams@enron.com | To: bert.meyers@enron.com
+Subject: FW: Real Time Folks Who Haven't Attended Energy Math
+--- own text ---
+Bert,
+I would like some of these folks to attend the Energy Math class on the 8th of November. Please schedule 4 or 5 of them to go if possible.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Fitzpatrick, Amy  
+Sent:	Friday, September 21, 2001 2:18 PM
+To:	Williams III, Bill
+Subject:	Real Time Folks Who Haven't Attended Energy Math
+
+Bill -
+
+We will be scheduling our next training on Thursday, 11/8.
+
+Here are the Real Timers that have not attended.
+
+Casey Anderson
+Craig Dean
+Leaf Harasin
+Eric Linder
+Steve Merriss
+Darin Presto
+
+Thanks!
+Amy
+=== MESSAGE id=giron-d/inbox/238
+Date: 2001-09-24T10:36:28-07:00 | From: david.plaisance@us.pwcglobal.com | To: c..giron@enron.com
+Subject: Re: Texas Tech & Kansas
+--- own text ---
+For Tech, you may be able to buy one of mine as it looks like I'll be
+selling programs again.  I need to check with Mary.
+
+No word on Kansas yet.
+--- quoted/forwarded text (earlier messages) ---
+Darron.C.Giron@enron.com on 09/24/2001 12:32:31 PM
+
+To:   David Plaisance/US/FAS/PwC@FAS
+cc:
+Subject:  Texas Tech & Kansas
+
+
+Do you have any xtras for the above referenced.  I'm just looking for one
+for Tech, but as many as 6 for Kansas.  Thanks.
+
+   DG
+
+
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate
+and may contain confidential and privileged material for the sole use of
+the intended recipient (s). Any review, use, distribution or disclosure by
+others is strictly prohibited. If you are not the intended recipient (or
+authorized to receive for the recipient), please contact the sender or
+reply to Enron Corp. at enron.messaging.administration@enron.com and delete
+all copies of the message. This e-mail (and any attachments hereto) are not
+intended to be an offer (or an acceptance) and do not create or evidence a
+binding and enforceable contract between Enron Corp. (or any of its
+affiliates) and the intended recipient or any other party, and may not be
+relied on by anyone as the basis of a contract by estoppel or otherwise.
+Thank you.
+**********************************************************************
+
+
+
+----------------------------------------------------------------
+The information transmitted is intended only for the person or entity to
+which it is addressed and may contain confidential and/or privileged
+material.  Any review, retransmission, dissemination or other use of, or
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/221
+Date: 2001-09-24T12:01:07-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: Dentist Appt. Today
+--- own text ---
+NO!!!! You must live with gross tooth decay and bleeding gums. Yellow teeth and excessive plaque build-up are expected in Real-Time...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Monday, September 24, 2001 8:54 AM
+To:	Williams III, Bill
+Subject:	Dentist Appt. Today
+
+Bill -
+
+If it works out for you, I'm going to leave today for about an hour and a half for a dentist's appointment. I'll be gone from 11:30 a.m. to 1 p.m. Please let me know if this presents a problem for what we're trying to accomplish today.
+
+Kate Symes
+Real Time Trading Support
+Office/503-464-7744
+Cell/503-819-2181
+Fax/503-464-7996
+=== MESSAGE id=williams-w3/sent_items/220
+Date: 2001-09-24T12:18:03-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: RE: Dentist Appt. Today
+--- own text ---
+Yes...that is correct.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Monday, September 24, 2001 9:02 AM
+To:	Williams III, Bill
+Subject:	RE: Dentist Appt. Today
+
+I'm going to assume that was just a disgusting way of saying, "Sure thing, Kate. Do what you need to do."
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Monday, September 24, 2001 9:01 AM
+To:	Symes, Kate
+Subject:	RE: Dentist Appt. Today
+
+NO!!!! You must live with gross tooth decay and bleeding gums. Yellow teeth and excessive plaque build-up are expected in Real-Time...
+
+ -----Original Message-----
+From: 	Symes, Kate  
+Sent:	Monday, September 24, 2001 8:54 AM
+To:	Williams III, Bill
+Subject:	Dentist Appt. Today
+
+Bill -
+
+If it works out for you, I'm going to leave today for about an hour and a half for a dentist's appointment. I'll be gone from 11:30 a.m. to 1 p.m. Please let me know if this presents a problem for what we're trying to accomplish today.
+
+Kate Symes
+Real Time Trading Support
+Office/503-464-7744
+Cell/503-819-2181
+Fax/503-464-7996
+=== MESSAGE id=williams-w3/sent_items/219
+Date: 2001-09-24T12:54:25-07:00 | From: bill.williams@enron.com | To: mark.guzman@enron.com
+Subject: FW: Analyst or Associate - Middle Market
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Kearney, Julie  
+Sent:	Monday, September 24, 2001 9:51 AM
+To:	DL-Portland World Trade Center
+Subject:	Analyst or Associate - Middle Market
+
+We currently have an opening for a Analyst or Associate in Middle Markets reporting to John Malowney.  If you are interested in this position, please let Julie Kearney know by close of business on Wednesday, September 26, 2001 by calling 503) 464-7404 or through email.  
+
+
+ANALYST OR ASSOCIATE, MIDDLE MARKET
+
+EPMI West Power Trading in Portland, Oregon, seeks an Analyst or an Associate to work in the Middle Market Group.  This individual will support Commercial level managers and directors with the Middle Market Group to manage physical energy purchases and sales and market structured financial products to utility and large industrial customers in the western United States.
+
+The essential functions of this position are as follows.
+Work with other members of the Middle Market team to design deal structures for clients and respond to Requests for Proposals (RFPs).
+Communicate with term and cash traders to obtain accurate price information for client quotes.
+Communicate with internal Enron groups (credit, legal, scheduling, risk) as required to close transactions and manage ongoing business.
+Assist Middle Market team in contacting clients to ascertain their energy needs to develop opportunities.
+
+
+Essential Job Requirements
+Bachelor degree in marketing, finance, or other related field although exceptional wo
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/218
+Date: 2001-09-24T13:03:42-07:00 | From: bill.williams@enron.com | To: chip.cox@enron.com
+Subject: Turret ID's
+--- own text ---
+Chip,
+Could you send me a list of Turret ID's for the guys in the real-time group. I would like to lead a push to have everyone in the group update their turret and customize it for their own use.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/215
+Date: 2001-09-24T19:49:35-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: FW: Computer Virus
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Enron Announcements/Corp/Enron@ENRON [mailto:IMCEANOTES-Enron+20Announcements_Corp_Enron+40ENRON@ENRON.com]  On Behalf Of Enron Global Technology@ENRON
+Sent:	Monday, September 24, 2001 3:51 PM
+To:	All Enron Worldwide@ENRON
+Subject:	Computer Virus
+
+
+There are several new computer viruses that are spreading rapidly on the internet.  The viruses target Windows computer users and arrives in e-mails with various subject lines like "Fwd:Peace BeTweeN AmeriCa and IsLaM!" The messages also contain attachments that can be directly executed by clicking on the attachment.  The most prevalent virus has an attachment named wtc.exe. 
+
+If you ever get an email with an attachment that has an executable file, you should never launch the attachment.  At Enron, these file types are blocked automatically from entering our environment.  However, if you would connect to an external email service (i.e. Hotmail, AOL, Yahoo, etc) while using an Enron computer or attached to the Enron network, you could infect our internal computing systems.  If you do, the virus could cause significant issues and prevent some of our systems from working effectively.
+
+If you ever get an email that you are not sure about, simply delete the email and contact your resolution center to let them know how you obtained the message.  It is much better to be safe than sorry as we will be able to track down the origin of the virus in the Enron Network.
+
+Thank you.
+Enron Global Technology
+=== MESSAGE id=farmer-d/logistics/55
+Date: 2001-09-25T06:40:48-07:00 | From: richard.pinion@enron.com | To: victor.lamadrid@enron.com, patti.sullivan@enron.com, lisa.kinsey@enron.com, f..smith@enron.com, theresa.staab@enron.com (+14 more)
+Subject: Revised Month End Close Schedule
+--- own text ---
+After discussions with Bryce, Rita and myself, attached is the revised schedule.
+
+Please forward to those I have left off the mail list.
+=== MESSAGE id=williams-w3/sent_items/214
+Date: 2001-09-25T11:45:03-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: FW: Proposal for Basis of Payments to Engineering Subcontractor
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Tim Blackwell [mailto:tim.blackwell@amec.com]
+Sent: Tuesday, September 25, 2001 8:07 AM
+To: Pearson, Michael; Tim Blackwell
+Cc: Jack Branson; Dieball, Scott; Rigby, John; Stovall, Darrell; Coneybeer, Tom; scofer@llgm.com; Williams III, Bill
+Subject: RE: Proposal for Basis of Payments to Engineering Subcontractor
+
+
+
+Mike ,as we have discussed several times Amec will perform the work based on trhe rate schedules provided ton date with a lump sum based on the estimated hours times these rates.This does not mean we will provide the profit/overhead /bare wage breakdowns as described herein.We also said we would execute work in overrun at 60% of the scedule rates.This is what was discussed and written into the latest documents we reviewed last Friday.I am available in Toronto for awhile this a.m. at 905-8295400 ext.2489 if we need to discuss again.
+
+-----Original Message----- 
+From: Pearson, Michael [ <mailto:Michael.Pearson@ENRON.com>] 
+Sent: Tuesday, September 25, 2001 10:56 AM 
+To: tim.blackwell@amec.com 
+Cc: jack.branson@amec.com; Dieball, Scott; Rigby, John; Stovall, 
+Darrell; Coneybeer, Tom; scofer@llgm.com; Williams III, Bill 
+Subject: FW: Proposal for Basis of Payments to Engineering Subcontractor 
+
+
+In order to further clarify our understanding of how the payment 
+mechanism would work in the exhibits of the PSA, I am attaching a 
+summary of the preferred method for compensation under the Pre-NTP and 
+NTP phases of the PSA's.  In particular,
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/213
+Date: 2001-09-25T11:50:59-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com, michael.pearson@enron.com
+Subject: FW: Proposal for Basis of Payments to Engineering Subcontractor
+--- own text ---
+Michael,
+I think you intended to send this to Bill Williams in Technical Assets. Please note the difference in addresses and make the change.
+Thanks,
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Pearson, Michael  
+Sent:	Tuesday, September 25, 2001 7:56 AM
+To:	'tim.blackwell@amec.com'
+Cc:	'jack.branson@amec.com'; Dieball, Scott; Rigby, John; Stovall, Darrell; Coneybeer, Tom; 'scofer@llgm.com'; Williams III, Bill
+Subject:	FW: Proposal for Basis of Payments to Engineering Subcontractor
+
+In order to further clarify our understanding of how the payment mechanism would work in the exhibits of the PSA, I am attaching a summary of the preferred method for compensation under the Pre-NTP and NTP phases of the PSA's.  In particular, on the NTP Lump Sum price determination, we would prefer to see the breakdown of manhours in the format previously transmitted (by task by month), and by Engineering Discipline.  The Canadian rate structure you provided had about 15 or more categories of Engineering Disciplines, and this should be used to reflect the all-in hourly rates times the manhours in each category which will equate to the estimated Lump Sum price noted in the attachment.  
+
+Your organization chart reflects all personnel in Vancouver being assigned to the project team, except the Customer Sponsor.  We would not expect to have to pay for the sponsor's cost, nor any travel time for personnel to/from Atlanta.
+
+We are getting clarification from LED if the actual driving of the test piles will be included in your deliverables or will be done directly by LED during the Oct 1-31 period.  Will advise.
+
+Mike    
+
+ -----Original Message-----
+From: 	Cab
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/212
+Date: 2001-09-25T12:13:27-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: FW: Proposal for Basis of Payments to Engineering Subcontractor
+--- own text ---
+I don't know...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Pearson, Michael 
+Sent: Tuesday, September 25, 2001 9:12 AM
+To: 'Tim Blackwell'
+Cc: Jack Branson; Dieball, Scott; Rigby, John; Stovall, Darrell; Coneybeer, Tom; scofer@llgm.com; Williams III, Bill; McPhail, Ray
+Subject: RE: Proposal for Basis of Payments to Engineering Subcontractor
+
+
+The compensation issue is still under review by our management.  The T&M rates AMEC has provided for the Pre-NTP PSA are all we have from AMEC at this point.  We do not have the NTP rates worked out for Exhibits yet. The current document is still in draft form and we are considering your wording, however our management is adamant at achieving an all-in rate per hour for the NTP PSA, so we consider this to be an open issue until we see your lump sum price estimate.  I assumed your position is that 60% is "deemed" to be what I refer to as the Variable Rate in the attached document.  Mike
+
+-----Original Message-----
+From: Tim Blackwell [mailto:tim.blackwell@amec.com]
+Sent: Tuesday, September 25, 2001 10:07 AM
+To: Pearson, Michael; Tim Blackwell
+Cc: Jack Branson; Dieball, Scott; Rigby, John; Stovall, Darrell; Coneybeer, Tom; scofer@llgm.com; Williams III, Bill
+Subject: RE: Proposal for Basis of Payments to Engineering Subcontractor
+
+
+
+Mike ,as we have discussed several times Amec will perform the work based on trhe rate schedules provided ton date with a lump sum based on the estimated hours times these rates.This does not mean we will provide the profit/overhead /ba
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/211
+Date: 2001-09-25T12:57:39-07:00 | From: bill.williams@enron.com | To: bob.hillier@enron.com, tim.belden@enron.com
+Subject: RE: Outage window on Friday nights
+--- own text ---
+Bob,
+
+We would have the following hourly physical products out until 6 PM CST (4 PST) on Friday--HE 17 through HE 20 Palo Verde; HE 17 through HE 20 MID-C; HE 19 through HE 20 SP15; HE 19 through HE 20 NP15. We can then suspend or inactivate these products at 6 PM. All other physical products will have already been suspended or inactivated before 6 PM CST (HE 12 through HE 17 etc.).
+
+If you have any questions, please let me know.
+Thank you for the help.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Hillier, Bob  
+Sent:	Tuesday, September 25, 2001 7:09 AM
+To:	Belden, Tim
+Cc:	Williams III, Bill
+Subject:	RE: Outage window on Friday nights
+
+Bill, if you could let me know what products you will have out there until 6:00pm that would be helpful.
+
+thanks,
+bbh
+
+
+ << File: Hillier, Bob.vcf >> 
+ -----Original Message-----
+From: 	Belden, Tim  
+Sent:	Tuesday, September 25, 2001 8:37 AM
+To:	Hillier, Bob
+Cc:	Williams III, Bill
+Subject:	RE: Outage window on Friday nights
+
+it directly impact bill williams of our real time desk.  bill, please note this change and let me know if you have any other feedback.  bob, thanks for the information.
+
+ -----Original Message-----
+From: 	Hillier, Bob  
+Sent:	Friday, September 21, 2001 3:06 PM
+To:	Belden, Tim
+Cc:	Piper, Greg
+Subject:	Outage window on Friday nights
+
+Tim,
+
+Greg and I spoke about your need for EOL to stay up until 6:00pm CST on Friday nights.  We have made the change to our outage window and I wanted to check with you to make sure you were aware.
+
+thanks,
+bbh
+
+
+ << File: Hillier, Bob.vcf >>
+=== MESSAGE id=lokay-m/inbox/20
+Date: 2001-09-26T08:38:31-07:00 | From: glen.hass@enron.com | To: michelle.lokay@enron.com
+Subject: FW: Draft Copy of CEC's Final Report on California Infrastructure
+--- own text ---
+As requested here is the CEC's Final Draft Report.  See Appendix A, pages 77-86.  (Lorna sent it out that's why you couldn't find it from me--sorry)
+
+Below is my last California Interstate Capacity Report.  Perhaps this will also provide some backup data.  gh
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Brennan, Lorna  
+Sent:	Monday, August 13, 2001 10:54 AM
+To:	Chavez, Gabriel; Dowd, Stephen; Gadd, Eric; Hyatt, Kevin; Millar, John; Ratner, Michael; Taylor, Gina; Hass, Glen; Loeffler, Michael; Stanton, Lon; Wilson, Rob; Harris, Steven; Donoho, Lindy; Goradia, Pallavi; Lindberg, Lorraine; Lohman, TK; Lokay, Michelle; Moore, Jan; Watson, Kimberly; Huber, Lee; Pryor, Tony
+Subject:	Draft Copy of CEC's Final Report on California Infrastructure
+=== MESSAGE id=giron-d/inbox/239
+Date: 2001-09-26T10:37:10-07:00 | From: iris.mack@enron.com | To: john.arnold@enron.com, mike.maggi@enron.com, tom.donohoe@enron.com, kevin.ruscitti@enron.com, h..lewis@enron.com (+64 more)
+Subject: RE:Exotic Options Module Series - Asian Options
+--- own text ---
+Hi, 
+	Previously I forwarded an email to you which contain a list of options products we are considering making markets in. 
+	Many of you have asked for more details on these (exotic) options products. 
+	In response to this request, I will be periodically forwarding modules to your attention which give further details on these options products. 
+	Please do not hesitate to contact me if you have any questions, comments, etc. 
+		
+Regards, 
+Iris Mack, MBA/PhD 
+Power Options Trading Desk 
+x3-6711
+=== MESSAGE id=williams-w3/sent_items/210
+Date: 2001-09-26T12:03:58-07:00 | From: bill.williams@enron.com | To: jeff.richter@enron.com
+Subject: RE: Real Time Prcing
+--- own text ---
+Jeff,
+I will be glad to discuss this with you in the future. However, I am on my way out the door to Pullman, WA for a recruiting trip. I will be back late on Friday afternoon or we can talk on Monday.
+Give me a call on my cell and let me know what you would like to do.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Richter, Jeff  
+Sent:	Wednesday, September 26, 2001 8:02 AM
+To:	Williams III, Bill
+Subject:	Real Time Prcing
+
+Bill,
+
+I would like to sit down and discuss the $5.00/MW charge that is being associated to each EES transaction.  Since Tim Coffing is now up here and managing our intra-month portfolio, I feel the ability to manage a retail position is better than what it was and the volatility in the wholesale market has come off quite a bit.  I would like to discuss this further with you sometime today.
+
+Let me know when you are free.
+
+Thanks,
+Jeff
+
+Jeff Richter                            503.464.3917 (w-pdx)
+Enron North America                            503.701.6488 (c)
+West Power Services                          503.464.3740 (fax)
+121 SW Salmon Street 3WTC0306       jeff.richter@enron.com
+Portland, Oregon  97204
+=== MESSAGE id=williams-w3/sent_items/209
+Date: 2001-09-26T12:04:27-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: FW: IDACORP Energy, LP
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Denton, Rhonda L.  
+Sent:	Wednesday, September 26, 2001 7:59 AM
+To:	Alport, Kysa; White, Stacey W.; Vinson, Donald Wayne; Dahlke, Andrea; Evans, Casey; Lewis,  Jon Paul; Gim, Steve; Conwell, Wendy; Confer, Mark; Rogers, Benjamin; Theriot, Kim S.; Murphy, Melissa Ann; Ballato, Russell; Broussard, Richard; Dorland, Chris; Gupta, Gautam; Hanse, Patrick; Nettelton, Marcus; Llodra, John; Robinson, Mitch; Schiavone, Paul; Sturm, Fletcher J.; Vernon, Clayton; Thompson, Kerri; Metoyer, Evelyn; Scholtes, Diana; Alonso, Tom; Fischer, Mark; Mallory, Chris; Ratliff, Beau; Carroll, Lex; Kelly, Mike E.; Rance, Susan; Motley, Matt; Rawson, Lester; Salisbury, Holden; Harasin, Leaf; Solberg, Geir; Slinger, Ryan; Meyers, Bert; Porter, David V.; Causholli, Monika; Williams III, Bill; Brown, Lisa; Williams, Gwendolyn; Radous, Paul; Williams, Jason R (Credit); Braddock, Billy; Forney, John M.; Ratnala, Melissa K.; Jacobson, Michael; Grace, Rebecca M.; Sims, Paul; Hall, Steve C. (Legal); Smith, Amy; Pham, Vivien; Chen, Hai; Landry, Shemeika S.; Murphy, Harlan; St. Clair, Carol; McCullough, Travis; Mann, Kay; O'day, Karen; Belden, Tim; Yoder, Christian; Davis, Dana; Fitzgerald, Genia; Nicolay, Christi L.; Reeves, Leslie; Lotz, Gretchen; Laurent, Dean; Semperger, Cara; King, Jan M.; Swerzbin, Mike; Etringer, Michael; Malowney, John; Sager, Elizabeth; Bentley, Corry; Lorenz, Matt; Allen, Thresa A.; Portz, David; Cason, Sharen; Gonzalez, Veronica; Indelicato, Kimberly
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/54
+Date: 2001-09-26T14:43:20-07:00 | From: suzanne.calcagno@enron.com | To: robert.superty@enron.com, m.hall@enron.com, tammy.jaquet@enron.com, w..cantrell@enron.com, victor.lamadrid@enron.com (+5 more)
+Subject: Proposed Rule Extends Marketing Affiliate Regulations to All Affiliates
+--- own text ---
+NGI's Daily Gas Price Index 
+Breaking News : posted Sep 26, 4:16 PM
+Proposed Rule Extends Marketing Affiliate Regulations to All Affiliates 
+Federal Energy Regulatory Commissioners Wednesday agreed to issue a notice of proposed rulemaking broadening the application of standards of conduct for transmission providers, including both natural gas pipelines and power lines, to require separation of the regulated monopolies from any other company affiliate. 
+Previously, the rules simply required creation of a firewall, including separate operations in separate locations staffed by separate personnel, between gas pipelines and their marketing affiliates. The proposed rule would wall off both gas and electric transmission operations from any other affiliate, gas or electric, including financial affiliates. 
+The Commission was presented with two options regarding the application of the proposed rule to electric transmission affiliates, which still in many cases have bundled operations. One option would enforce complete separation, while a second would have exempted employees who deal in sales or purchases of bundled retail native load. Staff and Commissioners Wood, William Massey and Nora Brownell appeared to favor walling off all affiliated personnel, so they would not be privy to market information about transmission operations that other non-affiliated competitors did not have access to. 
+Commissioner Linda Breathitt, however, argued for exempting personnel dealing solely with retail native load. Breathitt said that while she supported the eventual separation of the entities, she was concerned about the timing. "I see no compelling reason at this time; there have been no complaints and no evidence." She said she thought state commissions might consider the move an infringement on their jurisdiction. "I agree with concept philosophically, but I think there will be other opportunities later on, after we do a little more bridge-building with state commissions." 
+Wood said he understood "the political issue here with respect to federal-state relations, but I think this is an opportunity for discrimination that ought to be eliminated." Staff pointed out that if there were any problems with transmission reliability or if some small utilities had problems, waivers could be granted. Staff was questioned by the commissioners as to how much information was available to affiliate personnel. "If I am an affiliate employee dealing solely with retail native load, I can go into the control room and get all the information I want," one staffer responded. 
+Wood proposed, and the commissioners ratified, a proposed rule with no exceptions, but which makes clear that in the final rule the Commission may reverse field and determine that separation of employees dealing with sales of native load is not required. Commenting parties should provide cost/benefit analysis on both sides of the question. State commissions are also invited to comment. Wood had suggested the Commission extend the separation to all sales employees, "but make it clear that if we don't hear from people that they really want this separation, we ain't going to do it."
+=== MESSAGE id=williams-w3/sent_items/207
+Date: 2001-10-01T08:41:16-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: FW: Longview - Owner - Supplied Equipment Deliveries - CORRECTED
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Rodriguez, Sandra  
+Sent:	Wednesday, September 26, 2001 2:55 PM
+To:	Mays, Wayne; Williams III, Bill; Stovall, Darrell
+Cc:	Pearson, Michael
+Subject:	Longview - Owner - Supplied Equipment Deliveries - CORRECTED
+
+
+Please note the generator delivery date has been changed from 10/1/02 to 11/1/02.
+
+ 
+
+Sent on behalf of Mike Pearson.
+=== MESSAGE id=williams-w3/sent_items/206
+Date: 2001-10-01T09:41:50-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: New Friedwire login
+--- own text ---
+New login for www.friedwire.com is:
+
+login: enron04
+password: enron
+=== MESSAGE id=williams-w3/sent_items/205
+Date: 2001-10-01T10:21:12-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: Announcement: Allegheny Energy Supply SCID Changing
+--- own text ---
+ALLEGHENY ENERGY SUPPLY Scheduling Coordinator ID--
+
+
+*****New ID is APX5******
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Cristiana Gallegos [mailto:cgallegos@apx.com]
+Sent: Thursday, September 27, 2001 1:59 PM
+Subject: Announcement: Allegheny Energy Supply SCID Changing
+
+
+
+> NOTICE TO MARKET PARTICIPANTS
+> Allegheny Energy Supply is changing their SCID
+> 
+> Effective Trade Date Monday, October 1, 2001 Allegheny Energy Supply
+> (currently using APX1) will begin scheduling energy trades and bids under
+> the new SCID; APX5.  Their OLD SCID 'APX1' WILL NO LONGER BE VALID.
+> All of Allegheny Energy Supply's scheduling transactions will use the new
+> SCID beginning with submission of Day Ahead schedules for Trade Date,
+> Monday, October 1, 2001. 
+> Any advance schedules that may have already been submitted using the old
+> SCID, 'APX1', must be removed (deleted) and rescheduled using the new
+> SCID,
+> APX5.
+> If you have any questions regarding the scheduling of transactions with
+> Allegheny Energy Supply, please contact: 
+> *	APX5 Scheduling D/A, 408-562-9112
+> *	APX5 Scheduling H/A, Real Time desk 408-562-9112
+> *	Other Issues / Questions, Erik Lopez 626-281-9475
+> *	Allegheny Energy Supply 212-224-8850
+> 
+> Distributed on behalf of Allegheny Energy Supply to facilitate the
+> transition to their new SCID.
+> 
+> 
+> ----
+> Devon Walton
+> Automated Power Exchange, Inc.
+> Manager, Market Operations
+> 5201 Great America Parkway Suite 522
+> Santa Clara, CA 95054
+> Phone: (408)517-2131   Fax: (408)517-2985
+> Email: dwalton@apx.com
+> Web: www.apx.com
+>
+=== MESSAGE id=williams-w3/sent_items/76
+Date: 2001-11-21T13:58:25-08:00 | From: bill.williams@enron.com | To: shift.dl-portland@enron.com
+Subject: FW: Announcement: Allegheny Energy Supply SCID Changing
+--- own text ---
+Allegheny's SC is now APX 5. Contact numbers are below.
+
+Thanks
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Cristiana Gallegos [mailto:cgallegos@apx.com]
+Sent: Thursday, September 27, 2001 1:59 PM
+Subject: Announcement: Allegheny Energy Supply SCID Changing
+
+
+
+> NOTICE TO MARKET PARTICIPANTS
+> Allegheny Energy Supply is changing their SCID
+> 
+> Effective Trade Date Monday, October 1, 2001 Allegheny Energy Supply
+> (currently using APX1) will begin scheduling energy trades and bids under
+> the new SCID; APX5.  Their OLD SCID 'APX1' WILL NO LONGER BE VALID.
+> All of Allegheny Energy Supply's scheduling transactions will use the new
+> SCID beginning with submission of Day Ahead schedules for Trade Date,
+> Monday, October 1, 2001. 
+> Any advance schedules that may have already been submitted using the old
+> SCID, 'APX1', must be removed (deleted) and rescheduled using the new
+> SCID,
+> APX5.
+> If you have any questions regarding the scheduling of transactions with
+> Allegheny Energy Supply, please contact: 
+> *	APX5 Scheduling D/A, 408-562-9112
+> *	APX5 Scheduling H/A, Real Time desk 408-562-9112
+> *	Other Issues / Questions, Erik Lopez 626-281-9475
+> *	Allegheny Energy Supply 212-224-8850
+> 
+> Distributed on behalf of Allegheny Energy Supply to facilitate the
+> transition to their new SCID.
+> 
+> 
+> ----
+> Devon Walton
+> Automated Power Exchange, Inc.
+> Manager, Market Operations
+> 5201 Great America Parkway Suite 522
+> Santa Clara, CA 95054
+> Phone: (408)517-2131   Fax: (408)517-2985
+> Email: dwalton@apx.com
+> Web: www.apx.com
+>

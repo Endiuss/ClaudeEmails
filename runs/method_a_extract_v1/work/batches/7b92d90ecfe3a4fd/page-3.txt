@@ -1,0 +1,990 @@
+=== MESSAGE id=farmer-d/logistics/1796
+Date: 2000-09-12T04:37:00-07:00 | From: sabrae.zajac@enron.com | To: anita.luong@enron.com, howard.camp@enron.com, clem.cernosek@enron.com, pat.clynes@enron.com, daren.farmer@enron.com
+Subject: Vastar/Big Thicket
+--- own text ---
+Anita,
+
+ Per our meeting yesterday, I have set up the necessary usage tickets.  I 
+could not set up just one b/c they can only be set up for approx. 3 months at 
+a  time.  Therefore, I had to set up 7 usage tickets which are listed below:
+
+ 02/99 to 04/99  Sitara Deal 396904
+ 05/99 to 07/99  Sitara Deal 396925
+ 08/99 to 10/99  Sitara Deal 396942
+ 11/99 to 12/99  Sitara Deal 396951
+ 01/00 to 03/00  Sitara Deal 396956
+ 04/00 to 06/00  Sitara Deal 396964
+ 07/00 to 09/00  Sitara Deal 396680
+
+ For 9/00 I will go back and repath it for the 1st through 12th so it should 
+be correct when you allocate it.  Let me know when you have the track ids for 
+the  other months. Thanks.
+=== MESSAGE id=giron-d/sent/653
+Date: 2000-09-12T08:50:00-07:00 | From: darron.giron@enron.com | To: richard.tomaski@enron.com, lee.fascetti@enron.com, kevin.radous@enron.com
+Subject: Enovate
+--- own text ---
+Please look over this and get back with me on any changes you would like to 
+make.
+
+I am going to set up a new counterparty in our system:  Enovate LLC.  Under 
+this new counterparty will be 3 books in Tagg:  FT-ENOVATE, INTRA-ENOVATE, 
+AND FT-INT-ENOVATE.  The INTRA-ENOVATE book will hold deals such as the 
+Trunkline deal and will retain Rho & Drift.  The FT-ENOVATE book will be a 
+flat book only used for  the confirmation process (deals must be in an FT 
+book to be confirmed).  The FT-INT-ENOVATE book will pass Rho & Drift to the 
+interest rate group.  This book will be used for EMW related deals not 
+specific to Enovate.
+
+The current entity Enron MW LLC will continue to be used and will have the 
+following books in Tagg:  FT & Intra NSS1, FT & Intra NSS2, and FT & Intra 
+TP.  FT and Intra MEH books will no longer be used.
+
+The P&L will sum the 3 Enovate books to arrive at one number.  The other 
+columns on the P&L(NSS1, NSS2, and TP) will be unaffected.
+
+I had planned on just adding the Enovate books, but think we really need to 
+set up a new entity as well.  I have run this by accounting and have their 
+approval.  Let me know what you think and we will start the process.  We will 
+have this completed by the end of this month.
+
+Thanks.
+
+DG
+713-853-9573
+=== MESSAGE id=giron-d/sent/634
+Date: 2000-09-22T02:52:00-07:00 | From: darron.giron@enron.com | To: edie.leschber@enron.com
+Subject: Enovate
+--- own text ---
+Call me if you have any further questions.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1400
+Date: 2000-09-12T10:41:00-07:00 | From: jennifer.reside@enron.com | To: daren.farmer@enron.com
+Subject: OPM - activities
+--- own text ---
+Daren,
+I wanted to send you a copy of the activities as we have redefined them, if 
+you want a chance to look at them before we meet tomorrow.
+
+
+ 
+We will be identifying what activities are being performed by your team, and 
+Shari will be talking about the automation of driver information.
+Jen
+=== MESSAGE id=farmer-d/logistics/1401
+Date: 2000-09-13T02:34:00-07:00 | From: diane.cook@enron.com | To: robert.superty@enron.com, katherine.kelly@enron.com, michael.eiben@enron.com, pat.clynes@enron.com, rita.wynne@enron.com (+12 more)
+Subject: BUDGET QUESTIONAIRE - Update
+--- own text ---
+ONE MORE THING - NEXT YEAR YOU WILL BE BILLED FOR INHOUSE TRAINING - PLEASE
+INCLUDE THESE CLASSES WITH THE OTHER TRAINING YOUR ARE SCHEDULEING.  IF YOU
+GIVE THE CLASS, I WILL PUT IN THE COSTS (THANKS TO JEFF SORENSON FOR ASKING 
+ABOUT
+THIS)
+
+
+
+I FORGOT TO MENTION THIS - WHEN YOU ARE PUTTING IN YOUR SALRIES - 
+
+ DO NOT INCLUDE ANALSYST SALARIES!!!  
+
+THESE ARE CHARGED AT A SPECIFIC AMOUNT TO YOUR RC, REGARDLESS OF THE
+ACTUAL SALARY OF THE ANALSYT.  JUST GIVE ME THE TOTAL SALARIES OF ANY
+NON-ANALYSTS, AND THE NUMBER OF ANALYSTS YOU HAVE.  I WILL PUT IN THE
+SALARY ALLOCATIONS FOR THE ANALYSTS (ABOUT $4,000 PER MONTH).
+
+THANKS, DIANE
+
+
+
+
+
+PLEASE FILL IN THE ATTACHED BUDGET QUESTIONAIRE AND RETURN TO ME NO LATER
+THAN THURSDAY MORNING.
+
+
+
+IF YOU HAVE NOT TURNED IN YOUR STAFFING FOR 2001, PLEASE TURN THAT IN TODAY.
+
+
+
+IF YOU HAVE ANY QUESTIONS, PLEASE CALL ME AT X37059.
+
+Thanks, Diane
+=== MESSAGE id=farmer-d/logistics/1403
+Date: 2000-09-13T03:48:00-07:00 | From: mary.poorman@enron.com | To: daren.farmer@enron.com
+Subject: deal id 109475
+--- own text ---
+Daren,
+
+The above deal is a desk to desk for Amoco gas at Katy, which is xported on 
+ENA's agmt on Tejas.  Please extend the deal to cover September.
+
+Thank you,
+
+Mary
+=== MESSAGE id=farmer-d/logistics/1404
+Date: 2000-09-13T04:01:00-07:00 | From: aimee.lannou@enron.com | To: daren.farmer@enron.com
+Subject: Meter 6879 - Sept. 00
+--- own text ---
+Daren - can you get a deal set up for meter 6879 for Sept. 00?  There is flow 
+for day 1, it is a 16 day chart.  In Aug. there was a deal of 176 on deal # 
+133010 for Heatherloch Municipal Utility.  Please let me know if enter a 
+deal.  Thanks.
+
+AL
+=== MESSAGE id=farmer-d/logistics/1406
+Date: 2000-09-13T06:37:00-07:00 | From: julie.meyers@enron.com | To: daren.farmer@enron.com, aimee.lannou@enron.com
+Subject: Re: Meter 6879 - Sept. 00
+--- own text ---
+This deal was not put in right.  The primary term of the contract goes out to 
+9/30/00.  There is no evergreen to the contract.  The deal will end when the 
+contract ends.  Therefore, I have taken the evergreen off, and added 
+September to it.
+
+If you have any questions, let me know.
+
+Julie
+
+\
+
+
+
+
+Daren J Farmer
+09/13/2000 11:33 AM
+To: Julie Meyers/HOU/ECT@ECT
+cc: Aimee Lannou/HOU/ECT@ECT 
+Subject: Meter 6879 - Sept. 00
+
+Julie,
+
+Please review deal 133010.  The deal shows evergreen, but nothing rolled to 
+September.
+
+D
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 09/13/2000 
+11:30 AM ---------------------------
+Aimee Lannou   09/13/2000 11:01 AM
+
+To: Daren J Farmer/HOU/ECT@ECT
+cc:  
+Subject: Meter 6879 - Sept. 00
+
+Daren - can you get a deal set up for meter 6879 for Sept. 00?  There is flow 
+for day 1, it is a 16 day chart.  In Aug. there was a deal of 176 on deal # 
+133010 for Heatherloch Municipal Utility.  Please let me know if enter a 
+deal.  Thanks.
+
+AL
+=== MESSAGE id=farmer-d/logistics/1405
+Date: 2000-09-13T05:33:00-07:00 | From: mary.poorman@enron.com | To: mary.poorman@enron.com, daren.farmer@enron.com, susan.hadix@enron.com, pat.clynes@enron.com
+Subject: Re: Meter 1550
+--- own text ---
+Per Gas Control, this will be down until the 18th.
+=== MESSAGE id=farmer-d/logistics/1407
+Date: 2000-09-14T01:58:00-07:00 | From: arsystem@ect.enron.com | To: daren.j.farmer@enron.com
+Subject: Request Submitted: Access Request for liz.bellamy@enron.com
+--- own text ---
+Please review and act upon this request. You have received this email because 
+the requester specified you as their Manager. Please click 
+http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000002858&Page=
+Approval to approve the request.
+
+
+
+
+Request ID          : 000000000002858
+Request Create Date : 9/14/00 8:57:26 AM
+Requested For       : liz.bellamy@enron.com
+Resource Name       : Exceed
+Resource Type       : Applications
+=== MESSAGE id=farmer-d/logistics/1409
+Date: 2000-09-14T08:12:00-07:00 | From: diane.cook@enron.com | To: robert.superty@enron.com, katherine.kelly@enron.com, michael.eiben@enron.com, pat.clynes@enron.com, rita.wynne@enron.com (+15 more)
+Subject: BUDGET HELP!!
+--- own text ---
+SALARIES, SALARIES, SALARIES!!!   Everyone is having problems.  
+Unfortunately, many of
+you are new to your jobs and did not inherit paperwork to know what your 
+staff's salary is.  I have the average
+salary for each of the different staffing levels.  I have asked the HR 
+department to also give me
+the low and the high.  Let's face it - your staff today and their salary most 
+likely are not what
+they are going to be next year!  To much movement of people.  So using 
+estimates and averages
+will probably be as accurate as using current salary levels.
+
+Here's what you can do:
+
+1) Make a list of your staff just their positions.
+2) Then put down if you think I should budget high, mid, average, low, low to 
+average, etc.
+ You can guess at this based on their experience, length of time in that 
+position, etc.
+3) Then I will calculate out an estimated salary to use for your budget.
+4) Here is the average:
+
+ Sr. $4,961
+ Spec $3,964
+ Staff $3,026
+ Sr. Clrk $2,548
+ Clerk $2,264
+ Asst $3,162
+
+Your list would look something like this:
+
+ Assistant Average
+ Clerk  Very High
+ Sr. Clerk Low
+ Specialist Low to Average
+ Specialist Average
+ Sr. Specialist Average to High
+ Analyst  (They are all allocated at the same amount)
+
+You can , however, use the exact amounts if you have them.  It's up to you.
+
+Next Item - TRAINING!!!
+
+Here's what you can do:
+
+1) List your staff and the type of class they need
+2) If you don't know the exact class you want to send them to, then list what 
+type
+ of class - for example personal enrichment (i.e. Time Management) or
+ Technical (Derivatives or Applied Finance or Wellhead to Burnertip)
+3) The personal enrichment classes cost aroung $500-$700
+4) The technical classes cost aroung $800 - $1000.
+5) Just list the type of class, and I'll do the rest.
+
+Next Item - Headhunters!
+
+Try 20% of the new hires salary for their fees.
+
+
+Other Stuff - I have made a list of all of the unusual items we do during the 
+year that
+people forget about at budget time (i.e. flowers for secretaries day, birthday
+ice cream, offsite meeting costs, customer gifts).  If you forget these 
+items, I will
+make sure it is added to your budget.
+
+
+Once I put all of your budget information into the spreadsheets, we will 
+review them
+so that they can be adjusted as necessary and you can approve them.Hopefully 
+this helps you some.
+
+Diane x-37059
+=== MESSAGE id=giron-d/sent/650
+Date: 2000-09-14T08:14:00-07:00 | From: darron.giron@enron.com | To: gary.stadler@enron.com, kam.keiser@enron.com
+Subject: New Books
+--- own text ---
+Gary,
+
+I need some Tagg books set up for the Chicago office.  I submitted a request 
+this morning to create a new counterparty:  Enovate, LLC which will be an 
+Enron entity.  Under Enovate LLC I need two books:  FT-ENOVATE and 
+INTRA-ENOVATE (P,B,I & GD).  I also need a book which will fall under the 
+current Enron MW, LLC counterparty:  FT-INT-ENOVATE (P,B,I & GD).  And as 
+usual I need these as soon as possible.  I will be out of the office on 
+Friday but will return on Monday.  I really need to get deals moved to these 
+books by the end of next week.  Please let me know if there is anything I 
+need to do to help.  Thanks as always.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/648
+Date: 2000-09-19T02:12:00-07:00 | From: darron.giron@enron.com | To: susan.trevino@enron.com
+Subject: New Books
+--- own text ---
+Susan,
+
+Attached is the completed book request form.  I just want to clarify a few 
+things.  The first three books are for Tagg.  The last two are for Sitara.  I 
+will need a region set up in CPR to hold the physical deals.  Do you do 
+this?  Or can you point me in the right direction.  I really need this 
+completed by the end of the week.  Let me know if there is something else I 
+need to do.  Thanks for your help.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/644
+Date: 2000-09-19T06:09:00-07:00 | From: darron.giron@enron.com | To: regina.perkins@enron.com
+Subject: New Books
+--- own text ---
+Regina,
+
+I need two Sitara books set up in a new region.  The region can be called 
+Enovate with the books IM Enovate and FT Enovate.  They are part of the other 
+Chicago books:  Midwest, Midwest Program 1, and Midwest Program 2.  I have 
+attached the book request I sent Susan Trevino.  Let me know if there is 
+anything else I need to do.  I want to make sure that the books are not only 
+in Sitara, but also in CPR for valuation purposes.  Thanks so much for your 
+help.
+
+DG    3-9573
+=== MESSAGE id=giron-d/inbox/70
+Date: 2002-01-28T06:23:17-08:00 | From: m..love@enron.com | To: c..giron@enron.com
+Subject: FW: New books
+--- own text ---
+not sure if you got this.  No idea why it is coming to me.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Cheung, Cecilia  
+Sent:	Friday, January 25, 2002 5:20 PM
+To:	Wong, Jeremy; Ramesh, Ganapathy; Keiser, Kam; Love, Phillip M.
+Subject:	New books
+
+FYI - The following books have been created in Netco database today (Canadian P/B/I).  Users access have been granted also.  The canadian gasdaily books have been renamed to FB-CENTX-CAD-GD.
+
+167137	FB-CENT1-CAD	MK	CENT1	NGGJ	GJ	CAD	NG/GJ/CAD	
+167138	FB-CENT2-CAD	MK	CENT2	NGGJ	GJ	CAD	NG/GJ/CAD	
+167139	FB-CENT3-CAD	MK	CENT3	NGGJ	GJ	CAD	NG/GJ/CAD	
+167140	FB-CENT4-CAD	MK	CENT4	NGGJ	GJ	CAD	NG/GJ/CAD	
+167141	FB-CENT5-CAD	MK	CENT5	NGGJ	GJ	CAD	NG/GJ/CAD	
+167142	FB-CENT6-CAD	MK	CENT6	NGGJ	GJ	CAD	NG/GJ/CAD	
+
+
+Cecilia
+x53362
+=== MESSAGE id=farmer-d/logistics/3219
+Date: 2000-09-18T04:33:00-07:00 | From: janet.paz@enron.com | To: bob.hall@enron.com, james.scribner@enron.com, mary.solmonson@enron.com, brenda.herod@enron.com, leslie.reeves@enron.com (+51 more)
+Subject: YE2000 Global Performance Management begins 10/23/00
+--- own text ---
+Here's the latest Global Performance Management Schedule for YE2000 and some 
+friendly reminder tips for you and your direct reports.   The system is 
+scheduled to open for feedback in 35 days.   Please forward all mid-year 2000 
+evaluations to Janet De La Paz at EB3658a.
+
+July 31-Oct 13th  Development & Testing
+Oct. 2 -13th           Training-HR Community
+Oct 9-27th             Training-All Employees
+Oct 16th               System Opens to HR Community
+Oct. 23rd         System Opens for Feedback
+Nov. 17th        System Closes for Feedback
+Nov. 20th        PRC Meetings begin
+Dec. 15th        PRC Meetings Conclude
+Jan 4-5th         Executive Committee Meeting
+
+Reminders
+Request that employees maintain an updated list of their acheivements and 
+contributions to your group.   Tell them the information they forward to you 
+will better help you in representing them.   
+The focus of the PRC this year will remain on development of the employee and 
+will emphasize comparing everyone within a particular peer group relative to 
+everyone else in their peer group.  
+Update your documentation of employee performance and communicate the key 
+highlights of their performance or lack thereof  now with your direct reports 
+so that the evaluation process creates minimal or no surprises for your 
+direct report.   It is much easier to have a constructive evaluation session 
+with your direct report if he/she already knows what the key areas of needed 
+development are.   An ideal situation for the supervisor is one in which 
+employees with performance issues (can't do or won't do) choose to exit the 
+group voluntarily before the self evident evaluation has to be given. 
+
+I will continue to provide updates and reminders as they become available.  
+Let me know if you have any questions. 
+hgm
+=== MESSAGE id=giron-d/sent/791
+Date: 2000-09-18T07:01:00-07:00 | From: darron.giron@enron.com | To: diane.cook@enron.com
+Subject: Budget
+--- own text ---
+Diane,
+
+The Chicago region is just me.  If you need my salary, let me know.  I travel 
+to Chicago about once a month ($1,750/Trip).  I am a CPA so I like to take 
+about 30 hours of classes per year.  I sincerely apologize about my 
+tardiness.  Thanks so much for your help.
+
+DG    3-9573
+=== MESSAGE id=farmer-d/logistics/1412
+Date: 2000-09-18T09:22:00-07:00 | From: eric.bass@enron.com | To: dale.neuner@enron.com, elsa.villarreal@enron.com, edward.gottlob@enron.com, lauri.allen@enron.com, thomas.martin@enron.com (+1 more)
+Subject: Agua Dulce and Thompsonville Products
+--- own text ---
+Here is the detail on the new products:
+
+THOMPSONVILLE
+Receipt Pts
+Lobo Thompsonville (Meter #9648)
+Tejas Thompsonville (Meter #6351)
+PG&E Thompsonville (Meter #6296)
+
+
+Delivery Pt.
+NGPL Thomsponville (Meter #1342)
+
+
+
+
+AGUA DULCE
+Receipt Pts.
+PG&E Riverside (Meter #6040)
+PG&E Agua Dulce (Meter #584)
+Tennesee Agua Dulce (Meter #574)
+Lobo Agua Dulce (Meter #7038)
+Tejas Gregory (Meter #3358)
+Channel Agua Dulce (Meter #3500)
+MOPS/NNG Tivoli (Meter #5674)
+Tomcat (Meter #553)
+
+
+Delivery Pts.
+Tejas Riverside (Meter #3543)
+NGPL Riverside (Meter #3545)
+Channel Agua Dulce (Meter #3500)
+Tenessee Agua Dulce (Meter #694)
+Koch Bayside (Meter #3537)
+
+
+We would like to get these products out by bid week if at all possible.
+
+Let me know if you have further questions.
+
+Thanks,
+
+Eric 
+x3-0977
+=== MESSAGE id=farmer-d/logistics/1413
+Date: 2000-09-19T01:47:00-07:00 | From: mary.poorman@enron.com | To: daren.farmer@enron.com, vance.taylor@enron.com
+Subject: Meter Variances - UA4 Clean-Up
+--- own text ---
+Daren/Vance - 
+
+The two meters below are new and have unallocatable flow.......I will need a 
+purchase for each of them.  Please respond with a deal number, or further 
+suggestions for resolution so that I can clear this up as soon as possible.
+
+Mary
+
+Enron on 09/19/2000 08:44 AM ---------------------------
+--- quoted/forwarded text (earlier messages) ---
+Katherine Benedict@ECT
+09/18/2000 04:53 PM
+To: Mary Poorman/NA/Enron@Enron, Fred Boas/HOU/ECT@ECT, Aimee 
+Lannou/HOU/ECT@ECT
+cc:  
+
+Subject: Meter Variances - UA4 Clean-Up
+
+Hi Guys,
+
+Please take a look at the following meters which are showing up with 
+variances on my UA4 report.  Once the variance has been cleared, please send 
+me an e-mail.  Please try to clear these within the next couple of days.
+
+Thanks,
+
+Kathy Benedict
+
+
+
+Meter Number: 9851
+Variance:  11,204
+Meter Type: Daily Swing
+Production Month: August 2000
+Logistics Contact:  None
+Volume Mgmt Contact: Anita Luong
+
+Meter Number: 9852
+Variance 568
+Meter Type: Daily Swing
+Production Month: August 2000
+Logistics Contact: None
+Volume Mgmt Contact: Anita Luong
+=== MESSAGE id=giron-d/sent/647
+Date: 2000-09-19T03:16:00-07:00 | From: darron.giron@enron.com | To: greg.couch@enron.com
+Subject: Fwd: Fw: Senate Bill SB-2099
+--- own text ---
+I got this from some hunter friends.  Thought you would like to read it.
+
+DG    3-9573
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/19/2000 
+10:15 AM ---------------------------
+
+
+Alton Smith <altsmith@cisco.com> on 09/15/2000 08:25:26 AM
+To: mail143232@pop.net
+cc: byd@digitex.net, david_craft@wbw-pc.com, imopiano@io.com, 
+geoterri@flash.net, ghammond@mdavidlowe.com, jeff_graham@condley.com, 
+Mfowler1@airmail.net, nealk@wt.net, randy.g.kruger.jr@arthuranderson.com, 
+sschroed@us.ca-indosuez.com, b3wells@aol.com, Darron C Giron/HOU/ECT@ECT, 
+dennis.patrick@telops.gte.com, Abel_Acosta@cca.court.state.tx.us, 
+mail143232@pop.net, randy@mcdonaldinc.com, Eric.Gunther@sabre.com, 
+eric.kupper@sabre.com, rambo1@oknet1.net, ClintonMur@aol.com, 
+wwhent@lipan.net, Sgt_Maj@email.msn.com, fbarowsk@cisco.com, 
+jeff@huntingwithjeff.com 
+Subject: Fwd: Fw: Senate Bill SB-2099
+
+
+
+Sorry for the wide distribution.  However, I thought all my hunting buddies 
+should be aware of what's going on.  Who knows we may be asked to register 
+sling shots in the future.
+
+Thanks
+
+
+>From: "Jim  Hamilton" <jrham@worldnet.att.net>
+>To: "Alton Smith" <altsmith@cisco.com>
+>Subject: Fw: Senate Bill SB-2099
+>Date: Fri, 15 Sep 2000 07:45:34 -0500
+>X-Mailer: Microsoft Outlook Express 4.72.3110.5
+>
+>This along with the other smoke and mirrors is becoming the norm for our
+>Government. WHY do they fear honest law abiding citizens exercising their
+>2nd amendment constitutional rights? If anyone thinks that the NRA is a
+>little club of paranoid reactive, they should review their feelings. 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/645
+Date: 2000-09-19T04:46:00-07:00 | From: darron.giron@enron.com | To: jackson.logan@enron.com
+Subject: Re: Fwd: Fw: Senate Bill SB-2099
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/19/2000 
+11:46 AM ---------------------------
+
+
+Greg Couch
+09/19/2000 10:36 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Fwd: Fw: Senate Bill SB-2099  
+
+Thanks for the great info Darron.  I am already aware of this bill and have 
+already written both TX Senators.
+
+Better get your hammer and sickle ready comrade.
+
+
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           09/19/2000 10:16 AM
+	
+
+To: Greg Couch/HOU/ECT@ECT
+cc:  
+Subject: Fwd: Fw: Senate Bill SB-2099
+
+I got this from some hunter friends.  Thought you would like to read it.
+
+DG    3-9573
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/19/2000 
+10:15 AM ---------------------------
+
+
+Alton Smith <altsmith@cisco.com> on 09/15/2000 08:25:26 AM
+To: mail143232@pop.net
+cc: byd@digitex.net, david_craft@wbw-pc.com, imopiano@io.com, 
+geoterri@flash.net, ghammond@mdavidlowe.com, jeff_graham@condley.com, 
+Mfowler1@airmail.net, nealk@wt.net, randy.g.kruger.jr@arthuranderson.com, 
+sschroed@us.ca-indosuez.com, b3wells@aol.com, Darron C Giron/HOU/ECT@ECT, 
+dennis.patrick@telops.gte.com, Abel_Acosta@cca.court.state.tx.us, 
+mail143232@pop.net, randy@mcdonaldinc.com, Eric.Gunther@sabre.com, 
+eric.kupper@sabre.com, rambo1@oknet1.net, ClintonMur@aol.com, 
+wwhent@lipan.net, Sgt_Maj@email.msn.com, fbarowsk@cisco.com, 
+jeff@huntingwithjeff.com 
+Subject: Fwd: Fw: Senate Bill SB-2099
+
+
+
+Sorry for the wide distribution.  However
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/646
+Date: 2000-09-19T03:17:00-07:00 | From: darron.giron@enron.com | To: irena.hogan@enron.com
+Subject: Re: Info for updated contact list please
+--- own text ---
+3-9573
+281-304-8303
+832-563-6328
+N/A
+
+
+   
+	Enron North America Corp.
+	
+	From:  Irena D Hogan                           09/15/2000 09:17 AM
+	
+
+To: Kam Keiser/HOU/ECT@ECT, Souad Mahmassani/Corp/Enron@ENRON, Darron C 
+Giron/HOU/ECT@ECT, Victor Guggenheim/HOU/ECT@ECT, Shawna 
+Johnson/Corp/Enron@ENRON, Jackson Logan/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, B Scott Palmer/HOU/ECT@ECT, Cathy Sprowls/HOU/ECT@ECT, 
+Natalie Baker/HOU/ECT@ECT, Jennifer Lee/NA/Enron@Enron
+cc:  
+Subject: Info for updated contact list please
+
+Hi Everyone,
+
+Please send me at your earliest convenience the following info:
+
+Extention #
+
+Home #
+
+Cell #
+
+Pager #
+
+
+Thanks,
+
+Vanessa
+=== MESSAGE id=farmer-d/logistics/1415
+Date: 2000-09-19T05:07:00-07:00 | From: james.scribner@enron.com | To: brenda.herod@enron.com, diane.cook@enron.com, robert.superty@enron.com, edward.terry@enron.com, katherine.kelly@enron.com (+69 more)
+Subject: Operations Pricing Model - Hours Survey
+--- own text ---
+If you assisted in the completion of the OPM Hours Survey in the past and/or 
+are expected to in the future, you will need access to Microsoft Access 
+beginning Wednesday, September 27, 2000.  If you do not have Microsoft 
+Access, please go to the enron.itcentral.com website and complete an IT 
+application request for Microsoft Access as soon as possible.
+
+If you are not the individual who will be updating the hours surveys, please 
+(1) coordinate with the individual who will and (2) notify Suzanne Nicholie 
+at #57341.
+
+On Wednesday, September 27, 2000 a new Hours Survey will be distributed to 
+you and will be due for completion on Wednesday, October 4, 2000.
+
+We have developed what we think to be an easier and more efficient method of 
+handling the Hours Survey using Microsoft Access.  The Hours Survey is menu 
+driven and you are not expected to need specific Microsoft Access training.
+
+We will provide help lines and as needed direct training with the roll out of 
+the new Hours Survey.  If you have any questions please contact anyone in the 
+OPM group.
+
+Suzanne Nicholie - Primary Hours Survey Contact at #57341
+Shari Mao  - #33859
+Jennifer Reside  - #35971
+James Scribner  - #39641
+
+Thanks.
+
+James Scribner
+=== MESSAGE id=farmer-d/logistics/1416
+Date: 2000-09-19T06:49:00-07:00 | From: david.baumbach@enron.com | To: misti.day@enron.com, daren.farmer@enron.com
+Subject: Re: Wholesale Volumes - August
+--- own text ---
+Yr to Yr and Qtr to Qtr changes due to EOL and increased Entex takes.
+
+Dave
+
+
+   
+	Enron North America Corp.
+	
+	From:  Misti Day                           09/18/2000 03:53 PM
+	
+
+To: Michelle Bruce/HOU/ECT@ECT, Jeffrey C Gossett/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT, Kyle Etter/HOU/ECT@ECT, Laura 
+E Scott/CAL/ECT@ECT, Jill Louie/CAL/ECT@ECT, David Baumbach/HOU/ECT@ECT, Mark 
+Confer/HOU/ECT@ECT, Edie Leschber/HOU/ECT@ECT, Rita Anderson/Corp/Enron@Enron
+cc: Paula Harris/HOU/ECT@ECT, Faith Killen/HOU/ECT@ECT, Hunter S 
+Shively/HOU/ECT@ECT, Scott Neal/HOU/ECT@ECT, Phillip K Allen/HOU/ECT@ECT 
+Subject: Wholesale Volumes - August
+
+
+It's that time again for the monthly and quarterly volumetric explanations!  
+The database for August is now ready for viewing.  Just as a reminder, this 
+is the shortcut on your desktop called "Statistical Database". 
+
+As there is continued investor focus on our Wholesale Operations, Investor 
+Relations requests that Business Analysis & Reporting provide monthly 
+volumetric analysis for Wholesale Operations in addition to the quarterly 
+analysis.  Please review the analysis for August 2000 and provide 
+explanations for all material changes (+/- 10%) for the year/year, 
+quarter/quarter, and month/month variances.  The current objective of 
+Investor Relations is to use this analysis as a resource to answer potential 
+investor or analyst questions, but it may be used for ad hoc requests and 
+presentations.   It is essential that the volumes be verified by commercial 
+personnel.
+
+Please forward your verification and explanations via e-mail to me by 10:00am 
+Friday, September 22.  Please feel free to call with any questions.
+
+Thanks,
+
+Misti
+x39525
+=== MESSAGE id=giron-d/sent/643
+Date: 2000-09-19T08:38:00-07:00 | From: darron.giron@enron.com | To: steve.ross@enron.com, melissa.ratnala@enron.com
+Subject: Re: short fall $971,443.11 for Wis Elect Power
+--- own text ---
+The deal number in Sitara was changed because of an internal book name 
+change.  It had nothing to do with the monetization status of the deal.  If 
+this has caused a problem, let me know.  I didn't think that just changing 
+the deal number would have this effect.   Thanks.
+
+DG    3-9573
+
+
+   
+	Enron Global Finance
+	
+	From:  Steve Ross                           09/19/2000 10:07 AM
+	
+
+To: Melissa K Ratnala/HOU/ECT@ECT
+cc: Darron C Giron/HOU/ECT@ECT 
+Subject: Re: short fall $971,443.11 for Wis Elect Power  
+
+Any word?  I am going to send in the water fall today so please let me know.
+Thanks
+
+
+   
+	Enron North America Corp.
+	
+	From:  Melissa K Ratnala                           09/15/2000 09:06 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc: Steve Ross/HOU/ECT@ECT 
+Subject: Re: short fall $971,443.11 for Wis Elect Power  
+
+Darron, 
+
+Sitara indicates that the below deal #10129 was changed to deal #312218.  
+Steve Ross with Company 103 and my records indicate that this deal should 
+have been monetized until September prod.  Please let me know if you show 
+otherwise, as monetized volume stopped flowing as of July production.  
+
+Thank you, Melissa
+
+
+To: Melissa K Ratnala/HOU/ECT@ECT
+cc: Audrey Cook/HOU/ECT@ECT, Shielah Castro/Corp/Enron@Enron 
+Subject: Re: short fall $971,443.11 for Wis Elect Power  
+
+Melissa,
+We are missing the CIG/NNG pull for deal 10129.  The 232,500 is south TX deal 
+10132 which is booked.  Past history
+has the 10129 deal pulling the same quantity as the 10132.   I am just trying 
+to figure out were the other half of the monthly pull might be if in fact
+there is any.  
+
+Thanks
+
+
+   
+	Enron North America Corp.
+	
+	From:  Melissa K Ratnala                           09/14/2000 01:26 PM
+	
+
+To: Steve Ross/HOU/ECT@ECT
+cc: Audrey Cook/HOU/ECT@ECT, Shielah Castro/Corp/Enron@Enron 
+Subject: Re: short fall $971,443.11 for Wis Elect Power  
+
+Steve, 
+
+Please field all monetized questions/requests through me.  We have many new 
+faces, most of which have not yet been trained on monetizations.  We are 
+actually restructuring which coordinators will be handling the monetized 
+contracts and once completed, we will have firm contacts for you. 
+
+To answer your question, Wisconsin Electric Power deal #10132 and 10129 are 
+still valid until 9/00, but I booked invoice #13470SA on your books in Doc 
+#1600000445 for 232500 mmbtu and $1,011,549.39.  Is this not what you were 
+looking for?  Please explain further.
+
+Thanks!  Melissa
+
+
+To: Shielah Castro/Corp/Enron@Enron
+cc: Melissa K Ratnala/HOU/ECT@ECT 
+Subject: short fall $971,443.11 for Wis Elect Power
+
+Is the CIG/NNG DUMAS contract expired?  My water fall is still looking for 
+monthly MMBtu and there is none for July production
+yielding  the above short fall.  Please let me know today as I am procesiing 
+this months' payment.
+
+Thanks
+=== MESSAGE id=giron-d/sent/642
+Date: 2000-09-19T08:48:00-07:00 | From: darron.giron@enron.com | To: cgiron@mindspring.com, mark.ebert@broadwing.com, scrowell@us.oracle.com, smmayers@earthlink.net, kwpope@pdq.net (+1 more)
+Subject: FW: Does your school qualify?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/19/2000 
+03:39 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Victor Guggenheim                           09/06/2000 03:14 PM
+	
+
+To: Phillip M Love/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Jackson 
+Logan/HOU/ECT@ECT
+cc:  
+Subject: FW: Does your school qualify?
+
+
+A school either is or it isn't. 
+> Alabama is. 
+> Notre Dame is. 
+> Ohio State is. 
+> Michigan is. 
+> Texas is. 
+> USC is. 
+> Missouri thinks it is but is not, Minnesota was but is no longer, 
+> Wisconsin just discovered what the meaning of "is" is, Rice never was 
+> and Temple will never, ever be. 
+> We have gathered here to establish what is required to be a college 
+> football program. 
+> Mind you, this is more than an empirical hashing of wins and losses. 
+> Colorado won a national title in 1990 but is not a program; Ohio State 
+> has not won one since 1968 but is. 
+> Determining what constitutes a program is tricky business, as much 
+> about feel and intuition as it is churning out NFL talent. 
+> Can we whistle your fight song? 
+> Can mere mention of your school start a bar fight? 
+> Does your school consider it a moral imperative to keep expanding 
+> stadium capacity so as to annually lead the NCAA in attendance? 
+> Do we need a tow truck to haul your media guide from the mailbox to 
+> the front door? 
+> If you answered yes, yes, yes and yes to the above, you are likely a 
+> program. 
+> You have a far better chance of achie
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/641
+Date: 2000-09-20T01:35:00-07:00 | From: darron.giron@enron.com | To: scott.mills@enron.com
+Subject: Re: Book Request
+--- own text ---
+Scott,
+
+Richard Tomaski wants one more physical book set up under the Enovate name 
+while retaining the other books already set up.  This counterparty name 
+Enovate is replacing the Midwest Energy Hub.  But wants to be able to 
+differentiate deals done as solely Enovate with deals done as Enron Midwest.  
+Call me if you have any further questions, or if this presents a problem.  
+Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/557
+Date: 2000-10-26T07:26:00-07:00 | From: darron.giron@enron.com | To: susan.trevino@enron.com, burton.mcintyre@enron.com
+Subject: Book Request
+--- own text ---
+This book is for the West desk.  Please call if you have any questions.
+=== MESSAGE id=giron-d/sent/527
+Date: 2000-11-06T01:56:00-08:00 | From: darron.giron@enron.com | To: michael.abraham@us.arthuranderson.com
+Subject: Book Request
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 11/06/2000 
+09:55 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           10/26/2000 02:26 PM
+	
+
+To: Susan D Trevino/HOU/ECT@ECT, Burton McIntyre/HOU/ECT@ECT
+cc:  
+Subject: Book Request
+
+This book is for the West desk.  Please call if you have any questions.
+=== MESSAGE id=giron-d/sent/525
+Date: 2000-11-06T05:43:00-08:00 | From: darron.giron@enron.com | To: michael.abraham@us.arthurandersen.com
+Subject: Book Request
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 11/06/2000 
+01:42 PM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Darron C Giron                           10/26/2000 02:26 PM
+	
+
+To: Susan D Trevino/HOU/ECT@ECT, Burton McIntyre/HOU/ECT@ECT
+cc:  
+Subject: Book Request
+
+This book is for the West desk.  Please call if you have any questions.
+=== MESSAGE id=giron-d/sent/491
+Date: 2000-11-14T01:26:00-08:00 | From: darron.giron@enron.com | To: susan.trevino@enron.com, burton.mcintyre@enron.com
+Subject: Book Request
+--- own text ---
+Here is another one.  It will be another Chicago book.  We will never 
+officialize the book.  Thanks.
+
+DG    3-9573
+=== MESSAGE id=giron-d/sent/160
+Date: 2001-03-08T07:39:00-08:00 | From: darron.giron@enron.com | To: burton.mcintyre@enron.com
+Subject: Book Request
+--- own text ---
+Burton,
+Thanks for your help.  I need to use this tomorrow.
+DG
+=== MESSAGE id=giron-d/sent/639
+Date: 2000-09-20T03:25:00-07:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net
+Subject: cop shock
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/20/2000 
+10:25 AM ---------------------------
+   
+	Enron North America Corp.
+	
+	From:  Shawna Johnson @ ENRON                           09/20/2000 10:22 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: cop shock
+
+
+ - FingerPig.avi
+=== MESSAGE id=giron-d/sent/638
+Date: 2000-09-20T05:57:00-07:00 | From: darron.giron@enron.com | To: phillip.love@enron.com
+Subject: Fwd: Fw: May I Carry Your Bag Sir?
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 09/20/2000 
+12:56 PM ---------------------------
+
+
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net> on 09/20/2000 09:52:16 AM
+To: <Darron.C.Giron@enron.com>
+cc:  
+Subject: Fwd: Fw: May I Carry Your Bag Sir?
+
+
+Received: from smtp.email.msn.com (cpimssmtpu02.email.msn.com 
+[207.46.181.18]) by gpwise01.cfisd.net; Tue, 19 Sep 2000 14:35:01 -0500
+Received: from default - 63.24.22.22 by email.msn.com with Microsoft 
+SMTPSVC;  Tue, 19 Sep 2000 12:21:33 -0700
+Message-ID: <004101c0226f$975f66e0$1616183f@default>
+From: "hollyw" <hollyw@email.msn.com>
+To: "Stacy Warren" <swarre02@coair.com>, "Sheri Thomas" 
+<Sheri.Thomas@enron.com>, "Ron Jones" <jonesr@tpi-sourcing.com>, "Rochelle 
+Smith" <rochelle@waterengineers.com>, "Raymond Paterson" 
+<ray_paterson@hotmail.com>, "Nicol, Gary" <nicolg@bp.com>, "Lori Horrocks" 
+<loroks@yahoo.com>, "Len" <bigusdickus70@hotmail.com>, "KRISTI GIRON" 
+<KRISTI.GIRON@cfisd.net>, "Jim Henness \(E-mail\)" <jhennes@c2i2.com>, "Jim 
+Miller" <jraggie1@pdq.net>, "Ben Schulein" <bschulein@hotmail.com>
+Subject: Fw: May I Carry Your Bag Sir?
+Date: Tue, 19 Sep 2000 14:26:50 -0500
+MIME-Version: 1.0
+Content-Type: multipart/mixed; 
+boundary="----=_NextPart_000_003D_01C02245.A61ED460"
+X-Priority: 3
+X-MSMail-Priority: Normal
+X-Mailer: Microsoft Outlook Express 5.00.2919.6600
+X-MimeOLE: Produced By Microsoft MimeOLE V5.00.2919.6600
+Return-Path: hollyw@email.msn.com
+
+FW: May I Carry Your Bag Sir?
+----- Original Message --
+[... quoted text truncated by ingest at 1500 characters ...]

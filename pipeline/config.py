@@ -10,7 +10,7 @@ OUT_DIR = ROOT / "out"
 # Bump when parsing/splitting logic changes, so cached ingest output is invalidated.
 INGEST_VERSION = "ingest-v2"
 # Bump when the extractor prompt or batch rendering changes, so batch ids change.
-PROMPT_VERSION = "extract-v1"
+PROMPT_VERSION = "extract-v2"  # v2: long own text is split into parts, not truncated
 
 # --- dates -----------------------------------------------------------------
 # The archive covers 1999-2002; anything outside is a corrupt header (e.g. a 2031 date).
@@ -25,7 +25,7 @@ NEAR_DUP_WINDOW_HOURS = 20
 # --- batching (sized for Haiku: smaller windows keep recall up) ------------
 BATCH_TOKEN_BUDGET = 35_000
 CHARS_PER_TOKEN = 4
-MAX_OWN_CHARS = 12_000        # per-message cap on the message's own text in the model view
+MAX_OWN_CHARS = 12_000        # longest part of own text in one model view; longer text is split
 QUOTED_CONTEXT_CHARS = 1_500  # quoted/forwarded text shown for context, truncated
 TABLE_MIN_ROWS = 20           # runs of tabular lines this long are condensed for the model
 TABLE_KEEP_HEAD = 5

@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from pipeline import config
-from pipeline.batch import build_batches, model_view, run_batching
+from pipeline.batch import build_batches, model_view, model_views, run_batching
 from pipeline.ingest import dedupe, load_messages, run_ingest
 from pipeline.jsonio import read_json, read_jsonl
 from tests.helpers import make_message, raw_email, write_corpus
@@ -127,6 +127,61 @@ class BatchTest(unittest.TestCase):
             self.assertEqual(manifest["messages_covered"], 2)
             stored = read_json(work / "batches" / f"{manifest['batch_ids'][0]}.json")
             self.assertEqual(stored["message_ids"], ["a/0", "a/1"])
+
+
+class ChunkingTest(unittest.TestCase):
+    """Long own text is split into parts, never cut: every character reaches the model."""
+
+    def _long_message(self, lines: int = 900):
+        desks = ("east", "west", "gulf", "texas", "central", "power", "storage")
+        body = "\n".join(f"Line for the {desks[i % 7]} desk: please confirm the nomination before noon."
+                          for i in range(lines))
+        return make_message("big/1", body, subject="Position report", message_id="")
+
+    @staticmethod
+    def _own_section(view: str) -> str:
+        own = view.split("--- own text ---\n", 1)[1]
+        return own.split("\n--- quoted/forwarded text", 1)[0].removesuffix("\n")
+
+    def test_short_message_is_one_view_without_part_line(self):
+        m = make_message("s/1", "Please send the noms by noon.")
+        views = model_views(m)
+        self.assertEqual(len(views), 1)
+        self.assertNotIn("Part:", views[0])
+        self.assertEqual(model_view(m), views[0])
+
+    def test_long_own_text_is_split_into_parts_and_nothing_is_lost(self):
+        m = self._long_message()
+        self.assertGreater(len(m.model_own_text), config.MAX_OWN_CHARS)
+        views = model_views(m)
+        self.assertGreater(len(views), 1)
+        sections = [self._own_section(v) for v in views]
+        self.assertTrue(all(len(s) <= config.MAX_OWN_CHARS for s in sections))
+        self.assertEqual("\n".join(sections), m.model_own_text)
+        self.assertNotIn("truncated", "".join(views))
+        for i, view in enumerate(views, start=1):
+            self.assertTrue(view.startswith("=== MESSAGE id=big/1\n"))
+            self.assertIn(f"Part: {i} of {len(views)}", view)
+
+    def test_parts_split_at_line_breaks(self):
+        sections = [self._own_section(v) for v in model_views(self._long_message())]
+        self.assertTrue(all(s.startswith("Line ") and s.endswith(".") for s in sections))
+
+    def test_text_without_line_breaks_is_still_split_without_loss(self):
+        m = make_message("w/1", "x" * (config.MAX_OWN_CHARS * 2 + 5), message_id="")
+        sections = [self._own_section(v) for v in model_views(m)]
+        self.assertEqual(len(sections), 3)
+        self.assertEqual("".join(sections), m.model_own_text)
+
+    def test_batches_carry_every_part_and_count_the_message_once(self):
+        m = self._long_message()
+        parts = len(model_views(m))
+        budget = max(len(v) for v in model_views(m)) // config.CHARS_PER_TOKEN + 5
+        batches = build_batches([m], budget=budget)
+        self.assertEqual(sum(b.text.count("=== MESSAGE id=big/1") for b in batches), parts)
+        self.assertTrue(all(b.message_ids == ("big/1",) for b in batches))
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(run_batching([m], Path(tmp))["messages_covered"], 1)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,223 @@
+{
+  "batch_id": "4b4009273de545d9",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "curve file preparation",
+      "label_key": "curve file preparation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Dawn has given us until noon Wednesday to get them the final list of EOL products and book mappings.",
+      "message_id": "giron-d/inbox/23",
+      "seen_in_message_id": "giron-d/inbox/23",
+      "section": "own"
+    },
+    {
+      "label": "curve file preparation",
+      "label_key": "curve file preparation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you move your files to this drive today?",
+      "message_id": "giron-d/inbox/12",
+      "seen_in_message_id": "giron-d/inbox/12",
+      "section": "own"
+    },
+    {
+      "label": "system access setup",
+      "label_key": "system access setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Your PRODUCTION User ID and Password has been set up on UBSWenergy.",
+      "message_id": "giron-d/inbox/6",
+      "seen_in_message_id": "giron-d/inbox/6",
+      "section": "own"
+    },
+    {
+      "label": "system access blocking task",
+      "label_key": "system access blocking task",
+      "signal": "stall",
+      "note": "",
+      "quote": "I just checked my Sitara Reports access, and I was able to login and run a report, however there are still only Enron business units there, so nothing came up on the report.",
+      "message_id": "giron-d/inbox/9",
+      "seen_in_message_id": "giron-d/inbox/9",
+      "section": "quoted"
+    },
+    {
+      "label": "system access blocking task",
+      "label_key": "system access blocking task",
+      "signal": "stall",
+      "note": "",
+      "quote": "Due to the migration I am unable to send the EPE model to Kathy (file for Feb. did not pull into the M: drive).",
+      "message_id": "williams-w3/inbox/24",
+      "seen_in_message_id": "williams-w3/inbox/24",
+      "section": "own"
+    },
+    {
+      "label": "system access blocking task",
+      "label_key": "system access blocking task",
+      "signal": "stall",
+      "note": "",
+      "quote": "I was also unable to get into CAPS (Trading cluster is not reconfigured).",
+      "message_id": "williams-w3/inbox/24",
+      "seen_in_message_id": "williams-w3/inbox/24",
+      "section": "own"
+    },
+    {
+      "label": "account access exception request",
+      "label_key": "account access exception request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I need to know now who will need an exception to this. ASAP.",
+      "message_id": "williams-w3/inbox/21",
+      "seen_in_message_id": "williams-w3/inbox/21",
+      "section": "own"
+    },
+    {
+      "label": "account access exception request",
+      "label_key": "account access exception request",
+      "signal": "instance",
+      "note": "",
+      "quote": "What do we need to do to make sure these accounts stay active past Sunday?",
+      "message_id": "williams-w3/inbox/18",
+      "seen_in_message_id": "williams-w3/inbox/18",
+      "section": "own"
+    },
+    {
+      "label": "daily settlement run",
+      "label_key": "daily settlement run",
+      "signal": "instance",
+      "note": "",
+      "quote": "The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday.",
+      "message_id": "williams-w3/inbox/8",
+      "seen_in_message_id": "williams-w3/inbox/8",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity report",
+      "label_key": "weekly capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/86",
+      "seen_in_message_id": "lokay-m/sent_items/86",
+      "section": "own"
+    },
+    {
+      "label": "web report format rework",
+      "label_key": "web report format rework",
+      "signal": "rework",
+      "note": "",
+      "quote": "When the formatting issues are resolved, I recommend we move this to production.",
+      "message_id": "lokay-m/sent_items/87",
+      "seen_in_message_id": "lokay-m/sent_items/87",
+      "section": "own"
+    },
+    {
+      "label": "web report format rework",
+      "label_key": "web report format rework",
+      "signal": "rework",
+      "note": "",
+      "quote": "We have run into this issue before, and that is why we have not put it in frames.",
+      "message_id": "lokay-m/sent_items/87",
+      "seen_in_message_id": "lokay-m/sent_items/87",
+      "section": "quoted"
+    },
+    {
+      "label": "test deal booking review",
+      "label_key": "test deal booking review",
+      "signal": "instance",
+      "note": "",
+      "quote": "I pushed a few test deals for Canadian products through and need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes.",
+      "message_id": "giron-d/inbox/5",
+      "seen_in_message_id": "giron-d/inbox/5",
+      "section": "own"
+    },
+    {
+      "label": "scheduling change notice",
+      "label_key": "scheduling change notice",
+      "signal": "instance",
+      "note": "",
+      "quote": "The first applicable hour to submit adjusted schedules in the Hour-Ahead Market is HE4 for operating day 2/7/02.",
+      "message_id": "williams-w3/inbox/1",
+      "seen_in_message_id": "williams-w3/inbox/1",
+      "section": "own"
+    },
+    {
+      "label": "market results republication",
+      "label_key": "market results republication",
+      "signal": "rework",
+      "note": "",
+      "quote": "HA market HE's 0700-1100 GMM's and TMM's have been re-published.",
+      "message_id": "williams-w3/inbox/34",
+      "seen_in_message_id": "williams-w3/inbox/34",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "williams-w3/inbox/28",
+      "seen_in_message_id": "williams-w3/inbox/28",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Note to approvers - please approve these expense reports quickly.",
+      "message_id": "giron-d/inbox/15",
+      "seen_in_message_id": "giron-d/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "employee paperwork follow up",
+      "label_key": "employee paperwork follow up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Our records indicate that you have not taken your pre-employment drug test for UBS.",
+      "message_id": "williams-w3/inbox/30",
+      "seen_in_message_id": "williams-w3/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "compliance form collection",
+      "label_key": "compliance form collection",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I am going to send all of our File Migration compliance forms in one batch, so give them to me when you have signed the Document Migration Certificate.",
+      "message_id": "williams-w3/inbox/15",
+      "seen_in_message_id": "williams-w3/inbox/15",
+      "section": "own"
+    },
+    {
+      "label": "procedure handover request",
+      "label_key": "procedure handover request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Could you please let me know if there are any procedures that any UBS people are still running that should be run by the estate team?",
+      "message_id": "giron-d/inbox/4",
+      "seen_in_message_id": "giron-d/inbox/4",
+      "section": "own"
+    },
+    {
+      "label": "data copy migration",
+      "label_key": "data copy migration",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "You have to copy all documents yourself.",
+      "message_id": "giron-d/inbox/7",
+      "seen_in_message_id": "giron-d/inbox/7",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 21,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "cb1dc4968f24641c9e50f7d26ea94190b47a2c6a4000956a1d6475d52aae92e2",
+  "attempts": 1
+}

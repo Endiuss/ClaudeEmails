@@ -1,0 +1,195 @@
+{
+  "fingerprint": "5f84116f5a7621f23d713df899427b28c2c1935308a814c3ad73d98b5b3f44b6",
+  "messages": 3240,
+  "canonical": 3199,
+  "duplicates": [
+    {
+      "id": "farmer-d/logistics/2115",
+      "duplicate_of": "farmer-d/logistics/229"
+    },
+    {
+      "id": "farmer-d/logistics/2117",
+      "duplicate_of": "farmer-d/logistics/227"
+    },
+    {
+      "id": "farmer-d/logistics/2119",
+      "duplicate_of": "farmer-d/logistics/225"
+    },
+    {
+      "id": "farmer-d/logistics/2120",
+      "duplicate_of": "farmer-d/logistics/224"
+    },
+    {
+      "id": "farmer-d/logistics/2122",
+      "duplicate_of": "farmer-d/logistics/222"
+    },
+    {
+      "id": "farmer-d/logistics/2124",
+      "duplicate_of": "farmer-d/logistics/220"
+    },
+    {
+      "id": "farmer-d/logistics/2125",
+      "duplicate_of": "farmer-d/logistics/219"
+    },
+    {
+      "id": "farmer-d/logistics/2126",
+      "duplicate_of": "farmer-d/logistics/218"
+    },
+    {
+      "id": "farmer-d/logistics/2127",
+      "duplicate_of": "farmer-d/logistics/217"
+    },
+    {
+      "id": "farmer-d/logistics/2128",
+      "duplicate_of": "farmer-d/logistics/216"
+    },
+    {
+      "id": "farmer-d/logistics/2129",
+      "duplicate_of": "farmer-d/logistics/215"
+    },
+    {
+      "id": "farmer-d/logistics/2130",
+      "duplicate_of": "farmer-d/logistics/214"
+    },
+    {
+      "id": "farmer-d/logistics/2131",
+      "duplicate_of": "farmer-d/logistics/213"
+    },
+    {
+      "id": "farmer-d/logistics/2132",
+      "duplicate_of": "farmer-d/logistics/212"
+    },
+    {
+      "id": "farmer-d/logistics/2133",
+      "duplicate_of": "farmer-d/logistics/211"
+    },
+    {
+      "id": "farmer-d/logistics/2134",
+      "duplicate_of": "farmer-d/logistics/210"
+    },
+    {
+      "id": "farmer-d/logistics/2135",
+      "duplicate_of": "farmer-d/logistics/209"
+    },
+    {
+      "id": "farmer-d/logistics/2136",
+      "duplicate_of": "farmer-d/logistics/208"
+    },
+    {
+      "id": "farmer-d/logistics/2138",
+      "duplicate_of": "farmer-d/logistics/206"
+    },
+    {
+      "id": "farmer-d/logistics/2142",
+      "duplicate_of": "farmer-d/logistics/202"
+    },
+    {
+      "id": "farmer-d/logistics/2143",
+      "duplicate_of": "farmer-d/logistics/201"
+    },
+    {
+      "id": "farmer-d/logistics/2145",
+      "duplicate_of": "farmer-d/logistics/199"
+    },
+    {
+      "id": "farmer-d/logistics/2149",
+      "duplicate_of": "farmer-d/logistics/195"
+    },
+    {
+      "id": "farmer-d/logistics/2150",
+      "duplicate_of": "farmer-d/logistics/194"
+    },
+    {
+      "id": "farmer-d/logistics/2151",
+      "duplicate_of": "farmer-d/logistics/193"
+    },
+    {
+      "id": "farmer-d/logistics/2152",
+      "duplicate_of": "farmer-d/logistics/192"
+    },
+    {
+      "id": "farmer-d/logistics/2153",
+      "duplicate_of": "farmer-d/logistics/191"
+    },
+    {
+      "id": "farmer-d/logistics/2154",
+      "duplicate_of": "farmer-d/logistics/189"
+    },
+    {
+      "id": "giron-d/inbox/435",
+      "duplicate_of": "giron-d/inbox/434"
+    },
+    {
+      "id": "lokay-m/inbox/2",
+      "duplicate_of": "giron-d/inbox/271"
+    },
+    {
+      "id": "lokay-m/sent_items/1",
+      "duplicate_of": "lokay-m/inbox/6"
+    },
+    {
+      "id": "lokay-m/sent_items/8",
+      "duplicate_of": "lokay-m/sent_items/7"
+    },
+    {
+      "id": "lokay-m/sent_items/159",
+      "duplicate_of": "lokay-m/inbox/32"
+    },
+    {
+      "id": "williams-w3/inbox/6",
+      "duplicate_of": "giron-d/inbox/1"
+    },
+    {
+      "id": "williams-w3/inbox/9",
+      "duplicate_of": "giron-d/inbox/2"
+    },
+    {
+      "id": "williams-w3/inbox/33",
+      "duplicate_of": "giron-d/inbox/15"
+    },
+    {
+      "id": "williams-w3/inbox/37",
+      "duplicate_of": "giron-d/inbox/18"
+    },
+    {
+      "id": "williams-w3/inbox/45",
+      "duplicate_of": "giron-d/inbox/20"
+    },
+    {
+      "id": "williams-w3/inbox/87",
+      "duplicate_of": "giron-d/inbox/54"
+    },
+    {
+      "id": "williams-w3/inbox/143",
+      "duplicate_of": "farmer-d/logistics/880"
+    },
+    {
+      "id": "williams-w3/sent_items/498",
+      "duplicate_of": "williams-w3/sent_items/497"
+    }
+  ],
+  "date_status": {
+    "ok": 3237,
+    "missing": 1,
+    "out_of_range": 1,
+    "unparseable": 1
+  },
+  "undated_ids": [
+    "giron-d/sent/795",
+    "lokay-m/inbox/74",
+    "williams-w3/inbox/142"
+  ],
+  "with_quoted_text": 1525,
+  "condensed_tables": [
+    {
+      "id": "farmer-d/logistics/3221",
+      "tables": [
+        {
+          "start_line": 6,
+          "rows": 3600
+        }
+      ]
+    }
+  ],
+  "threads": 2535
+}

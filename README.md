@@ -21,7 +21,8 @@ Then open http://127.0.0.1:8765. Click any row, number or quote to reach the mes
 - `out/report.json`: the report (processes, opportunities, totals, every citation)
 - `out/artifacts/`: the 5 drafted artifacts
 - `work/logs/run.jsonl`: the run log (every stage, validation and gate decision)
-- `run_a_transcript.jsonl`: the full Claude Code transcript of the shipped run, and `run_a_rerun_*` for a later re-run that redrafted one artifact from the cache, in 40 s
+- `run_a_transcript.jsonl`: the full Claude Code transcript of the shipped run
+- `runs/method_a_extract_v1/`: an earlier method A run (before long messages were split into parts), with its cached re-run transcripts
 - `runs/method_b/`: the same corpus run with method B, kept for comparison
 
 ## Run it yourself
@@ -38,7 +39,7 @@ Rename-Item work work_shipped; Rename-Item out out_shipped
 claude -p "/observe"
 ```
 
-It took 677 s for the full corpus: 28 Haiku extractors (up to 8 at a time), 1 Sonnet consolidator and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
+It took 705 s for the full corpus: 28 Haiku extractors (up to 8 at a time), 1 Sonnet consolidator and 5 Sonnet drafters. From Git Bash, set `MSYS_NO_PATHCONV=1` first, or Bash rewrites `/observe` into a file path.
 
 **Method B: Python orchestrates.** Same pipeline, prompts and cache, with `claude -p` calls run from a thread pool:
 

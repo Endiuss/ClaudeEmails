@@ -1,0 +1,260 @@
+=== MESSAGE id=giron-d/inbox/31
+Date: 2002-02-01T14:55:41-08:00 | From: robin.rodrigue@enron.com | To: c..giron@enron.com
+Subject: NSS Detail
+--- own text ---
+Darron, 
+
+Here's the detail we discussed.  Let me know if you have any questions.  The tabs labeled NSS1 Deals Killed and NSS2 Deals Killed are the PGL deals that were killed.  The sitara deals to book the 12 Bcf were 1194383, 1194384, 1194385, and 1194386.
+
+Let me know if you have any questions.  
+
+Robin
+=== MESSAGE id=giron-d/inbox/30
+Date: 2002-02-01T18:36:36-08:00 | From: smmayers@attbi.com | To: boehm@enron.com, gbmaverick@yahoo.com, brion@enron.com, jeremybrion@yahoo.com, daughtery@enron.com (+23 more)
+Subject: Fw: Are U a true beer drinker??
+--- own text ---
+Subject: Are U a true beer drinker??
+--- quoted/forwarded text (earlier messages) ---
+> Click on the following link:
+>
+>
+> http://www.chilliman.com/beer_labels_frame.htm
+>
+> __________________________________________________
+> Do You Yahoo!?
+> Great stuff seeking new owners in Yahoo! Auctions!
+> http://auctions.yahoo.com
+>
+=== MESSAGE id=williams-w3/inbox/54
+Date: 2002-02-02T08:03:05-08:00 | From: marketopsrealtimebeep@caiso.com | To: mktstathourahead@caiso.com
+Subject: Path 15
+--- own text ---
+Path 15 S-N flows are near the limit.  BEEP has been put into split region
+mode as of 0400 hours.  BEEP will dispatch in two zones and will produce two
+Ex-Post prices.  Sent by Market Operations, inquiries please call the Real
+Time Desk.
+
+The system conditions described in this communication are dynamic and
+subject to change.  While the ISO has attempted to reflect the most current,
+accurate information available in preparing this notice, system conditions
+may change suddenly with little or no notice.
+=== MESSAGE id=williams-w3/inbox/53
+Date: 2002-02-02T13:26:37-08:00 | From: aevanloon@hotmail.com | To: UNKNOWN
+Subject: Spring Season
+--- own text ---
+Dear Green Roomers,
+
+Registration for the spring season, which starts in April, is just around the corner, and we need to submit money to GPSD.  The cost of the ten-game is $50 per player.  Some of you have already paid $25 or so to Jon for the winter season, which unfortunately did not come to pass.  If I'm not mistaken, the following people have already paid: Jon Gail, Jon Bloomfield, Bill Williams, Jay Flint, Jake Fox, Rick Rezinas, Scott Gates, Scott H (the keeper) , Tristan Brunin, Frank Ma, and Declan.  These people need to pay and additional $25.  $50 for everyone else.
+
+Please give me an email in the next week or two if you plan on playing, and send checks or money to the address below.
+
+Additionally, you are encouraged to recruit solid skill players for the team.  Especially at the beginning of the season, more players is better, and fresh blood is always a way to build the team.
+
+See you all soon,
+Adam Van Loon
+
+
+ _____________________________________________________________________
+
+AVL | 1404 SW Broadway Drive | Portland, OR 97201 | home: 503.223.9636 | work: 503.221.0338
+=== MESSAGE id=williams-w3/inbox/52
+Date: 2002-02-02T17:32:08-08:00 | From: albert.meyers@enron.com | To: bill.williams@enron.com
+Subject: EPE Schedules for Saturday 02/02/02
+--- own text ---
+Bill:
+
+For yet another day we seem to be having problems including all the schedules in our EPE schedule sheet.  Tag 52159 was not included (25mw schedule to LADWP).  I think part of the problem is some counterparties are not including EPMIWE as a PSE.  Fortunately, the dispatchers had the schedule and informed me of the problem.  I then called LADWP and WESCO to checkout with them.  If this did not happen we wouldn't have known what the deal was.
+
+If you have any questions, please give me a call.
+
+Bert
+=== MESSAGE id=giron-d/inbox/29
+Date: 2002-02-04T06:52:35-08:00 | From: d..winfree@enron.com | To: kam.keiser@enron.com, c..giron@enron.com, m..love@enron.com, errol.mclaughlin@enron.com, scott.palmer@enron.com (+2 more)
+Subject: FW: UPDATE: FW: 02-01-2002 Key Points
+--- own text ---
+The messages below can better explain what's going on IT wise... O
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Qavi, Faheem  
+Sent:	Monday, February  4, 2002 8:43 AM
+To:	Winfree, O'Neal D.
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+Oneal,
+
+	Looks like they did not migrate the accounts over the weekend.  We can try again tomorrow to migrate the Netco directory over to the Netco environment.  Thanks.
+
+Faheem A. Qavi
+Enron Net Works
+IT Security & Controls
+* Faheem.Qavi@Enron.Com  
+(  (713) 345-8338
+
+
+ -----Original Message-----
+From: 	Martinez, Bob  
+Sent:	Saturday, February 02, 2002 3:57 PM
+To:	Adamik, Darren; Andrews, Stephen; Ballmer, Charles; Barber, Michael; Behney, Chris; Beyer, Troy; Bode, Gary; Brennan, Ryan; Burgess, Simon; Castrejana, Pete; Cheng, John; Coles, Frank; Cox, Paige; Croucher Jr., Mike; Deleon, Roberto; Dietrich, Dan; Harrelson, Mike; James, Matthew; Jameson, Lance; Kachinski, Joe; Larkin, Brian; Le, Rick; Link, Kathy; Marcinkowski, Danielle; Matson, Randy; McNair, Darren; Qavi, Faheem; Ray, Edward; Setliff, John; Shishido, Scott; Smith, Bruce; Staggs, Micah; Stevens, Wilford; Thelen, Todd; Van Arsdall, Leah
+Cc:	Cochinwala, Mustafa; Bucknell, Martin; Dopson, LaMetrice; Dziadek, Keith; Gubser, Marlin; McAuliffe, Bob
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+f.y.i.
+
+Just in case you are not on the distribution list.
+
+Bob
+
+
+
+ -----Original Message-----
+From: 	Henry, Jane Hilburn  
+Sent:	Friday, February 01, 2002 2:27 PM
+To:	Stock, Steve; Johnson, Jeff; Schomer, Chris; Smith, Regan M.; Ballme
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/28
+Date: 2002-02-04T07:51:25-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, robin.rodrigue@enron.com
+Subject: RE: GD Options
+--- own text ---
+thanks.  I'll look at the PGL deals in a few minutes
+
+We think we may have found part of the problem.  We believe that the problem may be in the way we booked annuities to zero Nov & Dec activity for NSS year 3.  I would like to bounce it off you when we pull all the info together.
+
+Once we correct the problem, we need to change Jan for EMW and enovate.  Phyllis said it was not too late.  Do you know of any reason that we couldn't restate Jan today?
+
+I'll call you later.
+
+Richard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Monday, February 04, 2002 9:43 AM
+To:	Tomaski, Richard; Rodrigue, Robin
+Subject:	GD Options
+
+The GD Options (both calls and puts) are booked year round.  They are all in N17872.9, N17872.A, N17872.B, N18064.6, and N18254.4.  I will begin looking at the unwind problem.
+
+DG
+=== MESSAGE id=giron-d/inbox/27
+Date: 2002-02-04T08:17:23-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, robin.rodrigue@enron.com
+Subject: RE: GD Options
+--- own text ---
+I agree.  Everything looks right
+
+we booked basedload summer sell of 95,000.  ENA calls of 50,000 and ENA puts of 30,000 for PGL
+
+we booked summer puts of 5,000 for NS
+
+we booked winter calls of 45,000 for PGL
+
+This all ties to the contract.
+
+Thanks for your help
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Giron, Darron C.  
+Sent:	Monday, February 04, 2002 9:43 AM
+To:	Tomaski, Richard; Rodrigue, Robin
+Subject:	GD Options
+
+The GD Options (both calls and puts) are booked year round.  They are all in N17872.9, N17872.A, N17872.B, N18064.6, and N18254.4.  I will begin looking at the unwind problem.
+
+DG
+=== MESSAGE id=williams-w3/inbox/51
+Date: 2002-02-04T08:26:59-08:00 | From: custcare@production.palm.net | To: bill.williams@enron.com
+Subject: Credit Card Rejected
+--- own text ---
+Dear William Williams III,
+
+We were not able to process your credit card for your Palm.Net service.
+
+To avoid any interruption to your service, please update your credit card  
+information in the next two days by accessing the My Account/Update Credit 
+Card Info section of www.palm.net.  If you cannot access the web-site, 
+please call us at 1-888-756-7256.
+
+Thank you,
+
+Palm.Net Customer Care
+
+
+MAN reference number: 16502815
+=== MESSAGE id=giron-d/inbox/26
+Date: 2002-02-04T08:36:58-08:00 | From: john.valdes@enron.com | To: kam.keiser@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com, m..love@enron.com (+1 more)
+Subject: UBS SAP Profit Center Numbers
+--- own text ---
+Here are the UBS Profit Centers for your regions.  Let me know if you have any questions.
+
+John
+=== MESSAGE id=giron-d/inbox/25
+Date: 2002-02-04T09:34:12-08:00 | From: richard.tomaski@enron.com | To: c..giron@enron.com, r..kennedy@enron.com, robin.rodrigue@enron.com, mark.mixon@enron.com
+Subject: Jan NSS clean up
+--- own text ---
+Here is what we think the problems related to Jan close are:
+
+Problem #1:  when we killed all forward PGL deals in TAGG for the inventory transfer, we killed Jan activity even though most of this gas flowed.
+
+Solution #1:  We added Jan activity back into the book and removed only the portion of gas that did not flow.  Total Jan activity was $7.2 million for NSS 2  and we added $5 million back into the book for the gas that actually flowed.
+
+
+Problem #2:  We add erroneously added back Nov and Dec liquidations into Jan for NSS1.  These liquidations basically represent the inventory balance for NSS 1.
+
+Solution #2:  We have killed the annuity to add back the liquidations.  This will create a $13 million loss for Jan.  The offsetting value was booked when we booked the inventory sell to PGL on 1/18/02.
+
+We hope the above transactions will correct Jan P&L and the month-to-date P&L will represent a more reasonable amount.  This should close out all of the EMW activity.
+
+Call me if anyone has any questions.
+
+Richard
+
+312.541.1231
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Kennedy, Phyllis R.  
+Sent:	Monday, February 04, 2002 10:51 AM
+To:	Tomaski, Richard
+Subject:	RE: 
+
+Attached is the file.  Let me know if you have any questions.
+
+Thanks!
+
+ 
+
+ -----Original Message-----
+From: 	Tomaski, Richard  
+Sent:	Monday, February 04, 2002 10:28 AM
+To:	Kennedy, Phyllis R.
+Subject:	RE: 
+
+phyllis
+
+I would have expected big negative liquidations for NSS1 for Nov and DEC on your schedule.  These should have been offset with big annuities to net to zero.  Do you have the liquidation schedule for NSS1 for Nov & Dec?
+
+ -----Original Message-----
+From: 	Kennedy, Phyllis R.  
+Sent:	Thursday, January 31, 2002 3:37 PM
+To:	Mixon, Daryl
+Cc:	Tomaski, Richard
+Subject:	
+
+ << File: 200112_annuities_scedule&email.xls >>
+=== MESSAGE id=lokay-m/sent_items/80
+Date: 2002-02-04T11:22:03-08:00 | From: michelle.lokay@enron.com | To: paul.cherry@enron.com
+Subject: Gas Sales Confirmation.xls
+--- own text ---
+Paul,
+I am not sure how this info gets to you; but, attached is the sales confirm I executed this morning.  TW is selling "operational gas" to Western, effective April 1,2002.
+=== MESSAGE id=williams-w3/inbox/50
+Date: 2002-02-04T11:22:38-08:00 | From: theresa.villeggiante@enron.com | To: john.anderson@enron.com, robert.badeer@enron.com, jim.buerkle@enron.com, f..calger@enron.com, ed.clark@enron.com (+27 more)
+Subject: (none)
+--- own text ---
+They do not have Gas daily loaded yet, I will check back periodically, if and when it becomes available I will send it.
+=== MESSAGE id=giron-d/inbox/24
+Date: 2002-02-04T11:47:17-08:00 | From: dmoore21@charter.net | To: c..giron@enron.com
+Subject: Re: 2002 College Baseball oops.
+--- own text ---
+Glad you did get a dog; the Houston Girons just didn't seem right without
+one. I warned Kenny that I would be bringing 2 perhaps 4 very vocal Longhorn
+fans.  Looking forward to seeing you.  MOM

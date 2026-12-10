@@ -1,0 +1,433 @@
+{
+  "batch_id": "84ac80f7afaa2739",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "credit reserve request",
+      "label_key": "credit reserve request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please take a credit reserve for the transaction detailed below.",
+      "message_id": "giron-d/sent/147",
+      "seen_in_message_id": "giron-d/sent/147",
+      "section": "quoted"
+    },
+    {
+      "label": "credit reserve correction",
+      "label_key": "credit reserve correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "We granted a total of $320K ($220K to you and $100K to credit reserve) by mistake.",
+      "message_id": "giron-d/sent/84",
+      "seen_in_message_id": "giron-d/sent/84",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket missing for flow",
+      "label_key": "deal ticket missing for flow",
+      "signal": "stall",
+      "note": "",
+      "quote": "CP&L shows 5.000, but I have looked in MOPS and there is not a deal.",
+      "message_id": "farmer-d/logistics/220",
+      "seen_in_message_id": "farmer-d/logistics/220",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket missing for flow",
+      "label_key": "deal ticket missing for flow",
+      "signal": "instance",
+      "note": "",
+      "quote": "Daren I have three meters that have flow in Feb but no deal.",
+      "message_id": "farmer-d/logistics/219",
+      "seen_in_message_id": "farmer-d/logistics/219",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket missing for flow",
+      "label_key": "deal ticket missing for flow",
+      "signal": "instance",
+      "note": "",
+      "quote": "This meter has recorded flow for the following days with no deal.",
+      "message_id": "farmer-d/logistics/215",
+      "seen_in_message_id": "farmer-d/logistics/215",
+      "section": "own"
+    },
+    {
+      "label": "expired deal ticket extension",
+      "label_key": "expired deal ticket extension",
+      "signal": "stall",
+      "note": "",
+      "quote": "Unable to draft volume in Unify due to the expired deal ticket;",
+      "message_id": "farmer-d/logistics/195",
+      "seen_in_message_id": "farmer-d/logistics/195",
+      "section": "own"
+    },
+    {
+      "label": "deal price correction",
+      "label_key": "deal price correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Could you pls change the price in the system to $5.285 for days 25 & 26?",
+      "message_id": "farmer-d/logistics/178",
+      "seen_in_message_id": "farmer-d/logistics/178",
+      "section": "own"
+    },
+    {
+      "label": "deal price correction",
+      "label_key": "deal price correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please update the deal in Sitara to reflect the correct price for 03/01?",
+      "message_id": "giron-d/sent/83",
+      "seen_in_message_id": "giron-d/sent/83",
+      "section": "quoted"
+    },
+    {
+      "label": "deal price correction",
+      "label_key": "deal price correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "We are updating the pricing today.",
+      "message_id": "giron-d/sent/81",
+      "seen_in_message_id": "giron-d/sent/81",
+      "section": "own"
+    },
+    {
+      "label": "deal price correction",
+      "label_key": "deal price correction",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you please help me change the rate for the above Sitara # for Jan. 01 production to $9.624065?",
+      "message_id": "giron-d/sent/141",
+      "seen_in_message_id": "giron-d/sent/141",
+      "section": "own"
+    },
+    {
+      "label": "imbalance list compilation",
+      "label_key": "imbalance list compilation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please verify, add or update the information based on your desk's activities.",
+      "message_id": "farmer-d/logistics/217",
+      "seen_in_message_id": "farmer-d/logistics/217",
+      "section": "own"
+    },
+    {
+      "label": "imbalance list compilation",
+      "label_key": "imbalance list compilation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please email me a list of any meters/contracts that you are aware of.",
+      "message_id": "farmer-d/logistics/218",
+      "seen_in_message_id": "farmer-d/logistics/218",
+      "section": "own"
+    },
+    {
+      "label": "nomination and balancing confirmation",
+      "label_key": "nomination and balancing confirmation",
+      "signal": "instance",
+      "note": "",
+      "quote": "This has been nominated, tracked and balanced",
+      "message_id": "farmer-d/logistics/205",
+      "seen_in_message_id": "farmer-d/logistics/205",
+      "section": "own"
+    },
+    {
+      "label": "deal rebook request",
+      "label_key": "deal rebook request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please have the following deals rebooked from ENA to ECC.",
+      "message_id": "giron-d/sent/127",
+      "seen_in_message_id": "giron-d/sent/127",
+      "section": "quoted"
+    },
+    {
+      "label": "deal rebook request",
+      "label_key": "deal rebook request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you please have this deal rebooked as indicated by credit.",
+      "message_id": "giron-d/sent/124",
+      "seen_in_message_id": "giron-d/sent/124",
+      "section": "quoted"
+    },
+    {
+      "label": "deal book flip request",
+      "label_key": "deal book flip request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "These were the only books that I found deals to be flipped.",
+      "message_id": "giron-d/sent/114",
+      "seen_in_message_id": "giron-d/sent/114",
+      "section": "quoted"
+    },
+    {
+      "label": "deal book flip request",
+      "label_key": "deal book flip request",
+      "signal": "instance",
+      "note": "",
+      "quote": "I just came across one more deal that needs to be flipped.",
+      "message_id": "giron-d/sent/110",
+      "seen_in_message_id": "giron-d/sent/110",
+      "section": "own"
+    },
+    {
+      "label": "deal book flip request",
+      "label_key": "deal book flip request",
+      "signal": "stall",
+      "note": "",
+      "quote": "I'm missing at least 10 deals from the April 2001 Nymex invoice, and I want to",
+      "message_id": "giron-d/sent/108",
+      "seen_in_message_id": "giron-d/sent/108",
+      "section": "quoted"
+    },
+    {
+      "label": "mtm value request",
+      "label_key": "mtm value request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Two more counterparties need MTM values for Dec. 29, 2000.",
+      "message_id": "giron-d/sent/137",
+      "seen_in_message_id": "giron-d/sent/137",
+      "section": "quoted"
+    },
+    {
+      "label": "data request follow up",
+      "label_key": "data request follow up",
+      "signal": "stall",
+      "note": "",
+      "quote": "Could you please let me know the status on this information as soon as possible?",
+      "message_id": "giron-d/sent/120",
+      "seen_in_message_id": "giron-d/sent/120",
+      "section": "quoted"
+    },
+    {
+      "label": "data request follow up",
+      "label_key": "data request follow up",
+      "signal": "handoff",
+      "note": "",
+      "quote": "I have a person in my group getting the information together.",
+      "message_id": "giron-d/sent/118",
+      "seen_in_message_id": "giron-d/sent/118",
+      "section": "own"
+    },
+    {
+      "label": "data request follow up",
+      "label_key": "data request follow up",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please forward the requested information as soon as possible as it needed to complete our 1st quarter testing for Earnings Release.",
+      "message_id": "giron-d/sent/90",
+      "seen_in_message_id": "giron-d/sent/90",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please forward to me your region's access criteria no later than 11:00 am,",
+      "message_id": "giron-d/sent/63",
+      "seen_in_message_id": "giron-d/sent/63",
+      "section": "quoted"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please add Eric Moon to the list of users for the Canadian Logic On/Off script.",
+      "message_id": "giron-d/sent/140",
+      "seen_in_message_id": "giron-d/sent/140",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "One thing that would help me out the most is when new people start in the group, we have all of their applications and passwords ready to go.",
+      "message_id": "giron-d/sent/92",
+      "seen_in_message_id": "giron-d/sent/92",
+      "section": "own"
+    },
+    {
+      "label": "system access request",
+      "label_key": "system access request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Oasis will be doing away with the temporary passwords for their on-line nom & confirm system effective 4/1/01",
+      "message_id": "farmer-d/logistics/202",
+      "seen_in_message_id": "farmer-d/logistics/202",
+      "section": "own"
+    },
+    {
+      "label": "system access error",
+      "label_key": "system access error",
+      "signal": "stall",
+      "note": "",
+      "quote": "I get an error when I launch the program in Access.",
+      "message_id": "giron-d/sent/74",
+      "seen_in_message_id": "giron-d/sent/74",
+      "section": "own"
+    },
+    {
+      "label": "system access error",
+      "label_key": "system access error",
+      "signal": "stall",
+      "note": "",
+      "quote": "I get an error when I try to approve this.",
+      "message_id": "giron-d/sent/135",
+      "seen_in_message_id": "giron-d/sent/135",
+      "section": "own"
+    },
+    {
+      "label": "invoice price discrepancy",
+      "label_key": "invoice price discrepancy",
+      "signal": "stall",
+      "note": "",
+      "quote": "Daren, Conoco invoiced HPL at $5.87 for 03/23 at PGEV/Waha and deal ticket 685350 shows $4.87.",
+      "message_id": "farmer-d/logistics/181",
+      "seen_in_message_id": "farmer-d/logistics/181",
+      "section": "own"
+    },
+    {
+      "label": "invoice price discrepancy",
+      "label_key": "invoice price discrepancy",
+      "signal": "instance",
+      "note": "",
+      "quote": "Could you verify the pricing on TXU Gas Distribution deal #589007 for the following days?",
+      "message_id": "farmer-d/logistics/174",
+      "seen_in_message_id": "farmer-d/logistics/174",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception fix",
+      "label_key": "allocation exception fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "The above deal has a zero volume in it, creating an allocation exception at that point.",
+      "message_id": "farmer-d/logistics/182",
+      "seen_in_message_id": "farmer-d/logistics/182",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception fix",
+      "label_key": "allocation exception fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "I understand that there were no tickets entered into Sitara to cover that flow, so I have captured the transaction in Sitara utilizing the following tickets:",
+      "message_id": "farmer-d/logistics/183",
+      "seen_in_message_id": "farmer-d/logistics/183",
+      "section": "own"
+    },
+    {
+      "label": "allocation exception fix",
+      "label_key": "allocation exception fix",
+      "signal": "rework",
+      "note": "",
+      "quote": "I added meter 987195 to the above deal for August 1999 to clean up a strangers gas issue for Clem.",
+      "message_id": "farmer-d/logistics/188",
+      "seen_in_message_id": "farmer-d/logistics/188",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please check your deal tickets as any volumes for April will need to be repathed, nom'd, etc.",
+      "message_id": "farmer-d/logistics/189",
+      "seen_in_message_id": "farmer-d/logistics/189",
+      "section": "own"
+    },
+    {
+      "label": "deal ticket correction",
+      "label_key": "deal ticket correction",
+      "signal": "rework",
+      "note": "",
+      "quote": "Please update the ticket to reflect that HPL is receiving these volumes from ENA - IM Central.",
+      "message_id": "farmer-d/logistics/190",
+      "seen_in_message_id": "farmer-d/logistics/190",
+      "section": "own"
+    },
+    {
+      "label": "gas control on-call request",
+      "label_key": "gas control on-call request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Notified by gas control that the Freeport delivery to Dow was increased to 10.0.",
+      "message_id": "farmer-d/logistics/180",
+      "seen_in_message_id": "farmer-d/logistics/180",
+      "section": "own"
+    },
+    {
+      "label": "monthly nomination volume listing",
+      "label_key": "monthly nomination volume listing",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is what I show so far for April baseload/term Katy flexible purchase gas:",
+      "message_id": "farmer-d/logistics/201",
+      "seen_in_message_id": "farmer-d/logistics/201",
+      "section": "own"
+    },
+    {
+      "label": "netted deal billing note",
+      "label_key": "netted deal billing note",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please make a note that we did a deal with Kinder Morgan that nets out and should not be billed or paid.",
+      "message_id": "farmer-d/logistics/214",
+      "seen_in_message_id": "farmer-d/logistics/214",
+      "section": "own"
+    },
+    {
+      "label": "monthly termination report distribution",
+      "label_key": "monthly termination report distribution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached is the April 2001 Assignment, Termination & Expiration Report for Houston Pipe Line's contracts.",
+      "message_id": "farmer-d/logistics/211",
+      "seen_in_message_id": "farmer-d/logistics/211",
+      "section": "own"
+    },
+    {
+      "label": "estimated actuals reporting",
+      "label_key": "estimated actuals reporting",
+      "signal": "handoff",
+      "note": "",
+      "quote": "As soon as we get a e-mail from Duke I will send it to you.",
+      "message_id": "farmer-d/logistics/193",
+      "seen_in_message_id": "farmer-d/logistics/193",
+      "section": "own"
+    },
+    {
+      "label": "curve validation review",
+      "label_key": "curve validation review",
+      "signal": "instance",
+      "note": "",
+      "quote": "If you could, please identify the factors that are driving their drastic changes in shape and seasonality as compared to the prior month.",
+      "message_id": "giron-d/sent/133",
+      "seen_in_message_id": "giron-d/sent/133",
+      "section": "quoted"
+    },
+    {
+      "label": "curve validation review",
+      "label_key": "curve validation review",
+      "signal": "stall",
+      "note": "",
+      "quote": "Can you or anyone in your group follow up on the curves below?",
+      "message_id": "giron-d/sent/132",
+      "seen_in_message_id": "giron-d/sent/132",
+      "section": "own"
+    }
+  ],
+  "rejected": [],
+  "total": 42,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "67449e8efedefc2930745605b2a8a6b5b52b52e3448dad266b36c058ebac4811",
+  "attempts": 1
+}

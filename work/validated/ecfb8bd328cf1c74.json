@@ -1,0 +1,273 @@
+{
+  "batch_id": "ecfb8bd328cf1c74",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "volume discrepancy reconciliation",
+      "label_key": "volume discrepancy reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Hi Michelle - here are the months that there are scheduling discrepencies from January 1998 forward and the scheduled volume that I have.",
+      "message_id": "lokay-m/sent_items/89",
+      "seen_in_message_id": "lokay-m/sent_items/89",
+      "section": "quoted"
+    },
+    {
+      "label": "volume discrepancy reconciliation",
+      "label_key": "volume discrepancy reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00.",
+      "message_id": "lokay-m/sent_items/89",
+      "seen_in_message_id": "lokay-m/sent_items/89",
+      "section": "own"
+    },
+    {
+      "label": "volume discrepancy reconciliation",
+      "label_key": "volume discrepancy reconciliation",
+      "signal": "rework",
+      "note": "",
+      "quote": "Could you re-check your scheduled volumes?",
+      "message_id": "lokay-m/sent_items/101",
+      "seen_in_message_id": "lokay-m/sent_items/101",
+      "section": "quoted"
+    },
+    {
+      "label": "volume discrepancy reconciliation",
+      "label_key": "volume discrepancy reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "yes, please send statements to support the volume difference for 07/01 and 03/00.",
+      "message_id": "lokay-m/sent_items/101",
+      "seen_in_message_id": "lokay-m/sent_items/101",
+      "section": "own"
+    },
+    {
+      "label": "volume discrepancy reconciliation",
+      "label_key": "volume discrepancy reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:",
+      "message_id": "lokay-m/sent_items/123",
+      "seen_in_message_id": "lokay-m/sent_items/123",
+      "section": "quoted"
+    },
+    {
+      "label": "time report submission",
+      "label_key": "time report submission",
+      "signal": "instance",
+      "note": "",
+      "quote": "Don't forget to submit your time reports by Thursday morning.",
+      "message_id": "lokay-m/sent_items/92",
+      "seen_in_message_id": "lokay-m/sent_items/92",
+      "section": "quoted"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 972 MMBtu/d (89%), with San Juan lateral throughput at 851 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/97",
+      "seen_in_message_id": "lokay-m/sent_items/97",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 1015 MMBtu/d (93%), with San Juan lateral throughput at 873 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/110",
+      "seen_in_message_id": "lokay-m/sent_items/110",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 815 MMBtu/d (75%), with San Juan lateral throughput at 879 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/117",
+      "seen_in_message_id": "lokay-m/sent_items/117",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 874 MMBtu/d (80%), with San Juan lateral throughput at 862 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/131",
+      "seen_in_message_id": "lokay-m/sent_items/131",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 989 MMBtu/d (91%), with San Juan lateral throughput at 877 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/146",
+      "seen_in_message_id": "lokay-m/sent_items/146",
+      "section": "own"
+    },
+    {
+      "label": "weekly california capacity report",
+      "label_key": "weekly california capacity report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 884 MMBtu/d (81%), with San Juan lateral throughput at 773 MMBtu/d.",
+      "message_id": "lokay-m/inbox/32",
+      "seen_in_message_id": "lokay-m/inbox/32",
+      "section": "own"
+    },
+    {
+      "label": "contract amendment routing",
+      "label_key": "contract amendment routing",
+      "signal": "instance",
+      "note": "",
+      "quote": "Amendment # 5 to CR 26741 for PPL EnergyPlus has been signed and returned.",
+      "message_id": "lokay-m/sent_items/105",
+      "seen_in_message_id": "lokay-m/sent_items/105",
+      "section": "quoted"
+    },
+    {
+      "label": "surcharge billing setup",
+      "label_key": "surcharge billing setup",
+      "signal": "stall",
+      "note": "",
+      "quote": "We still need to bill Conoco the TCR II Surcharges on 20,000 MMBtu per day.",
+      "message_id": "lokay-m/sent_items/126",
+      "seen_in_message_id": "lokay-m/sent_items/126",
+      "section": "quoted"
+    },
+    {
+      "label": "daily bullets report",
+      "label_key": "daily bullets report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please send me your bullets ASAP this morning.",
+      "message_id": "lokay-m/sent_items/132",
+      "seen_in_message_id": "lokay-m/sent_items/132",
+      "section": "quoted"
+    },
+    {
+      "label": "oba imbalance reconciliation",
+      "label_key": "oba imbalance reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Finalized OBA reconciliations with Mojave Pipeline.",
+      "message_id": "lokay-m/sent_items/160",
+      "seen_in_message_id": "lokay-m/sent_items/160",
+      "section": "quoted"
+    },
+    {
+      "label": "imbalance summary report",
+      "label_key": "imbalance summary report",
+      "signal": "instance",
+      "note": "",
+      "quote": "line pack has increased by approximately 253,000 mmbtus during March as a result of oba activity",
+      "message_id": "lokay-m/inbox/30",
+      "seen_in_message_id": "lokay-m/inbox/30",
+      "section": "own"
+    },
+    {
+      "label": "system training scheduling",
+      "label_key": "system training scheduling",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you coordinate with your team & identify a list of TW Marketer's who would like to have CAS training?",
+      "message_id": "lokay-m/sent_items/153",
+      "seen_in_message_id": "lokay-m/sent_items/153",
+      "section": "quoted"
+    },
+    {
+      "label": "price index request",
+      "label_key": "price index request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Would you please e-mail me the Mojave indexes for Nov, Dec, Jan, and Feb",
+      "message_id": "lokay-m/sent_items/125",
+      "seen_in_message_id": "lokay-m/sent_items/125",
+      "section": "quoted"
+    },
+    {
+      "label": "contract name change request",
+      "label_key": "contract name change request",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Contract Administration needs you to email them officially requesting a name change.",
+      "message_id": "lokay-m/sent_items/150",
+      "seen_in_message_id": "lokay-m/sent_items/150",
+      "section": "own"
+    },
+    {
+      "label": "contract name change request",
+      "label_key": "contract name change request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Burlington has agreed to execute this outstanding OBA if the name on the contract is changed.",
+      "message_id": "lokay-m/sent_items/149",
+      "seen_in_message_id": "lokay-m/sent_items/149",
+      "section": "own"
+    },
+    {
+      "label": "on-call schedule distribution",
+      "label_key": "on-call schedule distribution",
+      "signal": "instance",
+      "note": "",
+      "quote": "Shelley, here is the current weekend on-call schedule for the TW marketers.",
+      "message_id": "lokay-m/sent_items/161",
+      "seen_in_message_id": "lokay-m/sent_items/161",
+      "section": "own"
+    },
+    {
+      "label": "meter volume recap",
+      "label_key": "meter volume recap",
+      "signal": "stall",
+      "note": "",
+      "quote": "Volumes tie to the scheduled quantity except for the 14th, which I am still working through with the operator.",
+      "message_id": "williams-w3/inbox/142",
+      "seen_in_message_id": "williams-w3/inbox/142",
+      "section": "own"
+    },
+    {
+      "label": "capacity posting delay",
+      "label_key": "capacity posting delay",
+      "signal": "stall",
+      "note": "",
+      "quote": "The posting went up late again and we had two shippers call about it before it was live.",
+      "message_id": "lokay-m/inbox/74",
+      "seen_in_message_id": "lokay-m/inbox/74",
+      "section": "own"
+    },
+    {
+      "label": "contract clause review",
+      "label_key": "contract clause review",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Here is how I currently have paragraph 6 (tolerance level) in the OBA.",
+      "message_id": "lokay-m/sent_items/128",
+      "seen_in_message_id": "lokay-m/sent_items/128",
+      "section": "own"
+    },
+    {
+      "label": "contract volume change request",
+      "label_key": "contract volume change request",
+      "signal": "instance",
+      "note": "",
+      "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated 3/13/02 on the subject contract be changed from 2,500 Dth to 2,200 Dth.",
+      "message_id": "lokay-m/sent_items/154",
+      "seen_in_message_id": "lokay-m/sent_items/154",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 26,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "1870f5746cac5d07b77aa02f58f12cbce53309df4d316e1cbee806bc8dc7335f",
+  "attempts": 1
+}

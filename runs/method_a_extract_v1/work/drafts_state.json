@@ -1,0 +1,46 @@
+{
+  "west-power-real-time-scheduling": {
+    "input_sha": "693a7ef595462b6a5745bfd2bd18fdf6d9c97d4ca7587643161310f2c87a2d14",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "8899db4896f0250e25c59781fac39eb91a892aa95cd3df8648fa206cb686a600",
+    "stale_sha": "66d755783f040e011dd1f857092c54b93475884e4d5ac83b39ddcb77347c504d",
+    "artifact_type": "sop"
+  },
+  "deal-ticket-setup-and-extension": {
+    "input_sha": "5df21d805edc8884334a343c82c93786ae520ec2d78b0edc6f6048bee4596d7b",
+    "attempts": 2,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "8ce3437a1b41487c8236fe312c88c7b38f32c81b1782969e0ae9c17806be1f84",
+    "artifact_type": "checklist"
+  },
+  "deal-and-price-corrections": {
+    "input_sha": "91d4ae49b649b78cfc9d8ff70a8fec0c60029779fd3b28b07361ad9a37d1a165",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "3839aece6a09c93fc4d5d45f7232ea74888278a54aa173729a2f961ef6775e8f",
+    "stale_sha": "d53d6522c6884c8fa8031779864a9749bb84a4b21e137c49750f8ecd2542e15f",
+    "artifact_type": "email_template"
+  },
+  "nominations-management": {
+    "input_sha": "9909ebbd3553180c3944d31255d2aac68554fc1639b89349903ca4c41cbb2179",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "10dc3fecc39415ee67738c74daa715214b3c32c2f6daa9271d89a096534e2a05",
+    "stale_sha": "ff3ef7d72c5b96025c30dba0c473d6e671161a8d06c08e0e3ee7b1a7e003c8b6",
+    "artifact_type": "template"
+  },
+  "pnl-position-and-origination-reporting": {
+    "input_sha": "8b5fb3510d2ee3216f705b19e74f2cdd766e93eb5476dd97fc51e87cb0c97ea3",
+    "attempts": 1,
+    "ok": true,
+    "errors": [],
+    "checked_sha": "5c0d5524cfa3809c53201e55ac61e6cc83102c60f6140438e820c9b2956182b6",
+    "stale_sha": "60d8dce1fb958a704e0da668dc252def16f8b7f482a54f3ca172882445a64e52",
+    "artifact_type": "checklist"
+  }
+}

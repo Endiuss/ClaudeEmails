@@ -1,0 +1,1414 @@
+=== MESSAGE id=giron-d/sent/61
+Date: 2001-04-18T02:44:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report -4/18/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/18/2001 
+09:43 AM ---------------------------
+From: Russell Diamond/ENRON@enronXgate on 04/18/2001 09:34 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron, Veronica Espinoza/ENRON@enronXgate, Darren 
+Vanek/ENRON@enronXgate
+cc:  
+Subject: Credit Report -4/18/01
+
+
+
+Counterparty    TAGG#    
+Action                                                
+AEP Energy Services Ltd  v38781.1,v38820.1, v38836.1 Rebook to AEP Energy 
+Services, Inc
+ "    v38853.1, v39705.1   "
+Angus Energy, Inc.   v3
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/60
+Date: 2001-04-18T06:09:00-07:00 | From: darron.giron@enron.com | To: greg.couch@enron.com
+Subject: RE: Revival of the Risk brown bag sessions
+--- own text ---
+Greg,
+
+Transport Deals/Transport Model
+OA
+Relationships between systems (Tagg, Sitara, Portcalc, MetaCalc, Curveview, 
+Excel, Access, Pub Posting, TDS)
+
+These are mostly basic.
+
+DG
+
+
+
+
+Greg Couch
+04/17/2001 01:16 PM
+To: Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Errol McLaughlin/Corp/Enron@ENRON, David 
+Baumbach/HOU/ECT@ECT, John Valdes/HOU/ECT@ECT, Martha Stevens/HOU/ECT@ECT, 
+Russ Severson/HOU/ECT@ECT
+cc:  
+Subject: RE: Revival of the Risk brown bag sessions
+
+Just a reminder to each of you that I requested this info by tomorrow.  I've 
+received only one response so far.
+
+Let me know if you have questions.
+
+Greg
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Greg Couch/HOU/ECT on 04/17/2001 01:13 PM 
+---------------------------
+
+
+Greg Couch
+04/10/2001 05:36 PM
+To: Kam Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Darron C 
+Giron/HOU/ECT@ECT, Errol McLaughlin/Corp/Enron@ENRON, David 
+Baumbach/HOU/ECT@ECT, John Valdes/HOU/ECT@ECT, Martha Stevens/HOU/ECT@ECT, 
+Russ Severson/HOU/ECT@ECT
+cc: Irena D Hogan/HOU/ECT@ECT, Jeffrey C Gossett/HOU/ECT@ECT 
+Subject: Revival of the Risk brown bag sessions
+
+I have decided to revive the risk brown bag training sessions.
+
+I need, from each of you, a list of the topics you would like to see 
+covered.  I would like to see topics ranging from the most basic, up - 
+whatever you feel is necessary for your group.  Please provide these to me no 
+later than 04/18.  Feel free to offer anything.  Think about the concepts in 
+the training modules while you are compiling your lists.
+
+Once I have the topics, I will work with you to arrange a logical order to 
+cover them in.  After that  Irena and I will set up a calendar, with 
+approximately one session per month.  I am targeting mid-May for the first 
+session.
+
+The format of each session is up to the presenter, but a couple of 
+suggestions are: a short presentation followed by Q&A, or an open forum.  
+Each session will be led by one of you, a suitable substitute, Jeff, or I, 
+depending on the topic.  I will schedule, with your input and cooperation, 
+who will present each topic.
+
+I am also sending this note to John and Ru
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/173
+Date: 2001-04-18T13:10:35-07:00 | From: michael.olsen@enron.com | To: UNKNOWN
+Subject: deal 709296 Astra
+--- own text ---
+Daren,
+
+Not to be picky, but this deal is in for 5322 and I confirmed 5323, do you mind if I up it one giant decatherm.  I need to so I can path in balance and prevent  errors on our reports.
+
+Thanks.
+=== MESSAGE id=giron-d/sent/59
+Date: 2001-04-19T03:24:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/19/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/19/2001 
+10:23 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/19/2001 10:05 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/19/01
+=== MESSAGE id=farmer-d/logistics/172
+Date: 2001-04-19T05:26:09-07:00 | From: cheryl.dudley@enron.com | To: shawna.flynn@enron.com, michael.morris@enron.com, james.mckay@enron.com, j..farmer@enron.com, edward.terry@enron.com (+2 more)
+Subject: Re: Shut-in of Meter 989842
+--- own text ---
+I need help on this one.  I spoke to Gary shortly after he sent this e-mail the other day.  I wasn't sure what to say in the letter regarding how long they would be shut in -- Is there some repair that needs to be done to remedy the situation?  Are we ever going to take the gas again?  Should I tell them that it will remain shut in until the gas meets our specs?
+
+At Gary's suggestion, I called Mike Morris & left a message, but haven't heard back from him.  Therefore, I am sending this e-mail to see if anyone else can give me some advise on the contents of the notification letter that I need to send out.
+
+Thanks in advance for any help that you can give me.
+
+
+
+   
+	Enron North America Corp.  From:  Gary A Hanks                           04/16/2001 03:51 PM	
+		
+
+
+To:	Cheryl Dudley/HOU/ECT@ECT, Shawna Flynn/HOU/ECT@ECT, Michael W Morris/HOU/ECT@ECT
+cc:	James McKay/HOU/ECT@ECT, Daren J Farmer/Enron@EnronXGate, Edward Terry/HOU/ECT@ECT, Earl Tisdale/HOU/ECT@ECT 
+Subject:	Shut-in of Meter 989842
+
+Meter 0989842 Tri-C Resources Gov. Daniel was shut in at approximately 12:00 PM on Friday April 13.  The producer was shut in due to high hydrocarbon dew point.
+
+If you have any questions please call me at 3.6449.
+
+Thanks
+Gary Hanks
+=== MESSAGE id=farmer-d/logistics/171
+Date: 2001-04-19T10:57:47-07:00 | From: shawna.flynn@enron.com | To: cheryl.dudley@enron.com, j..farmer@enron.com, earl.tisdale@enron.com, edward.terry@enron.com, gary.hanks@enron.com (+2 more)
+Subject: Re: Shut-in of Meter 989842
+--- own text ---
+I have a letter I can send on this one Cheryl. Mike please forward GPK to me.
+
+
+
+
+	Cheryl Dudley 04/19/2001 07:26 AM 	  To: Shawna Flynn/HOU/ECT@ECT, Michael W Morris/HOU/ECT@ECT, James McKay/HOU/ECT@ECT, Daren J Farmer/Enron@EnronXGate, Edward Terry/HOU/ECT@ECT, Earl Tisdale/HOU/ECT@ECT  cc: Gary A Hanks/HOU/ECT@ECT  Subject: Re: Shut-in of Meter 989842 	
+
+
+I need help on this one.  I spoke to Gary shortly after he sent this e-mail the other day.  I wasn't sure what to say in the letter regarding how long they would be shut in -- Is there some repair that needs to be done to remedy the situation?  Are we ever going to take the gas again?  Should I tell them that it will remain shut in until the gas meets our specs?
+
+At Gary's suggestion, I called Mike Morris & left a message, but haven't heard back from him.  Therefore, I am sending this e-mail to see if anyone else can give me some advise on the contents of the notification letter that I need to send out.
+
+Thanks in advance for any help that you can give me.
+
+
+
+   
+
+	Enron North America Corp.  From:  Gary A Hanks                           04/16/2001 03:51 PM	
+		
+
+
+To:	Cheryl Dudley/HOU/ECT@ECT, Shawna Flynn/HOU/ECT@ECT, Michael W Morris/HOU/ECT@ECT
+cc:	James McKay/HOU/ECT@ECT, Daren J Farmer/Enron@EnronXGate, Edward Terry/HOU/ECT@ECT, Earl Tisdale/HOU/ECT@ECT 
+Subject:	Shut-in of Meter 989842
+
+Meter 0989842 Tri-C Resources Gov. Daniel was shut in at approximately 12:00 PM on Friday April 13.  The producer was shut in due to high hydrocarbon dew point.
+
+If you have any questions please call me at 3.6449.
+
+Thanks
+Gary Hanks
+
+
+
+
+
+
+<Embedded StdOleLink>
+=== MESSAGE id=giron-d/sent/58
+Date: 2001-04-19T07:11:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: OA
+--- own text ---
+Jeff,
+I think Risk can do two things to improve the process:  have more of us 
+involved in the process so they actually see the implications of booking 
+deals incorrectly and actively following up on recurring problems.  This last 
+one I am particularly bad about.  I will see a variance that is rather small 
+and just take it without looking into the underlying cause more carefully.  I 
+think the OA group in general should take a more active approach in 
+preventing problems rather than just identifying them.  But I know that is 
+easier said than done.
+DG
+=== MESSAGE id=giron-d/sent/57
+Date: 2001-04-19T07:30:00-07:00 | From: darron.giron@enron.com | To: scott.dozier@enron.com
+Subject: Re: Cook Deal #663029
+--- own text ---
+Done
+
+DG
+
+
+   
+	
+	
+	From:  Scott Dozier @ ENRON                           04/19/2001 09:56 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: Cook Deal #663029
+
+Darron,
+
+Per the attached note and Matt's response, please change and/or review a 
+change of price for the Mar 15 item from $0.00000 to $7.20000 and advise when 
+complete.
+
+Thank you,
+Scott Dozier
+5-7213
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Scott Dozier/NA/Enron on 04/19/2001 09:44 
+AM ---------------------------
+
+
+Matthew Lenhart@ECT
+04/19/2001 09:41 AM
+To: Scott Dozier/NA/Enron@ENRON
+cc:  
+
+Subject: Re: Cook Deal #663029  
+
+should be 7.20.
+=== MESSAGE id=farmer-d/logistics/170
+Date: 2001-04-19T12:30:51-07:00 | From: mary.poorman@enron.com | To: sean.maki@enron.com
+Subject: Re: FW: King Ranch Balancing.xls
+--- own text ---
+In looking at  the MTD prod. vs. nom numbers, we have consistently been under nominated by about 2,000/day at Three Rivers and 2,000/day at the Saxet well.  We are making our imbalance worse, cumulative.  We need to update our forward position and our nomination by 4,000/day to stay in balance to entitlements.
+
+Mary
+=== MESSAGE id=giron-d/sent/56
+Date: 2001-04-20T01:56:00-07:00 | From: darron.giron@enron.com | To: darnellmo@aol.com
+Subject: Re: MOM
+--- own text ---
+Mom,
+Are you leaving on Saturday or Sunday?  I thought yesterday you said 
+Saturday.  I feel much older today.
+DG
+--- quoted/forwarded text (earlier messages) ---
+Darnellmo@aol.com on 04/16/2001 07:29:01 AM
+To: cgiron@mindspring.com, yhaynes@mindspring.com, Darron.C.Giron@enron.com, 
+KRISTI.GIRON@cfisd.net
+cc:  
+Subject: MOM
+
+
+It was nice to hear from both of you on Easter Sunday. ?I spent most of the  
+afternoon working in the back yard hauling dirt and transplanting stuff. ?I  
+went to a wedding earlier in the day near the Med Center. 
+
+Before things get too hectic I wanted to let you know that I will be in  
+Washington DC from Sunday, April 29-Friday, May 4. ?Larry has all the  
+details...flight, hotel, etc. ?So, Krtisti, I cannot keep the kids on May 1. 
+
+Hope you have a good week. ?MOM
+=== MESSAGE id=giron-d/sent/53
+Date: 2001-04-20T05:46:00-07:00 | From: darron.giron@enron.com | To: ryan.o'rourke@enron.com
+Subject: Credit Report--4/20/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/20/2001 
+12:46 PM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/20/2001 10:13 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/20/01
+=== MESSAGE id=farmer-d/logistics/167
+Date: 2001-04-20T14:15:31-07:00 | From: brandee.jackson@enron.com | To: j..farmer@enron.com
+Subject: FW: On Call
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Jackson, Brandee  
+Sent:	Friday, April 20, 2001 3:11 PM
+To:	Heal, Kevin; McIsaac, Lisa; Hedstrom, Peggy; Spencer, Candace; Espey, Darren; Gilmore, Tammy; McOmber, Teresa; Adams, Jacqueline; Evans, Ted; Acton, Tom; Villarreal, Jesse; Franklin, Cynthia; Loving, Scott; Casas, Joe; Collins, Joann; Ordway, Chris; Allwein, Robert; Dinari, Sabra; Sanchez, Christina; Loocke, Kelly; Halstead, Lia; Pendergrass, Cora; Carter, Tamara
+Cc:	Lamadrid, Victor; Sullivan, Patti; Kinsey, Lisa; Choate, Heather; Saldana, Alex; Superty, Robert
+Subject:	On Call
+=== MESSAGE id=farmer-d/logistics/26
+Date: 2001-11-02T12:46:22-08:00 | From: brandee.jackson@enron.com | To: kirk.lenart@enron.com, l..schrab@enron.com, bonnie.chang@enron.com, tammy.gilmore@enron.com, kevin.brady@enron.com (+23 more)
+Subject: ON CALL
+--- own text ---
+Brandee Jackson
+713-345-4013
+
+ ------------------------------------------------------------------------------------------------------
+ 
+W E E K E N D   S Y S T E M S   A V A I L A B I L I T Y
+
+F O R
+
+November 2, 2001 5:00pm through November 5, 2001 12:00am
+------------------------------------------------------------------------------------------------------
+		    		    		    				       		    				   		    			
+SCHEDULED SYSTEM OUTAGES: 
+
+ARDMORE DATA CENTER - FACILITY OPERATIONS: No Scheduled Outages.
+
+AZURIX: No Scheduled Outages.
+
+EB34 DATA CENTER - FACILITY OPERATIONS: No Scheduled Outages.
+
+EDI: 
+Impact:  CORP
+Time:  Fri 11/2/2001 at  12:00:00 PM CT thru Sun 11/4/2001 at  4:00:00 AM CT
+	Fri 11/2/2001 at  10:00:00 AM PT thru Sun 11/4/2001 at  2:00:00 AM PT
+	Fri 11/2/2001 at  6:00:00 PM London thru Sun 11/4/2001 at  10:00:00 AM London
+Outage:  EDI_QA Oracle database upgrade
+Environments Impacted:  Corp
+Purpose: To comply with corporate standardization
+Backout: Restore the database to its original state
+Contact(s): 	Maria Santiago  713-345-7354  
+		John Kratzer  713-345-7672  
+		Karen O'Grady  713-345-7149  
+ 
+EES: 
+Impact:  EES
+Time:  Thu 11/1/2001 at  6:00:00 PM CT thru Sun 11/4/2001 at  12:00:00 AM CT
+	Thu 11/1/2001 at  4:00:00 PM PT thru Sat 11/3/2001 at  10:00:00 PM PT
+	Fri 11/2/2001 at  12:00:00 AM London thru Sun 11/4/2001 at  6:00:00 AM London
+Outage:  Migrate EESHOU-FS1to SAN
+Environments Impacted:  EES
+Purpose: New Cluster server is on SAN and SAN backups
+This will provide better performance, server redundancy, and backups should complete without problems.
+Backout: Take new server offline,
+Bring up old servers
+change users profiles back to original settings.
+Contact(s): 	Roderic H Gerlach    713-345-3077
+ 
+ENRON CENTER SOUTH DATA CENTER - FACILITY OPERATIONS: No Scheduled Outages
+
+ENRON NORTH AMERICAN LANS: 
+Impact:  Ardmore
+Time:  Sat 11/3/2001 at  10:00:00 PM CT thru Sun 11/4/2001 at  2:00:00 AM CT
+	Sat 11/3/2001 at    8:00:00 PM PT thru Sun 11/4/2001 at 12:00:00 AM PT
+	Sun 11/4/2001 at  4:00:00 AM London thru Sun 11/4/2001 at  8:00:00 AM London
+Outage:  Add redundant connections between ARD-COR-CCX1/2 and ENA-CX1/2-ARD 
+Environments Impacted:  All
+Purpose: Increased bandwidth / resiliency available on the MAN
+Backout: Put original equipment/configs back in place
+Contact(s): 	Dennis McGough   713-345-3143 
+
+Impact:  EBS
+Time:  Sat 11/3/2001 at    1:00:00 PM CT thru Sat 11/3/2001 at  4:00:00 PM CT
+	Sat 11/3/2001 at  11:00:00 AM PT thru Sat 11/3/2001 at  2:00:00 PM PT
+	Sat 11/3/2001 at  7:00:00 PM London thru Sat 11/3/2001 at  10:00:00 PM London
+Outage:  Relocate EBS Portland servers and switch pdx-3wtcpl-swx1
+Environments Impacted:  EBS
+Purpose: Existing equipment rack removed in order to install new phone system.
+Backout: None.  Space must be vacated.
+Contact(s): 	Chris Shirkoff  503-778-0920  8774937918@skytel.com
+		Dave Steiner  503-703-1553  
+
+FIELD SERVICES:  No Scheduled Outages.
+
+INTERNET: No Scheduled Outages.
+
+MESSAGING: 
+Impact:  Corp Notes
+Time:  Fri 11/2/2001 at  9:00:00 PM CT thru Sat 11/3/2001 at    1:00:00 AM CT
+	Fri 11/2/2001 at  7:00:00 PM PT thru Fri 11/2/2001 at  11:00:00 PM PT
+	Sat 11/3/2001 at  3:00:00 AM London thru Sat 11/3/2001 at  7:00:00 AM London
+Outage:  cNotes Server Reboots
+Environments Impacted:  All users on any of the mailservers listed below
+Purpose: Scheduled @ 2 week interval
+Backout: Make sure server comes up.
+Contact(s): 	Trey Rhodes  (713) 345-7792  
+		    		    		    		
+Impact:  EI
+Time:   Fri 11/2/2001 at  9:00:00 PM CT thru Sat 11/3/2001 at    1:00:00 AM CT
+	Fri 11/2/2001 at  7:00:00 PM PT thru Fri 11/2/2001 at  11:00:00 PM PT
+	Sat 11/3/2001 at  3:00:00 AM London thru Sat 11/3/2001 at  7:00:00 AM London
+Outage:  EI Notes Server Maintenance
+Environments Impacted:  EI Local/Domestic/Foreign Sites
+Purpose: Scheduled @ 2 week interval
+Backout: N/A
+Contact(s): 	David Ricafrente    713-646-7741
+		    		    		    		
+Impact:  EES
+Time:  Fri 11/2/2001 at  8:30:00 PM CT thru Fri 11/2/2001 at  11:30:00 PM CT
+	Fri 11/2/2001 at  6:30:00 PM PT thru Fri 11/2/2001 at    9:30:00 PM PT
+	Sat 11/3/2001 at  2:30:00 AM London thru Sat 11/3/2001 at  5:30:00 AM London
+Outage:  EES Notes Server Reboots
+Environments Impacted:  All users on any of the mailservers listed below
+Purpose: Scheduled @ 2 week interval on 1st and the 3rd Friday of each month.
+Backout: 
+Contact(s): 	Dalak Malik    713-345-8219
+ 
+MARKET DATA: No Scheduled Outages.
+
+NT: No Scheduled Outages.
+
+OS/2:  No Scheduled Outages.
+
+OTHER: 
+Impact:  
+Time:  Sat 11/3/2001 at  9:00:00 PM CT thru Sun 11/4/2001 at  12:00:00 AM CT      
+	Sat 11/3/2001 at  7:00:00 PM PT thru Sat 11/3/2001 at  10:00:00 PM PT
+	Sun 11/4/2001 at  3:00:00 AM London thru Sun 11/4/2001 at 6:00:00 AM London
+Outage:  Migrate EBS Common Data to Corp Environment and update DFS
+Environments Impacted:  Any user accessing o: EBS
+Purpose: Will be migrating all common data from o: EBS Houston and o: EBS Portland to Corp servers in Houston and their corresponding EBS servers will be decommissioned. o: ebs shepherd and o: ebs loopcentral will also be migrated and their corresponding EBS servers will be decommissioned.  o: EBS will be removed from DFS and the DFS entries will be re-inputed in order to decommission the EBS DFS server.  This needs to be done as part of the decommissioning of the EBS environment.
+Backout: Leave EBS data servers and DFS servers online and re-input the DFS links.
+Contact(s): 	Mark Wolf    713-345-6389
+		    		    		    				    		    		
+Impact:  HR
+Time:  Sat 11/3/2001 at  8:00:00 AM CT thru Sat 11/3/2001 at  11:00:00 AM CT
+	Sat 11/3/2001 at  6:00:00 AM PT thru Sat 11/3/2001 at    9:00:00 AM PT
+	Sat 11/3/2001 at  2:00:00 PM London thru Sat 11/3/2001 at  5:00:00 PM London
+Outage:  Replace CD-ROM in HR-DB-5
+Environments Impacted:  HR LAN
+Purpose: The CD-ROM drive has failed and needs to be replaced.
+Backout: 
+Contact(s): 	Brandon Bangerter   713-345-4904   
+		Mark Calkin               713-345-7831  
+		Raj Perubhatla         713-345-8016  281-788-9307
+		    				    		    		    		
+Impact:  nahou-rem2
+Time:  Sun 11/4/2001 at    1:00:00 PM CT thru Sun 11/4/2001 at    1:30:00 PM CT
+	Sun 11/4/2001 at  11:00:00 AM PT thru Sun 11/4/2001 at  11:30:00 AM PT
+	Sun 11/4/2001 at  7:00:00 PM London thru Sun 11/4/2001 at  7:30:00 PM London
+Outage:  Upgrade nahou-rem2 server with latest Remedy Patch
+Environments Impacted:  Remedy Reporting Server
+Purpose: Plug a memory leak in the current version patch.
+Backout: Remove the new executable and rename the arserver.old to arserver.exe
+Contact(s): 	James Weaver    713-345-4810
+ 
+SITARA:  No Scheduled Outages.
+
+SUN/OSS SYSTEM: No Scheduled Outages.
+
+TELEPHONY: No Scheduled Outages
+
+TERMINAL SERVER:  No Scheduled Outages.
+
+UNIFY:  No Scheduled Outages.
+
+----------------------------------------------------------------------------------------------------------------------------
+								FOR ASSISTANCE
+
+(713) 853-1411   Enron Resolution Center
+
+
+Specific Help:
+Information Risk Management			(713) 853-5536
+SAP/ISC                                                                               (713) 345-4727
+Unify On-Call 					(713) 284-3757  [Pager]
+Sitara On-Call					(713) 288-0101  [Pager]
+RUS/GOPS/GeoTools/APRS			(713) 639-9726  [Pager]
+OSS/UA4/TARP				(713) 285-3165  [Pager]
+CPR						(713) 284-4175  [Pager]
+EDI Support 					(713) 327-3893  [Pager]
+EES Help Desk					(713)853-9797 OR (888)853-9797
+TDS -Trader Decision Support On-Call                    (713) 327-6032 [Pager]
+=== MESSAGE id=giron-d/sent/52
+Date: 2001-04-23T01:44:00-07:00 | From: darron.giron@enron.com | To: bwallace@tcast.com
+Subject: (none)
+--- own text ---
+Kristi said you called on Saturday.  I was golfing.  What did you think about 
+the draft?  I thought LD was a good college player, but not great.  Everyone 
+seems to think he will be an All-Pro type player before he's done.  As long 
+as he works hard, I think SR would make the best Pro.  But what do I know?
+
+DG
+=== MESSAGE id=giron-d/sent/50
+Date: 2001-04-23T02:10:00-07:00 | From: darron.giron@enron.com | To: ryan.o'rourke@enron.com
+Subject: Credit Report--4/23/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/23/2001 
+09:10 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/23/2001 09:03 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/23/01
+=== MESSAGE id=giron-d/sent/49
+Date: 2001-04-23T04:03:00-07:00 | From: darron.giron@enron.com | To: jennifer.nguyen@enron.com
+Subject: Re: March Curve Validation
+--- own text ---
+Jennifer,
+The market just traded higher in the West in general during the month of 
+March compared to February.  That is why we see the shift in NGI-MALIN and 
+NGI-PGE CG.  As for IF-CIG WIC, it was also the way the market traded.  Other 
+Rocky Mountain points were similar.  Please call if you have any further 
+questions.
+
+DG
+
+
+   
+	
+	
+	From:  Jennifer Nguyen @ ENRON                           04/17/2001 11:44 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc: Jeffrey C Gossett/HOU/ECT@ECT 
+Subject: March Curve Validation
+
+Darron --
+
+Before I send out the memo for March, I have a few questions about 3 curves 
+that were reviewed this month.  Attached are Powerpoint slides containg the 
+10 curves that were validated for March.  The ones I'm asking you to take a 
+look at are:
+
+NGI-MALIN
+NGI-PGE CG
+IF-CIG WIC
+
+The shifts in MALIN and PGE CG are pretty clear.  For CIG WIC, please note 
+how the front years show a price drop compared to prior months, while marks 
+in the mid-years have shifted upward by approximately  $0.10.  Thanks for 
+your help, and please let me know if you have any questions.
+
+
+Jennifer
+=== MESSAGE id=giron-d/sent/48
+Date: 2001-04-23T04:09:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Re: March Curve Validation
+--- own text ---
+Sorry.  I just did.
+
+DG
+=== MESSAGE id=giron-d/sent/47
+Date: 2001-04-23T06:26:00-07:00 | From: darron.giron@enron.com | To: jennifer.nguyen@enron.com
+Subject: Re: March Curve Validation
+--- own text ---
+I asked Keith Holst (trader) again.  His answer was the same.  There were 
+more buyers than sellers in the West during March, hence the price was 
+stronger.  Thanks.
+
+DG
+
+
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: Re: March Curve Validation  
+
+Darron --
+
+Thanks for your response.  We understand that the west traded higher in 
+general during March v. Feb,  as evidenced by the data.  However, we are 
+looking for specific reasons as to why this is so.  For example, if the 
+market was more volatile at these locations, then why?  What particular 
+market conditions sparked large price changes, etc?  Please let me know if 
+you have any questions.
+
+Thanks,
+Jennifer
+
+
+   
+	
+	
+	From:  Darron C Giron @ ECT                           04/23/2001 11:03 AM
+	
+
+To: Jennifer Nguyen/Corp/Enron@ENRON
+cc:  
+
+Subject: Re: March Curve Validation  
+
+Jennifer,
+The market just traded higher in the West in general during the month of 
+March compared to February.  That is why we see the shift in NGI-MALIN and 
+NGI-PGE CG.  As for IF-CIG WIC, it was also the way the market traded.  Other 
+Rocky Mountain points were similar.  Please call if you have any further 
+questions.
+
+DG
+
+
+   
+	
+	
+	From:  Jennifer Nguyen @ ENRON                           04/17/2001 11:44 AM
+	
+
+To: Darron C Giron/HOU/ECT@ECT
+cc: Jeffrey C Gossett/HOU/ECT@ECT 
+Subject: March Curve Validation
+
+Darron --
+
+Before I send out the memo for March, I have a few questions about 3 curves 
+that were reviewed this month.  Attached are Powerpoint slides containg the 
+10 curves that were validated for March.  The ones I'm asking you to take a 
+look at are:
+
+NGI-MALIN
+NGI-PGE CG
+IF-CIG WIC
+
+The shifts in MALIN and PGE CG are pretty clear.  For CIG WIC, please note 
+how the front years show a price drop compared to prior months, while marks 
+in the mid-years have shifted upward by approximately  $0.10.  Thanks for 
+your help, and please let me know if you have any questions.
+
+
+Jennifer
+=== MESSAGE id=giron-d/sent/46
+Date: 2001-04-23T06:57:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Re: Assistants Day
+--- own text ---
+A GC for either $ or for one of those Day Spas.
+
+DG
+=== MESSAGE id=giron-d/sent/45
+Date: 2001-04-23T07:17:00-07:00 | From: darron.giron@enron.com | To: hollyw@email.msn.com, kristi.giron@cfisd.net, bwallace@tcast.com, smmayers@home.com, mark.ebert@broadwing.com (+6 more)
+Subject: Fwd: snake
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/23/2001 
+02:12 PM ---------------------------
+
+
+"Carlos Giron" <Carlos.Giron@psiusa.com> on 04/23/2001 01:48:45 PM
+To: Darron.C.Giron@enron.com, Angela.teerwilliams@gte.net, Glenn@home.com, 
+Ralphmayers@hotmail.com, Yhaynes@mindspring.com, Mike.Kotar@psiusa.com, 
+ronniegiron@yahoo.com
+cc:  
+Subject: Fwd: snake
+
+
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=giron-d/inbox/174
+Date: 2001-04-23T16:48:00-07:00 | From: carlos.giron@psiusa.com | To: darron.c.giron@enron.com, angela.teerwilliams@gte.net, glenn@home.com, ralphmayers@hotmail.com, yhaynes@mindspring.com (+2 more)
+Subject: Fwd: snake
+--- own text ---
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=giron-d/sent/37
+Date: 2001-04-26T08:35:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Fwd: snake
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+03:35 PM ---------------------------
+
+
+"Carlos Giron" <Carlos.Giron@psiusa.com> on 04/23/2001 01:48:45 PM
+To: Darron.C.Giron@enron.com, Angela.teerwilliams@gte.net, Glenn@home.com, 
+Ralphmayers@hotmail.com, Yhaynes@mindspring.com, Mike.Kotar@psiusa.com, 
+ronniegiron@yahoo.com
+cc:  
+Subject: Fwd: snake
+
+
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=giron-d/sent/38
+Date: 2001-04-26T08:35:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Fwd: snake
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+03:34 PM ---------------------------
+
+
+"Carlos Giron" <Carlos.Giron@psiusa.com> on 04/23/2001 01:48:45 PM
+To: Darron.C.Giron@enron.com, Angela.teerwilliams@gte.net, Glenn@home.com, 
+Ralphmayers@hotmail.com, Yhaynes@mindspring.com, Mike.Kotar@psiusa.com, 
+ronniegiron@yahoo.com
+cc:  
+Subject: Fwd: snake
+
+
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=giron-d/sent/36
+Date: 2001-04-26T08:38:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Fwd: snake
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+03:38 PM ---------------------------
+
+
+"Carlos Giron" <Carlos.Giron@psiusa.com> on 04/23/2001 01:48:45 PM
+To: Darron.C.Giron@enron.com, Angela.teerwilliams@gte.net, Glenn@home.com, 
+Ralphmayers@hotmail.com, Yhaynes@mindspring.com, Mike.Kotar@psiusa.com, 
+ronniegiron@yahoo.com
+cc:  
+Subject: Fwd: snake
+
+
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=giron-d/sent/35
+Date: 2001-04-26T08:45:00-07:00 | From: darron.giron@enron.com | To: dawn.kenne@enron.com
+Subject: Fwd: snake
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+03:45 PM ---------------------------
+
+
+"Carlos Giron" <Carlos.Giron@psiusa.com> on 04/23/2001 01:48:45 PM
+To: Darron.C.Giron@enron.com, Angela.teerwilliams@gte.net, Glenn@home.com, 
+Ralphmayers@hotmail.com, Yhaynes@mindspring.com, Mike.Kotar@psiusa.com, 
+ronniegiron@yahoo.com
+cc:  
+Subject: Fwd: snake
+
+
+Content-Transfer-Encoding: binary
+Date: Mon, 23 Apr 2001 13:45:14 -0500
+From: "Bishop Keller" <BKeller@psiusa.com>
+To: Carlos.Giron@psiusa.com
+Subject:  snake
+Mime-Version: 1.0
+Content-Type: application/octet-stream; name="SNAKE.doc"
+Content-Disposition: attachment; filename="SNAKE.doc"
+
+ - SNAKE.doc
+=== MESSAGE id=farmer-d/logistics/166
+Date: 2001-04-23T07:43:03-07:00 | From: mark.mccoy@enron.com | To: UNKNOWN
+Subject: Oasis Transport Imbalances
+--- own text ---
+Current Mth:	201K  (7.580) Due Oasis		202K  1.176 Due HPL
+Cumulative:	201K  (22.526)Due Oasis	202K  730 Due HPL
+=== MESSAGE id=giron-d/sent/44
+Date: 2001-04-24T02:29:00-07:00 | From: darron.giron@enron.com | To: dmoore21@charter.net
+Subject: Re:
+--- own text ---
+It worked
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+"Darnell Moore" <dmoore21@charter.net> on 04/24/2001 09:25:33 PM
+To: "Darron Giron" <Darron.C.Giron@enron.com>, "Carlos Giron" 
+<Cgiron@mindspring.com>, "Kristi Giron" <Kristi.Giron@cfisd.net>, "Yvonne 
+Haynes" <Yhaynes@mindspring.com>
+cc:  
+Subject: 
+
+
+
+Just seeing if I entered addresses correctly.  MOM
+=== MESSAGE id=giron-d/sent/43
+Date: 2001-04-24T03:31:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/24/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/24/2001 
+10:30 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/24/2001 09:47 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/NA/Enron@Enron, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/24/01
+=== MESSAGE id=farmer-d/logistics/164
+Date: 2001-04-24T09:12:05-07:00 | From: rebecca.griffin@enron.com | To: UNKNOWN
+Subject: TXU Gas Distribution deal #646679
+--- own text ---
+Please confirm the pricing for TXU Gas deal #646679 for March 8, 2001.  We are currently showing the Katy Hub Gas Daily Midpoint for that day, but TXU shows the Waha Hub Gas Daily Midpoint.
+
+Please let me know if you have any questions.
+
+Thanks,
+Rebecca
+=== MESSAGE id=farmer-d/logistics/163
+Date: 2001-04-24T11:02:25-07:00 | From: rita.wynne@enron.com | To: milton.bolanos@enron.com
+Subject: PLE00004 2000
+--- own text ---
+Daren,
+
+When I look back in CPR for the delivery periods of 10/00 - 12/00 on CPR Pipeline Exchange, I do not see anything being flashed as an imbalance, i.e. the buys and sales always equal in CPR.  However, we are booking an imbalance every month on the parking and lending contract.  Should there be something in CPR for these volumes?  Let me know because it is causing an OA variance for us.  Thanks!
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Rita Wynne/HOU/ECT on 04/24/2001 12:58 PM ---------------------------
+   
+	  From:  Thu T Nguyen                           04/24/2001 12:14 PM	
+		
+
+
+To:	Rita Wynne/HOU/ECT@ECT
+cc:	 
+Subject:	PLE00004 2000
+
+Imbalances :
+
+	Oct	26687
+	Nov	-44177
+	Dec	-9248
+=== MESSAGE id=farmer-d/logistics/161
+Date: 2001-04-24T16:47:17-07:00 | From: rita.wynne@enron.com | To: mary.poorman@enron.com, edward.terry@enron.com, thu.nguyen@enron.com, milton.bolanos@enron.com
+Subject: PLE00004 2000
+--- own text ---
+Mary,
+
+As in my email below to Daren, we are seeing some OA variances between flash to actual on the PLE contracts on PGEV for 10/00-12/00.  I have verified with Thu Nguyen of what the statements from PGEV show and that is also what we have booked in Unify and recorded to the G/L as an imbalance.  However, when looking in CPR (under CPR Pipeline Exchange), there was not anything flashed for those months, thus our OA variance.  I seem to remember that Stacy once said that although we may run an imbalance at the end of a month on occassion, in those few times that we do, 1)it should be relatively small and 2) in the following days of the next month, we should have worked the imbalance down to zero thus having no imbalance at the end of the month.  In a voice mail from Daren today, he seemed to think the same thing was happening or even that by the end of each month, we were balanced to zero.  Can you shed some light on these months and let me know if we should have had an imbalance and if we should have, why there would have not been anything flashed.  If we should not have had an imbalance, then we'll need your help to figure out what went wrong in that PGEV shows an imbalance on their statements.  Let me know what you think.........
+
+
+Thanks,
+Rita 
+x37694
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Rita Wynne/HOU/ECT on 04/24/2001 06:35 PM ---------------------------
+   
+	  From:  Rita Wynne                           04/24/2001 01:02 PM	
+		
+
+
+To:	Daren J Farmer/HOU/ECT
+cc:	Milton Bolanos/NA/Enron@Enron 
+Subject:	PLE00004 2000
+
+Daren,
+
+When I look back in CPR for the delivery periods of 10/00 - 12/00 on CPR Pipeline Exchange, I do not see anything being flashed as an imbalance, i.e. the buys and sales always equal in CPR.  However, we are booking an imbalance every month on the parking and lending contract.  Should there be something in CPR for these volumes?  Let me know because it is causing an OA variance for us.  Thanks!
+---------------------- Forwarded by Rita Wynne/HOU/ECT on 04/24/2001 12:58 PM ---------------------------
+   
+	  From:  Thu T Nguyen                           04/24/2001 12:14 PM	
+		
+
+
+To:	Rita Wynne/HOU/ECT@ECT
+cc:	 
+Subject:	PLE00004 2000
+
+Imbalances :
+
+	Oct	26687
+	Nov	-44177
+	Dec	-9248
+=== MESSAGE id=farmer-d/logistics/162
+Date: 2001-04-24T15:36:11-07:00 | From: ellen.wallumrod@enron.com | To: j..farmer@enron.com
+Subject: Aspect Resources
+--- own text ---
+Confirmation:
+
+ 
+
+Rgds,
+Ellen
+x54099
+=== MESSAGE id=giron-d/sent/42
+Date: 2001-04-25T01:17:00-07:00 | From: darron.giron@enron.com | To: kristi.giron@cfisd.net
+Subject: DG 44
+--- own text ---
+Happy Birthday!!
+What did you get?
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/25/2001 
+08:16 AM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 04/24/2001 03:32:58 PM
+To: "Gary Wright" <wrightgr@udmercy.edu>, "Stacy Warren" 
+<swarre02@coair.com>, "Stan & Katie Wright" <stanchas@aol.com>, "Sheri 
+Thomas" <Sheri.Thomas@enron.com>, "Rochelle Smith" 
+<rochelle@waterengineers.com>, "Mom&Dad\(Lake\) \(E-mail\)" 
+<rjones@mcia.com>, <KSowada@aol.com>, "KRISTI GIRON" 
+<KRISTI.GIRON@cfisd.net>, "kristiandjoel" <kandjhenness@webtv.net>, "Ron 
+Jones" <jonesr@tpi-sourcing.com>, "John Schmitz" 
+<john.schmitz@rlxtechnologies.com>, "Debbie Hall" <gmind@icsi.net>, "Charlene 
+Anderson" <foxter@rionet.com.br>, "Diego Gotthelf" <dygotthelf@hotmail.com>, 
+"Dana Smith" <dsmith@s3ccpa.com>, "Darron C Giron" 
+<Darron.C.Giron@enron.com>, "Quais" <catherine_morse@amat.com>
+cc:  
+Subject: Holly 48
+
+
+Stacy, I see you as more of an over 60, except for the admiration part.
+
+----- Original Message -----
+From: "Warren, Stacy" <swarre02@coair.com>
+To: "Mom&Dad(Lake) (E-mail)" <rjones@mcia.com>; "Ugly Boo (E-mail)"
+<hollyw@email.msn.com>
+Sent: Tuesday, April 24, 2001 2:19 PM
+Subject: I Rule - 51
+
+This is a fun diversion.
+
+Take this test for yourself...and send it to your friends, including me, and
+let them know who you are. My score is in the subject box... Don't peek but
+begin the test as you scroll down and answer.
+
+Answers are for who you are now...not who you were in the past.   Have pen
+or pencil and
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/sent/41
+Date: 2001-04-25T02:55:00-07:00 | From: darron.giron@enron.com | To: ryan.o'rourke@enron.com
+Subject: Credit Report--4/25/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/25/2001 
+09:54 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/25/2001 09:53 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/ENRON@enronXgate, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/25/01
+=== MESSAGE id=farmer-d/logistics/160
+Date: 2001-04-25T07:57:59-07:00 | From: mary.poorman@enron.com | To: thu.nguyen@enron.com, edward.terry@enron.com, tom.daren@enron.com, robert.cotten@enron.com, brian.vance@enron.com
+Subject: Big Cowboy/GEPL Actuals for February
+--- own text ---
+Thu,
+
+We have an ongoing issue every month between what we nominate from GEPL into HGPL and on to King Ranch (flows into HGPL at meter 8284) and what is in the system as purchase gas upstream of the meter.  The volume has been anywhere from 6,000 to 10,000/Day over the nomination for at least the past six months.  Would you please fax the meter statements from GEPL for February so that I can try to determine which meters are flowing over what is nominated and verify that we have deals in the system for each offsystem meter.  Should you require a more specific listing, I have Tom's schematic of the area.
+
+Thank you for your time.  Should you require any further information, please do not hesitate to contact me.
+
+Mary
+=== MESSAGE id=farmer-d/logistics/159
+Date: 2001-04-25T12:15:36-07:00 | From: mary.poorman@enron.com | To: tom.acton@enron.com, thu.nguyen@enron.com, edward.terry@enron.com, george.daren@enron.com, robert.cotten@enron.com (+4 more)
+Subject: Re: Big Cowboy/GEPL Actuals for February
+--- own text ---
+Please see the attached xcel file.  I think that I have found the missing volumes on Big Cowboy.  There are two wells connected to system 429, which flows into the Big Cowboy system and interconnects with HGPL at Meter 8284.  They are meters 986679 (currently in Trade Zone 18) and 986742 (Currently in Trade Zone 1).  I think that these should probably both be reassigned to Trade Zone 21.  This should resolve our volumetric issue.
+
+Donna & George,
+
+Please let me know if my assumption is in error.  I have a schematic that shows these meters going to HGPL off of GEPL Big Cowboy, however, if this is not correct then I will need to try to find the gas in another manner.
+
+Thank you for your time.  Please let me know if you have any questions, comments, suggestions.
+
+Mary
+
+35251
+=== MESSAGE id=giron-d/sent/40
+Date: 2001-04-25T10:06:00-07:00 | From: darron.giron@enron.com | To: jeffrey.gossett@enron.com
+Subject: Re: Irena
+--- own text ---
+I will be out this Friday.
+
+DG
+
+
+
+
+Jeffrey C Gossett
+04/25/2001 05:04 PM
+To: David Baumbach/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Russ Severson/HOU/ECT@ECT, John 
+Valdes/HOU/ECT@ECT, Errol McLaughlin/Corp/Enron@ENRON, Martha 
+Stevens/HOU/ECT@ECT
+cc:  
+Subject: Irena
+
+We got Irena a day at the spa during the week.  And for those of you that are 
+here on Friday,  I would like to take her to lunch as well.
+
+Let me know if you are coming.
+=== MESSAGE id=giron-d/sent/39
+Date: 2001-04-26T04:03:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/26/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+11:03 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/26/2001 10:02 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/ENRON@enronXgate, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/26/01
+=== MESSAGE id=farmer-d/logistics/158
+Date: 2001-04-26T05:11:20-07:00 | From: mary.poorman@enron.com | To: sean.daren@enron.com
+Subject: Swift - MAY 2001 Vols
+--- own text ---
+Sean,
+
+FYI, check the purchase from Swift at the Tailgate (Meter 9643) and make sure to nom the correct quantity.
+
+Mary
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Mary Poorman/NA/Enron on 04/26/2001 07:09 AM ---------------------------
+From:	Joan Quick/ENRON@enronXgate on 04/25/2001 06:13 PM
+To:	Carlos J Rodriguez/HOU/ECT@ECT, Mary Poorman/NA/Enron@Enron, Jackie Young/HOU/ECT@ECT
+cc:	Brian M Riley/HOU/ECT@ECT, Mike Morris/Corp/Enron@ENRON 
+
+Subject:	Swift - MAY 2001 Vols
+
+
+
+Here is the May first of the month nom:
+
+King Ranch Plant	6,400	MMBtu/d
+=== MESSAGE id=giron-d/sent/34
+Date: 2001-04-26T08:55:00-07:00 | From: darron.giron@enron.com | To: dgiron1@pdq.net
+Subject: Suggested Improvements for OA
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/26/2001 
+03:55 PM ---------------------------
+
+
+Jeffrey C Gossett
+04/26/2001 10:17 AM
+To: John Valdes/HOU/ECT@ECT, Kam Keiser/HOU/ECT@ECT, Phillip M 
+Love/HOU/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Bryce Baxter/HOU/ECT@ECT, Rita 
+Wynne/HOU/ECT@ECT, Greg Whiting/Enron@EnronXGate, Bob M 
+Hall/Enron@EnronXGate, Leslie Reeves/HOU/ECT@ECT, Elaine 
+Schield/Enron@EnronXGate
+cc:  
+Subject: Suggested Improvements for OA
+
+Here is a list by group of suggested improvements for OA.  I will arrange a 
+meeting to discuss how we can implement these quickly.  The groups with few 
+suggestions are not doing everything correctly,  I  just got fewer to no 
+responses out of those groups.  Please thank the people in your groups that 
+responded.  I appreciate your help in improving this process.
+
+Thanks,
+
+Jeff
+=== MESSAGE id=farmer-d/logistics/157
+Date: 2001-04-27T07:55:32-07:00 | From: mary.poorman@enron.com | To: edward.daren@enron.com, michael.walters@enron.com, o'neal.winfree@enron.com, david.baumbach@enron.com
+Subject: Park/Lend Acct on PGEV, deal tickets
+--- own text ---
+I have created the following tickets to account for the physical and economic impact of the ENA Texas PLE00004 agreement ($.03/Day/Dth).
+
+
+Purch from CPR Storage (Lend) - 758659
+Sale to CPR Storage (Park) - 758600
+Xport Usage ($.03/Dth - Meter Unassigned on Rec. - 758803
+
+Please let me know if you have any questions/comments. 
+
+
+Mary
+=== MESSAGE id=farmer-d/logistics/156
+Date: 2001-04-27T11:12:52-07:00 | From: m.hall@enron.com | To: rita.wynne@enron.com, cheryl.dudley@enron.com, melissa.graves@enron.com, george.weissman@enron.com, howard.camp@enron.com (+1 more)
+Subject: RE: HPL Transport Contracts
+--- own text ---
+I would think that the first contract should go the AEP.  ENA won't be selling to Equistar
+off of Channel for at least three months.  ENA will have to get a transport agreement with
+HPL or Channel.
+
+On the second contract:  Is HPL making the sale or ENA?  Is it a sale that is going
+to AEP.  I know we are serving a small Entex point off of Oasis.  Is that for convenience,
+can HPL sever the point some other way?
+
+Someone let me hear what you think.
+
+thanks
+
+bob
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Wynne, Rita  
+Sent:	Friday, April 27, 2001 8:17 AM
+To:	Hall, Bob M
+Cc:	Dudley, Cheryl; Graves, Melissa
+Subject:	HPL Transport Contracts
+
+I spoke with Daren and there are a few contracts that he was aware of:
+
+1. Channel -  012-15600-02-069	ENA using HPL's capacity - selling to Equistar on Channel
+
+2. Oasis and PGEV - HPL is using ENA's capacity
+
+3.  Tejas Ship and Tejas Gas - Daren says we don't do business often on these pipes as ENA, but we always have the possibility that we will at any time, so ENA would need it's own transport contracts
+
+Let me know if anyone has questions.  Thanks!
+=== MESSAGE id=farmer-d/logistics/155
+Date: 2001-04-27T11:28:11-07:00 | From: m.hall@enron.com | To: j..farmer@enron.com
+Subject: RE: HPL Transport Contracts
+--- own text ---
+Thanks
+
+Keep you posted.
+
+bob
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Farmer, Daren J.  
+Sent:	Friday, April 27, 2001 1:27 PM
+To:	Hall, Bob M; Wynne, Rita
+Cc:	Dudley, Cheryl; Graves, Melissa; Weissman, George; Camp, Howard
+Subject:	RE: HPL Transport Contracts
+
+On Oasis and PGEV, we have been buying and selling as HPL.  However, we have been transporting the gas under ENA.  This is primarily for spot and base deals.  We want to keep these transport contracts with ENA.  The only term deal we have at Waha is to Tufco (0-60,000/day).  This deal is under ENA with it's own firm transport contract (now on Guadalupe Pipeline, which was previously Teco/PGEV).  The sale and transport will go with HPL.  The sale to Entex off of Oasis (currently under the ENA, will be assigned to HPL) must be served off of Oasis.  So HPL will need to acquire an Oasis contract for this deal.  Let me know if you have any more questions.
+
+D
+
+ -----Original Message-----
+From: 	Hall, Bob M  
+Sent:	Friday, April 27, 2001 1:13 PM
+To:	Wynne, Rita
+Cc:	Dudley, Cheryl; Graves, Melissa; Weissman, George; Camp, Howard; Farmer, Daren J.
+Subject:	RE: HPL Transport Contracts
+
+I would think that the first contract should go the AEP.  ENA won't be selling to Equistar
+off of Channel for at least three months.  ENA will have to get a transport agreement with
+HPL or Channel.
+
+On the second contract:  Is HPL making the sale or ENA?  Is it a sale that is going
+to AEP.  I know we are serving a small Entex point off of Oasis.  Is that for convenience,
+can HPL seve
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/154
+Date: 2001-04-27T13:45:39-07:00 | From: mary.poorman@enron.com | To: UNKNOWN
+Subject: WESTEX DOCUMENTS
+--- own text ---
+Per Butch Cheatham's request, I am sending you the following documents:
+
+
+(See attached file: Exhibit A-Westex Terms and Conditions Intrastate.doc)(See
+attached file: WesTex Gas Service Agreement (Base).doc)(See attached file:
+WesTex Transportation Order.doc)
+
+ - Exhibit A-Westex Terms and Conditions Intrastate.doc 
+ - WesTex Gas Service Agreement (Base).doc 
+ - WesTex Transportation Order.doc
+=== MESSAGE id=giron-d/sent/33
+Date: 2001-04-30T01:37:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/27/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/30/2001 
+08:37 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/27/2001 09:55 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/ENRON@enronXgate, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/27/01
+=== MESSAGE id=giron-d/sent/32
+Date: 2001-04-30T01:39:00-07:00 | From: darron.giron@enron.com | To: ryan.o'rourke@enron.com
+Subject: HS Energy
+--- own text ---
+Take a look at this for me.  Thanks.
+
+DG
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/30/2001 
+08:38 AM ---------------------------
+From: Trey Hardy/ENRON@enronXgate on 04/27/2001 10:42 AM
+To: Darron C Giron/HOU/ECT@ECT
+cc:  
+Subject: HS Energy
+
+Darron:
+
+I am trying to track an origination for Fred Lagrasta.  Sherry Dawson said 
+you would probably be the one to grant this origination.  The deal is HS 
+Energy and the Deal number is V58190.  Fred would like to have this granted 
+in April, so if I need to give you any additional information please let me 
+know.
+
+
+Thanks
+
+Trey Hardy
+=== MESSAGE id=giron-d/sent/31
+Date: 2001-04-30T04:35:00-07:00 | From: darron.giron@enron.com | To: carole.frank@enron.com
+Subject: Credit Report--4/30/01
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/30/2001 
+11:35 AM ---------------------------
+From: Veronica Espinoza/ENRON@enronXgate on 04/30/2001 10:00 AM
+To: Janie Aguayo/HOU/ECT@ECT, Diane Anderson/NA/Enron@Enron, Derek 
+Bailey/Corp/Enron@ENRON, David Baumbach/HOU/ECT@ECT, Jean Bell/HOU/ECT@ECT, 
+Patricia Boulanger/CAL/ECT@ECT, Bob Bowen/HOU/ECT@ECT, Julie 
+Brewer/NA/Enron@Enron, Lesli Campbell/ENRON@enronXgate, Celeste 
+Cisneros/ENRON@enronXgate, Sharon Crawford/CAL/ECT@ECT, Richard 
+Deming/NA/Enron@Enron, Russell Diamond/ENRON@enronXgate, Cindy 
+Feldman/CAL/ECT@ECT, Darron C Giron/HOU/ECT@ECT, Veronica 
+Gonzalez/ENRON@enronXgate, Jeffrey C Gossett/HOU/ECT@ECT, Walter 
+Guidroz/ENRON@enronXgate, Larry Joe Hunter/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Errol 
+McLaughlin/Corp/Enron@ENRON, Nidia Mendoza/ENRON@enronXgate, Tom 
+Moran/ENRON@enronXgate, Bianca Ornelas/NA/Enron@Enron, Leslie 
+Reeves/HOU/ECT@ECT, Tanya Rohauer/ENRON@enronXgate, Dianne Seib/CAL/ECT@ECT, 
+Linda Sietzema/CAL/ECT@ECT, Kim S Theriot/HOU/ECT@ECT, Ellen 
+Wallumrod/NA/Enron@ENRON, Melinda Whalen/CAL/ECT@ECT, Tiffany 
+Williams/NA/Enron@Enron
+cc:  
+Subject: Credit Report--4/30/01
+=== MESSAGE id=farmer-d/logistics/153
+Date: 2001-04-30T07:36:41-07:00 | From: juliann.kemp@enron.com | To: j..farmer@enron.com
+Subject: Duke Energy meter 6722 May 2001
+--- own text ---
+Meter 6722 (not sure if you need this) - Julie
+Break down for Duke - Three Rivers/Live Oak
+Cody - 4,250
+Samson - 800
+Shoreline Duer Wagon - 470
+Shoreline Amerac - 96 total 
+BP - 4,987
+Detm - 0
+total for meter 6722of 10,603
+=== MESSAGE id=giron-d/sent/30
+Date: 2001-04-30T09:35:00-07:00 | From: darron.giron@enron.com | To: phillip.love@enron.com
+Subject: Fw: Fishing Proverb
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Darron C Giron/HOU/ECT on 04/30/2001 
+04:35 PM ---------------------------
+
+
+"hollyw" <hollyw@email.msn.com> on 04/30/2001 03:31:28 PM
+To: "Raymond Paterson" <ray_paterson@hotmail.com>, "Pete Weidler" 
+<Peter.E.Weidler@enron.com>, "Nicol, Gary" <nicolg@bp.com>, "Miguel 
+Ottaviano" <mottaviano@gastomarket.com>, "Moe" <MoeHeadberg@Hotmail.com>, 
+"KRISTI GIRON" <KRISTI.GIRON@cfisd.net>, "Jim Miller" <jraggie1@pdq.net>, 
+"John Schmitz" <john.schmitz@rlxtechnologies.com>, "Gregor, Lynn C" 
+<GregorLC@bp.com>, "Debbie Hall" <gmind@icsi.net>, "Matt Frazier" 
+<fraz2girls@ev1.net>, "Diego Gotthelf" <dygotthelf@hotmail.com>, "Darron C 
+Giron" <Darron.C.Giron@enron.com>, "Ben & Phyllis Tobias" 
+<benandphyllistobias@compuserve.com>, "Barbara Denson" <bbdenson@pdq.net>, 
+"Ben Schulein" <advantage@infovia.com.ar>
+cc:  
+Subject: Fw: Fishing Proverb
+
+
+ouch!
+
+----- Original Message -----
+From: "Warren, Stacy" <swarre02@coair.com>
+To: "Ugly Boo (E-mail)" <hollyw@email.msn.com>
+Sent: Monday, April 30, 2001 3:07 PM
+Subject: FW: Fishing Proverb
+
+
+> Very bad.
+>
+> -----Original Message-----
+> From: Trey Bergman [mailto:treybergman@ghg.net]
+> Sent: Monday, April 30, 2001 1:55 PM
+> To: Charlie Williams, M.D."; Stacy Warren; Walter Thurmond; Terry; Kelly
+> Swords; Karla Sevier; Sandy Schoenbeck; Brent Scheps; Joanne Rumery;
+> William Rucker; Lana Rawlinson; Susan Perin; G. Stephen Parrott; Joy
+> O'halla; Wayne Newell; Eric Myers; Charlie Myers; Ted Murray; Diane
+> Mu
+[... quoted text truncated by ingest at 1500 characters ...]

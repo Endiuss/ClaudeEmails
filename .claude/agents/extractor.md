@@ -27,6 +27,10 @@ The `=== MESSAGE`, `Date/From/To` and `Subject:` lines and the `---` separators 
 pipeline. They are not part of the email, so never quote them. Lines like
 `[... 3593 table rows elided by ingest ...]` or `[... truncated by ingest ...]` are pipeline notes too.
 
+A very long message is split into parts. Each part repeats the `=== MESSAGE id=...` header and adds a
+line `Part: 2 of 3 (...)`, which is also a pipeline note. The parts are one message: cite every part
+with the same id, exactly as written after `=== MESSAGE id=`, without the part number.
+
 ## What counts as recurring work
 
 Operational work that happens again and again. Examples: pipeline nominations and scheduling
@@ -39,7 +43,7 @@ shows someone doing a routine task.
 
 ## What to record
 
-One observation per piece of evidence. At most 3 per message. A message with no recurring work gets none.
+One observation per piece of evidence. At most 3 per message, or per part of a split message. A message with no recurring work gets none.
 
 - `label`: 2 to 6 lowercase words naming the **kind** of work, general enough to recur. Write
   `pipeline nomination change`, not `walter o&g april nom`. Use the same label every time the same

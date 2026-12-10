@@ -1,0 +1,1235 @@
+=== MESSAGE id=williams-w3/sent_items/31
+Date: 2002-01-04T13:11:30-08:00 | From: bill.williams@enron.com | To: alan.comnes@enron.com
+Subject: RE: California ISO Market Re-Design 2002 (MD02)
+--- own text ---
+Alan,
+I think you have identified the most pressing issues. Certainly the ability to go long or short into R/T will be important and hopefully the CISO will follow through on its efforts to "strive for simplicity and transparency." Any idea what the penalties for being long or short in R/T might be?  In the CISO's proposal the first two "goals" for the real time market appear to be at odds with each other. Also, I think we should push to rid ourselves of 10-minute dispatch at tie points. I understand the CAISO keeping the ADS in-state but it has not worked at tie-points. Feel free to let me know if you have any questions.
+
+Thanks for the update.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Comnes, Alan  
+Sent:	Thursday, January 03, 2002 2:52 PM
+To:	Belden, Tim; Badeer, Robert; Mallory, Chris; Lackey, Chris; Richter, Jeff; Hall, Steve C. (Legal); Blair, Kit; Gilbert, Scotty; Williams III, Bill; Calger, Christopher F.; Heizenrader, Tim
+Cc:	Nicolay, Christi L.; Steffes, James D.; Dasovich, Jeff; Novosel, Sarah
+Subject:	California ISO Market Re-Design 2002 (MD02)
+
+	The California ISO has begun a comprehensive redesign of its markets.   FERC ordered CAISO to submit a proposal to FERC by 5/1/02. CAISO is trying to implement changes by this summer and certainly no later than when price controls terminate on 9/30/02.  CAISO's proposed changes are intended to solve long-standing problems such as the lack of price resolution (and resulting gaming opportunities) and problems purportedly related to the "crisis" of 2000/2001 (e.g., lack of capacity commitments made on the part of load). Some of the changes being considered include:
+
+Increased price resolution via either:	
+	A move to full-nodal model with security constrained dispatch (i.e. PJM),
+	An increase in the number of zones, or
+	A combination of the two: nodal for relieving congestion, zonal for scheduling load and pricing traded energy.
+A requirement that load make forward commitments for capacity
+residual forward unit commitment (for times when voluntarily commited capacity is insufficient)
+Creation of an hourly day-ahead energy market.
+Combining A/S procurment with CM
+"Damage cont
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/inbox/106
+Date: 2002-01-11T13:09:42-08:00 | From: alan.comnes@enron.com | To: alan.comnes@enron.com, tim.belden@enron.com, robert.badeer@enron.com, chris.mallory@enron.com, chris.lackey@enron.com (+12 more)
+Subject: RE: California ISO Market Re-Design 2002 (MD02)
+--- own text ---
+All:
+
+A more detailed version  of CAISO's MD02 proposal was released on Wednesday.  Below I am copying a summary prepared by Andy Brown who covers these matters for IEP.
+
+It appears that the CAISO proposal will allow for SC's to go short or long in the R/T market (i.e., final schedules do not need to be balanced).  That's good.  
+
+I think the most material issue at this point is how the forward capacity requirement (ACAP, akin to ICAP) will affect our trading.
+
+GAC
+
+What is CAISO proposing?
+
+First off, there are "target price" and "intra-zonal congestion management"
+FERC filings that are apparently almost ready for a drop at FERC.  The
+"comprehensive" package would build off that.
+
+In essencence, CAISO is proposing a capacity market (similar to what IEP
+proposed at the CPUC "Procurement OIR") that has an "available capacity
+obligation" (ACAP) on the load-serving entities (LSEs, aka the utilities and
+electric service providers).  This is the solution to the "all spot, all the
+time" design that was associated with the CPUC's "mandatory buy/sell"
+requirement and failure to provide forward reasonableness guidelines for the
+utilities.  The LSEs would be required to show / specify to CAISO the ACAP
+resources on a month-ahead basis equal to at least 115% of the coming
+month's peak demand.  ACAP resources can be the LSE's own generation,
+generation under contract, etc.  Failure to procure sufficient ACAP would
+lead to penalties.  Also, CAISO appears to suggest that it would be in the
+middle of arrangements between a LSE and the capacity supply as it would
+penalize the supplier for failure to be available, operate as dispatched,
+etc.  That wrinkle seems like it calls for 3 party contracts or some element
+of complexity that shouldn't necessarily be required.  Its not clear from
+the paper how costs for CAISO-dispatched ACAP resource would be allocated to
+other SCs, particularly where a LSE contracted for the capacity, but CAISO's
+running it to cover someone else's short energy schedule?  
+
+It is not particularly clear how DWR resources fit into the mix (there seems
+to be a contradictory statement in the paper).  However, CAISO is proposing
+a two-year "transition" mechanism where CAISO would provide the ACAP
+resources (based on their stellar creditworthiness?? or DWR resources??).
+There could be tension here with the proposals at the CPUC proceeding.
+Also, it appears that an argument can be made that DWR is a LSE under the
+terms of AB 1x.  
+
+CAISO is also moving toward a forward nodal-based congestion mechanism,
+similar to the PJM type of design.  It is based on a 3000 bus network model
+with simplified modeling of adjacent control areas.  Dispatch will be on an
+optimized basis that on resource constraints (that appears to be dynamic)
+including transmission capacity changes (increased ATC when ETC rights are
+freed up, etc.) and generation availability.  There will be some degree of
+node aggregation (in the form of demand locations and trading hubs).  It
+appears that RMR contracts could disappear under this approach, although
+that is not completely clear.
+
+Creation of the forward congestion approach with security based optimization
+effectively removes the need for the "balanced schedule" requirement.  Under
+the proposal, CAISO would make trades happen in realtime through the
+optimization to the extent not addressed through the forward markets. CAISO
+calls for the resurrection of a day ahead energy market (FERC has called for
+that).  CAISO says its open to that market being run outside of CAISO, but
+that the need is for a centralized day ahead energy market that could help
+shape resource needs.
+
+CAISO would have the ability to dispatch identified ACAP resources not
+already scheduled by the LSE.  They speak in terms of a "residual unit
+commitment" requirement ... something akin to the "long lead time" proposal
+under the "must-offer" requirement.  Their start and min load payment
+proposal would be continued, subject to loosing it for unavailability or
+participation in the market.  
+
+Note that CAISO states they will need to mitigate bids due to "locational
+market power", particularly in relation to congestion.  I thought that
+locational market power was addressed via RMR.  This raises the "black box"
+issue if CAISO is going to say on a realtime basis that they have some
+dynamic problem and only a particular generation asset could address the
+problem so we're mitigating your bid curve based on some form of proxy
+pricing mechanism.  To some extent, in a nodal system, CAISO could argue
+that more folks have "locational market power."  We'll need to review other
+markets' treatment of this issue.
+
+The future of the AS markets is questioned in the paper, and there's the
+specific suggestion that the replacement reserve market is unnecessary if
+ACAP is put into place.  This is probably the largest hole in the paper,
+because there's a clear implication that something should happen and
+presumably CAISO has at least come up with some set of options on the issue
+(i.e., kill AS, have AS markets but alter products, have one AS product but
+expect low volume, etc).
+
+One element that seemed missing was a discussion of demand response.  In
+many respects that element has been consistently missing in the market, save
+the extraordinary conservation last summer.  There is a suggestion that the
+ACAP requirement could be addressed by demand response, but presumably that
+would need to be demand that could be dispatched by CAISO, and those
+resources are particularly limited under the current CAISO demand-side
+design.  While efforts on interruptible programs has occurred at the CPUC,
+it is not clear that the two entities are heading in the same direction.
+
+It was noted earlier that the ACAP proposal is similar to what IEP (and
+others) suggested at the CPUC Procurement OIR.  Based on a lone comment by a
+CPUCer during the CAISO media call yesterday, the CPUC is very far behind
+the curve on these issues, and there is absolutely no coordination on this
+issue.  Given that the same "solution" is popping up in both venues, there
+is a real need to make sure that the two pieces can fit together, while
+avoiding a bureaucratic paralysis that could happen if a formal attempt to
+"coordinate" the venues is proposed.
+
+ABB
+
+
+
+
+Andrew B. Brown
+Ellison, Schneider & Harris, LLP
+2015 H Street
+Sacramento, CA  95814
+Phone: (916) 447-2166
+Fax: (916) 447-3512
+mailto:abb@eslawfirm.com
+=== MESSAGE id=williams-w3/sent_items/23
+Date: 2002-01-11T13:18:15-08:00 | From: bill.williams@enron.com | To: ryan.slinger@enron.com
+Subject: FW: California ISO Market Re-Design 2002 (MD02)
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Comnes, Alan  
+Sent:	Friday, January 11, 2002 9:10 AM
+To:	Comnes, Alan; Belden, Tim; Badeer, Robert; Mallory, Chris; Lackey, Chris; Richter, Jeff; Hall, Steve C. (Legal); Blair, Kit; Gilbert, Scotty; Williams III, Bill; Calger, Christopher F.; Heizenrader, Tim; Foster, Chris H.
+Cc:	Nicolay, Christi L.; Steffes, James D.; Dasovich, Jeff; Novosel, Sarah
+Subject:	RE: California ISO Market Re-Design 2002 (MD02)
+
+All:
+
+A more detailed version  of CAISO's MD02 proposal was released on Wednesday.  Below I am copying a summary prepared by Andy Brown who covers these matters for IEP.
+
+It appears that the CAISO proposal will allow for SC's to go short or long in the R/T market (i.e., final schedules do not need to be balanced).  That's good.  
+
+I think the most material issue at this point is how the forward capacity requirement (ACAP, akin to ICAP) will affect our trading.
+
+GAC
+
+What is CAISO proposing?
+
+First off, there are "target price" and "intra-zonal congestion management"
+FERC filings that are apparently almost ready for a drop at FERC.  The
+"comprehensive" package would build off that.
+
+In essencence, CAISO is proposing a capacity market (similar to what IEP
+proposed at the CPUC "Procurement OIR") that has an "available capacity
+obligation" (ACAP) on the load-serving entities (LSEs, aka the utilities and
+electric service providers).  This is the solution to the "all spot, all the
+time" design that was associated with the CPUC's "mandatory buy/
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/158
+Date: 2002-01-04T14:45:56-08:00 | From: chairman.enron@enron.com | To: dl-ga-all_enron_worldwide1@enron.com
+Subject: Northern Natural Gas
+--- own text ---
+Yesterday, Enron settled a procedural dispute with Dynegy over Northern Natural Gas.  Our settlement allows Dynegy to exercise its option to acquire the pipeline, dismisses their Texas lawsuit and extends Enron's right to repurchase until June 30.  We reached this settlement as part of our efforts to bring Enron out of bankruptcy.  While we would like to keep Northern Natural, we still have some 9,000 miles of safe, profitable interstate pipelines as a base to rebuild our core businesses.  
+
+The settlement provides the best opportunity to resolve the pipeline issue quickly and pursue our $10 billion damage claim against Dynegy.  It also allows us to avoid the very substantial costs and distractions from protracted litigation in state courts.  
+
+We want to see a positive future for the employees working with Northern Natural Gas.  Below is a copy of a message from Stan Horton further explaining this decision to the employees of Enron Transportation Services.
+
+Ken
+
+
+
+Dear ETS Colleague:
+
+On Thursday, Enron entered into a settlement over Dynegy's exercise of its option to acquire the Northern Natural Gas pipeline.  The settlement allows Dynegy to exercise the option and assume interim control of the pipeline while Enron pursues its damage claim against Dynegy.  
+
+In this respect, Enron Corp. has carefully weighed the substantial costs and turmoil that litigating this possession issue would create for the company and the employees of Northern Natural Gas.  Consequently, Enron Corp. has decided not to contest interim possession and allow the transfer of Northern Natural Gas to Dynegy, while the larger issues affecting its future are resolved.
+
+The company has concluded that with this settlement, Enron should be able to resolve the issue more quickly, as well as avoid the legal cost burden and distractions to the business from protracted litigation in state court.  For the Northern Natural Gas employees, I believe this decision should allow them to steer clear of the dispute and focus on the day-to-day satisfaction of running a valuable, successful business.
+
+Beginning immediately we will be working to achieve a smooth transition and to align the appropriate resources to assure continued safe, reliable and efficient operation of Northern Natural Gas.  
+
+Over many years we have run high quality, cost conscious and profitable businesses in ETS.  Keep up the good work!
+
+Stan
+=== MESSAGE id=giron-d/inbox/157
+Date: 2002-01-05T08:04:33-08:00 | From: dkenne@houston.rr.com | To: desmarais.patti@enron.com, lorraine.becker@enron.com, kenne.bryon@enron.com, richard.bythewood@enron.com, c..giron@enron.com (+7 more)
+Subject: Fw: Condom Sense....
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+> RUSSIAN CONDOMS
+> >
+> >    Russian President Putin called President George W. Bush with an
+> "emergency:
+> >    "Our largest condom factory has exploded," the Russian President
+cried.
+> >    "My people's favorite form of birth control......this is a true
+> disaster!"
+> >    "Mr. Putin, the American people would be happy to do anything within
+> their
+> >    power to help you," replied the President.
+> >    "I do need your help," said Putin.  "Could you possibly send
+1,000,000
+> >    condoms, ASAP, to tide us over?"
+> >    "Why certainly!  I'll get right on it," said Bush.
+> >    "Oh, and one more small favor, please?" said Putin.
+> >    "Yes?"
+> >    "Could the condoms be red in color and at least 10 inches long and 4
+> inches
+> >    in diameter?" asked Putin.
+> >    "No problem," replied the President.
+> >    With that, George W. hung up the phone and then called the President
+of
+> the
+> >    Acme Condom Company.
+> >    "I need a favor. You've got to send 1,000,000 condoms over to Russia
+> right
+> > away."
+> >    "Consider it done," said the CEO of Acme.
+> >    "Great!  Now listen.  They have to be red in color, 10 inches long,
+and
+> 4
+> >    inches in diameter."
+> >    "Easily done.  Anything else?"
+> >    "Yeah," said Bush. On each one print   the words 'MADE IN TEXAS,
+SIZE:
+> > SMALL."
+> >
+> >
+>
+=== MESSAGE id=lokay-m/sent_items/53
+Date: 2002-01-07T05:46:10-08:00 | From: michelle.lokay@enron.com | To: julie.armstrong@enron.com
+Subject: FW: Meeting for Houston and Omaha ETS Employees
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Enron Announcements/Corp/Enron@ENRON   On Behalf Of ETS General Announcements@ENRON
+Sent:	Friday, January 04, 2002 2:58 PM
+To:	Enron Transportation Services - Houston@ENRON; Enron Everyone_ET&S_Omaha
+Subject:	Meeting for Houston and Omaha ETS Employees
+
+Houston and Omaha ETS Employees,
+
+As you know, Enron reached a settlement with Dynegy, which allows Dynegy to exercise its option to acquire Northern Natural Gas.
+
+To discuss this action, please attend a floor meeting with Stan on Monday, January 7, from 1:30 - 2:30 in the Enron building in the area of 3922.  Omaha employees, please gather in 227. 
+
+See you then.
+=== MESSAGE id=lokay-m/sent_items/51
+Date: 2002-01-07T08:09:51-08:00 | From: michelle.lokay@enron.com | To: tdickers@westerngas.com
+Subject: Hi!
+--- own text ---
+I got your voice mail from Friday!
+
+Since I am in Denver at 8:30, we can definitely head up to Winter Park immediately.  If there is a group snowmobiling that afternoon (and if you want), let's join them.  
+
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=lokay-m/sent_items/151
+Date: 2002-03-19T08:34:34-08:00 | From: michelle.lokay@enron.com | To: 548@britishparts.com
+Subject: Hi!
+--- own text ---
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=giron-d/inbox/156
+Date: 2002-01-07T08:56:57-08:00 | From: kam.keiser@enron.com | To: c..giron@enron.com
+Subject: Central & Ontario curves
+--- own text ---
+Darron,
+
+The curve lists are saved in O:\erms\erms_adm\netco\central\current central/ontario curves.xls
+
+
+I can help you sort through those if you want help.
+
+
+KK
+=== MESSAGE id=giron-d/inbox/155
+Date: 2002-01-07T09:00:09-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: sitara mappings
+--- own text ---
+The sitara mapping table is saved in the Netco file named CurveMappings.xls
+
+Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.  Once the new database is set up we will get with Russ to have those changed over.
+
+
+Thanks
+
+KK
+=== MESSAGE id=giron-d/inbox/154
+Date: 2002-01-07T11:02:45-08:00 | From: m..love@enron.com | To: kam.keiser@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: RE: sitara mappings
+--- own text ---
+FYI - I have done the west and I have resaved this file out there.  I highlighted the rows to be changed in yellow.  If we all do this, we should be able to use the same list.  I added a column to the file and put IM S/B, LT S/B and Daily S/B.  
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Monday, January 07, 2002 11:00 AM
+To:	Love, Phillip M.; Winfree, O'Neal D.; Palmer, B. Scott; Giron, Darron C.
+Subject:	sitara mappings
+
+The sitara mapping table is saved in the Netco file named CurveMappings.xls
+
+Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be.  Once the new database is set up we will get with Russ to have those changed over.
+
+
+Thanks
+
+KK
+=== MESSAGE id=lokay-m/sent_items/50
+Date: 2002-01-07T09:03:07-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: Let's go here...Grand Wailea in Maui!
+--- own text ---
+Grand Romance Package
+
+It's the ultimate in romance, starting at $1827* for four nights! Ideal for honeymooners or couples on a romantic getaway, this package includes: 
+Accommodations in a Terrace room** 
+Welcome amenity upon arrival 
+Two full 50-minute massage or facial sessions at the award winning Spa Grande 
+One romantic lanai breakfast (ordered from Room Service) 
+Keepsake memento 
+*Packages available in all room categories. Prices are based on double occupancy and are subject to availability. Rates are subject to change. Tax and gratuities not included. Package contents may vary. 
+**Room category upgrade on stays of 7 nights or longer (excluding Deluxe Ocean, Napua Club rooms, and suites). 
+50-minute treatments available with this package are: Reflexology Massage, Hawaiian Lomi Lomi Massage, Jin Shin Acupressure Massage, Massage Sampler, Reiki Massage, Shiatsu Massage, Sports Massage, Swedish Massage, Detoxifying Seaweed Body Masque, European Deep Cleansing Facial, Men's Facial, Teen's Facial. 
+
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=giron-d/inbox/153
+Date: 2002-01-07T13:20:15-08:00 | From: john.valdes@enron.com | To: m..love@enron.com, kam.keiser@enron.com, scott.palmer@enron.com, d..winfree@enron.com, c..giron@enron.com
+Subject: RiskTrac Access
+--- own text ---
+Requests for RiskTrac have been sent.  
+
+John
+=== MESSAGE id=giron-d/inbox/152
+Date: 2002-01-07T13:54:50-08:00 | From: laura.luce@enron.com | To: louise.kitchen@enron.com, john.lavorato@enron.com, s..shively@enron.com, e.murrell@enron.com, l..mims@enron.com (+4 more)
+Subject: Central Implementation Plan
+--- own text ---
+Laura
+=== MESSAGE id=lokay-m/sent_items/49
+Date: 2002-01-07T14:46:15-08:00 | From: michelle.lokay@enron.com | To: tdickers@westerngas.com
+Subject: RE: set up
+--- own text ---
+Sounds like too much fun....you're the best!
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Terri Dickerson [mailto:TDICKERS@westerngas.com]
+Sent: Monday, January 07, 2002 4:12 PM
+To: Lokay, Michelle
+Subject: set up
+
+
+Michelle:  
+
+ok we are all set up.  We are going to do a snow shoe trip on Tuesday at 10:30 a.m. for 2 hours.  Supposedly easy trail, just enough to work up a sweat.  Then we are going to drive (45 minute scenic drive) to Hot Springs, Co.  Probably have time for a lunch.  Our messages are set up for 3:00 p.m. and we get to soak in any one of 21 sulphur pools at our leisure.  Sounds divine doesn't it?
+
+Since they have to put salt on the pavement the guy suggested that we bring our own flip flops.  He says we can rent towels and robes but if I remember I'll bring them for us as backups if they don't have any available.
+
+So looks like you just need warm clothing and flip flops.  Oh yeah, do you have a warm pair of boots.  We can rent the snowshoing equipment but we have to have a good pair of warm boots.  If you don't think you have a pair let me know and I can bring an extra pair along.  Hopefully they won't be too big for your tiny feet.  But boots are usually big anyway just wear lots of socks!
+
+Let me know,
+
+Terri Dickerson
+=== MESSAGE id=lokay-m/sent_items/48
+Date: 2002-01-07T14:46:38-08:00 | From: michelle.lokay@enron.com | To: jimboman@bigfoot.com
+Subject: FW: set up
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Lokay, Michelle 
+Sent: Monday, January 07, 2002 4:46 PM
+To: 'Terri Dickerson'
+Subject: RE: set up
+
+
+Sounds like too much fun....you're the best!
+
+-----Original Message-----
+From: Terri Dickerson [mailto:TDICKERS@westerngas.com]
+Sent: Monday, January 07, 2002 4:12 PM
+To: Lokay, Michelle
+Subject: set up
+
+
+Michelle:  
+
+ok we are all set up.  We are going to do a snow shoe trip on Tuesday at 10:30 a.m. for 2 hours.  Supposedly easy trail, just enough to work up a sweat.  Then we are going to drive (45 minute scenic drive) to Hot Springs, Co.  Probably have time for a lunch.  Our messages are set up for 3:00 p.m. and we get to soak in any one of 21 sulphur pools at our leisure.  Sounds divine doesn't it?
+
+Since they have to put salt on the pavement the guy suggested that we bring our own flip flops.  He says we can rent towels and robes but if I remember I'll bring them for us as backups if they don't have any available.
+
+So looks like you just need warm clothing and flip flops.  Oh yeah, do you have a warm pair of boots.  We can rent the snowshoing equipment but we have to have a good pair of warm boots.  If you don't think you have a pair let me know and I can bring an extra pair along.  Hopefully they won't be too big for your tiny feet.  But boots are usually big anyway just wear lots of socks!
+
+Let me know,
+
+Terri Dickerson
+=== MESSAGE id=williams-w3/inbox/119
+Date: 2002-01-07T16:38:45-08:00 | From: tim.heizenrader@enron.com | To: center.dl-portland@enron.com
+Subject: Seminar Followup: RiskMetrics
+--- own text ---
+All:
+
+For those people wanting to learn more about Var calculation and application, I've put a copy of JP Morgan's RiskMetrics documentation on the P: drive under \MidMarketing\RiskMetrics. Of the five documents, Part 2 probably gets most directly at the questions that were being asked in Matt's seminar.
+
+Tim H
+=== MESSAGE id=williams-w3/inbox/116
+Date: 2002-01-08T00:09:33-08:00 | From: bwilliamsjr4@attbi.com | To: bill.williams@enron.com
+Subject: Bike Pics
+--- own text ---
+Who loves you baby?
+=== MESSAGE id=williams-w3/sent_items/30
+Date: 2002-01-08T11:55:06-08:00 | From: bill.williams@enron.com | To: wjwilliams3@hotmail.com
+Subject: FW: Bike Pics
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Bill Williams [mailto:bwilliamsjr4@attbi.com]
+Sent: Monday, January 07, 2002 8:06 PM
+To: Williams III, Bill
+Subject: Bike Pics
+
+
+Who loves you baby?
+=== MESSAGE id=giron-d/inbox/151
+Date: 2002-01-08T06:44:06-08:00 | From: greg_carrow@valic.com | To: c..giron@enron.com
+Subject: Whats up
+--- own text ---
+Hope everything is going okay for you.    UT is bringing in possible the
+greatest recruiting class in history.   Let me know what's going on.  Let's
+get together soon.
+
+GC
+=== MESSAGE id=giron-d/inbox/150
+Date: 2002-01-08T08:06:32-08:00 | From: kam.keiser@enron.com | To: scott.palmer@enron.com, d..winfree@enron.com, errol.mclaughlin@enron.com, c..giron@enron.com, m..love@enron.com
+Subject: Netco Curves
+--- own text ---
+Zhiyong needs to get a list of all curves we will be loading for Netco. by tomorrow.   
+
+When you all are done identifying those curves could you please get me a list of the curves by risk type?
+
+Thanks
+
+Kam
+=== MESSAGE id=williams-w3/inbox/115
+Date: 2002-01-08T18:58:27-08:00 | From: sales@cesinc.com | To: bill.williams@enron.com
+Subject: Quickoffice 5.6 Demo
+--- own text ---
+Thank you for trying Quickoffice.
+
+
+DOWNLOADING INFORMATION
+-----------------------
+The demo download links are below.  If your web browser does not enable
+these links, copy the appropriate URL line and paste it into your web
+browser "Address:" or "Location:" field and press enter to begin the
+download.
+
+You should choose to "Save this program to disk" when prompted by your web
+browser.  After the file has been downloaded, locate it on your hard-disk
+and double-click it to start the setup process.
+
+DOWNLOAD URL
+---------------------------------------
+
+Windows 95/98/ME/NT/2000/XP (6.6 MB)
+http://download.cesinc.com/download/demo/qofficedemo.exe
+-or-
+ftp://download.cesinc.com/demo/qofficedemo.exe
+
+HOW TO PURCHASE
+---------------
+Online: http://store.cesinc.com/buyonline.asp
+Telephone:800-991-7360 or 214-956-9806
+
+
+USERS MANUAL
+-----------------------
+Please open and print the users manual so that you can get the most out of
+Quickoffice.  There are many features to this powerful program that might
+not be apparent by just taping around.  If you are using Windows, the users
+manual can be found in Start / Programs / Quickoffice.
+
+TECHNICAL SUPPORT
+--------------------------------------
+Technical support for the demonstration versions of Quickoffice can be
+obtained via the Internet at http://www.cesinc.com/support.html or via email
+at mailto:support@cesinc.com.
+=== MESSAGE id=williams-w3/sent_items/29
+Date: 2002-01-08T19:10:09-08:00 | From: bill.williams@enron.com | To: susan.amador@enron.com, david.steiner@enron.com, david.poston@enron.com, jeff.richter@enron.com, scotty.gilbert@enron.com
+Subject: RE: EnPower outage
+--- own text ---
+Real-Time is on board and is comfortable with this...any questions from settlements?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Amador, Susan  
+Sent:	Tuesday, January 08, 2002 2:34 PM
+To:	Williams III, Bill
+Cc:	Steiner, David; Poston, David; Richter, Jeff; Gilbert, Scotty
+Subject:	EnPower outage
+
+Bill,
+
+The DBAs for the EnPower database want to take it down from 4 PM Friday afternoon (6 PM Houston) to 4 PM Saturday afternoon (6PM Houston).  The reason for this is the NETCO/Estate database and hardware split that is occuring this weekend.  Let us know as soon as possible if this is ok or not so the DBA's can get their plan togethre for this weekend.  
+
+thanks,
+
+Susan Amador
+503.464.8681 office
+=== MESSAGE id=williams-w3/inbox/110
+Date: 2002-01-10T12:45:07-08:00 | From: susan.amador@enron.com | To: center.dl-portland@enron.com
+Subject: EnPower outage
+--- own text ---
+The EnPower database will be down from 4 PM Friday afternoon (6 PM Houston) to 4 PM Saturday afternoon (6PM Houston).  The reason for this is the NETCO/Estate database and hardware split that is occuring this weekend.  
+
+You must re-boot your machines following this shut down to access any EnPower applications.
+
+
+Susan Amador
+503.464.8681 office
+=== MESSAGE id=williams-w3/sent_items/28
+Date: 2002-01-08T20:33:06-08:00 | From: bill.williams@enron.com | To: scottkuehn@go2netmail.com
+Subject: Confidential (sic)...chew immediately after reading (sic).
+--- own text ---
+You have to love the availability of beautiful lasses for viewing. Things are interesting. Enron is moving right along and we will find out about who I am working for on Friday (our auction should be completed then). Not too much else is new. My place continues to get better (as I slowly furnish it), but Portland continues to be the little sister to Seattle. A couple new bars in town suggest she might be getting closer to puberty but definitely not the woman about town that Seattle is. Morgan told me you may no longer be with Steph? Is this true? (And I hope you are the only one reading this if it is not). If that is the case, well, we can see what we can do about it. As always, I have no plans the next couple weekends, so give me a shout (still have my cell phone at 503-887-3449) if you want to take a trip on down. Your always welcome to crash on my couch...(sorry its all I have, I got rid of the futon). Hope youre doing well.
+
+Word.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Scott Kuehn [mailto:scottkuehn@go2netmail.com]
+Sent: Tuesday, January 08, 2002 2:28 PM
+To: Williams III, Bill
+Subject: Re: What up?
+
+
+Awww Jeahh.  It's nice to hear from you.  Ive 
+been trying to get in touch with yall for quite 
+some time.
+
+Please reply back to this message and let me 
+know how "Things" are.  Yes, the question is 
+ambiguous, but try to go with it.
+
+In response to "What up?:"
+
+Everything has reached a new status quo. I live 
+in Gig Harbor and attend class at UW Tacoma 
+(UWT for short).  Class is great and their are 
+plenty of beautiful lasses for viewing 
+pleasure.  Hopefully I will be out of GH soon.  
+I will start looking for jobs in Portland, 
+Seattle, and SF (possibly) in Spring.  I have 
+not been working on my tan.
+
+I would really like to visit the city of Roses 
+in the next few weekends.  What are your 
+plans?   I hope everything is well with you.  
+Please write back soon.
+
+Buenos Nachos,
+Scott  
+
+Sent by Go2net Mail!
+=== MESSAGE id=williams-w3/inbox/113
+Date: 2002-01-08T21:19:03-08:00 | From: jon.gail@hcs.state.or.us | To: UNKNOWN
+Subject: PDX Indoor
+--- own text ---
+Hi Guys,
+
+Not sure who is in charge of the indoor team but I noticed we have our first
+game of the upcoming season this Thursday night at 10:15 against FC Cosmos.
+For more info go to 
+http://www.pdxindoorsoccer.com/
+
+As for me my hamstring is slowly healing so I should be back out there
+before too long.  Later.
+
+Jon
+=== MESSAGE id=williams-w3/sent_items/27
+Date: 2002-01-09T12:00:37-08:00 | From: bill.williams@enron.com | To: jon.gail@hcs.state.or.us
+Subject: RE: PDX Indoor
+--- own text ---
+Jon,
+Good to hear from you. Glad to hear you are healing up, as for me, I am still working on the sprained knee. Enough of this one game and out stuff. Do you know when the outdoor season starts? I am hoping to make some indoor games, but want to concentrate on outdoor.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Jon.Gail@hcs.state.or.us [mailto:Jon.Gail@hcs.state.or.us]
+Sent: Tuesday, January 08, 2002 5:19 PM
+To: aevanloon@hotmail.com; AlexM@Artex.Net; Williams III, Bill;
+Brunin.Tristan@yoshida.com; staff@grpub.net; greenroom@attglobal.net;
+jacobf@hapdx.org; jayflint@yahoo.com; Fazzhagg@cs.com;
+JWilliamson@BAUGHPDX.COM; Jon_Bloomfield@rsausa.com;
+kerr68@earthlink.net; WitcoskyK@portlanddev.org;
+Kevin.Murray@inetarena.com; mossyuk@hotmail.com; sgates@metfamily.org;
+CPTHoff@NMHG.com
+Subject: PDX Indoor
+
+
+Hi Guys,
+
+Not sure who is in charge of the indoor team but I noticed we have our first
+game of the upcoming season this Thursday night at 10:15 against FC Cosmos.
+For more info go to 
+http://www.pdxindoorsoccer.com/
+
+As for me my hamstring is slowly healing so I should be back out there
+before too long.  Later.
+
+Jon
+=== MESSAGE id=giron-d/inbox/147
+Date: 2002-01-09T09:34:59-08:00 | From: kam.keiser@enron.com | To: scott.palmer@enron.com, errol.mclaughlin@enron.com, c..giron@enron.com
+Subject: trader matrix
+--- own text ---
+Do you guys know which books each of your people will be doing?  There is a column for that in the trader matrix under the controls folder.  Ramesh will be loading our information into risktrac for us once we have all of the information, book admin id is one of the fields he needs. 
+
+When you have decided can you please input that into the trader matrix and I'll then forward everything to Ramesh.
+
+Thanks
+
+Kam
+=== MESSAGE id=giron-d/inbox/146
+Date: 2002-01-09T09:57:30-08:00 | From: kam.keiser@enron.com | To: d..winfree@enron.com, c..giron@enron.com, john.valdes@enron.com, scott.palmer@enron.com, m..love@enron.com (+1 more)
+Subject: estate files
+--- own text ---
+Are there any other files/directories that the estate people in risk will need to use to do their jobs.  IT will have to go into each macro and change the database that it is using to the new one they are creating this weekend.  I don't know if any of you are still using any exotic spreadsheets other than the transport model.  Please let me know if there is anything I'm missing.  (curve files)
+
+Here are the files that use ERMS that the estate will be using.
+
+O:\erms\erms_adm\firmtrad\Benchmark\2002\Jan-02
+O:\erms\erms_adm\firmtrad\2002\0102\regions
+O:\erms\Excel Queries\ (Netco will need a copy of these files moved with them)
+O:\Transport\Central Transport\2002\Jan02
+O:\TDS\TDS Curve\Central
+O:\TDS\TDS Curve\East
+O:\TDS\TDS Curve\GD-Central
+O:\TDS\TDS Curve\Central\NY
+O:\TDS\TDS Curve\Central\NYMarket
+O:\TDS\TDS Curve\Central\Southeast
+O:\TDS\TDS Curve\Central\Texas
+O:\TDS\TDS Curve\Central\West
+=== MESSAGE id=giron-d/inbox/145
+Date: 2002-01-09T12:37:03-08:00 | From: chairman.ews@enron.com | To: dl-ga-all_ews_employees@enron.com
+Subject: EWS Organizational Announcement
+--- own text ---
+As you know, Enron Wholesale Services (EWS) has been reorganized under the leadership of CEO Jim Fallon.  Rich DiMichele supports Jim as COO of EWS, while also continuing in his role as head of Enron Broadband Services (EBS).  EWS businesses include:  Enron North America, EBS, Enron Industrial Markets, Enron Global Markets, Enron Europe and Enron Canada.  EWS' business focus remains on maximizing creditor value and determining which businesses and assets will be a part of Enron's reorganization plan.
+
+In addition to Rich, reporting to Jim are:
+
+?	Don Miller - ENA
+?	Gary Hickerson - EGM
+?	Rodney Malcolm - EIM
+?	Eric Shaw - Enron Europe
+?	Kyle Kitagawa - Enron Canada
+?	Lance Schuler - General Counsel
+?	Barry Pearce - Chief of Staff
+?	Dave Gorte - RAC
+?	Kent Castleman - Accounting
+?	Shanna Funkhouser - Human Resources
+
+Enron Wholesale Services
+
+ 
+
+
+
+
+
+
+
+
+
+<Embedded MS Organization Chart 2.0>
+=== MESSAGE id=williams-w3/inbox/112
+Date: 2002-01-09T12:43:00-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice: Market Design 2002 Draft Proposal
+--- own text ---
+Market Notice
+
+January 9, 2002
+
+ISO Market Participants:
+
+The ISO has posted its Draft Market Design 2002 on it's web site. You can
+access the document at:
+http://www.caiso.com/docs/2001/12/21/2001122108490719681.html
+
+If you have any questions, please contact Byron Woertz at 916-608-7066 or
+bwoertz@caiso.com.
+
+Client Relations Communications.1104
+CRCommunications@caiso.com <mailto:CRCommunications@caiso.com>
+=== MESSAGE id=williams-w3/inbox/111
+Date: 2002-01-09T12:57:49-08:00 | From: bill.williams@enron.com | To: bwilliamsjr4@attbi.com, bill.williams@enron.com
+Subject: FW: Useful Information about ID theft
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Jacobucci, Scott [mailto:Scott.Jacobucci@ElPaso.com]
+Sent: Wednesday, January 09, 2002 8:29 AM
+To: Barbara Edgerton (E-mail); Bert Cochran (E-mail); Williams, Bill;
+Bob Chmielewski (E-mail); Dan Glen (E-mail); Dave Krumm (E-mail); Dave
+Rubenstein (E-mail); Dawna J Stites (E-mail); Dennis Berlien (E-mail);
+Ed Duckless (E-mail); Figueroa, Edgar; Eric Sveum (E-mail); George
+Sampson (E-mail); Gordon Edgerton (E-mail); Forney, John M.; Laura
+Colburn (E-mail); Wyatt, Richard; Robert F. Boehm (E-mail); Rosa Morin
+(E-mail); Steve Jacobucci (E-mail); Tim Woodrum (E-mail 2); Van Hoppler
+(E-mail)
+Subject: FW: Useful Information about ID theft
+
+
+> Good info to pass on!
+> 
+> 
+> In this day and age of identity stealing and other scams, I thought this
+> information would be useful to all of you. It comes from information I
+> received from a friend of mine regarding ID theft. A corporate attorney
+> sent
+> this out to the employees in his company. It makes perfect sense! I pass
+> it
+> along, for your information..
+> Here's what he writes:
+> > Place the contents of your wallet on a photocopy machine, do both sides
+> > of each license, credit card, etc., you will then know what you
+> > had in your wallet and all of the account numbers and phone numbers to
+> > call and cancel. Keep the photocopy in a safe place.
+> >
+> > We've all heard horror stories about fraud that's committed in your
+> > name, address, SS#, credit, etc. Unfortunately I (the author of
+> > this 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/26
+Date: 2002-01-09T13:42:44-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, albert.meyers@enron.com (+4 more)
+Subject: FW: Test
+--- own text ---
+Group,
+I can now be reached with email outside of work at wwilliamsiii@palm.net
+This should work even if my cell does not.
+
+
+ [mailto:wwilliamsiii@palm.net]
+
+
+BW
+=== MESSAGE id=giron-d/inbox/144
+Date: 2002-01-10T05:56:42-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com, errol.mclaughlin@enron.com (+1 more)
+Subject: regions file
+--- own text ---
+Thomas is setting up a new NGP&L file and would like us to save a copy of each P&L to Netco\2002\0102\region#0102.  Once you decide how you are going to break them up, one file for each book or combine them together, can you save them out there so he can start linking them.
+
+I think that for the physical regions it may be easier to keep each book separate because people could be moving around a lot. 
+
+KK
+=== MESSAGE id=giron-d/inbox/143
+Date: 2002-01-10T06:04:51-08:00 | From: kristi.giron@cfisd.net | To: darron.c.giron@enron.net
+Subject: [Fwd: sexual quotes]
+--- own text ---
+X-Apparently-To: ronniegiron@yahoo.com via web10106.mail.yahoo.com; 09 Jan 2002 14:19:04 -0800 (PST)
+X-Track: 1: 40
+Received: from mta4.rcsntx.swbell.net (151.164.30.28)  by mta626.mail.yahoo.com with SMTP; 09 Jan 2002 14:19:04 -0800 (PST)
+Received: from swbell.net ([32.100.139.175]) by mta4.rcsntx.swbell.net (iPlanet Messaging Server 5.1 (built May  7 2001)) with ESMTP id <0GPO00IDFZBO8A@mta4.rcsntx.swbell.net> for ronniegiron@yahoo.com; Wed, 09 Jan 2002 16:19:03 -0600 (CST)
+Date: Wed, 09 Jan 2002 16:18:11 -0600
+From: Jim Douglas <douglasj@swbell.net>
+Subject: [Fwd: sexual quotes]
+To: Brenda Dalton <brdalton@worldnet.att.net>
+Cc: GiGi Davis <gigids@earthlink.com>, John Douglas <audioguy@ev1.net>, Davie & Sue Cissna <scissna@prodigy.net>, "Wille, Fredrik" <fredrik.wille@dnb.no>, Dick & Diana <teqache@aol.com>, Ronnie Giron <ronniegiron@yahoo.com>
+X-Accept-Language: en-us
+User-Agent: Mozilla/5.0 (Windows; U; Win98; en-US; rv:0.9.1) Gecko/20010607 Netscape6/6.1b1
+Content-Length: 1690
+Mime-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_74297882.89E89320"
+--- quoted/forwarded text (earlier messages) ---
+-------- Original Message --------
+Subject: sexual quotes
+Date: Wed, 09 Jan 2002 12:55:51 -0500 (EST)
+From: LBJ624@aol.com
+To: Chispabob@aol.com
+
+
+
+
+"I believe that sex is one of the most beautiful,
+natural, wholesome things that money can buy."
+Steve Martin
+
+
+"You know that look women get when they want sex? Me
+neither."   Drew Carey
+
+"Having sex is like playing bridge. If you don't have
+a good partner, you'd better have a good hand."
+Bill Clinton
+
+"If it weren't for pickpockets I'd have no sex life at
+all."   Rodney Dangerfield
+
+
+"Science is like sex: sometimes something useful comes
+out, but that is not the reason we are doing it."
+Carl Sagan
+
+"All pop music is about sex.  Rock is about wanting to
+do it, jazz is about doing it, and country and western
+is about feeling guilty after you've done it."
+Johnny Cash
+
+"Bisexuality immediately doubles your chances for a
+date on Saturday night."   Woody Allen
+
+"I can remember when the air was clean and sex was
+dirty."   George Burns
+
+"It isn't premarital sex if you have no intention of
+getting married."   Dave Barry
+
+"Men won't stop and ask for directions because driving
+is too much like sex: they can't stop until they get
+where they're going."  Roseanne
+
+"My kid had sex with your honor student."
+   Bumper Sticker
+
+"Programming is like sex.  One mistake and you have to
+support it for the rest of your life."   Michael Sinz
+
+"Remember, if you smoke after sex you're doing it too
+fast."   Woody Allen
+
+"Sex at age 90 is like trying to sh
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/142
+Date: 2002-01-10T07:22:28-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_houston_employees@enron.com
+Subject: Bus Pass and Parking Information
+--- own text ---
+FROM:  Enron Property & Services Corp
+
+Bus passes for January are now available at the Parking and Transportation office on the third floor of the Enron Building, ECN 306.  These passes are offered on a monthly basis and are provided at no charge to the Enron employee.  
+
+For employees who park in the Allen Center, Met, or Enron Center garage, new parking rates are in effect beginning with the January 31st paycheck.  Rates for 2002 have increased by $5 for unreserved and $10 for reserved spaces.  This increase is consistent with first of the year rate increase obligations in Enron's parking lease agreements with the garage operators.  Enron is continuing to subsidize employee parking for Enron lease garages.  
+
+Direct parking costs to employees are as follows:
+Enron Center Unreserved	2001 Employee Cost - $94 per month	2002 Employee Cost effective 1/31/2002 - $99 per month	
+Enron Center Reserved 4th Floor	2001 Employee Cost - $215 per month	2002 Employee Cost effective 1/31/2002 - $225 per month	
+Enron Center Reserved 3rd & 5th Floors	2001 Employee Cost - $165 per month	2002 Employee Cost effective 1/31/2002 - $175 per month	
+Allen Center Unreserved	2001 Employee Cost - $94 per month	2002 Employee Cost effective 1/31/2002 - $99 per month	
+Allen Center Reserved 3rd Floor	2001 Employee Cost - $215 per month	2002 Employee Cost effective 1/31/2002 - $225 per month	
+Allen Center Reserved 4th Floor	2001 Employee Cost - $165 per month	2002 Employee Cost effective 1/31/2002 - $175 per month	
+
+
+Please note that effective January 31st only the Enron Center and Allen Center Garages will be available for Enron employee parking.  To request parking or to switch to these garages please call Parking and Transportation at ext. 37060 or ext. 36399.
+
+If you have any questions about Bus Passes or Parking, please call Martin Katz at ext. 59322.
+=== MESSAGE id=giron-d/inbox/141
+Date: 2002-01-10T08:23:10-08:00 | From: scott.palmer@enron.com | To: kam.keiser@enron.com, m..love@enron.com, d..winfree@enron.com, c..giron@enron.com
+Subject: printer
+--- own text ---
+If you or your group have trouble printing, it may be that they moved a bunch a printers to \\nahou-psecn01v server. If you are on the the old server, you have to delete that printer from your printer set up and reinstall it by going through Start/run and typing in \\nahou-psecn01v, then select your printer. Thanks.
+=== MESSAGE id=giron-d/inbox/140
+Date: 2002-01-10T08:31:58-08:00 | From: ashley.worthing@enron.com | To: russ.severson@enron.com, kam.keiser@enron.com, c..giron@enron.com, scott.palmer@enron.com
+Subject: Central Curves
+--- own text ---
+Russ,
+ 
+Attached are the Central Curve files and their status (old/new).
+ 
+Ashley R. Worthing
+Enron NetWorks
+Risk Management - West Desk 
+713-345-3727
+=== MESSAGE id=giron-d/inbox/139
+Date: 2002-01-10T09:34:18-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_houston@enron.com
+Subject: Update to Bus Pass Information
+--- own text ---
+Bus passes for January are now available at the Parking and Transportation office on the third floor of the Enron Building, ECN 306.  These passes are offered on a monthly basis and are provided at no charge to the Enron employee. However, because these buses passes are fully subsidized they must be treated as "taxable" income. Excluding the first $65 of the bus pass, the remaining value is subject to taxation, collectively referred to as "imputed tax". See example below
+
+Example: A $100 pass is chosen by an employee. 
+
+Subsidy for Bus Pass		$100.00
+Exclusion amount			$  65.00
+
+Taxable Income amount		$  35.00
+=== MESSAGE id=giron-d/inbox/138
+Date: 2002-01-10T11:05:45-08:00 | From: richard.tomaski@enron.com | To: robin.rodrigue@enron.com, c..giron@enron.com, lynn.pikofsky@enron.com, daryll.fuentes@enron.com
+Subject: FW: potential write offs 12/01 gl
+--- own text ---
+Can you guys help try to resolve these differences?  We may have to write them off anyways, but we need to know what they relate to.  I think Phyllis Kennedy should be able to provide some more detail.  Thanks
+
+Richard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Penman, Gregg  
+Sent:	Wednesday, January 09, 2002 4:36 PM
+To:	Koerselman, Lisa
+Cc:	Tomaski, Richard
+Subject:	RE: potential write offs 12/01 gl
+
+Richard and I will discuss this tomorrow and probably give you a call.
+
+Thanks - Gregg
+
+ -----Original Message-----
+From: 	Koerselman, Lisa  
+Sent:	Wednesday, January 09, 2002 3:28 PM
+To:	Penman, Gregg
+Cc:	Kennedy, Phyllis R.
+Subject:	potential write offs 12/01 gl
+
+Attached is a spreadsheet with the potential write offs in 12/01 general ledger.  In addition, I think Phyllis talked to you about other changed - i.e. we will not be booking UA4 or FTA in 12/01 general ledger.
+
+Please let me know if you have any questions.  I am not sure of the process on our end, I have submitted this information to Greg Whiting who is going to submit it to his boss, etc.  I will let you know when I hear something back from them and please let me know if there is a problem on your end.
+
+thanks
+Lisa
+ << File: Dec01 Potential Writeoffs-penman.xls >> 
+
+Lisa Koerselman
+x-53128
+=== MESSAGE id=giron-d/inbox/137
+Date: 2002-01-10T11:17:50-08:00 | From: richard.tomaski@enron.com | To: robin.rodrigue@enron.com, lynn.pikofsky@enron.com, daryll.fuentes@enron.com, c..giron@enron.com
+Subject: FW: potential write offs 12/01 gl
+--- own text ---
+robin thinks it would be easier if I forwarded the attachment.  Seems a little too easy for me.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Penman, Gregg  
+Sent:	Thursday, January 10, 2002 1:12 PM
+To:	Tomaski, Richard
+Subject:	FW: potential write offs 12/01 gl
+
+
+
+ -----Original Message-----
+From: 	Koerselman, Lisa  
+Sent:	Wednesday, January 09, 2002 3:28 PM
+To:	Penman, Gregg
+Cc:	Kennedy, Phyllis R.
+Subject:	potential write offs 12/01 gl
+
+Attached is a spreadsheet with the potential write offs in 12/01 general ledger.  In addition, I think Phyllis talked to you about other changed - i.e. we will not be booking UA4 or FTA in 12/01 general ledger.
+
+Please let me know if you have any questions.  I am not sure of the process on our end, I have submitted this information to Greg Whiting who is going to submit it to his boss, etc.  I will let you know when I hear something back from them and please let me know if there is a problem on your end.
+
+thanks
+Lisa
+ 
+
+Lisa Koerselman
+x-53128
+=== MESSAGE id=williams-w3/sent_items/25
+Date: 2002-01-10T11:57:28-08:00 | From: bill.williams@enron.com | To: bwilliamsjr4@attbi.com
+Subject: RE: Car Pic
+--- own text ---
+The BMW is of course a 1992! Priced at only $9900!!! How could you not buy it.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Bill Williams [mailto:bwilliamsjr4@attbi.com]
+Sent: Thursday, January 10, 2002 6:40 AM
+To: Williams III, Bill
+Subject: Car Pic
+=== MESSAGE id=giron-d/inbox/136
+Date: 2002-01-10T12:02:03-08:00 | From: jhliberman@pclient.ml.com | To: c..giron@enron.com
+Subject: RE:
+--- own text ---
+Darron,
+
+Sorry, things have been hectic lately... How did you like that Horns game???
+
+As for the Ed IRA.. they have raised the limits to $2K
+
+You should however consider the Section 529 plans that I believe we have
+discussed previously.  Call me to discuss further.
+
+http://www.nextgenplan.com/
+
+-Jay
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Giron, Darron C. [mailto:Darron.C.Giron@ENRON.com]
+Sent: Thursday, January 10, 2002 1:36 PM
+To: Jay Liberman (E-mail)
+Subject: FW:
+
+
+
+
+>  -----Original Message-----
+> From: 	Giron, Darron C.
+> Sent:	Friday, January 04, 2002 9:36 AM
+> To:	Jay Liberman (E-mail)
+> Subject:
+>
+> Jay,
+> I hope you had a good Holiday Season.  Hopefully 2002 will be better than
+2001!  I believe that this year the limit has been raised on the Education
+IRA's.  Is this true?  If so, I would like to contribute more than the $500
+that it has been.  Please let me know.  Thanks.
+> DG
+
+
+**********************************************************************
+This e-mail is the property of Enron Corp. and/or its relevant affiliate and
+may contain confidential and privileged material for the sole use of the
+intended recipient (s). Any review, use, distribution or disclosure by
+others is strictly prohibited. If you are not the intended recipient (or
+authorized to receive for the recipient), please contact the sender or reply
+to Enron Corp. at enron.messaging.administration@enron.com and delete all
+copies of the message. This e-mail (and any attachments hereto) are not
+intended to be an offer (or an acceptance) and do not create or evidence a
+binding and enforceable contract between Enron Corp. (or any of its
+affiliates) and the intended recipient or any other party, and may not be
+relied on by anyone as the basis of a contract by estoppel or otherwise.
+Thank you.
+****************
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/135
+Date: 2002-01-10T12:37:58-08:00 | From: patrick.ryder@enron.com | To: m..love@enron.com, david.baumbach@enron.com, d..winfree@enron.com, c..giron@enron.com
+Subject: Great Article
+--- own text ---
+http://msn.espn.go.com/dickvitale/vcolumn020110surpriseteams.html
+=== MESSAGE id=giron-d/inbox/134
+Date: 2002-01-10T13:23:33-08:00 | From: m..love@enron.com | To: c..giron@enron.com
+Subject: FW: Steve Spurrier's New Job
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Bhatia, Randy  
+Sent:	Thursday, January 10, 2002 2:34 PM
+To:	'sshimeall@hotmail.com'; Love, Phillip M.; Jones, Brad; Brady, Edward; 'todd.grand@compassbnk.com'; 'jledbett@dss.state.la.us'
+Subject:	FW: Steve Spurrier's New Job
+
+
+
+ -----Original Message-----
+From: 	Blanchard, Timothy  
+Sent:	Thursday, January 10, 2002 2:31 PM
+To:	Bhatia, Randy; Billy F; Brandon (E-mail); Cap (E-mail); Cenac (E-mail); Chris (E-mail); Dad (E-mail); Eric B (E-mail); Fontana (E-mail); Larry (E-mail); Larry (E-mail); Lenhart, Matthew; Maziarz (E-mail); Mitch (E-mail); Nick (E-mail); Shawn (E-mail); Val (E-mail)
+Subject:	FW: Steve Spurrier's New Job
+
+
+
+ -----Original Message-----
+From: 	Marcantel MM (Mitch) [mailto:MMMarcantel@equiva.com] 
+Sent:	Thursday, January 10, 2002 2:25 PM
+Subject:	FW:  Steve Spurrier's New Job
+=== MESSAGE id=giron-d/inbox/133
+Date: 2002-01-10T15:12:06-08:00 | From: a@echostar.com | To: c..giron@enron.com
+Subject: RE: Programming, , 2813048303
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+	From:	darron.c.giron@enron.com [SMTP:darron.c.giron@enron.com]
+	Sent:	Thursday, January 10, 2002 3:06 PM
+	To:	Q&A
+	Subject:	Programming, , 2813048303
+
+	Dear Mr. Giron:
+
+	Thank you for your email. Dish Network is committed to providing the
+best quality programming packages at affordable rates for our customers. The
+packages have been setup in balance with cost effectiveness and consumer
+demand. Unfortunately, we were unable to reach an acceptable agreement with
+the provider of ESPN Classic for the continued carriage of this channel on
+Dish Network. We apologize for any inconvenience caused by this issue, and
+will gladly forward your requests to our Programming Department.  Per the
+Residential Customer Agreement, all programming and prices are subject to
+change with or without notice.
+
+	We thank you for your input as we continually review our options in
+order to provide a compelling lineup for our viewers. Please stay tuned for
+consumer Charlie Chats that are broadcast monthly on Channel 101 or logon to
+our website for future programming announcements.
+
+	Your business is greatly appreciated and we thank you for allowing
+us to be of assistance to you.  If you have any further questions or
+concerns, please refer to www.dishnetwork.com <http://www.dishnetwork.com>
+or reply to this email and include all previous correspondence so that we
+may assist you promptly.
+
+	As a current customer, you may also use our website to view your
+current or previous billin
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/24
+Date: 2002-01-10T19:36:02-08:00 | From: bill.williams@enron.com | To: craig.dean@enron.com
+Subject: FW: Estate/NETCO split test
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Amador, Susan  
+Sent:	Thursday, January 10, 2002 3:25 PM
+To:	Solberg, Geir
+Cc:	Williams III, Bill; Poston, David
+Subject:	Estate/NETCO split test
+
+Geir,
+
+Please enter a few test deals on Saturday after the databases are brought back up.  There should be an EnPower stage for NETCO shortcut and an EnPower Stage for estate shortcut from the start menu in terminal server.  You will need to re-boot your system to see the new shortcuts.  The database are scheduled to be back up after 4 PM.  If they are not back up before the end of your shift, please ask your successor to enter a few deals, etc.  If you have any problems call David Poston.  (I'll be out of town due to a family emergency this weekend.)
+
+David's numbers:
+713.962.0973 cell
+713.345.7834 office
+
+Thanks, 
+
+Susan Amador
+503.464.8681 office
+=== MESSAGE id=williams-w3/inbox/109
+Date: 2002-01-10T20:13:09-08:00 | From: jon.gail@hcs.state.or.us | To: UNKNOWN
+Subject: Bad news about Winter League
+--- own text ---
+Hi Guys, 
+
+The bad news is that we did not get a team in the 5 game winter turf season.
+Since we have had a team the past two years and they had more teams than
+they can accommodate we were put into a drawing with teams similar to us and
+our number did not get drawn.  So we'll need to get our soccer some other
+way.  Practices anyone?  Also many of us do play indoor at Portland Indoor
+on FC TBA so if you are interested show up at the game. The first game of
+the next season starts tonight at 10:15 I think the cost is $50 but ask Mike
+B. or Ryan if there is still room and what the cost to play is.  For a
+schedule go to www.pdxindoorsoccer.com.  As far as the money many of you
+already paid, I propose to hold onto it and will use it to pay the Spring
+season registration which starts in late April.  Let me know if that is a
+problem for you.  Sorry to be the bearer of bad news.  
+
+Jon
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Gpsdcard@aol.com [mailto:Gpsdcard@aol.com] 
+Sent: Wednesday, January 09, 2002 4:49 PM
+To: Jon.Gail@hcs.state.or.us
+Subject: Re: Winter League
+
+
+Jon, I am sorry but the Green Room lost in the blind draw. Your check will
+be 
+returned to you and your team will have an automatic birth next year.
+
+Terry Christopher
+=== MESSAGE id=williams-w3/inbox/108
+Date: 2002-01-10T20:54:46-08:00 | From: aevanloon@hotmail.com | To: UNKNOWN
+Subject: Re: Bad news about Winter League
+--- own text ---
+I echo Jon Gail's disappointment about the winter season.  Jon Bloomfield 
+and I are looking into scheduling a time to have a practice of some kind 
+(most likely just pick-up soccer) that perhaps can meet regularly.  We will 
+keep you posted.
+
+As for the spring season, the registration deadline is February 18, so 
+although the season doesn't start until April, the sooner you can send me or 
+Jon your moneys, the easier it is on us.
+
+Hope to be in touch with you all soon.  If you play on TBA, I'll see you 
+tonight.
+
+Adam
+
+
+
+AVL | 1404 SW Broadway Drive | Portland, OR 97201
+home: 503.223.9636 | work: 503.221.0338
+
+
+_________________________________________________________________
+Get your FREE download of MSN Explorer at http://explorer.msn.com/intl.asp.
+=== MESSAGE id=giron-d/inbox/132
+Date: 2002-01-11T06:08:59-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, scott.palmer@enron.com, c..giron@enron.com, d..winfree@enron.com
+Subject: EOL products
+--- own text ---
+OK, the fun continues.
+
+We need to assign EOL products to traders.  Torrey sent a file (Netco\controls\Trader-Book template (US Gas)_EOL new books) with all products and the old book assignments.  We need to get with the traders today and get these split out.....many will stay the same as before.  
+
+Also, when physical deals are done, will all risk types go to the same desk or will one person be managing the index separately.  ex. the west desk used to book all index to Grigsby's book.  I have told Dawn that all risk types will go to that trader's book but if index needs to be changed let me know.
+
+
+Thanks
+
+KK
+=== MESSAGE id=giron-d/inbox/63
+Date: 2002-01-28T11:31:29-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: EOL products
+--- own text ---
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
+
+
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
+
+
+Thanks
+
+KK

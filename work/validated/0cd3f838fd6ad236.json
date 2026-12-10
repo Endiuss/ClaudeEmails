@@ -1,0 +1,283 @@
+{
+  "batch_id": "0cd3f838fd6ad236",
+  "schema_errors": [],
+  "accepted": [
+    {
+      "label": "capacity release invoice adjustment",
+      "label_key": "capacity release invoice adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "When January 2002 invoices are run, please be advised that a manual adjustment will need to occur on ENA's contract 24924.",
+      "message_id": "lokay-m/sent_items/45",
+      "seen_in_message_id": "lokay-m/sent_items/45",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity release invoice adjustment",
+      "label_key": "capacity release invoice adjustment",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is how I see the February release, with the 50/50 sharing mechanism:",
+      "message_id": "lokay-m/sent_items/20",
+      "seen_in_message_id": "lokay-m/sent_items/20",
+      "section": "quoted"
+    },
+    {
+      "label": "capacity posting review",
+      "label_key": "capacity posting review",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you guys review this posting prior to Tuesday morning?",
+      "message_id": "lokay-m/sent_items/39",
+      "seen_in_message_id": "lokay-m/sent_items/39",
+      "section": "own"
+    },
+    {
+      "label": "weekly capacity deliveries report",
+      "label_key": "weekly capacity deliveries report",
+      "signal": "instance",
+      "note": "",
+      "quote": "Transwestern's average deliveries to California were 933 MMBtu/d (86%), with San Juan lateral throughput at 864 MMBtu/d.",
+      "message_id": "lokay-m/sent_items/30",
+      "seen_in_message_id": "lokay-m/sent_items/30",
+      "section": "own"
+    },
+    {
+      "label": "imbalance reconciliation",
+      "label_key": "imbalance reconciliation",
+      "signal": "instance",
+      "note": "",
+      "quote": "Here is a spreadsheet that will hopefully help with reconciling the Mojave interconnect.",
+      "message_id": "lokay-m/sent_items/29",
+      "seen_in_message_id": "lokay-m/sent_items/29",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "Please move the following six counterparties from NG-Price to Bankruptcy.",
+      "message_id": "giron-d/inbox/84",
+      "seen_in_message_id": "giron-d/inbox/84",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "stall",
+      "note": "",
+      "quote": "Because of the translation to the bankruptcy book, we can not calc the bankruptcy book for a while, so we will cross reference those in the morning.",
+      "message_id": "giron-d/inbox/94",
+      "seen_in_message_id": "giron-d/inbox/94",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "stall",
+      "note": "",
+      "quote": "I am still waiting on a final list to cross reference with our calcs.",
+      "message_id": "giron-d/inbox/95",
+      "seen_in_message_id": "giron-d/inbox/95",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "The deals have been moved to ENA-FT-WT-SOCAL and retranslated successfully.",
+      "message_id": "giron-d/inbox/58",
+      "seen_in_message_id": "giron-d/inbox/58",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "I can't find the book ENA-WT-SOCAL in Estate database (please provide the CP ID)",
+      "message_id": "giron-d/inbox/67",
+      "seen_in_message_id": "giron-d/inbox/67",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "handoff",
+      "note": "",
+      "quote": "There aren't enough deals to involve IT, so can you please have your Risk groups move the attached deals to the Bankruptcy books.",
+      "message_id": "giron-d/inbox/76",
+      "seen_in_message_id": "giron-d/inbox/76",
+      "section": "quoted"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "Attached please find an updated list with deals I have added today that need to be moved into the bankruptcy books per the counterparty's termination.",
+      "message_id": "giron-d/inbox/93",
+      "seen_in_message_id": "giron-d/inbox/93",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "manual_step",
+      "note": "",
+      "quote": "I am afraid it would take at least a day for risk to move manually",
+      "message_id": "giron-d/inbox/85",
+      "seen_in_message_id": "giron-d/inbox/85",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "please move the following transactions from the BANKRUPTCY book back to the 'Live' side",
+      "message_id": "giron-d/inbox/61",
+      "seen_in_message_id": "giron-d/inbox/61",
+      "section": "own"
+    },
+    {
+      "label": "counterparty deal book move",
+      "label_key": "counterparty deal book move",
+      "signal": "instance",
+      "note": "",
+      "quote": "could you please refine it a bit further and exclude all Internal Enron entities and NYMEX.",
+      "message_id": "giron-d/inbox/77",
+      "seen_in_message_id": "giron-d/inbox/77",
+      "section": "own"
+    },
+    {
+      "label": "system access setup",
+      "label_key": "system access setup",
+      "signal": "stall",
+      "note": "",
+      "quote": "I still need a list of people who need Netco Sitara access for the East and Central Regions.",
+      "message_id": "giron-d/inbox/114",
+      "seen_in_message_id": "giron-d/inbox/114",
+      "section": "quoted"
+    },
+    {
+      "label": "system access setup",
+      "label_key": "system access setup",
+      "signal": "instance",
+      "note": "",
+      "quote": "Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics.",
+      "message_id": "giron-d/inbox/112",
+      "seen_in_message_id": "giron-d/inbox/112",
+      "section": "own"
+    },
+    {
+      "label": "shift schedule change",
+      "label_key": "shift schedule change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Please be sure to send me an email regarding changes, and write them on the schedule.",
+      "message_id": "williams-w3/sent_items/13",
+      "seen_in_message_id": "williams-w3/sent_items/13",
+      "section": "own"
+    },
+    {
+      "label": "shift schedule change",
+      "label_key": "shift schedule change",
+      "signal": "handoff",
+      "note": "",
+      "quote": "Traded 1/29 day shift for 2/1 night shift.",
+      "message_id": "williams-w3/inbox/95",
+      "seen_in_message_id": "williams-w3/inbox/95",
+      "section": "own"
+    },
+    {
+      "label": "expense report approval",
+      "label_key": "expense report approval",
+      "signal": "instance",
+      "note": "",
+      "quote": "The following expense report is ready for approval:",
+      "message_id": "williams-w3/inbox/96",
+      "seen_in_message_id": "williams-w3/inbox/96",
+      "section": "own"
+    },
+    {
+      "label": "daily finals import failure",
+      "label_key": "daily finals import failure",
+      "signal": "stall",
+      "note": "",
+      "quote": "I was not able to download HA finals from the ISO and finals were not created.",
+      "message_id": "williams-w3/inbox/102",
+      "seen_in_message_id": "williams-w3/inbox/102",
+      "section": "own"
+    },
+    {
+      "label": "daily finals import failure",
+      "label_key": "daily finals import failure",
+      "signal": "stall",
+      "note": "",
+      "quote": "Therefore, there were no DA or HA finals created for 1/27 or the 1/28.",
+      "message_id": "williams-w3/inbox/93",
+      "seen_in_message_id": "williams-w3/inbox/93",
+      "section": "own"
+    },
+    {
+      "label": "payment error correction",
+      "label_key": "payment error correction",
+      "signal": "stall",
+      "note": "",
+      "quote": "MPC does not know why they received this payment.",
+      "message_id": "williams-w3/sent_items/12",
+      "seen_in_message_id": "williams-w3/sent_items/12",
+      "section": "own"
+    },
+    {
+      "label": "deal entry desk assignment",
+      "label_key": "deal entry desk assignment",
+      "signal": "instance",
+      "note": "",
+      "quote": "If you are still entering deals into Enpower for Jan 24 going forward, please use EPMI-WEST-PERFORMANCE for the trading desk.",
+      "message_id": "williams-w3/sent_items/16",
+      "seen_in_message_id": "williams-w3/sent_items/16",
+      "section": "quoted"
+    },
+    {
+      "label": "deal valuation request",
+      "label_key": "deal valuation request",
+      "signal": "instance",
+      "note": "",
+      "quote": "If not - can I see the Nymex curve and just estimate the value differential from the 16th to yesterday.",
+      "message_id": "giron-d/inbox/96",
+      "seen_in_message_id": "giron-d/inbox/96",
+      "section": "own"
+    },
+    {
+      "label": "desk trader roster",
+      "label_key": "desk trader roster",
+      "signal": "instance",
+      "note": "",
+      "quote": "Send me a final list of who will be trading on your desk.",
+      "message_id": "giron-d/inbox/66",
+      "seen_in_message_id": "giron-d/inbox/66",
+      "section": "quoted"
+    },
+    {
+      "label": "system transaction id change",
+      "label_key": "system transaction id change",
+      "signal": "instance",
+      "note": "",
+      "quote": "I'll change the Tagg bridge program to read OLT instead of EOL today.",
+      "message_id": "giron-d/inbox/80",
+      "seen_in_message_id": "giron-d/inbox/80",
+      "section": "quoted"
+    }
+  ],
+  "rejected": [],
+  "total": 27,
+  "failure_rate": 0.0,
+  "needs_retry": false,
+  "rejected_total": 0,
+  "extract_sha": "6c13b6e55df8084f592cf3a3adfc6984901a307490c647c7a1aebda2ff53c3e7",
+  "attempts": 1
+}

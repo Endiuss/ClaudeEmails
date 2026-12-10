@@ -1,0 +1,399 @@
+=== MESSAGE id=giron-d/inbox/62
+Date: 2002-01-28T11:54:22-08:00 | From: d..winfree@enron.com | To: kam.keiser@enron.com, m..love@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: RE: EOL products
+--- own text ---
+Texas is good...  O
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Monday, January  28, 2002 1:31 PM
+To:	Love, Phillip M.; Winfree, O'Neal D.; Palmer, B. Scott; Giron, Darron C.
+Subject:	EOL products
+
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
+
+
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
+
+
+Thanks
+
+KK
+=== MESSAGE id=giron-d/inbox/60
+Date: 2002-01-28T13:24:40-08:00 | From: m..love@enron.com | To: kam.keiser@enron.com, d..winfree@enron.com, scott.palmer@enron.com, c..giron@enron.com
+Subject: RE: EOL products
+--- own text ---
+Per Grigsby, all ten traders have signed on and the products are fixed.  Thanks.
+PL
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Monday, January 28, 2002 1:31 PM
+To:	Love, Phillip M.; Winfree, O'Neal D.; Palmer, B. Scott; Giron, Darron C.
+Subject:	EOL products
+
+Now that we know which traders will be moving over, or we should, we need to make a second pass at the EOL product list.  Can you confirm with your desk heads that the list of names we have is correct, and then update the product mappings by tomorrow afternoon?
+
+
+O:\erms\erms_adm\netco\controls\Trader-Book template (US Gas)_EOL new books.xls
+
+
+Thanks
+
+KK
+=== MESSAGE id=williams-w3/inbox/107
+Date: 2002-01-11T06:49:11-08:00 | From: albert.meyers@enron.com | To: kpeterso@epelectric.com, bill.williams@enron.com
+Subject: EPE model for 01/10/02
+--- own text ---
+Please find the enclosed attachment:
+
+ 
+Regards,
+
+Bert Meyers
+=== MESSAGE id=giron-d/inbox/131
+Date: 2002-01-11T08:52:18-08:00 | From: kam.keiser@enron.com | To: m..love@enron.com, d..winfree@enron.com, c..giron@enron.com, scott.palmer@enron.com, errol.mclaughlin@enron.com
+Subject: FW: Trader Log In
+--- own text ---
+FYI....
+
+To keep things consistent all of the traders, except the financial group, will use their physical books to log in for EOL.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Kenne, Dawn C.  
+Sent:	Friday, January 11, 2002 10:42 AM
+To:	Keiser, Kam
+Cc:	Moorer, Torrey; Sweitzer, Tara; Lozano, Melba; Denny, Jennifer
+Subject:	Trader Log In
+
+Kam,
+
+As we discussed this morning, the traders will be using their physical books to log onto EOL with the exception of the financial desk (John Arnold and team).  Behind the scenes, EOL will  set these traders up in the Counterparty Alternates table to have the books "flip" to the respective financial book when a financial trade is hit.  
+
+Also, any word yet on the traders wanting a different book for price, basis and index.  We are still under the assumption that the trades will book under one book.
+
+Please let me know if you have any further questions.
+
+Thanks,
+Dawn
+=== MESSAGE id=lokay-m/sent_items/46
+Date: 2002-01-11T09:02:07-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+3 more)
+Subject: RE: California Capacity Report for Week of 01/07-01/11
+--- own text ---
+Sorry, the effective date for this new report is 01/07-01/11.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Lokay, Michelle  
+Sent:	Friday, January 11, 2002 8:31 AM
+To:	Harris, Steven; Watson, Kimberly; Lindberg, Lorraine; Lohman, TK; Donoho, Lindy; McConnell, Mark; Y'barbo, Paul
+Cc:	Robertson, Audrey; Lokay, Michelle
+Subject:	FW: California Capacity Report for Week of 12/31-01/04
+
+
+Transwestern's average deliveries to California were 855 MMBtu/d (79%), with San Juan lateral throughput at 839 MMBtu/d.  Total East deliveries averaged 468 MMBtu/d.  
+
+El Paso's average deliveries to California were 1673 MMBtu/d (57%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 343 MMBtu/d (30%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 854 MMBtu/d (68%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 476 MMBtu/d (88%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.135 (-.215)
+	PG&E, large pkgs	  2.09 (-.20)
+	TW San Juan		  2.01    
+	TW Permian		  2.04 (-.23)
+
+Enron basis:	n/a
+=== MESSAGE id=giron-d/inbox/129
+Date: 2002-01-11T13:17:58-08:00 | From: sschroed@us.ca-indosuez.com | To: dgiron@enron.com
+Subject: Phone #
+--- own text ---
+I heard you're on the 5th floor now.  What's the new #?  I was just going
+to chat about UBS & what this means for you.  Do you guys start trading
+next week?  I'm at 713-223-7004.
+
+Schroeder
+=== MESSAGE id=giron-d/inbox/128
+Date: 2002-01-11T14:22:50-08:00 | From: ryan.o'rourke@enron.com | To: kam.keiser@enron.com, m..love@enron.com, c..giron@enron.com, d..winfree@enron.com, scott.palmer@enron.com
+Subject: Weapon X
+--- own text ---
+A healthy, functional Weapon X has been saved out in the O\Dropbox\Kam folder.  Please save this to your own hard drive and help distribute it.
+
+-Ryan
+=== MESSAGE id=giron-d/inbox/127
+Date: 2002-01-12T09:13:23-08:00 | From: richard.tomaski@enron.com | To: greg.whiting@enron.com, georgeanne.hodges@enron.com, ed.mcmichael@enron.com, t..hodge@enron.com, laura.luce@enron.com (+5 more)
+Subject: FW: EMW liquidation
+--- own text ---
+Here is my recommendation for the liquidation of EMW.  I would like to transact as early as Monday, so let me know if we need to clear any other hurdles before transacting.
+
+1. Terminate all physical and financial deals between ENA and EMW. (approximate $24.5 million loss to EMW and gain to ENA).  The loss will be removed from EMW's commodity book and recorded in Schedule E. This creates a payable on ENA and a receivable on EMW.  Jeff - can  you help create a document that terminates all transactions with ENA starting in Feb 02?
+
+2. Sell all NSS inventory to PGL at current market price (expected proceeds $24 million in Cash).  I think both parties are agreeable to using the relevant published Gas Daily price on the trade date. EMW will generate transaction confirmation under the master purchase agreement
+
+4. Cash proceeds will be used to pay down I\C payable with ENA.  Cash will be expected on trade date.
+
+5. EMW will continue to show its receivable from ENA from the termination of the hedges and the I\C payable to ENA on its balance sheet.  Accounting is researching if netting these amounts is appropriate.  EMW will carefully monitor these balances.  It is important that the I\C balance not be reduced to an amount less than its receivable to ENA.  Additional income \ cash generated in EMW will be moved to enovate to prevent future I\C pay down.  We hope to have the accounting for Dec activity finished soon.
+
+EMW's books will be left with some demand charge related to the Trunkline deal and may have some other "sleaving" transactions such as the ROG transaction.  I will work with Phyllis and Mark to finalize the NSS program Year 2 and calculate a demand credit, if any, to PGL.  I expect EMW to remain dormant, except for the above, until a final decision is made on it status.
+
+
+Richard
+=== MESSAGE id=giron-d/inbox/124
+Date: 2002-01-14T08:16:19-08:00 | From: greg.whiting@enron.com | To: richard.tomaski@enron.com, georgeanne.hodges@enron.com, ed.mcmichael@enron.com, t..hodge@enron.com, laura.luce@enron.com (+5 more)
+Subject: RE: EMW liquidation
+--- own text ---
+Richard,
+
+Upon conversation with Jeff Hodge the intercompany AR/AP with ENA can be offset.  Your net AR/AP balance with ENA at the end of this transaction should be very close to zero.  However, the gross balances with be left on the books at this time.
+
+Second, instead of using Schedule E will you put an annuity in your book that will liquidate in January to create AR due from ENA for the value of the terminated deals.
+
+Any questions please call.  Thanks.
+
+Greg x35399
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Tomaski, Richard  
+Sent:	Saturday, January 12, 2002 11:13 AM
+To:	Whiting, Greg; Hodges, Georgeanne; McMichael Jr., Ed; Hodge, Jeffrey T.; Luce, Laura
+Cc:	Penman, Gregg; Rodrigue, Robin; Mixon, Mark; Giron, Darron C.; Kennedy, Phyllis R.
+Subject:	FW: EMW liquidation
+
+Here is my recommendation for the liquidation of EMW.  I would like to transact as early as Monday, so let me know if we need to clear any other hurdles before transacting.
+
+1. Terminate all physical and financial deals between ENA and EMW. (approximate $24.5 million loss to EMW and gain to ENA).  The loss will be removed from EMW's commodity book and recorded in Schedule E. This creates a payable on ENA and a receivable on EMW.  Jeff - can  you help create a document that terminates all transactions with ENA starting in Feb 02?
+
+2. Sell all NSS inventory to PGL at current market price (expected proceeds $24 million in Cash).  I think both parties are agreeable to using the relevant published Gas Daily price on the trade date. EMW will generate transaction confirmation under the master purchase agreement
+
+4. Cash proceeds will be used to pay down I\C payable with ENA.  Cash will be expected on trade date.
+
+5. EMW will continue to show its receivable from ENA from the termination of the hedges and the I\C payable to ENA on its balance sheet.  Accounting is researching if netting these amounts is appropriate.  EMW will carefully monitor these balances.  It is important that the I\C 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/123
+Date: 2002-01-14T08:32:25-08:00 | From: richard.tomaski@enron.com | To: greg.whiting@enron.com, georgeanne.hodges@enron.com, ed.mcmichael@enron.com, t..hodge@enron.com, laura.luce@enron.com (+5 more)
+Subject: RE: EMW liquidation
+--- own text ---
+I will complete this transaction and book it tomorrow.  Tomorrow's Gas Daily price (as published Wed morning) will the price for the inventory sold and I am going to request that the funds be wired on Wed afternoon.
+
+Jeff - Can you help with the termination letter between EMW and ENA and the confirmation of the sale of inventory to PGL?
+
+Call me at 312.541.1231, if anyone has any questions. 
+
+Thanks
+
+Richard
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Whiting, Greg  
+Sent:	Monday, January 14, 2002 10:16 AM
+To:	Tomaski, Richard; Hodges, Georgeanne; McMichael Jr., Ed; Hodge, Jeffrey T.; Luce, Laura
+Cc:	Penman, Gregg; Rodrigue, Robin; Mixon, Mark; Giron, Darron C.; Kennedy, Phyllis R.
+Subject:	RE: EMW liquidation
+
+Richard,
+
+Upon conversation with Jeff Hodge the intercompany AR/AP with ENA can be offset.  Your net AR/AP balance with ENA at the end of this transaction should be very close to zero.  However, the gross balances with be left on the books at this time.
+
+Second, instead of using Schedule E will you put an annuity in your book that will liquidate in January to create AR due from ENA for the value of the terminated deals.
+
+Any questions please call.  Thanks.
+
+Greg x35399
+
+ -----Original Message-----
+From: 	Tomaski, Richard  
+Sent:	Saturday, January 12, 2002 11:13 AM
+To:	Whiting, Greg; Hodges, Georgeanne; McMichael Jr., Ed; Hodge, Jeffrey T.; Luce, Laura
+Cc:	Penman, Gregg; Rodrigue, Robin; Mixon, Mark; Giron, Darron C.; Kennedy, Phyllis R.
+Subject:	FW: EMW liquidation
+
+Here is my recommendation for the liquidation of EMW.  I would like to transact as early as Monday, so let me know if we need to clear any other hurdles before transacting.
+
+1. Terminate all physical and financial deals between ENA and EMW. (approximate $24.5 million loss to EMW and gain to ENA).  The loss will be removed from EMW's commodity book and recorded in Schedule E. This creates a payable on ENA and a receivable
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/125
+Date: 2002-01-14T07:50:07-08:00 | From: m..love@enron.com | To: c..giron@enron.com, d..winfree@enron.com, patrick.ryder@enron.com, scott.palmer@enron.com, kevin.bosse@enron.com (+2 more)
+Subject: FW: Taliban Surprise
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Dobbs_Shane <Shane.Dobbs@fctg.com>@ENRON  
+Sent:	Monday, January 14, 2002 9:39 AM
+To:	Watch-it!; Beene; beth; Bev; Bonnie; Bud; Chance; Cof; Fulford; Jim; Jult; LD; Matt; Ms. Laura; ONE-up; Love, Phillip M.; Poe; Robin; Shel; Stacy; Steve
+Subject:	FW: Taliban Surprise
+Importance:	High
+
+I guess it was a bad day to take a ride in an Afghan tank. Read the note
+below.
+> This was just sent to me by a friend on the USS John C. Stennis.  He
+> was
+the
+> strike element lead on this attack, and received these pictures as a
+"thank
+> you" from the US Army controllers on the ground. It is an excellent
+example
+> of a joint, combined arms operation.
+>
+> A Taliban/ al-Qaida armored vehicle (ex-Russian BMP) with troops
+> embarked and riding on top is targeted by forward air controllers
+> (FAC's) of the US Army, 4th Special Operations Group.  A flight of two
+> Navy F-14 Tomcats are called in by the Army FAC's and strike the
+> vehicle nearly simultaneously with GBU-16 laser guided bombs.  As a
+> bonus, there is a nice secondary explosion in the middle of the road,
+> towards the end of the set.
+>
+> ACTUAL FILE FOOTAGE: US ARMY DECEMBER 10, 2001.  07:30
+>
+>
+>
+
+
+
+
+ - taliban attack.ppt
+=== MESSAGE id=williams-w3/inbox/105
+Date: 2002-01-14T12:18:27-08:00 | From: administration.enron@enron.com | To: UNKNOWN
+Subject: UPDATE: Supported Internet Email Addresses
+--- own text ---
+This is a reminder that the ect.enron.com,ei.enron.com,and ees.enron.com Email domains will be decommissioned by close of business Friday, January 18th. If you currently use an Email address of name@ect.enron.com, name@ei.enron.com or name@ees.enron.com, you will need to notify your contacts to send mail to you at firstname.lastname@enron.com.
+
+This is the first step of several to standardize everyone's Email address to firstname.lastname@enron.com. 
+
+If you have questions regarding this email, send an Email to enron.messaging.administration@enron.com.
+
+Thank you for participation, cooperation and support. 
+Enron Messaging Administration
+=== MESSAGE id=williams-w3/sent_items/22
+Date: 2002-01-14T15:20:38-08:00 | From: bill.williams@enron.com | To: craig.dean@enron.com
+Subject: Four Corners Power Plant Plant Information Plant Description
+--- own text ---
+http://fourcorners.pwenergy.com/plantinfo/description/default.asp
+=== MESSAGE id=williams-w3/sent_items/21
+Date: 2002-01-14T18:21:36-08:00 | From: bill.williams@enron.com | To: heather.dunton@enron.com
+Subject: RE: Presentations
+--- own text ---
+The Short Term West Hourly presentation is now in the  O drive. Thanks for the email...
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Dunton, Heather  
+Sent:	Monday, January 14, 2002 1:48 PM
+To:	DL-Portland World Trade Center
+Subject:	Presentations
+
+The Floor presentations will be saved in 
+
+O:Portland:WestDesk:FloorOverview
+=== MESSAGE id=williams-w3/sent_items/20
+Date: 2002-01-14T18:22:16-08:00 | From: bill.williams@enron.com | To: grace.rodriguez@enron.com
+Subject: Metro pass
+--- own text ---
+Grace,
+Could you sign me up for the bus pass. I am selling my car and no longer need the parking. 
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/122
+Date: 2002-01-15T17:12:58-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_enron_north_america@enron.com
+Subject: 2002 Holiday Schedule
+--- own text ---
+Below is the Enron 2002 holiday schedule.  Remember, Enron's offices will be closed in observance of Martin Luther King Day this coming Monday, January 21.  Enjoy the long weekend! 
+
+New Year's Day	 	Tuesday, January 1 
+Martin Luther King Day 	Monday, January 21
+President's Day			Monday, February 18
+Memorial Day			Monday, May 27
+Independence Day 		Thursday, July 4
+Labor Day 			Monday, September 2
+Thanksgiving Day		Thursday, November 28
+Thanksgiving Observance 	Friday, November 29
+Christmas Observance		Tuesday, December 24
+Christmas Day			Wednesday, December 25
+=== MESSAGE id=giron-d/inbox/121
+Date: 2002-01-16T06:45:32-08:00 | From: chairman.enron@enron.com | To: dl-ga-all_enron_worldwide1@enron.com
+Subject: New Stock Symbol
+--- own text ---
+Enron announced today that its common stock will now be traded as an Over-the-Counter (OTC) equity security under the symbol "ENRNQ."  This follows a decision by the New York Stock Exchange (NYSE) to file an application to delist Enron's common stock, which means that Enron's common stock and related securities are suspended from trading on the NYSE.  Enron is considering whether to appeal the NYSE's decision.
+
+The NYSE has standard criteria for listing stocks, which can be found on their website at www.nyse.com.  Enron recently fell below the following listing criteria: average closing price of a security less than $1.00 over a consecutive 30 trading-day period.  Quotation service for Enron's stock will now be provided by the National Quotation Bureau, LLC "Pink Sheets."
+=== MESSAGE id=giron-d/inbox/120
+Date: 2002-01-16T07:06:17-08:00 | From: jhliberman@pclient.ml.com | To: c..giron@enron.com
+Subject: RE:
+--- own text ---
+Darron,
+
+Call me when you get a chance... I have tried getting to you a couple times
+with no success...
+
+-Jay
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Darron.C.Giron@enron.com [mailto:Darron.C.Giron@enron.com]
+Sent: Monday, January 14, 2002 5:19 PM
+To: JHliberman@pclient.ml.com
+Subject: RE:
+
+
+The HB was pretty wild.  We went to the Big XII CG.  Good game, bummer
+outcome.
+
+I think I would like to start the 529 plan for each kid.  Can I transfer
+either the custodial or Ed IRA $$??  I just tried to call, but no one
+answered.  With all the craziness here, I'm not sitting by my phone.  If
+you call, ask the person to messenger me.
+
+DG
+
+    -----Original Message-----
+   From:   "liberman, Jay H (DALLAS EY 586)" <JHliberman@pclient.ml.com>
+             @ENRON
+   Sent:   Thursday, January 10, 2002 2:02 PM
+   To:     Giron, Darron C.
+   Subject:  RE:
+
+   Darron,
+
+   Sorry, things have been hectic lately... How did you like that Horns
+   game???
+
+   As for the Ed IRA.. they have raised the limits to $2K
+
+   You should however consider the Section 529 plans that I believe we have
+   discussed previously.  Call me to discuss further.
+
+   http://www.nextgenplan.com/
+
+   -Jay
+
+   -----Original Message-----
+   From: Giron, Darron C. [mailto:Darron.C.Giron@ENRON.com]
+   Sent: Thursday, January 10, 2002 1:36 PM
+   To: Jay Liberman (E-mail)
+   Subject: FW:
+
+
+
+
+   >  -----Original Message-----
+   > From:      Giron, Darron C.
+   > Sent:      Friday, January 04, 2002 9:36 AM
+   > To:   Jay Liberman (E-mail)
+   > Subject:
+   >
+   > Jay,
+   > I hope you had a good Holiday Season.  Hopefully 2002 will be better
+   
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/119
+Date: 2002-01-16T16:15:47-08:00 | From: announcements.enron@enron.com | To: dl-ga-all_ees@enron.com, dl-ga-all_enron_north_america@enron.com, dl-ga-all_enw@enron.com
+Subject: NETCO Employees at Enron
+--- own text ---
+As you are all aware, Enron and UBS have entered into an agreement for the sale of certain assets of the wholesale gas and power trading organization.  As part of that agreement, the management of UBS may speak to you over the next several days about an opportunity in that new organization.  If so, we encourage you to consider such an offer. However, if you are not employed by UBS, you remain an Enron employee.  If you have specific questions regarding your employment arrangements and job responsibilities please contact Anne Labbe in Human Resources at 5-7809, or feel free to contact either Jim Fallon or Dave Delainey directly.
+=== MESSAGE id=williams-w3/sent_items/19
+Date: 2002-01-16T20:19:19-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, albert.meyers@enron.com (+4 more)
+Subject: Group Meeting
+--- own text ---
+Group,
+We will have a meeting on Thursday of next week at 4 PM (Pizza will be provided--finally) on JAN 24th. I hope our transition to UBS from Enron will be complete by next Wednesday. If so, we will be discussing what we hope to achieve this year and the look of the floor going forward. If not, this meeting will likely be postponed. Please call me with any questions.
+
+Thanks,
+Bill

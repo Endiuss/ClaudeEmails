@@ -1,0 +1,281 @@
+=== MESSAGE id=williams-w3/inbox/11
+Date: 2002-02-06T17:42:06-08:00 | From: john.oh@enron.com | To: center.dl-portland@enron.com
+Subject: >>>E-mail backup instructions FOR ALL UBSW<<<
+--- own text ---
+Please read the document at:
+
+http://172.17.172.62/inf/default.html
+=== MESSAGE id=williams-w3/inbox/8
+Date: 2002-02-06T18:30:38-08:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, craig.dean@enron.com, albert.meyers@enron.com, michael.mier@enron.com, holden.salisbury@enron.com (+3 more)
+Subject: New Paths for New Stuff
+--- own text ---
+Group,
+
+There are two new paths for EPE information.
+
+The first is for EPE schedules:
+This path is P:/Trading/Real Time/El Paso Schedules/Admin/El Paso Schedules/2002/Feb02/EPE_FEB_02
+
+The second is for the EPE models:
+M:/Electric/EPE/EPE 2002/Models/February02/...
+
+The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday. 
+
+Please work closely with John and Dave to get all problems resolved as quickly as possible.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/inbox/7
+Date: 2002-02-06T18:48:57-08:00 | From: legal <.hall@enron.com> | To: susan.amador@enron.com, john.anderson@enron.com, victor.bulbes@enron.com, fran.chang@enron.com, jill.chatterton@enron.com (+45 more)
+Subject: Can UBS Tame Enron's Wild Traders?
+--- own text ---
+Wednesday February 6, 1:41 pm Eastern Time 
+BusinessWeek Online
+DAILY BRIEFING -- Can UBS Tame Enron's Wild Traders?
+Daily Briefing: NEWS ANALYSIS 
+By Emily Thornton in New York, David Fairlamb in Zurich, and Stephanie Anderson Forest in Dallas 
+Back in November, Dynegy (NYSE:DYN <http://finance.yahoo.com/q?s=dyn&d=t> - news <http://biz.yahoo.com/n/d/dyn.html>) had what sounded like a great idea: Buy Enron's flagship trading business in natural gas and electricity, and immediately become the dominant force in those markets. Dynegy fled when Enron started to collapse under an avalanche of scandal. Now, Zurich [Switzerland]-based UBS Warburg (NYSE:UBS <http://finance.yahoo.com/q?s=ubs&d=t> - news <http://biz.yahoo.com/n/u/ubs.html>) is making the same bet, albeit for a lot less money. 
+The question now: Will the conservative bank be able to impose Swiss order on the rogue Texas company's traders? On one level, the deal doesn't seem completely farfetched. Enron's gas and electricity trading actually seems to have made money. Other bankers who checked it out estimate the trading operations racked up $3 billion in pretax profits over the past two years [see BW, 2/11/02, ``Enron: How Good an Energy Trader?'']. 
+Still, UBS had good reason to go for a deal that gave it 67% of future pretax profits for a pledge only to pay the salaries of 625 Enron employees. Obviously, the Enron name is mud, and getting people to trade with the company will be difficult enough. But managing Enron's swaggering traders -- its core asset -- could turn out to be even harder. 
+CULTURE CLASH. Enron may be on its last legs, but its masters-of-the-universe culture lives on, say insiders. ``Even after going down in flames, a lot of these people have undiminished confidence in their ability,'' says a former Enron trader who asked not to be named. Competitors doubt that people who earned as much as $1 million a year in the freewheeling, high-risk Enron culture will be grateful to become a small piece of UBS's massive fixed-income business. 
+Although many have signed contracts with UBS that prevent them from leaving Enron for an undisclosed period, ``they're all exploring their options,'' says one banker privately. Indeed, some traders are talking about trying to buy the trading unit back from UBS after it gets going again. UBS says it's not worried about rogue traders. ``We're confident in the people we have hired,'' says Michael Hutchins, global co-head of credit fixed income at UBS Warburg. 
+For the scheme to work, however, UBS must persuade Enron's traders to accept its risk-management practices. And that will be tough: One reason Enron's traders made so much is that they took big risks. Analysts estimate that Enron was willing to put as much as $66 million at risk on a trade, vs. $12.2 million at Dynegy or $16 million at Duke Energy. UBS Warburg is willing to put up to $131 million at risk in all of its deals with a single trading partner, but insiders says its energy traders won't be allowed to risk ``anything like that'' on a single trade. UBS'ers abide by tighter controls than at Enron. 
+``SMOOTHING ELEMENT.'' UBS officials insist that they have no rosy delusions about the investment. That's partly because they had been researching the energy-trading business for more than a year as a way of diversifying the bank's trading income. ``Earnings in the energy-trading business do not depend on developments in the capital markets, so they could work as a smoothing element,'' says UBS President Peter A. Wuffli. 
+That's in fact what motivated UBS to send a small team down to Houston when Enron put the business up for sale after the bankruptcy filing. Even after federal antitrust authorities give the final go-ahead, the Swiss bank says it plans to take things slowly. ``We don't know how quickly this is going to start up,'' says UBS CEO John Costas. ``We'd be happy in the first year if this business is half as big as it had been historically.'' 
+Still, anything associated with Enron is arguably fraught with risk at any price. ``It's not clear how successful UBS is going to be,'' says Jeff Dietert, an analyst at investment bank Simmons & Co. in Houston. ``And I think UBS knows that. That's why it wasn't willing to pay anything up front.'' 
+Some industry insiders doubt that Enron's traders will prove to be exceptional under the new rules. But UBS isn't about to change its own way of doing business. ``Entering into energy trading does not mean extending our appetite for risk,'' says Wuffli. Swiss family Enron? Don't bet the chalet on it. 
+Go to www.businessweek.com <http://rd.yahoo.com/finance/editorial/bizwk/*http://www.businessweek.com> to see all of our latest stories.
+=== MESSAGE id=williams-w3/inbox/5
+Date: 2002-02-06T19:48:26-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: CAISO Notice - Operating Procedure Update - E-508 Electrical Emergency Plan
+--- own text ---
+Market Participants:
+
+Please assure that this Notification is forwarded to your respective
+Operating Departments ---
+
+Notification of Operating Procedure Update
+
+*	The following new or revised ISO Operating Procedures have been
+implemented and are posted for reference on the ISO Website.
+
+ISO Operating Procedure posted:  E-508 Electrical Emergency Plan 
+	(With attachments A & C, NOTE: Attachment B is NOT Posted for
+Security Reasons)
+Version: 3.0
+Effective Date: 2-6-02
+Procedure Purpose: Describes the process utilized by the Shift Manager to
+address an imbalance between available system resources and system Demand
+during periods when an Operating Reserve shortage is imminent or already
+exists, and includes all aspects of the notification process.   
+Changes / Reasons: See attached
+ <<E-508 Procedure Change Description V3.0.doc>> 
+
+*	Please find them at
+http://www1.caiso.com/thegrid/operations/opsdoc/index.html under the
+appropriate Operating Procedure section heading.
+
+Please e-mail any comments or questions to the 'Procedure Control Desk'
+mailbox [mailto:procctrldesk@caiso.com] and we will respond as soon as
+possible.
+
+Thank you!
+
+California ISO Procedure Control Desk
+
+
+
+
+Client Relations Communications.0921
+CRCommunications@caiso.com
+=== MESSAGE id=williams-w3/inbox/4
+Date: 2002-02-06T20:38:02-08:00 | From: serena.bishop@enron.com | To: bill.williams@enron.com
+Subject: thanks
+--- own text ---
+Bill - thanks for your help with the tagging question - and the tagging resource book - I really appreciate it!
+Serena
+=== MESSAGE id=lokay-m/sent_items/133
+Date: 2002-03-08T08:23:04-08:00 | From: michelle.lokay@enron.com | To: rjuenke@br-inc.com
+Subject: RE: THANKS
+--- own text ---
+You are definitely welcome.  Are you coming in for systems training next week (or it that Spring Break)?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Juenke Ronnie [mailto:RJuenke@br-inc.com]
+Sent: Friday, March 08, 2002 9:55 AM
+To: Lokay, Michelle
+Subject: THANKS
+
+
+Just wanted to thank you and Teb for taking time out to join us for lunch on Wednesday.  If there is anything I can ever do for you, please
+do not hesitate to give me a call.  Though I can never fill Julie's shoes, I look forward to working with you both in the months to come.
+Have a great weekend.
+
+All the Best....Ronnie
+=== MESSAGE id=williams-w3/inbox/3
+Date: 2002-02-06T21:03:56-08:00 | From: crcommunications@caiso.com | To: 20participants@caiso.com
+Subject: FW: CAISO NOTICE - CERS January Settlement
+--- own text ---
+(empty)
+--- quoted/forwarded text (earlier messages) ---
+> ISO Market Participants:
+> 
+> The attached document contains the CERS January Settlement figures:
+> 
+>  <<Closing 013102 mkt sum final CERS Jan.xls>> 
+> 
+> 
+> Client Relations Communications.0921
+> CRCommunications@caiso.com
+>
+=== MESSAGE id=williams-w3/inbox/2
+Date: 2002-02-06T22:39:10-08:00 | From: f..calger@enron.com | To: susan.amador@enron.com, john.anderson@enron.com, tim.belden@enron.com, victor.bulbes@enron.com, f..calger@enron.com (+44 more)
+Subject: UBSW ENERGY KICK-OFF CELEBRATION
+--- own text ---
+Welcome to UBS Warburg Energy, LLC
+
+All UBS Warburg Energy, LLC employees are invited to join us for breakfast and happy hour on 
+Friday, February 8, 2002.
+
+Breakfast, 8:15 a.m., here on the 3rd floor.
+
+Happy Hour, 3:00 p.m., appetizers and drinks (2),
+Fernando's Hideaway, 824 SW First Avenue (upstairs)
+
+
+We hope you will join us!
+Chris and Tim
+=== MESSAGE id=williams-w3/inbox/1
+Date: 2002-02-07T03:05:04-08:00 | From: marketopshourahead@caiso.com | To: mktstathourahead@caiso.com
+Subject: Derate of PDCI for 2/6/02 HE23 &24 and 2-7-02 HE01-08
+--- own text ---
+PDCI
+Market Notification: After the Day-Ahead Market closed, PDCI (S-N) TTC has
+been changed from 1407 MW to 1380 MW and PDCI (N-S) TTC has been changed
+from 1816 MW to 1720 MW starting HE23 for operating day 2/6/02. This is due
+to a Celilo Valve Group #3 forced out of service. No ETR. The first
+applicable hour to submit adjusted schedules in the Hour-Ahead Market is HE4
+for operating day 2/7/02. Inquiries please call (916) 351-4409.  Please
+address real-time operational inquiries to the Real-Time scheduling desk at
+(916) 351-2493, or (916) 351-4409.
+
+The system conditions described in this communication are dynamic and
+subject to change.  While the ISO has attempted to reflect the most current,
+accurate information available in preparing this notice, system conditions
+may change suddenly with little or no notice.
+=== MESSAGE id=lokay-m/sent_items/83
+Date: 2002-02-07T08:28:54-08:00 | From: michelle.lokay@enron.com | To: perry.frazier@enron.com
+Subject: Error message TW Unsubscribed Capacity
+--- own text ---
+error '80004005' 
+Unspecified error 
+/infopostings/tw/asp/et_unsub_capacity_form.asp, line 2
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Frazier, Perry  
+Sent:	Thursday, February 07, 2002 9:46 AM
+To:	Lokay, Michelle
+Subject:	FW: TW Unsubscribed Capacity
+
+
+Call me, for a discussion.
+
+PT 3-0667
+
+ -----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Wednesday, February 06, 2002 4:07 PM
+To:	Frazier, Perry
+Cc:	Stacy, Don
+Subject:	TW Unsubscribed Capacity
+
+Please go to http://twdev.ets.enron.com our testing site to view the modified TW Unsubscribed Capacity web page and see if this is what you guys want. I removed the borders because the table header and  records page are in the different frames, it is very hard to adjust them exactly straight into the same columns.
+
+Thanks!
+
+Jeff
+=== MESSAGE id=lokay-m/sent_items/84
+Date: 2002-02-07T08:40:25-08:00 | From: michelle.lokay@enron.com | To: bert.hernandez@enron.com
+Subject: Western Gas Sales Confirmation
+--- own text ---
+Copy of confirmation of gas sales.
+=== MESSAGE id=lokay-m/sent_items/85
+Date: 2002-02-07T11:49:11-08:00 | From: michelle.lokay@enron.com | To: darrell.schoolcraft@enron.com, ron.matthews@enron.com
+Subject: Burlington and Window Rock
+--- own text ---
+Burlington is scheduling a conference call with TW and EL Paso for next Thursday, 02/14/02, at 3:00.  We will discuss pressure scenarios, pressure ranges, and potential facility modifications...
+
+Please put this on your calendars...I, of course, would like to get together prior to the call!
+
+Michelle Lokay
+Account Director
+Transwestern Commercial Group
+713-345-7932
+=== MESSAGE id=lokay-m/sent_items/86
+Date: 2002-02-08T07:26:16-08:00 | From: michelle.lokay@enron.com | To: steven.harris@enron.com, kimberly.watson@enron.com, lorraine.lindberg@enron.com, tk.lohman@enron.com, lindy.donoho@enron.com (+4 more)
+Subject: California Capacity Report for Week of 02/04-02/08
+--- own text ---
+Transwestern's average deliveries to California were 1011 MMBtu/d (93%), with San Juan lateral throughput at 872 MMBtu/d.  Total East deliveries averaged 337 MMBtu/d.  
+
+El Paso's average deliveries to California were 2065 MMBtu/d (71%):
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 542 MMBtu/d (48%)
+- SoCalEhr, capacity 1250 MMBtu/d, deliveries of 1035 MMBtu/d (83%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 488 MMBtu/d (90%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	  2.16 (-.02)
+	PG&E, large pkgs	  2.15 (-.03)
+	TW San Juan		  2.01   
+	TW Permian		  2.03 (-.04)
+=== MESSAGE id=lokay-m/sent_items/87
+Date: 2002-02-08T11:41:09-08:00 | From: michelle.lokay@enron.com | To: jeff.huo@enron.com, perry.frazier@enron.com, patty.hermanek@enron.com, toby.kuehl@enron.com, lorraine.lindberg@enron.com
+Subject: RE: TW Unsubscribed Capacity
+--- own text ---
+This looks good from the Commercial side.  I am assuming that when a customer uses the "View Printable Page," that printout header cannot be frozen.  Otherwise, this is what we are looking for as far as viewing this spreadsheet on line.  When the formatting issues are resolved, I recommend we move this to production.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Friday, February 08, 2002 8:39 AM
+To:	Kuehl, Toby; Frazier, Perry; Lokay, Michelle
+Cc:	Hermanek, Patty
+Subject:	RE: TW Unsubscribed Capacity
+
+I added an extra "Printable Page" button on the page so that the entire page can be printed out.
+Michelle, please let me know if you still have problems to get to the TW Unsubscribed Capacity page. Sorry about the delay.
+
+Thanks.
+
+Jeff
+x39290
+
+ -----Original Message-----
+From: 	Kuehl, Toby  
+Sent:	Thursday, February 07, 2002 10:09 AM
+To:	Frazier, Perry; Huo, Jeff
+Subject:	RE: TW Unsubscribed Capacity
+Importance:	High
+
+I have an issue with this format.  When you print it the header nor disclaimer no longer shows up.  We have run into this issue before, and that is why we have not put it in frames.  We may need to look at another format to cover the on-line users and the customers that print this report.  This has been an on going issue on-line when you scroll down you lose the header.  The printing customers won't think to highly of this format.  My suggestion is lets try look at another format that will cover both sides (printing and viewing).  Jeff /  Perry, we may have to get together and discuss this issue.  
+
+Toby
+
+ -----Original Message-----
+From: 	Frazier, Perry  
+Sent:	Thursday, February 07, 2002 9:56 AM
+To:	Kuehl, Toby
+Subject:	FW: TW Unsubscribed Capacity
+
+
+Call me to discuss.
+
+Perry  3-0667
+
+ -----Original Message-----
+From: 	Huo, Jeff  
+Sent:	Wednesday, February 06, 2002 4:0
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=lokay-m/sent_items/88
+Date: 2002-02-08T13:48:28-08:00 | From: michelle.lokay@enron.com | To: bhitschel@tesoropetroleum.com
+Subject: Walt Disney World - Reservations & Tickets - Tickets and Passes
+--- own text ---
+http://disneyworld.disney.go.com/waltdisneyworld/reservations/tickets/ticketrootindex?id=RITicketRoot#

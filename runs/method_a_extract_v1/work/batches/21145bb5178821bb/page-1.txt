@@ -1,0 +1,1187 @@
+=== MESSAGE id=farmer-d/logistics/63
+Date: 2001-09-07T14:41:12-07:00 | From: sherlyn.schumack@enron.com | To: michael.olsen@enron.com, j..farmer@enron.com
+Subject: Black Marlin
+--- own text ---
+Mike,
+I show you pathed deal 951474 on 8/23/01 for production months January and February 2001.  This deal expired 12/31/00, and the late pathing has caused a bridgeback error for January and February 2001.
+
+
+ 
+
+<Embedded Picture (Metafile)>
+=== MESSAGE id=farmer-d/logistics/59
+Date: 2001-09-14T11:19:31-07:00 | From: sherlyn.schumack@enron.com | To: michael.olsen@enron.com, j..farmer@enron.com
+Subject: FW: Black Marlin
+--- own text ---
+Have you had a chance to look at this yet?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Schumack, Sherlyn  
+Sent:	Friday, September 07, 2001 4:41 PM
+To:	Olsen, Michael
+Cc:	Farmer, Daren J.
+Subject:	Black Marlin
+
+Mike,
+I show you pathed deal 951474 on 8/23/01 for production months January and February 2001.  This deal expired 12/31/00, and the late pathing has caused a bridgeback error for January and February 2001.
+
+
+ 
+
+<Embedded Picture (Metafile)>
+=== MESSAGE id=farmer-d/logistics/58
+Date: 2001-09-14T11:51:58-07:00 | From: michael.olsen@enron.com | To: sherlyn.schumack@enron.com, j..farmer@enron.com
+Subject: RE: Black Marlin
+--- own text ---
+It has been taken care of.  Let me know if you need anythign further.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Schumack, Sherlyn  
+Sent:	Friday, September 14, 2001 1:20 PM
+To:	Olsen, Michael
+Cc:	Farmer, Daren J.
+Subject:	FW: Black Marlin
+
+Have you had a chance to look at this yet?
+
+ -----Original Message-----
+From: 	Schumack, Sherlyn  
+Sent:	Friday, September 07, 2001 4:41 PM
+To:	Olsen, Michael
+Cc:	Farmer, Daren J.
+Subject:	Black Marlin
+
+Mike,
+I show you pathed deal 951474 on 8/23/01 for production months January and February 2001.  This deal expired 12/31/00, and the late pathing has caused a bridgeback error for January and February 2001.
+
+
+ << OLE Object: Picture (Metafile) >>
+=== MESSAGE id=giron-d/inbox/219
+Date: 2001-09-10T07:01:55-07:00 | From: laura.luce@enron.com | To: l..mims@enron.com, e.murrell@enron.com, bryant.frihart@enron.com, c..giron@enron.com, s..pollan@enron.com (+1 more)
+Subject: FW: New Gas-Fired Generation grid from Julie G.
+--- own text ---
+Group:	
+
+Please review this information and pull your relevant date.  We will be using this for Phase 2 of the market lists.  Phase 2 will be rolled out next Monday...
+
+Thanx,
+Laura
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Tucker, Patrick  
+Sent:	Thursday, September 06, 2001 3:47 PM
+To:	Luce, Laura
+Subject:	New Gas-Fired Generation grid from Julie G.
+
+Here's the file from Julie Gomez.  I have sorted it three ways--by state, by probability, and by nameplate capacity.  Please let me know if you would like me to create other views, distribute this to the group, do some follow-on work, etc.
+
+Patrick
+=== MESSAGE id=williams-w3/sent_items/261
+Date: 2001-09-10T09:50:47-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Risk Management
+--- own text ---
+Group,
+
+A quick reminder. After reviewing this weekend, we must begin adjust bidding for congestion at ALL tie points. We should be running wheels N-S and S-N across Path 15, the COI and NOB. We have lost significant revenue by failing to adjust bid our transactions. It is still fire season, and unit outages are resulting in unscheduled flow problems that are forcing congestion at different tie points and in different directions. Please check available ATC's on the CAISO site, and spend the time to manage our congestion risk. If you have questions, please ask. We need everyone up to speed on this quickly.
+
+Thanks,
+Bill
+=== MESSAGE id=farmer-d/logistics/62
+Date: 2001-09-10T11:08:59-07:00 | From: michael.olsen@enron.com | To: j..farmer@enron.com
+Subject: FW: EPGT 2/99 & 3/99
+--- own text ---
+Here is the e-mail you needed.
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Ogunbunmi, Hakeem  
+Sent:	Monday, September 10, 2001 1:02 PM
+To:	Olsen, Michael
+Cc:	Wynne, Rita; Schumack, Sherlyn; Kinsey, Lisa
+Subject:	FW: EPGT 2/99 & 3/99
+
+Mike:
+
+This is the e-mail that we sent to you on the 27th of August.
+
+Please let me know if I can be of further help.
+
+Hakeem Ogunbunmi
+Volume Management
+Enron Net Works
+713-853-1801
+hakeem.ogunbunmi@enron.com
+
+ -----Original Message-----
+From: 	Swisher, Stephen  
+Sent:	Monday, August 27, 2001 2:16 PM
+To:	Ogunbunmi, Hakeem; Olsen, Michael
+Cc:	Schumack, Sherlyn
+Subject:	RE: EPGT 2/99 & 3/99
+
+Mike,
+	I have the same issue as Hakeem for January, February, and March 1999:
+
+	Jan 1999
+	HPL/OPL - KATY	meter number	1299 (Withdrawl)
+	OPLC			meter number	0981335 (Injection)
+						0984878
+						0983348
+						0986301
+						0984466
+						0981335
+	
+	Feb 1999
+	HPL/OPL - KATY	meter number	1299 (Withdrawl)
+	OPLC			meter number	0981248 (Injection)
+						0981265
+						0981335
+						0981527
+						0985896
+						0986301
+						0986644
+						0988724
+
+	March 1999
+	HPL/OPL - KATY	meter number	1299 (Withdrawl)
+	OPLC			meter number	0981265 (Injection)
+						0981335
+						0981527
+						0983348
+						0984878
+						0985896
+						0986301
+						0986644
+						0988724
+						0988725
+
+If you have any questions, please let me know.  Thanks for your help.
+
+Stephen R. Swisher
+Specialist, Energy Operations
+Enron Net Works, LLC
+Phone:  713-345-3042
+Fax:  713-345-7701
+Email:  stephen.swisher@enron.com
+
+ -----Original Message----
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/60
+Date: 2001-09-12T07:15:14-07:00 | From: stephen.swisher@enron.com | To: j..farmer@enron.com
+Subject: RE: EPGT 2/99 & 3/99
+--- own text ---
+Daren,
+	I need another deal ticket.  I need the opposite of 1038590.  The Receipt point is HPL 6780 and the Delivery point is OPLC 1299.  Let me know if you have any questions.  I need the deal for Jan through March 1999
+
+Stephen R. Swisher
+Specialist, Energy Operations
+Enron Net Works, LLC
+Phone:  713-345-3042
+Fax:  713-345-7701
+Email:  stephen.swisher@enron.com
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Farmer, Daren J.  
+Sent:	Monday, September 10, 2001 2:40 PM
+To:	Olsen, Michael; Ogunbunmi, Hakeem; Swisher, Stephen
+Subject:	RE: EPGT 2/99 & 3/99
+
+Deal 1038590 should cover the Oasis/HPL Katy pool.
+Deal 1038591 should cover the PGE/Oasis pool.
+
+D
+
+ -----Original Message-----
+From: 	Olsen, Michael  
+Sent:	Monday, September 10, 2001 1:09 PM
+To:	Farmer, Daren J.
+Subject:	FW: EPGT 2/99 & 3/99
+
+
+Here is the e-mail you needed.
+
+ -----Original Message-----
+From: 	Ogunbunmi, Hakeem  
+Sent:	Monday, September 10, 2001 1:02 PM
+To:	Olsen, Michael
+Cc:	Wynne, Rita; Schumack, Sherlyn; Kinsey, Lisa
+Subject:	FW: EPGT 2/99 & 3/99
+
+Mike:
+
+This is the e-mail that we sent to you on the 27th of August.
+
+Please let me know if I can be of further help.
+
+Hakeem Ogunbunmi
+Volume Management
+Enron Net Works
+713-853-1801
+hakeem.ogunbunmi@enron.com
+
+ -----Original Message-----
+From: 	Swisher, Stephen  
+Sent:	Monday, August 27, 2001 2:16 PM
+To:	Ogunbunmi, Hakeem; Olsen, Michael
+Cc:	Schumack, Sherlyn
+Subject:	RE: EPGT 2/99 & 3/99
+
+Mike,
+	I have the same issue as Hakeem for January, February, and March 1999:
+
+	Jan 1999
+	HPL/OPL - KATY	meter number	1299 (Withdrawl)
+	OPLC			meter number	0981335 (Injection)
+						0984878
+						0983348
+						0986301
+						0984466
+						0981335
+	
+	Feb 1999
+	HPL/OPL - KATY	meter number	1299 (Withdrawl)
+	OPLC			meter number	0981248 (Injection)
+						0981265
+						0981335
+						0981527
+						0985896
+						0986301
+						0986644
+						0988724
+
+	March 
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/61
+Date: 2001-09-10T12:51:26-07:00 | From: t..zivley@enron.com | To: donna.greif@enron.com, victor.lamadrid@enron.com, lisa.kinsey@enron.com, patti.sullivan@enron.com, j..farmer@enron.com (+3 more)
+Subject: Tom Moore, Jr.
+--- own text ---
+Following up conversations I have had with several of you, I would appreciate your consideration of the following candidiate for a logistics position. Tom Moore, Jr. is currently a securities manager for Fidelity Investments in the Dallas area, but interested in seeking a position in a energy related business in Houston. He has an undergraduate degree (BBA) from Baylor and an MBA from University of Dallas. It is my understanding that you may be interviewing at this time or in the near future and I would appreciate your consideration of him for a position. I will be happy to introduce you to him and provide additional information about Tom if you have an interest. You may reach me at ext. 3-1791. Thanks much.
+=== MESSAGE id=williams-w3/sent_items/260
+Date: 2001-09-10T16:38:03-07:00 | From: bill.williams@enron.com | To: stewart.rosman@enron.com
+Subject: RE: Real Time in NW opportunity
+--- own text ---
+Stewart,
+I will be in El Paso visting EPE on the 20th.
+But I am very interested in discussing such an opportunity with NW service customers.
+Do they HAVE to come on the morning of the 20th or 21st? Could they come the morning of the 19th?
+Let's get together and talk regardless.
+
+Nice job on NCPA, I appreciate the hard work.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Rosman, Stewart  
+Sent:	Monday, September 10, 2001 12:53 PM
+To:	Williams III, Bill
+Subject:	Real Time in NW opportunity
+
+Bill -
+
+Come by and talk to me about an opportunity starting in october 1st.  Basically, Grays Harbor, Benton and Franklin would like to outsource some real time transactions to us for a short period of time until they get comfortable with SLICE.  They will probably come in for a meeting on September 20th or 21st in the morning to discuss this.  I would like you to be there for the meeting.
+
+Stewart
+=== MESSAGE id=williams-w3/sent_items/259
+Date: 2001-09-11T15:47:10-07:00 | From: bill.williams@enron.com | To: holly.strong@enron.com
+Subject: RE: Replacement card
+--- own text ---
+Holly,
+I think you have the wrong Bill Williams. I am in Portland and am not involved with card access.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Strong, Holly 
+Sent: Tuesday, September 11, 2001 8:57 AM
+To: Allen, Louis; Williams III, Bill; Williams, Sean
+Subject: Replacement card
+
+
+Ronnie Bagley's access card has died.  Can you replace card number 29776 with card number 37586.  I have issued card and he still needs access to the EB.
+Thanks.
+
+
+The most ability is responsibility.  Nothing happens until someone steps forward and says, "You can count on me." 
+
+Holly Strong 
+Security System Coordinator 
+Enron Broadband Services 
+Houston, Texas 
+Office 713-293-8068 
+Cell 713-553-4720 
+Fax 713-293-8212
+=== MESSAGE id=giron-d/inbox/221
+Date: 2001-09-12T10:01:02-07:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com
+Subject: Fwd: WTC
+--- own text ---
+Content-Transfer-Encoding: quoted-printable
+Date: Wed, 12 Sep 2001 11:44:08 -0500
+From: "Bobby Boudet" <bobby.bouduet@psiusa.com>
+To: patrick.lewis@psiusa.com
+Cc: Carlos.Giron@psiusa.com
+Subject:
+Mime-Version: 1.0
+Content-Type: text/plain; charset="us-ascii"
+Content-Disposition: inline
+
+
+                      Comment
+
+                      A Must Read From the Miami Herald
+
+                      Read this and try not to tear up...
+                      by Leonard Pitts Jr. of the Miami Herald
+                      We'll go forward from this moment
+
+                      It's my job to have something to say.
+                      They pay me to provide words that help make sense of that which troubles the
+                      American soul. But in this moment of airless shock when hot tears sting
+                      disbelieving eyes, the only thing I can find to say, the only words that seem to
+                      fit, must be addressed to the unknown author of this suffering.
+
+                      You monster. You beast. You unspeakable bastard.
+
+                      What lesson did you hope to teach us by your coward's attack on our World
+                      Trade Center, our Pentagon, us? What was it you hoped we would learn?
+                      Whatever it was, please know that you failed.
+
+                      Did you want us to respect your cause? You just damned your cause.
+
+                      Did you want to make us fear? You just steeled our resolve.
+
+                      Did you want to tear us apart? You just brought us together.
+
+                      Let me tell you about my people. We are a vast and quarrelsome family, a family
+                      rent by racial, social, political and class division, but a family nonetheless. We're
+                      frivolous, yes, capable of expending tremendous emotional energy on pop
+                      cultural minutiae -- a singer's revealing dress, a ball team's misfortune, a
+                      cartoon mouse. We're wealthy, too, spoiled by the ready availability of trinkets
+                      and material goods, and maybe because of that, we walk through life with a
+                      certain sense of blithe entitlement. We are fundamentally decent, though --
+                      peace-loving and compassionate. We struggle to know the right thing and to
+                      do it. And we are, the overwhelming majority of us, people of faith, believers in
+                      a just and loving God.
+
+                      Some people -- you, perhaps -- think that any or all of this makes us weak.
+                      You're mistaken. We are not weak. Indeed, we are strong in ways that cannot
+                      be measured by arsenals.
+
+
+                      IN PAIN
+
+                      Yes, we're in pain now. We are in mourning and we are in shock. We're still
+                      grappling with the unreality of the awful thing you did, still working to make
+                      ourselves understand that this isn't a special effect from some Hollywood
+                      blockbuster, isn't the plot development from a Tom Clancy novel. Both in terms
+                      of the awful scope of their ambition and the probable final death toll, your
+                      attacks are likely to go down as the worst acts of terrorism in the history of the
+                      United States and, probably, the history of the world. You've bloodied us as we
+                      have never been bloodied before.
+
+                      But there's a gulf of difference between making us bloody and making us fall.
+                      This is the lesson Japan was taught to its bitter sorrow the last time anyone hit
+                      us this hard, the last time anyone brought us such abrupt and monumental
+                      pain. When roused, we are righteous in our outrage, terrible in our force. When
+                      provoked by this level of barbarism, we will bear any suffering, pay any cost, go
+                      to any length, in the pursuit of justice.
+
+                      I tell you this without fear of contradiction. I know my people, as you, I think,
+                      do not. What I know reassures me. It also causes me to tremble with dread of
+                      the future.
+
+                      In the days to come, there will be recrimination and accusation, fingers pointing
+                      to determine whose failure allowed this to happen and what can be done to
+                      prevent it from happening again. There will be heightened security, misguided
+                      talk of revoking basic freedoms. We'll go forward from this moment sobered,
+                      chastened, sad. But determined, too. Unimaginably determined.
+
+
+                      THE STEEL IN US
+
+                      You see, the steel in us is not always readily apparent. That aspect of our
+                      character is seldom understood by people who don't know us well. On this day,
+                      the family's bickering is put on hold.
+
+                      As Americans we will weep, as Americans we will mourn, and as Americans, we
+                      will rise in defense of all that we cherish.
+
+                      So I ask again: What was it you hoped to teach us? It occurs to me that maybe
+                      you just wanted us to know the depths of your hatred. If that's the case,
+                      consider the message received. And take this message in exchange: You don't
+                      know my people. You don't know what we're capable of. You don't know what
+                      you just started.
+
+                      But you're about to learn.
+=== MESSAGE id=giron-d/inbox/222
+Date: 2001-09-12T11:52:22-07:00 | From: carlos.giron@psiusa.com | To: c..giron@enron.com
+Subject: Fwd: TRIBUTE TO THE UNITED STATES
+--- own text ---
+Content-Transfer-Encoding: quoted-printable
+Received: from web13802.mail.yahoo.com	([216.136.175.12])	by psiusa.com; Wed, 12 Sep 2001 13:15:28 -0500
+Message-ID: <20010912182110.47612.qmail@web13802.mail.yahoo.com>
+Received: from [204.27.106.201] by web13802.mail.yahoo.com via HTTP; Wed, 12 Sep 2001 11:21:10 PDT
+Date: Wed, 12 Sep 2001 11:21:10 -0700 (PDT)
+From: Alicia Bull <aobull@yahoo.com>
+Subject: TRIBUTE TO THE UNITED STATES
+To: Jim Troutman <troutmanjim@hotmail.com>,  Melissa Vernaci <mvernaci@yahoo.com>, "Steven " Ward <sward2@lsu.edu>,  Joe Watkins <JOEANDJODIE@centurytel.net>,  Stacy Williams <sawilliams7@yahoo.com>,  Alison Rodriguez <arodri1@lsumc.edu>, Allison Shaw <alli_shaw@hotmail.com>,  Sherry Shetler <sannshetler@aol.com>, David Smith <dcsmith21@hotmail.com>,  Crystal M Thorne <thornecm@aetna.com>, Adam Trien <amt23@cornell.edu>,  Louise Morrison <wheezard@email.msn.com>, Mary Mowad <marymo@bellsouth.net>,  Lesley Nichols <lcn4775@aol.com>, Jennifer Noreus <JenniAnne19@aol.com>,  Kris Peterson <petey_k@hotmail.com>,  Vanessa Ramos <dolphinsandcats1@hotmail.com>,  Amber Levis <alevis3131@aol.com>, Daniel Lyons <dlyons50@hotmail.com>,  Shannon Matthews <smatt1@lsuhsc.edu>,  Stephanie McDonald <Stephanie.McDonald@psiusa.com>,  Jeri Lane McIntyre <jerilanemc@yahoo.com>,  Hannah Millican <hannahlee3@aol.com>, Chris Mills <cmills@beadfilters.com>,  Sarah Mister <Applejean@aol.com>,  Kristin Hageman <hagemann_kristin@bah.com>,  Michelle Hagemann <michelle_hagemann@agfg.com>,  Blake Harrison <bharrison@tempico.com>, Jenny Heumann <jheumann7@aol.com>,  Emily Hightower <ehigh76@aol.com>, Corinne Hufft <chufft@bellsouth.net>,  Buck Kyle <wkyle1@lsu.edu>, Daddy <cblaw@centurytel.net>,  Hannah Deaton <hannahdeaton@hotmail.com>,  "Brooks " Donald <brooksd32@hotmail.com>, Ashley Edmon <aedmon417@aol.com>,  Kelly Farrell <kfarre@lsuhsc.edu>, Angela Gibbs <angelamgibbs@yahoo.com>,  Matthew Bull <cyberbull@dog.com>, Shelley Bull <sbull1@lsu.edu>,  Amanda Butler <amandabutler92@hotmail.com>,  Christen Caramonta <christenc@weisersecurity.com>,  Claire Caraway <carawatc@hotmail.com>,  Julie Chouest <jachouest@hotmail.com>, Carla Corona <c.corona@mailcity.com>,  Stacey Alexius <smafhs@stpsb.k12.la.us>,  Shannon Bailey <shannonbai@aol.com>,  Brooke Barnett <s_brooke_1999@yahoo.com>,  Stewart Billodeaux <stu11974@hotmail.com>,  Ellen Bourgeois <ellenbourgeois@home.com>,  Rachel Baughman Bryan <rachelbryan@hotmail.com>,  Bryan Bull <wbbull@bellsouth.net>, Charles Bull <cfbull@yahoo.com>
+Mime-Version: 1.0
+Content-Type: text/plain; charset="us-ascii"
+Content-Disposition: inline
+--- quoted/forwarded text (earlier messages) ---
+> TRIBUTE TO THE UNITED STATES
+>
+> This, from a Canadian newspaper, is worth sharing.
+> America: The Good Neighbor.
+> Widespread but only partial news coverage was given
+> recently to a remarkable editorial broadcast from
+> Toronto by Gordon Sinclair, a Canadian television
+> Commentator. What follows is the full text of his
+> trenchant remarks as printed in the Congressional
+> Record:
+> "This Canadian thinks it is time to speak up for the
+> Americans as the most generous and possibly the
+> least appreciated people on all the earth. Germany,
+> Japan and, to a lesser extent, Britain and Italy
+> were lifted out of the debris of war by the
+> Americans who poured in billions of dollars and
+> forgave other billions in debts.
+>
+> None of these countries is today paying even the
+> interest on its remaining debts to the United
+> States. When France was in danger of collapsing in
+> 1956, it was the Americans who propped it up, and
+> their reward was to be insulted and swindled on the
+> streets of Paris. I was there. I saw it.
+>
+> When earthquakes hit distant cities, it is the
+> United States that hurries in to help. This spring,
+> 59 American communities were flattened by tornadoes.
+> Nobody helped. The Marshall Plan and the Truman
+> Policy pumped billions of dollars into discouraged
+> countries. Now newspapers in those countries are
+> writing about the decadent, warmongering Americans.
+>
+> I'd like to see just one of those countries that is
+> gloating over the erosion of the United St
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/223
+Date: 2001-09-12T13:03:47-07:00 | From: 40enron@enron.com | To: UNKNOWN
+Subject: Tragedy Claims Life of Enron Employee
+--- own text ---
+As most of you know, American Airlines Flight 11 from Boston to Los Angeles was hijacked yesterday and then crashed into the north tower of the World Trade Center in New York.  We are very sorry to report that we believe an Enron employee was on board that flight.   Nick Humber, a director in Enron Wind's commercial origination group, was listed on the flight's manifest, and although his family has not received official confirmation that he boarded the flight, they have been unable to contact him.  Nick was based in Boston and was traveling to Los Angeles for a meeting.  We have talked with Nick's family and offered our full support.  Please continue to keep Nick's family and everyone affected by this horrific event in your thoughts and prayers.
+=== MESSAGE id=williams-w3/sent_items/258
+Date: 2001-09-12T13:24:50-07:00 | From: bill.williams@enron.com | To: david.steiner@enron.com
+Subject: Meridian Phone for Kate Symes
+--- own text ---
+Dave, 
+Any word from PGE regarding a phone for Kate?
+Anything I can do to help?
+Just let me know. 
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/257
+Date: 2001-09-12T19:42:29-07:00 | From: bill.williams@enron.com | To: amy.fitzpatrick@enron.com
+Subject: Business Acumen
+--- own text ---
+Amy,
+Could you please sign up Bert Meyers, Mark Guzman, and Kate Symes for the pilot program.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/256
+Date: 2001-09-12T19:43:03-07:00 | From: bill.williams@enron.com | To: bill.williams@enron.com
+Subject: FW: Available Opportunities - September 12, 2001 (Middle Market)
+--- own text ---
+You may want to take a look at this.
+B
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Fitzpatrick, Amy  
+Sent:	Wednesday, September 12, 2001 4:39 PM
+To:	DL-Portland World Trade Center
+Subject:	Available Opportunities - September 12, 2001 (Middle Market)
+
+We currently have three openings in our Middle Market Group, two commercial managers/directors and one associate.  Chris Foster will be holding an information session on Friday, September 14, 2001 at 10:00 am in Mt. Hood for anyone who is interested in learning more about these opportunities.
+
+If you would like to be considered for one of these positions, please let Amy FitzPatrick know by close of business on Wednesday, September 19, 2001.
+
+MANAGER/DIRECTOR, MIDDLE MARKET
+
+EPMI  West Power Trading in Portland, Oregon seeks a commercial level manager or director to work in the Middle Market Group.  The essential functions of this position are as follows.
+
+Manage physical energy purchases and sales and market structured financial products to utility and large industrial customers in the western United States.
+Collect market intelligence by developing good customer relationships.
+Generate deal flow.
+
+Essential Job Requirements
+
+Bachelor degree in marketing, finance, or other related field although exceptional work experience or military experience may be substituted at Enron's discretion.
+Experience in a commodity business.
+Ability to understand Enron's internal processes (legal, credit, structuring, risk) for trading groups.
+Strong relationship building skills.
+Perseverance/Ten
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/224
+Date: 2001-09-13T06:12:33-07:00 | From: m..love@enron.com | To: c..giron@enron.com
+Subject: FW: pictures
+--- own text ---
+more gruesome pictures
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Dobbs_Shane <Shane.Dobbs@fctg.com>@ENRON [mailto:IMCEANOTES-Dobbs+5FShane+20+3CShane+2EDobbs+40fctg+2Ecom+3E+40ENRON@ENRON.com] 
+Sent:	Thursday, September 13, 2001 7:40 AM
+To:	'BILLYRAYPARSON@aol.com'; beene; beth; Bev; Bonnie; Bud; chance; Cof; Emily; Fulford; Jim; Jult; LD; Matt; Ms. Laura; ONE-up; Love, Phillip M.; Poe; Robin; Shel; Stacy; Watch-it!
+Subject:	FW: pictures
+
+
+
+-----Original Message-----
+From: Burnett_Kim
+Sent: Thursday, September 13, 2001 7:38 AM
+To: BIFP TRADERS
+Subject: FW: pictures
+
+
+
+
+-----Original Message-----
+From: Perot_Wylene
+Sent: Thursday, September 13, 2001 7:36 AM
+To: Burnett_Kim; Smith_Bobbie; Allen_Donna
+Subject: FW: pictures
+
+
+> I hope these pictures are not too disturbing, but someone had forwarded
+> them to me and they are much better than the tv and I wanted to share with
+> you.  God Bless America!
+>
+>
+>
+>  <<attack.pps>>
+
+
+ - attack.pps
+=== MESSAGE id=williams-w3/sent_items/255
+Date: 2001-09-13T11:41:29-07:00 | From: bill.williams@enron.com | To: sophie.patel@enron.com
+Subject: RE: Erin Copeland's Baby Shower -TODAY
+--- own text ---
+Sophie,
+I think you have the wrong Bill Williams as I do not work in Houston or know Erin Copeland.
+Please remove me from your distribution list.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Patel, Sophie  
+Sent:	Thursday, September 13, 2001 8:10 AM
+To:	Wilcott, Robert; Kobes, Glenn; Morris, Dub; Eggebrecht, Kurt; Smith, Dana; Furey, Denise; Harris, Molly; Bradford, William S.; Espinoza, Veronica; Carson, Rick L.; Rollins, Don; Bellinghausen, Lynn; Gasdia, Sonya M.; Sullo, Sharon E; Caudle, Becky; Watts, Adam; Greer, Andrew; Radous, Paul; O'Leary, Martin; Rohauer, Tanya; Mcginnis, Stephanie; Marlow, Keith; Petry, Norma; Adame, Robert; Alencastro, David; Bass-Cavanaugh, Nikki; Brannon, Biff; Chavez, Edward Jr; Kadakia, Tushar; Menefee, Bob; Miller, Sheila; Norsworthy, Mary; Pomrenke, Pat; Walker, Blake; Dudley, Laura; Santellan, Dan; Wilcott, Robert; Griffith, Terry; Mathews, Greg; Kleb, Steve; Millan, Allison; Salvatierra, Carlos; LaBaume, Wanda; Curry, Ken; Power, Keith E.; Curry, Ken; Power, Keith E.; Joe, Allen; Vanek, Darren; Thatcher, Stephen; Gehle Jr, William; Grajewski, Joseph; Williams III, Bill; Williams, Jason R (Credit)
+Subject:	 Erin Copeland's Baby Shower -TODAY
+
+
+
+Just a reminder. Erin's Shower is TODAY at 2 p.m.   3AC 601(LUNCH ROOM) . See attached.   If you want to sign the the card for the gift,  please stop by at EB 4268a before the shower.  It is sitting on my desk.  
+
+Thanks, Sophie    x35055. 
+ -----Original Message-----
+From: 	Patel, Sophie  
+Sent:	Tuesday, September 04, 2001 2:00 PM
+To:	Wilcott, Robert; Kobes, Glenn; Morris, Dub; Eggebrecht, Kurt; Smith, Dana; Furey, Denise; Harris, Molly; Bradford, Willia
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/254
+Date: 2001-09-13T14:01:32-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: Length for Fri.-Sat.
+--- own text ---
+Group,
+A quick reminder. The night shift will average the sales price and make one strip for the on-peak piece.(so ST-WBOM will sell to ST-Whourly at x$ for HE7-22 then ST-Whourly does whatever it needs to do).
+If you have questions just let me know.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Symes, Kate  
+Sent:	Thursday, September 13, 2001 10:56 AM
+To:	DL-Portland Real Time Shift
+Subject:	Length for Fri.-Sat.
+
+For Friday and Saturday -
+
+We will be long 50 mw on peak @ SP15 - 25 mw under STWBOM, 25 mw under STCA. The day-ahead SP15 price is $27.61. Please sell off this length under the STWHOURLY book and enter appropriate inter-desk swaps.
+
+Let me know if you have any questions.
+
+Thanks,
+Kate
+=== MESSAGE id=williams-w3/sent_items/253
+Date: 2001-09-13T14:59:17-07:00 | From: bill.williams@enron.com | To: david.vandor@enron.com
+Subject: RE: 2002 Budget
+--- own text ---
+David,
+I have made some revisions to the budget after spending some time with Amy Fitzpatrick in our HR department. Obviously this is a loose plan (the headcount for the RT group changes frequently)...but it should prove a bit more accurate than nothing. If you have any questions please just let me know. You can call me here at work at 503-464-3730 or on my cell phone at 503-887-3449.
+Thanks,
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Vandor, David  
+Sent:	Wednesday, September 05, 2001 10:15 AM
+To:	Williams III, Bill
+Subject:	2002 Budget
+
+Here is the G&A Expense worksheet to use as a guide for next year's budget.  I've tried to put as many notes into your assumptions as I could find.  For the 2002 plan, I already input salaries adjusted for merit increases (4.25%) and special pays.  Please update the rest of the 2002 plan column and enter all assumptions used to calculate the amounts.  Some examples of assumptions are if you know you are going to attend certain conferences, have a customer outing, plan travel expense per employee, or add additional headcount.  If you could please complete this and send back to me by the end of the week, it would be greatly appreciated.  If you have any questions, please let me know.
+
+ << File: Plan - Real-Time Trading.xls >> 
+
+
+
+
+Thanks,
+David Vandor
+713-853-6306
+=== MESSAGE id=williams-w3/sent_items/242
+Date: 2001-09-14T16:22:44-07:00 | From: bill.williams@enron.com | To: david.vandor@enron.com
+Subject: 2002 Budget
+--- own text ---
+Dave,
+
+I have attached a revised budget forecast for 2002. The 2002 headcount  (column D) is now correct at the top of the budget. I do not have a number from David Steiner yet regarding technology costs (row 107) but I am expecting it soon. Everything else is pretty much as you and I discussed earlier today. Please call me with any questions.
+Thank you for the help.
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/252
+Date: 2001-09-13T15:18:08-07:00 | From: bill.williams@enron.com | To: darin.presto@enron.com
+Subject: Night Note
+--- own text ---
+Darin,
+
+I liked the services portion of the night discussion note that you wrote on the 13th, but you need more information on sales on behalf of EPE for both HE 6 and HE 7...you need to explain any sales to marketers or utilities. I also need you to only sell to a marketer as last resort. A marketer is usually just flipping EPE's energy and is taking your spread. 
+
+If you have any questions, just let me know. Otherwise keep up the good work!
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/251
+Date: 2001-09-13T15:49:52-07:00 | From: bill.williams@enron.com | To: stewart.rosman@enron.com
+Subject: SMUD on EOL
+--- own text ---
+Stewart,
+Just a quick heads up.
+SMUD used enron online today and sold ust a total of 125 mws.
+Thanks for the good work! 
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/250
+Date: 2001-09-13T17:31:22-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Tiered Adjustment Bids
+--- own text ---
+Group,
+
+We have developed a process for tiering our bids and should do so going forward.
+
+Please use appropriate dollar and mw values. Below is JUST an example. When tiering, the top numbers (mw values) must be monotonically increasing and the last two numbers on the bottom of your tier ($ values) must be the same.
+
+	 
+IMPORT:	0	25	50	75	100	125	150	200	200.01
+		$49	$49	$74	99	149	174	199	249	249
+
+
+EXPORT:	0	25	50	75	100	125	150	200	200.01
+		$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1	$0.1
+
+
+*NOTE* If a tiered bid is entered incorrectly you will have to flow a large amount of mws for loss or no gain.*NOTE*
+
+Please see me with any questions before implementing tiered bids.
+
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/225
+Date: 2001-09-13T20:08:51-07:00 | From: 40enron@enron.com | To: UNKNOWN
+Subject: Our Response to the U.S. Tragedy
+--- own text ---
+The tragedy of Tuesday, September 11 will serve as an unforgettable reminder to people all over the world of what is truly important and of life's fragility.  My heartfelt sympathies go out to the families and friends of all the people whose lives were taken in this senseless and horrific attack.  I ask that all of you keep our deceased colleague Nick Humber and his family in your thoughts and prayers.  Tragically, Nick, a director with Enron Wind, was on one of the planes hijacked on Tuesday.
+To help with relief efforts in New York and Washington, D.C., Enron will make a total contribution of $1 million dollars to be split equally between the American Red Cross and the New York Firefighters and Police Officers Fund.
+Many of you have expressed an interest in more personal involvement and I want you to be aware of some of the options available.  I encourage you to support those impacted by this tragedy by donating to relief efforts, and to take advantage of our Matching Gift Program to double the impact of your individual donation.  Because of the significance of this tragic event, Enron will match your contribution 2 for 1.
+
+How to Help
+?  Please go to www.easymatch.com/enron. Once there, click on "Disaster Relief"  (located in the middle of the top of the page).  Please choose from the list of non-profits that are accepting donations to help with this effort.  Any donations made to aid with disaster relief will not be counted toward the annual $15,000 Matching Gift limit.   You will need your GIS number to do this (it begins with a 9).  If you are unsure of your GIS number, please contact the HR GIM helpdesk at 713-853-5666. 
+
+?  We will have red, white and blue striped ribbons in Houston for employees to pin on their shirts in memory of those who lost their lives, in honor of those who survived, and for their families.  Donations to the New York Firefighters and Police Officers Fund and other organizations are being accepted in exchange for the ribbons.  Enron will also match these donations.  The  ribbons are available tomorrow from 9:00 - 11:00 a.m. at the InfoZone, which is located by the down escalator in the lobby.   For any other employees who would like to make donations, please go to the above website.  
+
+?  Enron employees are generously giving blood, and we will continue to work with relief efforts to ensure that employees who want to give, have the ability to do so.  If you have questions, call 713-853-6100. 
+
+?  President Bush has declared Friday a day of "National Prayer and Remembrance," and is calling on Americans to use their lunch breaks to go to places of worship to pray for victims and their families.   Following is a list of websites with additional information: 
+
+o	<http://abclocal.go.com/ktrk/> 
+o	<http://www.chron.com/content/community/religious/>
+o	If you are looking for a service within walking distance of the Enron building, First United Methodist Church (corner of Main and Clay) and Antioch Missionary Baptist Church will hold prayer services on Friday.  First United Methodist Church will have services at 11:00 a.m., noon and 1:00 p.m.  Antioch Missionary Baptist Church will have a service at noon.  
+o If you are interested in attending a service and don't work in this area, please check your local television websites for more information. 
+
+
+?  For Houston employees, a citywide candlelight vigil will be held on the steps of City Hall in Downtown Houston at 7 p.m. tomorrow night.  Mayor Lee Brown will be speaking.  
+
+?  At 10:00 a.m. (Central) on Monday, September 17th, in Enron facilities around the world, we will have a moment of silence in memory of  those whose lives have been tragically taken.  We ask that you put down the phone, turn away from your computer and dedicate a personal moment of silence together with your co-workers.  
+
+?  We encourage all U.S. based employees to wear red, white or blue shirts on Monday.
+
+For Counseling Assistance
+?  For employees in Houston, we have an on-site employee assistance counselor in the building that you can reach by calling 713-853-6057.  If you are not located in Houston or if you or a family member would prefer an off-site counselor, you can call the 24-hour Employee Assistance Program number 1-800-345-1391. 
+
+?  Employees outside the U.S. can also contact 713-853-6057 directly.  United HealthGroup (Enron's medical network administrator) has provided free access to their National Disaster Line for counseling service to any person.  That number is 800-268-1026.  We are also working to bring crisis counseling to any work location that has a need.
+
+This is an agonizing time for our nation and it is hard for us all.  In addition to the financial and human support we are extending to those in need, it is imperative that we at Enron continue to safely and reliably serve our customers in the U.S. and around the world.  We know it is difficult but we must demonstrate on-going stability and strength at Enron, as this will serve as a signal that the ideals upon which America was founded cannot be diminished.  Again, our hearts go out to the families and friends of those who have lost loved ones in this tragedy.  Please continue to watch your e-mail for more information.
+=== MESSAGE id=giron-d/inbox/226
+Date: 2001-09-14T07:01:53-07:00 | From: laura.luce@enron.com | To: l..mims@enron.com, bryant.frihart@enron.com, s..pollan@enron.com, c..giron@enron.com, lindsay.culotta@enron.com (+12 more)
+Subject: FW: Blood Drive Update
+--- own text ---
+Group:
+
+I know you are all being forwarded the messages on the blood drive and the contribution matching by Enron (2 for 1) to charitable organizations in NY.  I know we ask a lot of our employees and sometimes all these "contributions" seem overwhelming.  I personally ask each of you to take time this week in your own personal way to give thanks.  We have group members who were close to harms way and the Central Region has family members potentially lost in this tragedy.  
+
+The best way I know to encourage an official "time-out"  is to ensure you all start your weekends with your families starting at noon today.  Officially Central Origination/enovate are closed this afternoon.
+
+Sincerely,
+
+Laura
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Enron Announcements/Corp/Enron@ENRON [mailto:IMCEANOTES-Enron+20Announcements_Corp_Enron+40ENRON@ENRON.com]  On Behalf Of Wellness@ENRON
+Sent:	Thursday, September 13, 2001 10:24 PM
+To:	All Enron Downtown@ENRON
+Subject:	Blood Drive Update
+
+Wow!  Enron employees and other Houstonians are showing such generosity!  
+
+The response to the blood drive has been outstanding.  Employees from Continental Airlines and other surrounding corporations have come to our blood donation site to give.  Blood Center personnel have informed us that because of the overwhelming response donations are now being taken on a first-come, first-served basis.  The Blood Center is attempting to keep appointments on schedule.  However, we ask for your patience and understanding if there is a delay. 
+
+It is indeed gratifying to witness your continued generosity to the community and beyond.
+=== MESSAGE id=williams-w3/sent_items/249
+Date: 2001-09-14T11:52:54-07:00 | From: bill.williams@enron.com | To: jill.chatterton@enron.com
+Subject: Cellular Phone Budget
+--- own text ---
+Jill,
+
+I need information regarding our monthly cell phone costs. I would like to cap per employee costs at $50 per month on the group calling plan. Effective in October, I would like employees billed for any amount they have over $50 per month on their cell phone. If an employee needs more minutes I would like to structure a plan to allow them to purchase more minutes through us--with them paying the extra per month.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/247
+Date: 2001-09-14T12:37:07-07:00 | From: bill.williams@enron.com | To: jill.chatterton@enron.com
+Subject: RE: Cellular Phone Budget
+--- own text ---
+Absolutely,
+Please send an email to the group explaining to them that they will be billed if they go over $55 a month. Let them know they can set up a different plan if they need (I would prefer they stick with the group calling plan and add minutes...but the choice is theirs).  Let's put this in effect by October. I am seeing $20000 ytd as of June in cell phone charges (and $55 x 13 group members x 6 months should equal $4290--have we really spent $16000 on new phones?
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Chatterton, Jill  
+Sent:	Friday, September 14, 2001 9:09 AM
+To:	Williams III, Bill
+Subject:	RE: Cellular Phone Budget
+
+Yeah that's a good idea.  Some of the bills lately have been bigger then others and that is because of purchases of new phones.  The rate you should be paying right now per employee is $49.99 PLUS taxes which usually adds up to be about $53 to $55 a month.  Granted most of your group goes way over that.  I set Mark Guzman up on a plan yesterday that is 1100 min. per month and he will probably be paying about $69 out of his pocket if you want to cap it at $50 bucks.  Do you want me to send an e-mail out to your group to let them know they should come see me about different plans?    I'll give you the latest report by the end of today from your latest bill.  Also to be aware that if I put everyone on a different plan they will NOT have the free group calling. 
+
+Jill
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Friday, September 14, 2001 8:53 AM
+To:	Chatterton, Jill
+Subject:	Cellular Phone Budget
+
+Jill,
+
+I need information regarding our monthly cell phone costs. I would like to cap per employee costs at $50 per month on the group calling plan. Effective in October, I would like employees billed for any amount they have over $50 per month on their cell phone. If an employee needs more minutes I would like to structure a plan to allow them to purchase more minutes through us--with them paying the extra per month.
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/248
+Date: 2001-09-14T11:54:09-07:00 | From: bill.williams@enron.com | To: jill.chatterton@enron.com
+Subject: Palmnet service
+--- own text ---
+Jill,
+Could you also cancel my monthly PalmNet service.
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/246
+Date: 2001-09-14T12:52:54-07:00 | From: bill.williams@enron.com | To: jill.chatterton@enron.com
+Subject: Cell phones...
+--- own text ---
+Jill,
+I was being sarcastic about the $16000. Could you send an email to each group member giving them their average usage since you started or the last 3 months (AT&T should have this info). If you could send me an email breaking out the costs that would be great as well. I am not that concerned with the new phones--but would like to know what was spent.
+I appreciate the help.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Chatterton, Jill  
+Sent:	Friday, September 14, 2001 9:50 AM
+To:	Williams III, Bill
+Subject:	RE: Cellular Phone Budget
+
+The answer to that question is NO you haven't spent $16,000 in just new phones.  Your group was going over their minute limit before I even started here it seems.  Do you still want me to go through the last bill and let you know what was spent on each individual?  I'll send out the e-mail today.  I can go through all the bills and let you know what was spent on new phones, it will take a while but I could figure it out. 
+
+Jill
+
+ -----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Friday, September 14, 2001 9:37 AM
+To:	Chatterton, Jill
+Subject:	RE: Cellular Phone Budget
+
+Absolutely,
+Please send an email to the group explaining to them that they will be billed if they go over $55 a month. Let them know they can set up a different plan if they need (I would prefer they stick with the group calling plan and add minutes...but the choice is theirs).  Let's put this in effect by October. I am seeing $20000 ytd as of June in cell phone charges (and $55 x 13 group members x 6 months should equal $4290--have we really spent $16000 on new phones?
+Thanks,
+Bill
+
+ -----Original Message-----
+From: 	Chatterton, Jill  
+Sent:	Friday, September 14, 2001 9:09 AM
+To:	Williams III, Bill
+Subject:	RE: Cellular Phone Budget
+
+Yeah that's a good idea.  Some of the bills lately have been bigger then others and that is because of purchases of n
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=williams-w3/sent_items/245
+Date: 2001-09-14T14:06:11-07:00 | From: bill.williams@enron.com | To: jill.chatterton@enron.com
+Subject: RE: Cellular Phone Bill
+--- own text ---
+Jill,
+Ryan Slinger previously had a plan set up. It looks like our AT&T rep switched him back to the group calling plan. Please check with Ryan and he will let you know what he needs.
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Chatterton, Jill  
+Sent:	Friday, September 14, 2001 10:33 AM
+To:	DL-Portland Real Time Shift
+Subject:	Cellular Phone Bill
+
+Effective October 1st Real Time individuals will be responsible for anything over $55.00 on their AT&T bill.  As of now you all have 200 minutes per month plus free calling within your group all the time.  You are welcome to come look at recent and old bills to see approximately how many minutes you use within a month.    This might help you to choose a plan that might better suit you.  I urge you to do this soon so you are not stuck with a huge bill in October.  If you decide to go against the group calling plan you will have to remember your minutes talking within the Real Time group will be accounted for.  
+
+I'll list some plans that are available.  If you are working at night and are not able to get a hold of me, please e-mail me with your decision and I will take care of it. 
+
+AT&T Digital One Rate - Nationwide Flat Rate Plans
+
+Monthly            Included            After Inc.
+Service             Minutes             Minutes  
+$59.99		450		$0.35
+$79.99		650		$0.35
+$99.99		900		$0.25
+$119.99		1100		$0.25	
+$149.99		1500		$0.25
+$199.99		2000		$0.25
+
+- NO Roaming Charges in the US 
+- NO Long Distance Charges in US
+
+Thanks, Jill
+work number (503) 464-8216
+=== MESSAGE id=williams-w3/sent_items/244
+Date: 2001-09-14T14:53:15-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Real Time Tags
+--- own text ---
+Group,
+Please remember to put the Tag # in the inc sheet. Every schedule should now be tagged if it is outside of the CAISO. Please get the tag # from our counterparties to put in the inc sheet. This should greatly improve our settlements process and minimize disputes. Include a comment in the Tag # section if there is no tag.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/243
+Date: 2001-09-14T16:09:58-07:00 | From: bill.williams@enron.com | To: cindy.adams@enron.com, steve.ritter@enron.com
+Subject: RE: Security Access for SUN Contractor - Chuck Cooper
+--- own text ---
+Cindy,
+
+Please remove my name from whatever list you might have. I work in Portland and am not involved with security clearance or security access.
+
+Thanks,
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Adams, Cindy  
+Sent:	Friday, September 14, 2001 1:05 PM
+To:	Ritter, Steve
+Cc:	Williams III, Bill
+Subject:	FW: Security Access for SUN Contractor - Chuck Cooper
+
+
+
+ -----Original Message-----
+From: 	Adams, Cindy  
+Sent:	Friday, September 14, 2001 3:01 PM
+To:	Ritter, Steve
+Cc:	Williams, Vernon
+Subject:	Security Access for SUN Contractor - Chuck Cooper
+
+Requesting badge access activation for new contractor with SUN, Chuck Cooper who requires access to the Data Center on EB34th floor and the Ardmore facility.  Chuck will be working at the Ardmore facility this weekend.
+
+Note:  Chuck Cooper's Badge Number is 43600
+
+Thank you
+Cindy Adams
+Enron Net Works
+=== MESSAGE id=williams-w3/sent_items/241
+Date: 2001-09-14T17:10:04-07:00 | From: bill.williams@enron.com | To: cindy.adams@enron.com, steve.ritter@enron.com
+Subject: RE: Request for Security Badge Access - Compaq
+--- own text ---
+Cindy,
+
+Please...remove me from your list.
+I am not involved with security, in Houston or otherwise, and can not help you obtain a security badge.
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Adams, Cindy  
+Sent:	Friday, September 14, 2001 2:02 PM
+To:	Ritter, Steve
+Cc:	Gearhart, Jim; Williams III, Bill
+Subject:	Request for Security Badge Access - Compaq
+
+Requesting your approval for activation of Security Badge#43604 for Paul Hannemann, Compaq contractor working directly with Rob Miller under the supervision of Mike Croucher and Frank Coles.
+
+He will require entry to the Ardmore facility and the EB34th floor, as Rob is training his as his replacement.
+
+Thank you
+Cindy Adams
+Enron Net Works
+=== MESSAGE id=williams-w3/sent_items/240
+Date: 2001-09-14T17:27:56-07:00 | From: bill.williams@enron.com | To: kate.symes@enron.com
+Subject: Short pos
+--- own text ---
+ate,
+You should recieve an email from Sean Crandall detailing a short position for tomorrow (Saturday) and for Monday. Please give this information to the group including Enpower information...etc.
+
+Call me if you have any questions.
+Thanks,
+Bill
+=== MESSAGE id=giron-d/inbox/227
+Date: 2001-09-16T17:52:34-07:00 | From: kjsnook4@aol.com | To: dgiron@pdq.net, dgiron@enron.com, taeagan@swbell.net, txronjay@aol.com, ahegger@pdq.net (+6 more)
+Subject: Revised Contact Information for Team
+--- own text ---
+Ault A's
+
+Great Game on Saturday.  Our next Game is Tuesday @ 6 p.m. on Queenston # 7.
+Attached is the revised information for the entire team.  I know I just sent
+this out.
+
+I also have the picture forms.  We will hand these out on Tuesday.  If you
+have not printed the snack schedule (attached), I will have a couple of extra
+copies at the game.
+
+Additionally,  I have 5 green belts for the uniforms.  Let me know if you
+need one.  I will bring them on Tuesday.  With so much going on on Saturday,
+I did not have time to pass them out to new players on the team.
+
+Tell your players that I was extremely please with how they played. They were
+great sports.
+
+See you on Tuesday.
+
+John Snook
+
+ - AULT A fall 2095.ZIP
+=== MESSAGE id=williams-w3/sent_items/239
+Date: 2001-09-17T12:27:04-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Enpower Deal Entry/ CAPS entry
+--- own text ---
+Group,
+
+Please take a look at the following attachment. It details how we will be entering our Enpower and CAPS 99% of the time. If you have any questions, just let me know.
+
+Thanks,
+
+Bill
+=== MESSAGE id=williams-w3/sent_items/238
+Date: 2001-09-17T12:27:40-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: Enpower Deal Entry/ CAPS entry
+--- own text ---
+And here is the attachment
+
+Bill
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: 	Williams III, Bill  
+Sent:	Monday, September 17, 2001 9:27 AM
+To:	Anderson, John; Bland, Todd; Dean, Craig; Guzman, Mark; Harasin, Leaf; Linder, Eric; Merriss, Steven; Meyers, Bert; Mier, Michael; Porter, David V.; Presto, Darin; Slinger, Ryan; Solberg, Geir; Symes, Kate; Williams III, Bill
+Subject:	Enpower Deal Entry/ CAPS entry
+
+Group,
+
+Please take a look at the following attachment. It details how we will be entering our Enpower and CAPS 99% of the time. If you have any questions, just let me know.
+
+Thanks,
+
+Bill
+=== MESSAGE id=giron-d/inbox/228
+Date: 2001-09-17T19:11:14-07:00 | From: kjsnook4@aol.com | To: taeagan@swbell.net, dgiron@enron.com, dgiron@pdq.net, ahegger@pdq.net, heggeaa@texaco.com (+7 more)
+Subject: Revised Schedule
+--- own text ---
+Attached is a revised schedule.  Please look at it carefully.  All remaining
+games are on Tuesday or Thursday for the remainder of the season.  Based upon
+this schedule, I have tried to get Queenston # 4 for us to practice on every
+Saturday from 4 to 6 p.m.
+
+Also note that the game for tomorrow night has been changed from Queenston #
+7 to Queenston # 7.
+
+There is a new faciltiy  that was not on the original list - West Little York
+# 1.  If you do not know where this field is, ask me or check out
+www.cy-fairsports.com.  Simplified directions are take 290 east towards the
+beltway, exit Gessner/West Little York, turn on West Little york east (goes
+over 290).  Stay on West little York past the 1st light and turn into the
+ball fields.  The Mustang Field will be straight ahead if you turn into the
+facility from West Little York (There are 2 set of fields.  The field we will
+play on does not have playground equipment next to the ball fields).
+
+We have set a picture time.  I believe Amy Eagan has scheduled us for 1:30
+p.m. on 13-Oct-01.  The pictures will be taken at the Cy-Fair Fields.  I will
+bring a digital camera so parents can have a digital picture of their players.
+
+See you tomorrow night at the ball fields.
+
+John Snook
+
+ - Fall schedule 2001 Must-9.doc
+=== MESSAGE id=williams-w3/sent_items/237
+Date: 2001-09-17T19:21:27-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: New Schedule
+--- own text ---
+Group,
+There is a new schedule out for October. Please take a look at it. If you need to switch days, feel free. Please send Bert and I an email notifying us of the changes and be sure to write your changes on the schedule. Schedule changes need to be communicated for obvious reasons.
+
+Thanks,
+Bill
+=== MESSAGE id=williams-w3/sent_items/236
+Date: 2001-09-17T19:22:16-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: FW: You'll like this...
+--- own text ---
+What do you guys think?
+--- quoted/forwarded text (earlier messages) ---
+-----Original Message-----
+From: Almeida, Keoni [mailto:KAlmeida@caiso.com]
+Sent: Monday, September 17, 2001 3:58 PM
+To: Foster, Chris H.; Williams III, Bill
+Subject: You'll like this...
+
+
+http://republican.senate.ca.gov/news/38/PressRelease1539.asp
+
+Keoni Almeida 
+California Independent System Operator 
+phone: 916/608-7053
+pager:  916/814-7352 
+alpha page:  9169812000.1151268@pagenet.net
+e-mail:  <mailto:kalmeida@caiso.com>
+=== MESSAGE id=giron-d/inbox/231
+Date: 2001-09-18T07:40:12-07:00 | From: dmoore21@charter.net | To: giron.carlos@enron.com, c..giron@enron.com
+Subject: Fw: Crime Report from Ralph
+--- own text ---
+Joe Duplessis is my first cousin and is Mother's Godson; he always came to
+see Mother on a regular basis. Don't know if you two remember him or not.
+MOM
+--- quoted/forwarded text (earlier messages) ---
+----- Original Message -----
+From: "ralph mayers" <ralphmayers@hotmail.com>
+To: <dmoore21@charter.net>; <jmayers@kc.rr.com>
+Sent: Monday, September 17, 2001 4:22 PM
+Subject: Crime Report
+
+
+> The trailer was broken in early AM Sep 1st (I was not there) No damage was
+> done to it.  Two TV's, two VCR's, two guns, 3 coin banks and some ammo was
+> taken, LOT'S was overlooked.  All they had to do was snap the bolt on that
+> back door with a screwdriver, hardly a mark left.  My reliance on Paul and
+> Agnes (who are in sight of the door) was misguided; they go to sleep
+before
+> dark.  Your keys will not fit the new deadbolt replacing the passage lock,
+> that was in place within two hours of my return.  Trying to think of
+things
+> to secure before travel season (October) gets here.... On a more serious
+> note, Luke Villar was shot and killed before 6am Saturday cleaning up
+> entrance to Delaunes Gro where he worked.  He is a grandson of Joe
+Duplussis
+> (son of Charmaine) only 17 years old.  He was buried today, you may want
+to
+> contact Joe or Charmaine.  Two guys were arrested yesterday, they
+confessed
+> to the deed while being questioned for a theft case.  One lives only 1/2
+> mile from the trailer.  What with the new war, this stuff, and trying to
+> repair Norman's equipment it's getting a little much...now if only
+> Christine's would be a false pregnancy, would help....rrrrrrr
+>
+> _________________________________________________________________
+> Get your FREE download of MSN Exp
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=giron-d/inbox/229
+Date: 2001-09-18T08:56:26-07:00 | From: isc.registrar@enron.com | To: c..giron@enron.com
+Subject: User account activated
+--- own text ---
+Dear DARRON,
+
+
+Your user account has been activated in the Learning Management System.
+
+
+You may log in to the system by using your email address and date of birth as your login ID/password.
+
+
+Thank you.
+=== MESSAGE id=giron-d/inbox/230
+Date: 2001-09-18T09:01:12-07:00 | From: isc.registrar@enron.com | To: c..giron@enron.com
+Subject: You are included in the Waiting List
+--- own text ---
+Dear DARRON GIRON,
+
+
+You have been added to the waiting list for the following.
+
+
+Course Title : 'Understanding Options'
+Session Code : 103101
+
+
+The course details are given below for your confirmation.
+
+
+Type            : Instructor Led Course
+Course Code     : UOPTNS
+
+
+Session Code    : 103101
+Starting Date   : Oct 31, 2001 8:00 AM
+Ending Date     : Nov 1, 2001 5:00 PM
+
+
+Number of Units : 0
+price           : $1,400.00
+
+
+Location        : Doubletree Hotel
+
+                  Dallas St.
+                  Houston, TX
+
+
+
+Meetings        :
+      Start Time:  Oct 31, 2001 8:00 AM
+        End Time:  Nov 1, 2001 5:00 PM
+     No instructors or rooms have been assigned to this meeting.
+
+
+
+
+You will be notified if a seat opens.
+
+
+
+
+Thank you,
+Docent Learning Management System.
+=== MESSAGE id=williams-w3/sent_items/235
+Date: 2001-09-18T12:06:18-07:00 | From: bill.williams@enron.com | To: john.anderson@enron.com, todd.bland@enron.com, craig.dean@enron.com, mark.guzman@enron.com, leaf.harasin@enron.com (+10 more)
+Subject: Adjustment Bids
+--- own text ---
+Group,
+When tiering adjustment bids, the CAISO system will not read more than 10 bids. Also, remember to have the tier monotically increasing.
+Thanks,
+Bill

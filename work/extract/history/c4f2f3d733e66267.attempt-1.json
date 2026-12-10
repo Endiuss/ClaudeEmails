@@ -1,0 +1,23 @@
+{"batch_id": "c4f2f3d733e66267",
+ "observations": [
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/96", "quote": "Please use the inc sheet or CAPS to settle in the morning.", "signal": "instance"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/90", "quote": "We also received congestion revenue for HE 10 through HE 18.", "signal": "rework"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/90", "quote": "I got a hard copy of your inc sheet, and the above is what I calced for yesterday.", "signal": "manual_step"},
+   {"label": "congestion revenue settlement", "message_id": "williams-w3/sent_items/89", "quote": "You can find HE 10 through 18 at the bottom of the November Service Sheet.", "signal": "manual_step"},
+   {"label": "transmission capacity lookup", "message_id": "williams-w3/sent_items/95", "quote": "Extra ST-SW transmission can be viewed in the Available Transmission Sheet.", "signal": "instance"},
+   {"label": "purchase requisition processing", "message_id": "giron-d/inbox/482", "quote": "And between you and me the purchase requisition process eats half my week, every single week.", "signal": "stall"},
+   {"label": "allocation data request", "message_id": "giron-d/inbox/482", "quote": "Number you wanted is 4,412 for the month, I'll send the backup separately.", "signal": "instance"},
+   {"label": "meter confirmation request", "message_id": "farmer-d/logistics/3221", "quote": "Please pull your own meters out of this and confirm back to me by close of business Thursday.", "signal": "instance"},
+   {"label": "expense report approval", "message_id": "williams-w3/sent_items/91", "quote": "I am at a class today and need to approve these expense reports in the system.", "signal": "stall"},
+   {"label": "imbalance check sign-off", "message_id": "williams-w3/sent_items/526", "quote": "Darron has owned the daily imbalance check since March.", "signal": "handoff"},
+   {"label": "imbalance check sign-off", "message_id": "giron-d/inbox/483", "quote": "He is the only one with sign off authority on it, so anything you send me I have to walk over to him anyway.", "signal": "handoff"},
+   {"label": "system access request", "message_id": "williams-w3/sent_items/80", "quote": "I would like to obtain Global Trader ID's for the following traders on the Short Term West Hourly desk in Portland, Oregon.", "signal": "instance"},
+   {"label": "nightly schedule checkout", "message_id": "williams-w3/sent_items/86", "quote": "You must check out with all major marketers and utilities each night.", "signal": "instance"},
+   {"label": "deal entry business practice", "message_id": "williams-w3/sent_items/88", "quote": "Epmicalpool deals continue to provide problems with reports.", "signal": "rework"},
+   {"label": "forward gas price quote", "message_id": "giron-d/inbox/389", "quote": "We are looking to lock in some gas for May, June and July of 2002.", "signal": "instance"},
+   {"label": "deal ticket entry", "message_id": "giron-d/inbox/395", "quote": "Bonnie said that we needed to wait until she could see all of the deal tickets in Sitara.", "signal": "stall"},
+   {"label": "gas nomination change", "message_id": "giron-d/inbox/395", "quote": "Later in the day Reliant told us that we had been cut at Laquiba--only 2/d of flow there for the weekend, so we had to find another home for the remaining 9718/d.", "signal": "rework"},
+   {"label": "spreadsheet report data pull", "message_id": "williams-w3/sent_items/75", "quote": "Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded.", "signal": "instance"},
+   {"label": "request handoff between teams", "message_id": "lokay-m/inbox/44", "quote": "If so, please let Perry know that you are the marketing contact.", "signal": "handoff"},
+   {"label": "system outage blocking deal entry", "message_id": "williams-w3/sent_items/83", "quote": "During the shutdown deal entry and scheduling that are essential to trading activities will be afffected.", "signal": "stall"}
+ ]}

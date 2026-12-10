@@ -1,0 +1,765 @@
+=== MESSAGE id=farmer-d/logistics/687
+Date: 2000-01-14T08:29:00-08:00 | From: kimberly.vaughn@enron.com | To: anita.luong@enron.com, daren.farmer@enron.com
+Subject: Re: Sales to PanEnergy at Exxon Clear Lake for 2/99
+--- own text ---
+Anita.   From our conversation today with Daren....  There should not be a 
+deal in Pops for this transaction.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Kimberly Vaughn/HOU/ECT on 01/14/2000 
+03:27 PM ---------------------------
+
+
+	Kimberly Vaughn
+	01/12/2000 10:27 AM
+	
+To: Daren J Farmer/HOU/ECT@ECT, Anita Luong/HOU/ECT@ECT
+cc:  
+Subject: Re: Sales to PanEnergy at Exxon Clear Lake for 2/99
+
+Daren.  I need a deal ticket for this.
+
+---------------------- Forwarded by Kimberly Vaughn/HOU/ECT on 01/12/2000 
+09:24 AM ---------------------------
+
+
+	Anita Luong
+	01/07/2000 10:25 AM
+	
+To: Kimberly Vaughn/HOU/ECT@ECT
+cc: Robert E Lloyd/HOU/ECT@ECT, Howard B Camp/HOU/ECT@ECT 
+Subject: Re: Sales to PanEnergy at Exxon Clear Lake for 2/99
+
+Kim,
+Please let me know if you have a chance to revisit this issue for meter 4045 
+for 2/99.....................let me know if you have questions..  thanks
+
+---------------------- Forwarded by Anita Luong/HOU/ECT on 01/07/2000 10:22 
+AM ---------------------------
+
+
+	Anita Luong
+	11/16/99 12:01 PM
+	
+To: Kimberly Vaughn/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT, Robert E Lloyd/HOU/ECT@ECT 
+Subject: Re: Sales to PanEnergy at Exxon Clear Lake for 2/99
+
+We need to revisit this issue again.   There is an exception at meter 4045 
+for 2/99.   In order to clear this up, I need an ECT transport delivery at 
+this meter for the 34000mmbtu.   See July's allocations in POPS for 
+reference.    The displacement gas were scheduled as a delivery. 
+
+I would like to have this issue resolved as soon as possible so that we 
+could  clear this off our list.
+
+Let me know if you have questio
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/680
+Date: 2000-01-12T03:08:00-08:00 | From: thu.nguyen@enron.com | To: aimee.lannou@enron.com, carey.metz@enron.com, daren.farmer@enron.com, george.grant@enron.com
+Subject: Meter 8743 Dec 99
+--- own text ---
+Here are the days I have discrepancies with PG&E.  Please let me know which 
+numbers are good.  Thanks
+
+Thu
+3-7159
+
+ 
+ Day PG&E HPL
+ 12-05 145833 120000
+ 12-10 60000 35000
+ 12-11 70000 80000
+ 12-17 3125 3100
+ 12-21 50000 70000
+ 12-22 0 20000
+ 12-25 0 30000
+ 12-26 0 30000
+ 12-27 31375 63000
+=== MESSAGE id=farmer-d/logistics/681
+Date: 2000-01-12T03:13:00-08:00 | From: kristen.hanson@enron.com | To: daren.farmer@enron.com
+Subject: Calpine Force Majeure - Dec 99
+--- own text ---
+Hi Daren,
+I spoke with Ricky Archer at Calpine about some penalty charges I billed him 
+for undertakes on Dec 20, 21, 31.
+He said force majeure letters were sent to your attention.
+
+If you have them, would you have someone fax a copy of those letters to met 
+at 713-646-8420?
+
+Do you have any other information on the force majure or should I speak with 
+Jennifer?
+
+Thanks for your help!
+=== MESSAGE id=farmer-d/logistics/682
+Date: 2000-01-12T06:13:00-08:00 | From: kimberly.vaughn@enron.com | To: janet.wallis@enron.com, daren.farmer@enron.com, anita.luong@enron.com, howard.camp@enron.com, pat.clynes@enron.com
+Subject: HL&P for 12/99
+--- own text ---
+HL&P was short on the following days:
+
+December 
+
+4th (2256)
+9th (7214)
+11th (2527)
+12th (3537)
+15th (7058)
+16th (4776)
+17th (4465)
+28th (264)
+
+How do you want to handle this??
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Kimberly Vaughn/HOU/ECT on 01/12/2000 
+01:07 PM ---------------------------
+
+
+	Anita Luong
+	01/12/2000 10:46 AM
+	
+To: Kimberly Vaughn/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT 
+Subject: HL&P for 12/99
+
+For days 4, 9, 11, 12, 15, 16, 17 and 28,  we are short at the aggregate 
+meter.   Should the Reliant transport and Sales or do we charge Reliant a 
+penalty?
+
+Also, I notice that at meter 1554 we have 3rd party transport this month.  
+This look strange because I've not seen them here before.
+
+Please advice.
+
+Thanks
+=== MESSAGE id=farmer-d/logistics/683
+Date: 2000-01-12T06:49:00-08:00 | From: janet.wallis@enron.com | To: kimberly.vaughn@enron.com, daren.farmer@enron.com, anita.luong@enron.com, howard.camp@enron.com, pat.clynes@enron.com
+Subject: Re: HL&P for 12/99
+--- own text ---
+It is the pipelines decision on how to allocate between the shippers, 
+however, If the pipeline allocates the shortage to ENA then we need to follow 
+the contract language and bill accordingly.  Just remember that we allowed 
+makeup  on the 18, 19, & 20th for a total volume of 5K over 3 days so that 
+will apply toward the 4th and part of the 9th.  All other volumes should be 
+purchased back  per the language in the contract.  Remember they have a 
+tolerance of 5% below the nomination.
+
+Thanks,
+Janet
+
+
+
+
+	Kimberly Vaughn
+	01/12/2000 02:13 PM
+	
+To: Janet H Wallis/HOU/ECT@ECT, Daren J Farmer/HOU/ECT@ECT
+cc: Anita Luong/HOU/ECT@ECT, Howard B Camp/HOU/ECT@ECT, Pat 
+Clynes/Corp/Enron@ENRON 
+Subject: HL&P for 12/99
+
+HL&P was short on the following days:
+
+December 
+
+4th (2256)
+9th (7214)
+11th (2527)
+12th (3537)
+15th (7058)
+16th (4776)
+17th (4465)
+28th (264)
+
+How do you want to handle this??
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Kimberly Vaughn/HOU/ECT on 01/12/2000 
+01:07 PM ---------------------------
+
+
+	Anita Luong
+	01/12/2000 10:46 AM
+	
+To: Kimberly Vaughn/HOU/ECT@ECT
+cc: Howard B Camp/HOU/ECT@ECT 
+Subject: HL&P for 12/99
+
+For days 4, 9, 11, 12, 15, 16, 17 and 28,  we are short at the aggregate 
+meter.   Should the Reliant transport and Sales or do we charge Reliant a 
+penalty?
+
+Also, I notice that at meter 1554 we have 3rd party transport this month.  
+This look strange because I've not seen them here before.
+
+Please advice.
+
+Thanks
+=== MESSAGE id=farmer-d/logistics/684
+Date: 2000-01-13T07:23:00-08:00 | From: kimberly.vaughn@enron.com | To: daren.farmer@enron.com
+Subject: meter 6353
+--- own text ---
+Daren.  In the past, this meter was brokered and I didn't see the nom..  This 
+month, there are two contracts -----  ENA 201 for 4149 vol. and HPL 215 for 
+4000 vol.  the net at the meter being 149.   This does show up on my meter 
+exception report.  Please advise.  Thank you.
+=== MESSAGE id=farmer-d/logistics/686
+Date: 2000-01-14T07:10:00-08:00 | From: vance.taylor@enron.com | To: tom.acton@enron.com, daren.farmer@enron.com, jennifer.martinez@enron.com, donald.reinhardt@enron.com, susan.smith@enron.com (+1 more)
+Subject: Rincon Petroleum Corp
+--- own text ---
+Tom,
+
+The following gas well came on line at approximately 10:00 am this morning:
+
+Counterparty    Well    Meter   Volume  Price
+
+Rincon Petroleum Corporation  Koontz-Kutcha GU #1  9673   300mmcf/d  100% Gas 
+Daily HSC less $0.12
+
+Please put in a ticket in sitara to reflect the aforementioned information.  
+Should you have any questions, please give me a call.
+
+Thanks,
+
+vlt
+x3-6353
+=== MESSAGE id=farmer-d/logistics/685
+Date: 2000-01-14T08:38:00-08:00 | From: timpowell@txu.com | To: ami_chokshi@enron.com, daren.farmer@enron.com, ggreen2@txu.com, cstone1@txu.com, kenenglish@txu.com (+1 more)
+Subject: HPL Nomination for January 15 thru 17, 2000
+--- own text ---
+(See attached file: hpl0115.xls)
+
+ - hpl0115.xls
+=== MESSAGE id=farmer-d/logistics/689
+Date: 2000-01-17T06:17:00-08:00 | From: brenda.herod@enron.com | To: pat.clynes@enron.com, daren.farmer@enron.com, steve.venturatos@enron.com, shannon.rodgers@enron.com
+Subject: New Analysts
+--- own text ---
+I received a call from Shannon last Wednesday (1/12), requesting what our 
+needs might be for new analysts who will be starting in 2/00.  Shannon and I 
+have talked specifics, but if you have an interest, please call Shannon ASAP 
+@ x33853 to discuss the specifics.
+
+It has been some time since we have put a new analyst into Logistics - Texas, 
+but the other groups have taken new ones in the past.  I'm just asking you to 
+think about it, and let me and Shannon know.  Thanks.
+
+
+Shannon:  I do have an analyst rotating 6/1 from the Texas Risk team.  I 
+might be interested in putting another one into the group, and it's not a bad 
+idea to start now with training.  Can you let me know who you still need to 
+place???  I would like to look at their resumes and talk with someone who 
+interviewed them.  Thanks.
+=== MESSAGE id=farmer-d/logistics/688
+Date: 2000-01-17T08:12:00-08:00 | From: timpowell@txu.com | To: ami_chokshi@enron.com, daren.farmer@enron.com, ggreen2@txu.com, cstone1@txu.com, kenenglish@txu.com (+1 more)
+Subject: HPL Nomination for January 18, 2000
+--- own text ---
+(See attached file: hpl0118.xls)
+
+ - hpl0118.xls
+=== MESSAGE id=farmer-d/logistics/690
+Date: 2000-01-17T09:38:00-08:00 | From: brenda.herod@enron.com | To: brian.heinrich@enron.com, lisa.cousino@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com (+4 more)
+Subject: 2000 Plan Allocations
+--- own text ---
+Attached is a file with my allocations of Texas Operations to be used for the 
+2000 Plan.  However, please note that their are some problems/clean-up that 
+needs to occur that I could not do.
+
+As you requested, I have taken the % we allocated to Gas Assets last year and 
+put the appropriate %'s into the appropriate group within Gas Assets as you 
+have broken them out.  Please note:  Gas Network Trading is the same group as 
+ST GasTexas (group 8) - Tom Martin is responsible for both.  I have indicated 
+the appropriate %'s into the NEW buckets, but I was not able to ZERO out the 
+ST GasTexas group as the cells are protected.  Consequently, the TOTAL column 
+indicates that I have allocated over 100%.  The #'s in Gas Network Trading 
+are correct.  Will you please delete ST GasTexas so that no one will allocate 
+to it?
+When the plan allocations were submitted last year, there was an error in 
+RC1160 - Volume Management.  I thought we corrected it but it is still 
+showing up incorrectly.  Please move the 8% under East Origin to ST GasEast.  
+I was not able to correct this either as the cells have been protected.  
+Please note:  This is not a change from the plan, but a correction of an 
+error. 
+
+I would appreciate you correcting these things for me, and forwarding the 
+corrected version back to me for my records.  I will be working with our 
+management team on the 1/00 allocations, and will provide you those by 
+Friday.  Please call me if you have any questions.  Thanks.
+
+
+MANAGEMENT TEAM:  Please review, and work on how we should be allocated for 
+1/00.  We have changes for Denver business, Project Sally, NewCo, etc.  We 
+will discuss in the staff meeting on Tuesday, 1/18.
+=== MESSAGE id=farmer-d/logistics/698
+Date: 2000-01-19T08:54:00-08:00 | From: brenda.herod@enron.com | To: brian.heinrich@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com (+2 more)
+Subject: 2000 Plan Allocations
+--- own text ---
+I've given up on the spreadsheet - I couldn't insert the column.  So this is 
+my allocation.  Would you please update the spreadsheet for these changes and 
+send me a clean copy?  I want o distribute to my management team for their 
+records.  Thanks.
+=== MESSAGE id=farmer-d/logistics/691
+Date: 2000-01-17T10:04:00-08:00 | From: enron.announcements@enron.com | To: all.worldwide@enron.com
+Subject: Global Risk Management Operations
+--- own text ---
+Recognizing Enron,s increasing worldwide presence in the wholesale energy 
+business and the need to insure outstanding internal controls for all of our 
+risk management activities, regardless of location, a global risk management 
+operations function has been created under the direction of Sally W. Beck, 
+Vice President.  In this role, Sally will report to Rick Causey, Executive 
+Vice President and Chief Accounting Officer.  
+
+Sally,s responsibilities with regard to Global Risk Management Operations 
+will mirror those of other recently created Enron global functions.  In this 
+role, Sally will work closely with all Enron geographic regions and wholesale 
+companies to insure that each entity receives individualized regional support 
+while also focusing on the following global responsibilities:
+
+1. Enhance communication among risk management operations professionals.
+2. Assure the proliferation of best operational practices around the globe.  
+3. Facilitate the allocation of human resources.  
+4. Provide training for risk management operations personnel.
+5. Coordinate user requirements for shared operational systems. 
+6. Oversee the creation of a global internal control audit plan for risk 
+management activities.
+7. Establish procedures for opening new risk management operations offices 
+and create key benchmarks for measuring on-going risk controls.   
+
+Each regional operations team will continue its direct reporting relationship 
+within its business unit, and will collaborate with Sally in the delivery of 
+these critical items. The Houston-based risk management operations team under 
+Sue Frusco,s leadership, which currently supports risk management activities 
+for South America and Australia, will also report directly to Sally.   
+
+Sally retains her role as Vice President of  Energy Operations for Enron 
+North America, reporting to the ENA Office of the Chairman.  She has been in 
+her current role over Energy Operations since 1997, where she manages risk 
+consolidation and reporting, risk management administration, physical product 
+delivery, confirmations and cash management for ENA,s physical commodity 
+trading, energy derivatives trading and financial products trading.  
+
+Sally has been with Enron since 1992, when she joined the company as a 
+manager in Global Credit.  Prior to joining Enron,  Sally had four years 
+experience as a commercial banker and spent seven years as a registered 
+securities principal with a regional investment banking firm.  She also owned 
+and managed a retail business for several years. 
+
+Please join me in supporting Sally in this additional coordination role for 
+global risk management operations.
+=== MESSAGE id=farmer-d/logistics/693
+Date: 2000-01-18T03:24:00-08:00 | From: jackie.young@enron.com | To: daren.farmer@enron.com, pat.clynes@enron.com, rita.wynne@enron.com
+Subject: 12/99 K's Needed and 1/2000 K's Needed
+--- own text ---
+Daren, can you help me with placing K's @ the below listed meters?  I don't 
+know if these deals should be rolled or if new ones were set up.
+
+I'll need a K @ each specified meter for the month following the noted month 
+that had a K @ it.
+
+Thanks in advance for your help.
+-Jackie-
+3-9497
+
+
+
+98-1534 (Delivery) Last flowed w/ a K was 12/99 on 215K Sitara #95541(Stop 
+Date 12/99)
+98-6563 (Receipt) Last flowed w/a K was11/99 on 203K Sitara #26511, then new 
+sitara #130913(which was killed) Evergreen was checked on         this one.
+98-6614 (Receipt) Sitara #130917-this deal's stop date is 2/29/2000.  The 
+deal amount is for 1487 mmbtu's but the estimated vols. are "0".  Did not 
+want to change anything in Sitara without your knowledge.
+
+98-9758 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #133088(Stop 
+Date 12/99) Evergreen was checked on this one.
+98-9651 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #51491(Stop 
+Date 12/99) New Deal #136744 (Deal Killed)
+98-9789 (Receipt) Last flowed w/a K was 11/99 on 012-41500-02-203 Sitara 
+#108246 (Stop Date 11/99)
+98-5789 (Receipt)  Last flowed w/a K was 12/99 on 96026573 Sitara #26569 
+(Stop Date 12/99)
+98-6855 (Receipt) Last flowed w/a K was 12/99 on 215K Sitara #94120 (Stop 
+Date 12/99)
+98-6725 (Receipt) Last flowed w/a Kwas 12/99 on 215K Sitara #138332 (Stop 
+Date 12/99)
+98-9676 (Receipt) Last flowed w/a K was 12/99 on 215K Sitara #95912 (Stop 
+Date 12/99)
+98-4548 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #94147 (Stop 
+Date 12/99)
+=== MESSAGE id=farmer-d/logistics/695
+Date: 2000-01-18T08:59:00-08:00 | From: jackie.young@enron.com | To: daren.farmer@enron.com, pat.clynes@enron.com, rita.wynne@enron.com, carlos.rodriguez@enron.com, tom.acton@enron.com
+Subject: Re: 12/99 K's Needed and 1/2000 K's Needed
+--- own text ---
+Daren,
+
+Thank you for your prompt attention to this matter.   Just a reminder for you 
+to roll the first six days of December 1999 for 98-9789 Sitara #108246.
+
+Carlos/Tom,
+
+Please apprise when you've completed your research with Producer Services 
+referencing the below meters that Daren have referred to as "Contract 
+Terminated".
+
+
+
+
+Daren J Farmer
+01/18/2000 12:38 PM
+To: Jackie Young/HOU/ECT@ECT, Carlos J Rodriguez/HOU/ECT@ECT, Tom 
+Acton/Corp/Enron@ENRON
+cc: Pat Clynes/Corp/Enron@ENRON, Rita Wynne/HOU/ECT@ECT 
+Subject: Re: 12/99 K's Needed and 1/2000 K's Needed  
+
+See notes in red below.  In each case where the contract has been terminated, 
+Tom and/or Carlos will need to get with Producer Services to determine what 
+we need to do (set up a GTC, renegotiate the term deal, etc).
+
+D
+
+
+
+Jackie Young
+01/18/2000 11:24 AM
+To: Daren J Farmer/HOU/ECT@ECT
+cc: Pat Clynes/Corp/Enron@ENRON, Rita Wynne/HOU/ECT@ECT 
+Subject: 12/99 K's Needed and 1/2000 K's Needed
+
+Daren, can you help me with placing K's @ the below listed meters?  I don't 
+know if these deals should be rolled or if new ones were set up.
+
+I'll need a K @ each specified meter for the month following the noted month 
+that had a K @ it.
+
+Thanks in advance for your help.
+-Jackie-
+3-9497
+
+
+
+98-1534 (Delivery) Last flowed w/ a K was 12/99 on 215K Sitara #95541(Stop 
+Date 12/99)  New deal added for January #151694
+98-6563 (Receipt) Last flowed w/a K was11/99 on 203K Sitara #26511, then new 
+sitara #130913(which was killed) Evergreen was checked on         this one.  
+Contract terminated.
+98-6614 (Receipt) Sitara #130917-this deal's stop date is 2/29/2000.  The 
+deal amount is for 1487 mmbtu's but the estimated vols. are "0".  Did not 
+want to change anything in Sitara without your knowledge.  This is a good 
+deal. For the first part of the month, you should nom the zero to POPS.  
+Beginning tomorrow, we will have volume out there on this ticket.
+
+98-9758 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #133088(Stop 
+Date 12/99) Evergreen was checked on this one.  Contract terminated.
+98-9651 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #51491(Stop 
+Date 12/99) New Deal #136744 (Deal Killed)  Contract terminated.
+98-9789 (Receipt) Last flowed w/a K was 11/99 on 012-41500-02-203 Sitara 
+#108246 (Stop Date 11/99)  Deal rolled for six days to cover flow.
+98-5789 (Receipt)  Last flowed w/a K was 12/99 on 96026573 Sitara #26569 
+(Stop Date 12/99)  Contract terminated.
+98-6855 (Receipt) Last flowed w/a K was 12/99 on 215K Sitara #94120 (Stop 
+Date 12/99)  Deal was rolled for Jan.
+98-6725 (Receipt) Last flowed w/a Kwas 12/99 on 215K Sitara #138332 (Stop 
+Date 12/99)  This was a spot deal.  We will have to renegotiate the price to 
+cover the flow.  I will work with Craig Faulbaum on this.
+98-9676 (Receipt) Last flowed w/a K was 12/99 on 215K Sitara #95912 (Stop 
+Date 12/99)  New deal 151669 for Jan
+98-4548 (Receipt) Last flowed w/a K was 12/99 on 96026573 Sitara #94147 (Stop 
+Date 12/99)  New deal 151666 for Jan
+=== MESSAGE id=farmer-d/logistics/694
+Date: 2000-01-18T07:41:00-08:00 | From: julie.meyers@enron.com | To: daren.farmer@enron.com
+Subject: Re: Meter 989614
+--- own text ---
+Heads up on this.  They will be putting in a firm ticket starting in January.
+
+I have explained what a problem this causes your group, and we are working on 
+a solution.  Unfortanuately, this whole thing was missed, until Susan started 
+asking for a ticket.
+
+Julie
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Julie Meyers/HOU/ECT on 01/18/2000 03:39 
+PM ---------------------------
+
+
+Vance L Taylor
+01/18/2000 03:29 PM
+To: Julie Meyers/HOU/ECT@ECT, Donald P Reinhardt/HOU/ECT@ECT
+cc:  
+Subject: Re: Meter 989614  
+
+Yes,
+
+vlt
+
+
+
+Julie Meyers
+01/18/2000 03:11 PM
+To: Vance L Taylor/HOU/ECT@ECT
+cc:  
+Subject: Re: Meter 989614  
+
+Will this be for January forward?
+
+
+
+
+
+Vance L Taylor
+01/18/2000 03:08 PM
+To: Julie Meyers/HOU/ECT@ECT
+cc: Susan D Trevino/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Melissa 
+Graves/HOU/ECT@ECT, Donald P Reinhardt/HOU/ECT@ECT, Susan Smith/HOU/ECT@ECT 
+Subject: Re: Meter 989614  
+
+Julie,
+
+I have received the partially executed committed reserves contract from 
+Etoco.  The contract not only has meter #9614 attached to it but also meters 
+9651 & 9672.  We will generate a ticket to be entered into sitara ASAP.  
+
+vlt
+x3-6353
+
+
+
+Julie Meyers
+01/18/2000 02:39 PM
+To: Vance L Taylor/HOU/ECT@ECT
+cc: Susan D Trevino/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON, Melissa 
+Graves/HOU/ECT@ECT 
+Subject: Meter 989614
+
+
+What is the status of this meter.  This was the deal that was under Etoco.  
+Have we gotten a ticket setup yet?
+
+Julie
+
+
+---------------------- Forwarded by Julie Meyers/HOU/ECT on 01/18/2000 02:38 
+PM ---------------------------
+
+
+Susan D Trevino
+01/18/2000 11:17 AM
+To: Julie Meyers/HOU/ECT@ECT
+cc: Pat Clynes/Corp/Enron@ENRON 
+Subject: Meter 989614
+
+Julie,  will there be a new deal/contract set up for this meter?  There are 
+valid ac
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/699
+Date: 2000-01-19T09:09:00-08:00 | From: yvette.connevey@enron.com | To: steve.venturatos@enron.com, mary.smith@enron.com, rita.wynne@enron.com, lisa.csikos@enron.com, daren.farmer@enron.com (+3 more)
+Subject: Review Texas Budget Meeting
+--- own text ---
+Please plan to attend a meeting Tuesday the 25th from 4 - 5 pm reviewing the 
+Texas Budgets.  You will receive hard copies of the budgets tomorrow. Please 
+review them and hold ALL questions and concerns until the meeting.  If at all 
+possible please forward your questions to me so that I may compile a list to 
+be delivered to Lisa Cousino Tuesday morning.
+
+Thank you!
+Yvette
+x3.5953
+=== MESSAGE id=farmer-d/logistics/700
+Date: 2000-01-19T09:52:00-08:00 | From: brenda.herod@enron.com | To: lisa.csikos@enron.com, daren.farmer@enron.com, mary.smith@enron.com, rita.wynne@enron.com, steve.venturatos@enron.com (+2 more)
+Subject: 2000 Plan Allocations and January Allocations
+--- own text ---
+Please read Brian's memo below.  We spoke briefly about this yesterday in the 
+staff meeting.  I have copied each of you on a memo earlier today where I 
+have provide the 2000 Plan allocations.  Please note that we were not making 
+changes to the Plan, only breaking the Gas Asset group into smaller buckets.  
+Any chnages which have been made since the budget was approved are NOT 
+reflected on the allocation sheet.  Rather they ARE reflected on the 1/00 
+allocations, and they will require explanations each month as all variances 
+from Plan do.  This includes new RC's which have set up, etc.
+
+I need each of you to review the 2000 Plan allocations as I submitted them 
+earlier today, and provide an accurate allocation of your RC for 1/00.  What 
+has your group spent their time on in 1/00???  Please be aware that we could 
+receive questions from the Commercial teams, so document your logic.  Some 
+things to consider:
+
+Project Sally - allocate to Gas Network Development
+Project Hurricane - allocate to ???? - (I have a call into Jim Coffey)
+Denver Business - allocate to Rocky Mountain Asset Originations
+
+If you have some other activities and your not sure where to allocate them, 
+either call me, Jackie Nelson or Jim Coffey.
+
+One other thing to note:  The Network Trading group will be further broken 
+down into 2 groups:  Trading (Tom Martin and Jim Schwieger) and 
+Transportation (Ed Gottlob).  Although the attached worksheet does not 
+include this breakdown, please include it in yours.
+
+I would like you allocations back to me no later than Thursday, 1/20 @ 
+3:00pm.  Thanks.
+--- quoted/forwarded text (earlier messages) ---
+---------------------- Forwarded by Brenda F Herod/HOU/ECT on 01/19/2000 
+05:36 PM ---------------------------
+
+
+Brian Heinrich
+01/14/2000 05:07 PM
+To: Robert Superty/HOU/ECT@ECT, Brent A Price/HOU/ECT@ECT, Susan 
+Harrison/HOU/ECT@ECT, Brenda F Herod/HOU/ECT@ECT, Bob Shults/HOU/ECT@ECT, 
+Sheila Glover/HOU/ECT@ECT, Scott Pleus/HOU/ECT@ECT, D Todd Hall/HOU/ECT@ECT, 
+Mary Solmonson/HOU/ECT@ECT, Stephen P Schwarz/HOU/ECT@ECT
+cc: Sally Beck/HOU/ECT@ECT, Lisa B Cousino/HOU/ECT@ECT 
+Subject: 2000 Plan Allocations and January Allocations
+
+The attached  files contain the Allocation Percentages for 2000 plan, January 
+2000 Actuals and a description of the new Assets Teams.  
+
+Please update the 2000 plan file to reflect the following changes to the 
+Assets Team.  The Assets Team is now broken out into the following "groups" 
+which are described in the attached Word Document:
+
+RC#  Team Name    RC Owner
+
+
+
+The 2000 plan file now has columns for the above teams, please take the 
+percentage that was previously allocatated to Assets (which is in the 
+Executive column) and reallocate it among all of the teams except Rocky 
+Mountain Asset Originations that you support.  I have already inserted the 
+new percentages to be used for Rocky Mountain, which are based on a portion 
+of the Upstream Origination Allocation that was determined by the Assets 
+group.  Consequently I have changed the allocation percentage for Upstream 
+Origination.  I have also protected all of the cells except the ones you
+[... quoted text truncated by ingest at 1500 characters ...]
+=== MESSAGE id=farmer-d/logistics/702
+Date: 2000-01-21T01:17:00-08:00 | From: kenneth.seaman@enron.com | To: gary.lamphier@enron.com, daren.farmer@enron.com, joanie.ngo@enron.com
+Subject: Valero -- Meter 8018
+--- own text ---
+The plant went down at 0001 hrs this morning. My information is they moved 
+their turnaround up and will be down for as long as 3 weeks. Please let us 
+know how the economics should be handled---- buyback, force majure, no deal, 
+or what.
+
+Thanks 
+Ken
+=== MESSAGE id=farmer-d/logistics/1376
+Date: 2000-08-30T02:45:00-07:00 | From: robert.lloyd@enron.com | To: pat.clynes@enron.com, daren.farmer@enron.com, robert.lloyd@enron.com
+Subject: Re: Valero -- Meter 8018
+--- own text ---
+Does it make a difference  if the information is communicated via a copy of 
+customer "force majeure" letter or should it only be communicated
+ via notes mail.  
+ 
+There are several ways to communicate effectively issues that is beneficial 
+to other departments, do you have a preference?
+
+
+   
+	Enron North America Corp.
+	
+	From:  Pat Clynes @ ENRON                           08/29/2000 10:13 PM
+	
+
+To: Robert E Lloyd/HOU/ECT@ECT
+cc:  
+Subject: Re: Valero -- Meter 8018  
+
+Robert,
+This is an idea of the type of information that should be communicated.  
+Thanks,  Pat
+--- quoted/forwarded text (earlier messages) ---
+Daren J Farmer@ECT
+01/27/2000 03:23 PM
+To: Robert E Lloyd/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON
+cc:  
+
+Subject: Valero -- Meter 8018
+
+FYI.  We need to make sure that this kind of communication conitinues to flow 
+downstream.
+
+D
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 01/27/2000 
+03:22 PM ---------------------------
+Kenneth Seaman   01/27/2000 02:00 PM
+
+To: Fred Boas/HOU/ECT@ECT, Joanie H Ngo/HOU/ECT@ECT, Robert E 
+Lloyd/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT, Howard B Camp/HOU/ECT@ECT 
+Subject: Valero -- Meter 8018
+
+Deliveries to this meter were halted late in the day of January 20. The 
+customer has maintenance issues that necessitated an earlier than planned 
+turnaround.
+
+It is my understanding from our trader this is another force majure situation 
+resulting in no sale or buyback at this meter commencing with the shutdown.
+
+Please take this into consideration when allocating and billing the customer.
+
+Thanks
+=== MESSAGE id=farmer-d/logistics/1378
+Date: 2000-08-30T05:34:00-07:00 | From: pat.clynes@enron.com | To: robert.lloyd@enron.com, daren.farmer@enron.com
+Subject: Re: Valero -- Meter 8018
+--- own text ---
+Robert,
+You can communicate by lotus notes, phone, memo or other means.  The point 
+that I am making is to communicate
+all and any industrial information to Daren, Gary Hanks, volume management, 
+and myself.  There may be times to
+also involve Lee and Gary as well as others.  This was just to assist you. 
+Thanks,  Pat
+--- quoted/forwarded text (earlier messages) ---
+Robert E Lloyd@ECT
+08/30/2000 09:45 AM
+To: Pat Clynes/Corp/Enron@ENRON
+cc: Daren J Farmer/HOU/ECT@ECT, Robert E Lloyd/HOU/ECT@ECT 
+
+Subject: Re: Valero -- Meter 8018  
+
+Does it make a difference  if the information is communicated via a copy of 
+customer "force majeure" letter or should it only be communicated
+ via notes mail.  
+ 
+There are several ways to communicate effectively issues that is beneficial 
+to other departments, do you have a preference?
+
+
+   
+	Enron North America Corp.
+	
+	From:  Pat Clynes @ ENRON                           08/29/2000 10:13 PM
+	
+
+To: Robert E Lloyd/HOU/ECT@ECT
+cc:  
+Subject: Re: Valero -- Meter 8018  
+
+Robert,
+This is an idea of the type of information that should be communicated.  
+Thanks,  Pat
+
+
+
+Daren J Farmer@ECT
+01/27/2000 03:23 PM
+To: Robert E Lloyd/HOU/ECT@ECT, Pat Clynes/Corp/Enron@ENRON
+cc:  
+
+Subject: Valero -- Meter 8018
+
+FYI.  We need to make sure that this kind of communication conitinues to flow 
+downstream.
+
+D
+---------------------- Forwarded by Daren J Farmer/HOU/ECT on 01/27/2000 
+03:22 PM ---------------------------
+Kenneth Seaman   01/27/2000 02:00 PM
+
+To: Fred Boas/HOU/ECT@ECT, Joanie H Ngo/HOU/ECT@ECT, Robert E 
+Lloyd/HOU/ECT@ECT
+cc: Daren J Farmer/HOU/ECT@ECT, Howard B Camp/HOU/ECT@ECT 
+Subject: Valero -- Meter 8018
+
+Deliveries to this meter were halted late in the day of January 20. The 
+customer has maintenance issues that necessitated an earlier than planned 
+turnaround.
+
+It is my understanding from our trader this is 
+[... quoted text truncated by ingest at 1500 characters ...]
